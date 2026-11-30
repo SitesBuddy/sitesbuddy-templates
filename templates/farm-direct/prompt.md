@@ -5,7 +5,7 @@ This is a direct farm-to-customer sales page for a farm, smallholding, or market
 ## Key things to customise
 
 **Farm identity**
-- Replace "Thornfield Farm" with the actual farm name throughout
+- Replace "Greenfield Farm" with the actual farm name throughout
 - Update the tagline in the nav and hero to reflect what the farm grows/sells
 - Change the hero subheading to match the main product (e.g. "eggs", "veg boxes", "lamb", "dairy")
 

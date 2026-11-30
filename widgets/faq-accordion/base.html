@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ Accordion</title>
+<style>
+  :root { --w-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --w-text:#16191d; --w-muted:#5f6670; --w-bg:#ffffff; --w-soft:#f4f5f7; --w-primary:#1a73e8; --w-on-primary:#ffffff; --w-border:rgba(22,25,29,.12); --w-radius:12px; }
+  * { box-sizing:border-box; } html,body { margin:0; background:transparent; } body { font-family:var(--w-font); color:var(--w-text); padding:12px; }
+  h2,h3,p { margin:0; } a { color:inherit; }
+  .wf { max-width:720px; margin:auto; } .wf h2 { font-size:22px; margin-bottom:12px; }
+  details { border:1px solid var(--w-border); border-radius:var(--w-radius); background:var(--w-bg); margin-bottom:8px; padding:0 16px; }
+  summary { list-style:none; cursor:pointer; padding:15px 0; font-weight:700; display:flex; justify-content:space-between; gap:12px; } summary::-webkit-details-marker { display:none; }
+  summary:after { content:"+"; color:var(--w-primary); font-size:20px; line-height:1; } details[open] summary:after { content:"–"; }
+  details p { padding:0 0 15px; color:var(--w-muted); line-height:1.6; font-size:15px; }
+</style>
+</head>
+<body>
+<div class="wf">
+  <h2>Frequently asked questions</h2>
+  <details open><summary>How do I book?</summary><p>Use the booking button or send us an email. We confirm within one working day.</p></details>
+  <details><summary>Can I change or cancel?</summary><p>Yes, free of charge up to 24 hours before your appointment.</p></details>
+  <details><summary>Which payment methods do you accept?</summary><p>Card, bank transfer and cash on the day.</p></details>
+  <details><summary>Where are you located?</summary><p>Main Street 12, in the city centre. Parking is available next door.</p></details>
+</div>
+</body>
+</html>

@@ -3,10 +3,15 @@
     "id": "button-dark-gradient",
     "name": "Dark Gradient Button",
     "widget_type": "responsive-button",
-    "category": "Interactive",
+    "category": "Buttons",
     "description": "Bold call-to-action for dark sections",
     "version": "1.0.0",
-    "tags": ["button", "dark", "gradient", "cta"],
+    "tags": [
+      "button",
+      "dark",
+      "gradient",
+      "cta"
+    ],
     "thumbnail": "widgets/button-dark-gradient/thumbnail.png",
     "html": "widgets/button-dark-gradient/base.html",
     "thumbnail_bg": "#111827"
@@ -15,46 +20,231 @@
     "id": "button-minimal-outline",
     "name": "Minimal Outline Button",
     "widget_type": "responsive-button",
-    "category": "Interactive",
+    "category": "Buttons",
     "description": "Clean outlined CTA for light layouts",
     "version": "1.0.0",
-    "tags": ["button", "minimal", "outline", "cta"],
+    "tags": [
+      "button",
+      "minimal",
+      "outline",
+      "cta"
+    ],
     "thumbnail": "widgets/button-minimal-outline/thumbnail.png",
     "html": "widgets/button-minimal-outline/base.html"
+  },
+  {
+    "id": "action-bar",
+    "name": "Call and Book Bar",
+    "widget_type": "action-bar",
+    "category": "Buttons",
+    "description": "Two big buttons for calling and booking, easy to tap on a phone",
+    "version": "1.0.0",
+    "tags": [
+      "call",
+      "book",
+      "booking",
+      "phone",
+      "buttons",
+      "cta"
+    ],
+    "thumbnail": "widgets/action-bar/thumbnail.webp",
+    "html": "widgets/action-bar/base.html"
   },
   {
     "id": "countdown-card",
     "name": "Countdown Card",
     "widget_type": "countdown-timer",
-    "category": "Urgency",
+    "category": "Sales",
     "description": "Card-style timer with clear segments",
     "version": "1.0.0",
-    "tags": ["countdown", "timer", "launch"],
+    "tags": [
+      "countdown",
+      "timer",
+      "launch"
+    ],
     "thumbnail": "widgets/countdown-card/thumbnail.png",
     "html": "widgets/countdown-card/base.html"
+  },
+  {
+    "id": "pricing-table",
+    "name": "Pricing Table",
+    "widget_type": "pricing-table",
+    "category": "Sales",
+    "description": "Three plans side by side with one highlighted",
+    "version": "1.0.0",
+    "tags": [
+      "pricing",
+      "plans",
+      "prices",
+      "packages"
+    ],
+    "thumbnail": "widgets/pricing-table/thumbnail.webp",
+    "html": "widgets/pricing-table/base.html"
+  },
+  {
+    "id": "testimonials",
+    "name": "Testimonials",
+    "widget_type": "testimonials",
+    "category": "Sales",
+    "description": "Three customer quotes with star ratings",
+    "version": "1.0.0",
+    "tags": [
+      "testimonials",
+      "reviews",
+      "quotes",
+      "social proof"
+    ],
+    "thumbnail": "widgets/testimonials/thumbnail.webp",
+    "html": "widgets/testimonials/base.html"
+  },
+  {
+    "id": "stats-counter",
+    "name": "Stats Counter",
+    "widget_type": "stats-counter",
+    "category": "Sales",
+    "description": "Big numbers that count up when they scroll into view",
+    "version": "1.0.0",
+    "tags": [
+      "stats",
+      "numbers",
+      "counter",
+      "results",
+      "trust"
+    ],
+    "thumbnail": "widgets/stats-counter/thumbnail.webp",
+    "html": "widgets/stats-counter/base.html"
   },
   {
     "id": "marquee-colorful",
     "name": "Colorful Marquee",
     "widget_type": "marquee-bar",
-    "category": "Announcement",
+    "category": "Info",
     "description": "Animated promo strip with gradient color",
     "version": "1.0.0",
-    "tags": ["marquee", "announcement", "promo"],
+    "tags": [
+      "marquee",
+      "announcement",
+      "promo"
+    ],
     "thumbnail": "widgets/marquee-colorful/thumbnail.png",
     "html": "widgets/marquee-colorful/base.html",
     "thumbnail_bg": "#0f172a",
     "thumbnail_delay": 2000
   },
   {
+    "id": "faq-accordion",
+    "name": "FAQ Accordion",
+    "widget_type": "faq",
+    "category": "Info",
+    "description": "Questions that open and close with a tap",
+    "version": "1.0.0",
+    "tags": [
+      "faq",
+      "questions",
+      "accordion",
+      "help"
+    ],
+    "thumbnail": "widgets/faq-accordion/thumbnail.webp",
+    "html": "widgets/faq-accordion/base.html"
+  },
+  {
+    "id": "opening-hours",
+    "name": "Opening Hours",
+    "widget_type": "opening-hours",
+    "category": "Info",
+    "description": "Weekly hours that highlight today",
+    "version": "1.0.0",
+    "tags": [
+      "hours",
+      "opening times",
+      "schedule",
+      "open"
+    ],
+    "thumbnail": "widgets/opening-hours/thumbnail.webp",
+    "html": "widgets/opening-hours/base.html"
+  },
+  {
+    "id": "contact-card",
+    "name": "Contact Card",
+    "widget_type": "contact-card",
+    "category": "Info",
+    "description": "Address, phone, email and a directions button",
+    "version": "1.0.0",
+    "tags": [
+      "contact",
+      "address",
+      "map",
+      "phone",
+      "directions"
+    ],
+    "thumbnail": "widgets/contact-card/thumbnail.webp",
+    "html": "widgets/contact-card/base.html"
+  },
+  {
+    "id": "team-cards",
+    "name": "Team Cards",
+    "widget_type": "team-cards",
+    "category": "Info",
+    "description": "Team members with role and a short line",
+    "version": "1.0.0",
+    "tags": [
+      "team",
+      "staff",
+      "people",
+      "about"
+    ],
+    "thumbnail": "widgets/team-cards/thumbnail.webp",
+    "html": "widgets/team-cards/base.html"
+  },
+  {
     "id": "spinning-text-bw",
     "name": "Spinning Text — Black & White",
     "widget_type": "spinning-text",
-    "category": "Interactive",
+    "category": "Media",
     "description": "Circular rotating text with a minimal outlined style",
     "version": "1.0.1",
-    "tags": ["spinning", "rotating", "text", "circle", "minimal"],
+    "tags": [
+      "spinning",
+      "rotating",
+      "text",
+      "circle",
+      "minimal"
+    ],
     "thumbnail": "widgets/spinning-text-bw/thumbnail.png",
     "html": "widgets/spinning-text-bw/base.html"
+  },
+  {
+    "id": "image-gallery",
+    "name": "Image Gallery",
+    "widget_type": "image-gallery",
+    "category": "Media",
+    "description": "Photo grid that opens images full screen",
+    "version": "1.0.0",
+    "tags": [
+      "gallery",
+      "photos",
+      "images",
+      "lightbox",
+      "portfolio"
+    ],
+    "thumbnail": "widgets/image-gallery/thumbnail.webp",
+    "html": "widgets/image-gallery/base.html"
+  },
+  {
+    "id": "before-after-slider",
+    "name": "Before and After Slider",
+    "widget_type": "before-after",
+    "category": "Media",
+    "description": "Drag to compare two photos",
+    "version": "1.0.0",
+    "tags": [
+      "before after",
+      "compare",
+      "slider",
+      "renovation",
+      "results"
+    ],
+    "thumbnail": "widgets/before-after-slider/thumbnail.webp",
+    "html": "widgets/before-after-slider/base.html"
   }
 ]

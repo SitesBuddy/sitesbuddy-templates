@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team Cards</title>
+<style>
+  :root { --w-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --w-text:#16191d; --w-muted:#5f6670; --w-bg:#ffffff; --w-soft:#f4f5f7; --w-primary:#1a73e8; --w-on-primary:#ffffff; --w-border:rgba(22,25,29,.12); --w-radius:12px; }
+  * { box-sizing:border-box; } html,body { margin:0; background:transparent; } body { font-family:var(--w-font); color:var(--w-text); padding:12px; }
+  h2,h3,p { margin:0; } a { color:inherit; }
+  .wtm { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; max-width:900px; margin:auto; text-align:center; }
+  .m { padding:22px 16px; border-radius:var(--w-radius); background:var(--w-soft); } .ph { width:84px; height:84px; margin:0 auto 12px; border-radius:50%; display:grid; place-items:center; background:var(--w-primary); color:var(--w-on-primary); font-size:26px; font-weight:800; overflow:hidden; } .ph img { width:100%; height:100%; object-fit:cover; }
+  .m h3 { font-size:17px; } .role { color:var(--w-primary); font-weight:600; font-size:13px; margin:3px 0 8px; } .m p { color:var(--w-muted); font-size:14px; line-height:1.5; }
+  @media(max-width:620px){ .wtm { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wtm">
+  <div class="m"><div class="ph" aria-hidden="true">EK</div><h3>Ema Kovač</h3><div class="role">Founder</div><p>Twelve years in the trade and still loves the first chat with a new client.</p></div>
+  <div class="m"><div class="ph" aria-hidden="true">LH</div><h3>Luka Horvat</h3><div class="role">Lead specialist</div><p>Calm, precise and always on time. Ask him about anything technical.</p></div>
+  <div class="m"><div class="ph" aria-hidden="true">NB</div><h3>Nina Babić</h3><div class="role">Customer care</div><p>Answers every message and makes sure nothing falls through the cracks.</p></div>
+</div>
+</body>
+</html>
