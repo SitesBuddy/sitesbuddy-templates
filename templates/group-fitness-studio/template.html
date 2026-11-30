@@ -17,7 +17,7 @@
     .offer{background:var(--coral)}.offer-box{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}.price{font-size:clamp(70px,10vw,142px);font-weight:950;line-height:.8;letter-spacing:-.08em}.price small{font-size:17px;letter-spacing:0}.offer p{max-width:560px;font-size:17px;line-height:1.55}.faq{display:grid;grid-template-columns:.7fr 1.3fr;gap:60px}.faq details{padding:18px 0;border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}.faq summary{font-weight:900;cursor:pointer}.faq details p{color:#646575;line-height:1.6}.location{padding:36px 0;background:var(--blue);color:#fff}.location-grid{display:grid;grid-template-columns:1.2fr repeat(3,.6fr);gap:26px;align-items:center}.location strong{font-size:18px}.location span{display:block;margin-top:5px;color:rgba(255,255,255,.68);font-size:12px;line-height:1.45}footer{padding:24px;background:var(--ink);color:rgba(255,255,255,.62);font-size:11px;text-align:center}
     @media(max-width:820px){.links{display:none}.menu{display:block}.nav-cta{font-size:10px;padding:0 10px}.hero{grid-template-columns:1fr}.hero-copy{min-height:620px}.hero-media{min-height:520px}.section-head,.split,.offer-box,.faq{grid-template-columns:1fr}.class-grid{grid-template-columns:1fr}.class-card{min-height:240px;border-right:0;border-bottom:1px solid rgba(255,255,255,.24)}.location-grid{grid-template-columns:1fr 1fr}.class-row{grid-template-columns:72px 1fr}.class-row .level,.class-row .book{grid-column:2;justify-self:start}.stamp{left:12px}.hero h1{font-size:clamp(58px,19vw,92px)}}
     @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.ticker-track{animation:none}}
-  </style>
+  @media(max-width:860px){.nav.menu-open .links{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;margin:0;padding:6px 20px 14px;background:rgba(246,242,233,.98);color:inherit;box-shadow:0 14px 28px rgba(0,0,0,.14)}.nav.menu-open .links a{padding:13px 0;border-top:1px solid rgba(127,127,127,.22)}.menu{cursor:pointer;min-width:44px;min-height:44px}}</style>
 </head>
 <body>
 <div class="page" id="top">
@@ -35,5 +35,5 @@
   <footer>© 2026 Pulse Room. Template content for demonstration.</footer>
 </div>
 <script>document.querySelectorAll('.day-tabs button').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.day-tabs button').forEach(item=>item.classList.remove('active'));button.classList.add('active')}));</script>
-</body>
+<script>(function(){var h=document.querySelector('header.nav'),b=h&&h.querySelector('.menu');if(!b)return;b.setAttribute('aria-expanded','false');function set(o){h.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close menu':'Open menu');b.textContent=o?'\u2715':'\u2630'}b.addEventListener('click',function(){set(!h.classList.contains('menu-open'))});h.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){set(false)})})})();</script></body>
 </html>
