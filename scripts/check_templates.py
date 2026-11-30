@@ -7,6 +7,9 @@ Checks every entry in templates.json and widgets.json:
   - no relative image paths (they break once the HTML is pasted into Google Sites)
   - every embedded data:image decodes to a real image
   - total HTML size stays under the Google Sites embed budget
+  - data-sb-focus head bands (see scripts/focus.json) are well formed
+    (whether heads stay in view is checked by rendering, in the extension's
+    tests/template-library-addtosites.e2e.js)
 Other https images (e.g. images.pexels.com) are allowed and listed.
 No dependencies. Run from repo root: python3 scripts/check_templates.py
 """
@@ -58,6 +61,12 @@ def check(e):
             continue
         else:
             errs.append(f'relative image path breaks in Google Sites: {ref}')
+    for f in re.findall(r'data-sb-focus="([^"]*)"', s):
+        try:
+            x, y0, y1 = map(float, f.split())
+            assert 0 <= x <= 1 and 0 <= y0 < y1 <= 1
+        except Exception:
+            errs.append(f'bad data-sb-focus "{f}" (want "x yTop yBottom", fractions 0-1)')
     if size > MAX_BYTES:
         errs.append(f'{size // 1024} KB is over the {MAX_BYTES // 1024} KB embed budget')
     elif size > WARN_BYTES:

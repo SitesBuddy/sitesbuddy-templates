@@ -1,0 +1,178 @@
+{
+  "_doc": "Where the people's heads are in each cover-cropped photo, per template and <img> index (\"#bgN\" = Nth element with an inline background photo): [x_center, y_top, y_bottom] as fractions of the photo. scripts/apply_focus.py turns this into object-position so heads stay in view on wide and narrow screens.",
+  "before-after-slider#0": [
+    0.55,
+    0.22,
+    0.45
+  ],
+  "home-renovation-contractor#1": [
+    0.55,
+    0.22,
+    0.45
+  ],
+  "bookkeeping-firm#0": [
+    0.65,
+    0.3,
+    0.55
+  ],
+  "bookkeeping-firm#1": [
+    0.55,
+    0.25,
+    0.43
+  ],
+  "community-nonprofit#0": [
+    0.6,
+    0.18,
+    0.4
+  ],
+  "community-nonprofit#1": [
+    0.45,
+    0.1,
+    0.32
+  ],
+  "dental-clinic#0": [
+    0.68,
+    0.25,
+    0.46
+  ],
+  "dental-clinic#1": [
+    0.5,
+    0.08,
+    0.4
+  ],
+  "emergency-electrician#0": [
+    0.68,
+    0.04,
+    0.36
+  ],
+  "emergency-electrician#1": [
+    0.5,
+    0.08,
+    0.36
+  ],
+  "event-workshop#0": [
+    0.6,
+    0.16,
+    0.47
+  ],
+  "group-fitness-studio#0": [
+    0.6,
+    0.28,
+    0.44
+  ],
+  "group-fitness-studio#1": [
+    0.55,
+    0.05,
+    0.3
+  ],
+  "independent-consultant#0": [
+    0.5,
+    0.11,
+    0.37
+  ],
+  "independent-dance-school#0": [
+    0.5,
+    0.18,
+    0.36
+  ],
+  "independent-dance-school#1": [
+    0.5,
+    0.18,
+    0.36
+  ],
+  "independent-dance-school#2": [
+    0.5,
+    0.41,
+    0.56
+  ],
+  "independent-tutor#0": [
+    0.6,
+    0.04,
+    0.5
+  ],
+  "interior-designer#1": [
+    0.5,
+    0.03,
+    0.32
+  ],
+  "luxury-realtor#4": [
+    0.55,
+    0.05,
+    0.37
+  ],
+  "open-air-gym#0": [
+    0.5,
+    0.05,
+    0.22
+  ],
+  "open-air-gym#1": [
+    0.5,
+    0.05,
+    0.22
+  ],
+  "open-air-gym#3": [
+    0.65,
+    0.1,
+    0.28
+  ],
+  "personal-trainer#0": [
+    0.55,
+    0.44,
+    0.6
+  ],
+  "personal-trainer#1": [
+    0.5,
+    0.08,
+    0.4
+  ],
+  "public-golf-club#0": [
+    0.4,
+    0.22,
+    0.38
+  ],
+  "public-golf-club#1": [
+    0.5,
+    0.08,
+    0.32
+  ],
+  "public-golf-club#2": [
+    0.5,
+    0.08,
+    0.32
+  ],
+  "saas-product-launch#0": [
+    0.6,
+    0.1,
+    0.35
+  ],
+  "teaching-portfolio#0": [
+    0.5,
+    0.26,
+    0.49
+  ],
+  "wedding-photographer#1": [
+    0.6,
+    0.17,
+    0.34
+  ],
+  "yoga-pilates-studio#0": [
+    0.5,
+    0.27,
+    0.45
+  ],
+  "yoga-pilates-studio#1": [
+    0.55,
+    0.1,
+    0.6
+  ],
+  "playful-social#bg0": [
+    0.45,
+    0.08,
+    0.38
+  ],
+  "playful-social#bg1": [
+    0.6,
+    0.12,
+    0.35
+  ]
+}
