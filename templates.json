@@ -4,7 +4,7 @@
     "name": "Emergency Electrician",
     "category": "Services",
     "description": "A 24/7 electrician site built around an urgent click-to-call path, plus planned home and renovation work.",
-    "version": 10,
+    "version": 11,
     "tags": [
       "electrician",
       "electrical",
@@ -24,7 +24,7 @@
     "name": "Home Renovation Contractor",
     "category": "Services",
     "description": "A project-led renovation site for contractors who need qualified site-visit and quote requests.",
-    "version": 11,
+    "version": 12,
     "tags": [
       "contractor",
       "renovation",
@@ -44,7 +44,7 @@
     "name": "Independent Consultant",
     "category": "Services",
     "description": "An editorial personal-brand website for consultants, advisors, and fractional leaders.",
-    "version": 13,
+    "version": 14,
     "tags": [
       "consultant",
       "advisory",
@@ -64,7 +64,7 @@
     "name": "Bookkeeping Firm",
     "category": "Services",
     "description": "A calm, discovery-call-led bookkeeping site for small businesses needing regular support or a practical catch-up.",
-    "version": 11,
+    "version": 12,
     "tags": [
       "bookkeeping",
       "accounting",
@@ -126,7 +126,7 @@
     "name": "Boutique Salon",
     "category": "Health and beauty",
     "description": "A warm, appointment-led editorial site for independent hair salons and stylists.",
-    "version": 11,
+    "version": 12,
     "tags": [
       "salon",
       "hair",
@@ -146,7 +146,7 @@
     "name": "Dental Clinic",
     "category": "Health and beauty",
     "description": "A reassuring new-patient dental site with appointment, care, and practical visit information.",
-    "version": 11,
+    "version": 12,
     "tags": [
       "dental",
       "dentist",
@@ -166,7 +166,7 @@
     "name": "Handmade Skincare Shop",
     "category": "Health and beauty",
     "description": "A product-led skincare shop that helps customers choose a short routine, understand the ingredients, and place an order.",
-    "version": 6,
+    "version": 7,
     "tags": [
       "skincare",
       "beauty",
@@ -186,7 +186,7 @@
     "name": "Personal Trainer",
     "category": "Fitness and sport",
     "description": "A consultation-led strength coaching website for personal trainers who sell practical, sustainable support.",
-    "version": 11,
+    "version": 12,
     "tags": [
       "personal-trainer",
       "fitness",
@@ -352,7 +352,7 @@
     "name": "Modern Restaurant",
     "category": "Food, shops and stays",
     "description": "A warm, reservation-focused restaurant website with a menu, gallery, hours, and location.",
-    "version": 11,
+    "version": 12,
     "tags": [
       "restaurant",
       "food",
@@ -467,7 +467,7 @@
     "name": "Wedding Photographer",
     "category": "Portfolio and personal",
     "description": "An image-first documentary wedding portfolio for photographers booking stories across Europe.",
-    "version": 11,
+    "version": 12,
     "tags": [
       "photographer",
       "wedding",
@@ -488,7 +488,7 @@
     "name": "Interior Designer",
     "category": "Portfolio and personal",
     "description": "An image-led interior design studio site that turns a considered home project into a clear enquiry.",
-    "version": 7,
+    "version": 8,
     "tags": [
       "interior-design",
       "designer",
@@ -660,7 +660,7 @@
     "name": "Community Nonprofit",
     "category": "Education and community",
     "description": "A practical, welcoming site for food networks, volunteer groups, and local mutual-aid organisations.",
-    "version": 11,
+    "version": 12,
     "tags": [
       "nonprofit",
       "community",
