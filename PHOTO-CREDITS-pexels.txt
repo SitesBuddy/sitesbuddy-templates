@@ -1,0 +1,14 @@
+yoga-pilates-studio/reformer-class.jpg, https://www.pexels.com/photo/women-practicing-in-gym-8769166/, Gustavo Fring
+yoga-pilates-studio/restorative-class.jpg, https://www.pexels.com/photo/elderly-women-lying-on-yoga-mats-8436545/, Yan Krukau
+group-fitness-studio/hero-class.jpg, https://www.pexels.com/photo/people-in-the-fitness-center-doing-jumping-jacks-6339345/, Pavel Danilyuk
+group-fitness-studio/community.jpg, https://www.pexels.com/photo/three-people-relaxing-after-workout-6740293/, Mikhail Nilov
+independent-dance-school/hero-rehearsal.jpg, https://www.pexels.com/photo/dancers-dancing-in-a-studio-6926540/, Pavel Danilyuk
+independent-dance-school/young-dancers.jpg, https://www.pexels.com/photo/ballet-dancers-dancing-in-the-studio-6719014/, cottonbro studio
+open-air-gym/hero-yard.jpg, https://www.pexels.com/photo/people-standing-on-the-road-while-wearing-sportswear-9320457/, Alexa Popovich
+open-air-gym/training-zone.jpg, https://www.pexels.com/photo/outdoor-fitness-equipment-in-elazig-park-32871832/, Zülfü Demir📸
+open-air-gym/first-visit.jpg, https://www.pexels.com/photo/outdoor-fitness-training-session-in-jakarta-40302238/, Tomy Putra
+public-golf-club/hero-course.jpg, https://www.pexels.com/photo/landscape-nature-fashion-man-6230423/, cottonbro studio
+public-golf-club/clubhouse-terrace.jpg, https://www.pexels.com/photo/people-drinking-wine-on-house-veranda-9731990/, cottonbro studio
+independent-tutor/tutoring-session.jpg, https://www.pexels.com/photo/teen-tutoring-session-at-home-study-table-36812775/, Vitaly Gariev
+primary-classroom-hq/classroom-hero.jpg, https://www.pexels.com/photo/wooden-tables-and-chairs-inside-a-classroom-8499580/, RDNE Stock project
+teaching-portfolio/teacher-portrait.jpg, https://www.pexels.com/photo/a-happy-woman-in-a-black-blazer-and-eyeglasses-6981004/, Mikhail Nilov

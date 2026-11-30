@@ -203,7 +203,7 @@
   },
   {
     "id": "yoga-pilates-studio",
-    "version": 3,
+    "version": 4,
     "name": "Yoga & Pilates Studio",
     "category": "Fitness and sport",
     "description": "A calm beginner-friendly studio site with outcome-based class guidance, a clear schedule, first-visit answers, and a three-class intro pass.",
@@ -232,7 +232,7 @@
   },
   {
     "id": "group-fitness-studio",
-    "version": 2,
+    "version": 3,
     "name": "Group Fitness Studio",
     "category": "Fitness and sport",
     "description": "An energetic class-led studio site with a readable timetable, intensity labels, first-visit guidance, and a seven-day trial offer.",
@@ -261,7 +261,7 @@
   },
   {
     "id": "independent-dance-school",
-    "version": 3,
+    "version": 4,
     "name": "Independent Dance School",
     "category": "Fitness and sport",
     "description": "An editorial dance-school site that helps families choose by age and level, see tuition and term dates, and request a trial class.",
@@ -290,7 +290,7 @@
   },
   {
     "id": "open-air-gym",
-    "version": 3,
+    "version": 4,
     "name": "Open-Air Gym",
     "category": "Fitness and sport",
     "description": "A rugged local outdoor-gym site with facility zones, weather details, transparent passes, a photo gallery, and first-visit directions.",
@@ -320,7 +320,7 @@
   },
   {
     "id": "public-golf-club",
-    "version": 3,
+    "version": 4,
     "name": "Public Golf Club",
     "category": "Fitness and sport",
     "description": "A visitor-first golf-club site with tee-time entry, green fees, course details, equipment hire, etiquette, and clubhouse information.",
@@ -569,7 +569,7 @@
   },
   {
     "id": "independent-tutor",
-    "version": 2,
+    "version": 3,
     "name": "Independent Tutor",
     "category": "Education and community",
     "description": "A reassuring tutor website that explains support options, the first-session process, parent updates, transparent rates, and enquiry steps.",
@@ -599,7 +599,7 @@
   },
   {
     "id": "primary-classroom-hq",
-    "version": 2,
+    "version": 3,
     "name": "Primary Classroom HQ",
     "category": "Education and community",
     "description": "A parent-facing primary classroom hub with this-week learning, important dates, routines, optional home practice, and a clear contact route.",
@@ -628,7 +628,7 @@
   },
   {
     "id": "teaching-portfolio",
-    "version": 2,
+    "version": 3,
     "name": "Teaching Portfolio",
     "category": "Education and community",
     "description": "An editorial teacher portfolio with a clear teaching philosophy, selected unit case studies, professional feedback, experience, and credentials.",
