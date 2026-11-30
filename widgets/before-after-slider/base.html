@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before and After Slider</title>
+<style>
+  :root { --w-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --w-text:#16191d; --w-muted:#5f6670; --w-bg:#ffffff; --w-soft:#f4f5f7; --w-primary:#1a73e8; --w-on-primary:#ffffff; --w-border:rgba(22,25,29,.12); --w-radius:12px; }
+  * { box-sizing:border-box; } html,body { margin:0; background:transparent; } body { font-family:var(--w-font); color:var(--w-text); padding:12px; }
+  h2,h3,p { margin:0; } a { color:inherit; }
+  .wb { position:relative; max-width:820px; margin:auto; aspect-ratio:16/10; border-radius:var(--w-radius); overflow:hidden; user-select:none; touch-action:pan-y; }
+  .wb img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; pointer-events:none; } .wb .after { clip-path:inset(0 0 0 50%); }
+  .bar { position:absolute; top:0; bottom:0; left:50%; width:3px; margin-left:-1.5px; background:#fff; box-shadow:0 0 8px rgba(0,0,0,.35); } .bar:after { content:"⟷"; position:absolute; top:50%; left:50%; width:42px; height:42px; margin:-21px; border-radius:50%; background:#fff; color:var(--w-text); display:grid; place-items:center; font-size:18px; box-shadow:0 2px 10px rgba(0,0,0,.3); }
+  .lbl { position:absolute; top:12px; padding:4px 10px; border-radius:99px; background:rgba(0,0,0,.6); color:#fff; font-size:12px; font-weight:700; } .lbl.l { left:12px; } .lbl.r { right:12px; }
+  input[type=range] { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:ew-resize; margin:0; }
+</style>
+</head>
+<body>
+<div class="wb">
+  <img src="https://sitesbuddy.github.io/sitesbuddy-templates/templates/home-renovation-contractor/assets/site-plan-web.jpg" alt="Before">
+  <img class="after" src="https://sitesbuddy.github.io/sitesbuddy-templates/templates/home-renovation-contractor/assets/kitchen-hero-web.jpg" alt="After">
+  <span class="lbl l">Before</span><span class="lbl r">After</span><div class="bar"></div>
+  <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+</div>
+<script>
+(function(){var w=document.querySelector('.wb'),r=w.querySelector('input'),a=w.querySelector('.after'),b=w.querySelector('.bar');r.addEventListener('input',function(){a.style.clipPath='inset(0 0 0 '+r.value+'%)';b.style.left=r.value+'%';});})();
+</script>
+</body>
+</html>

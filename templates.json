@@ -1,520 +1,48 @@
 [
   {
-    "id": "playful-social",
-    "name": "Playful Social",
-    "category": "Bio Page",
-    "description": "Bold & bubbly - fun personality pages",
-    "version": "1.0.2",
+    "id": "emergency-electrician",
+    "name": "Emergency Electrician",
+    "category": "Services",
+    "description": "A 24/7 electrician site built around an urgent click-to-call path, plus planned home and renovation work.",
+    "version": 9,
     "tags": [
-      "colorful",
-      "playful",
-      "rounded",
-      "bio",
-      "social"
+      "electrician",
+      "electrical",
+      "emergency",
+      "home-service",
+      "call-now"
     ],
-    "thumbnail": "templates/playful-social/preview.jpg",
-    "html": "templates/playful-social/template.html",
-    "prompt": "templates/playful-social/prompt.md"
+    "goals": [
+      "calls"
+    ],
+    "thumbnail": "templates/emergency-electrician/preview.webp",
+    "html": "templates/emergency-electrician/index.html",
+    "prompt": "templates/emergency-electrician/prompt.md"
   },
   {
-    "id": "social-maestro",
-    "name": "Social Maestro",
-    "category": "Portfolio",
-    "description": "Bold editorial - social media manager portfolio",
-    "version": "1.0.2",
+    "id": "home-renovation-contractor",
+    "name": "Home Renovation Contractor",
+    "category": "Services",
+    "description": "A project-led renovation site for contractors who need qualified site-visit and quote requests.",
+    "version": 10,
     "tags": [
-      "portfolio",
-      "editorial",
-      "dark",
-      "social-media",
-      "professional"
+      "contractor",
+      "renovation",
+      "home",
+      "construction",
+      "quote"
     ],
-    "thumbnail": "templates/social-maestro/preview.jpg",
-    "html": "templates/social-maestro/template.html",
-    "prompt": "templates/social-maestro/prompt.md"
-  },
-  {
-    "id": "group-order",
-    "name": "Group Order",
-    "category": "Local Business",
-    "description": "Community group buying co-op — bulk orders, progress tracking, local savings",
-    "version": "1.0.2",
-    "tags": [
-      "community",
-      "group-buy",
-      "co-op",
-      "local",
-      "bulk",
-      "purple",
-      "savings"
+    "goals": [
+      "calls"
     ],
-    "thumbnail": "templates/group-order/preview.jpg",
-    "html": "templates/group-order/template.html",
-    "prompt": "templates/group-order/prompt.md"
-  },
-  {
-    "id": "rock-band-live-2008",
-    "name": "Rock Band Live 2008",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A ticket-selling rock band site with live photography, new release, video, tour dates, merch, and social links.",
-    "version": 2,
-    "tags": [
-      "rock",
-      "band",
-      "tickets",
-      "tour",
-      "merch",
-      "music"
-    ],
-    "thumbnail": "templates/rock-band-live-2008/preview.jpg",
-    "html": "templates/rock-band-live-2008/index.html",
-    "preview": {
-      "background": "#170d09",
-      "surface": "#f7f0df",
-      "accent": "#da3128",
-      "highlight": "#ff9a34",
-      "layout": "profile",
-      "scene": "rock"
-    }
-  },
-  {
-    "id": "dj-residency-2008",
-    "name": "DJ Residency 2008",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A recurring DJ night with guest-list CTA, venue detail, mixes, timetable, partners, and social links.",
-    "version": 2,
-    "tags": [
-      "dj",
-      "club",
-      "guest-list",
-      "residency",
-      "nightlife",
-      "music"
-    ],
-    "thumbnail": "templates/dj-residency-2008/preview.jpg",
-    "html": "templates/dj-residency-2008/index.html",
-    "preview": {
-      "background": "#050613",
-      "surface": "#11133a",
-      "accent": "#35b8ff",
-      "highlight": "#fa49ae",
-      "layout": "profile",
-      "scene": "club"
-    }
-  },
-  {
-    "id": "goa-festival-2008",
-    "name": "Goa Festival 2008",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A destination festival site with passes, lineup, stage timetable, stay and travel guide, media, and social links.",
-    "version": 2,
-    "tags": [
-      "festival",
-      "goa",
-      "passes",
-      "lineup",
-      "travel",
-      "electronic"
-    ],
-    "thumbnail": "templates/goa-festival-2008/preview.jpg",
-    "html": "templates/goa-festival-2008/index.html",
-    "preview": {
-      "background": "#20122f",
-      "surface": "#fffdef",
-      "accent": "#6a35a4",
-      "highlight": "#ffd55a",
-      "layout": "profile",
-      "scene": "goa"
-    }
-  },
-  {
-    "id": "top-friends-2005",
-    "name": "Top Friends 2005",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A MySpace-era identity page with Top Friends, music and a guestbook. People loved making the page look and sound like them.",
-    "version": 2,
-    "tags": [
-      "retro",
-      "myspace-era",
-      "profile",
-      "top-friends",
-      "guestbook",
-      "personal"
-    ],
-    "thumbnail": "templates/top-friends-2005/preview.jpg",
-    "html": "templates/top-friends-2005/index.html",
-    "preview": {
-      "background": "#dce8f5",
-      "surface": "#ffffff",
-      "accent": "#1f5c99",
-      "highlight": "#ff8b2d",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "garage-band-2006",
-    "name": "Garage Band 2006",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A MySpace-era band page with music, show dates and fan comments. It gave music scenes a home before algorithmic feeds.",
-    "version": 2,
-    "tags": [
-      "retro",
-      "myspace-era",
-      "band",
-      "music",
-      "shows",
-      "comments"
-    ],
-    "thumbnail": "templates/garage-band-2006/preview.jpg",
-    "html": "templates/garage-band-2006/index.html",
-    "preview": {
-      "background": "#171717",
-      "surface": "#f5f0df",
-      "accent": "#c32026",
-      "highlight": "#e0b44d",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "dj-profile-2008",
-    "name": "DJ Profile 2008",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A MySpace-era DJ profile with mixes, flyers and a guest wall. It worked as a digital flyer, playlist and crew board in one place.",
-    "version": 2,
-    "tags": [
-      "retro",
-      "myspace-era",
-      "dj",
-      "mixes",
-      "nightlife",
-      "guestbook"
-    ],
-    "thumbnail": "templates/dj-profile-2008/preview.jpg",
-    "html": "templates/dj-profile-2008/index.html",
-    "preview": {
-      "background": "#070713",
-      "surface": "#111329",
-      "accent": "#35e9f2",
-      "highlight": "#ff3ea8",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "indie-artist-2007",
-    "name": "Indie Artist 2007",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A handmade artist profile with demos, a release, journal notes and collaborators. Fans used pages like this to discover scenes through taste.",
-    "version": 2,
-    "tags": [
-      "retro",
-      "myspace-era",
-      "indie",
-      "artist",
-      "music",
-      "journal"
-    ],
-    "thumbnail": "templates/indie-artist-2007/preview.jpg",
-    "html": "templates/indie-artist-2007/index.html",
-    "preview": {
-      "background": "#c6d2c1",
-      "surface": "#fffdf4",
-      "accent": "#bd6d73",
-      "highlight": "#e8d69d",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "nightclub-profile-2006",
-    "name": "Nightclub Profile 2006",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A nightlife profile with events, tickets, video, a playlist and a venue wall. It turns a club page into a shareable digital flyer.",
-    "version": 2,
-    "tags": [
-      "retro",
-      "myspace-era",
-      "club",
-      "events",
-      "tickets",
-      "nightlife"
-    ],
-    "thumbnail": "templates/nightclub-profile-2006/preview.jpg",
-    "html": "templates/nightclub-profile-2006/index.html",
-    "preview": {
-      "background": "#08050f",
-      "surface": "#1b0e2b",
-      "accent": "#ff3ca6",
-      "highlight": "#39e6ff",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "mega-festival-2007",
-    "name": "Mega Festival 2007",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A huge festival profile with lineup, stages, trailer, playlist and guide. The era made event pages feel like an invitation into a scene.",
-    "version": 2,
-    "tags": [
-      "retro",
-      "myspace-era",
-      "festival",
-      "lineup",
-      "stages",
-      "event"
-    ],
-    "thumbnail": "templates/mega-festival-2007/preview.jpg",
-    "html": "templates/mega-festival-2007/index.html",
-    "preview": {
-      "background": "#10234d",
-      "surface": "#fffcef",
-      "accent": "#ff6b35",
-      "highlight": "#ffd451",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "turntable-dj-2008",
-    "name": "Turntable DJ 2008",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "An underground DJ profile with mixes, dates, booth photos, gear and crew. It keeps the personal, hand-curated feel people loved.",
-    "version": 2,
-    "tags": [
-      "retro",
-      "myspace-era",
-      "dj",
-      "turntables",
-      "mixes",
-      "crew"
-    ],
-    "thumbnail": "templates/turntable-dj-2008/preview.jpg",
-    "html": "templates/turntable-dj-2008/index.html",
-    "preview": {
-      "background": "#020806",
-      "surface": "#0a1d18",
-      "accent": "#87ff38",
-      "highlight": "#3aa7ff",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "y2k-pop-2004",
-    "name": "Y2K Pop 2004",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A glossy Y2K profile with a dreamy pink background, translucent cards, favorite links and a tiny personal blog.",
-    "version": "1.0.2",
-    "tags": [
-      "retro",
-      "myspace-era",
-      "y2k",
-      "pop",
-      "personal",
-      "blog"
-    ],
-    "thumbnail": "templates/y2k-pop-2004/preview.jpg",
-    "html": "templates/y2k-pop-2004/index.html",
-    "preview": {
-      "background": "#e8c9ff",
-      "surface": "#ffffff",
-      "accent": "#ff218c",
-      "highlight": "#49cbff",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "cyber-angel-2002",
-    "name": "Cyber Angel 2002",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A lavender cyber-pop profile with a glowing illustrated background, glass cards, orbit links and a transmission log.",
-    "version": "1.0.2",
-    "tags": [
-      "retro",
-      "myspace-era",
-      "y2k",
-      "cyber",
-      "personal",
-      "blog"
-    ],
-    "thumbnail": "templates/cyber-angel-2002/preview.jpg",
-    "html": "templates/cyber-angel-2002/index.html",
-    "preview": {
-      "background": "#b5c9ff",
-      "surface": "#f5f7ff",
-      "accent": "#8658ee",
-      "highlight": "#5eeeff",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "glitter-diary-2004",
-    "name": "Glitter Diary 2004",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A sparkly pink personal diary with a glittering background, transparent cards, favorite things and a guest wall.",
-    "version": "1.0.2",
-    "tags": [
-      "retro",
-      "myspace-era",
-      "y2k",
-      "diary",
-      "personal",
-      "guestbook"
-    ],
-    "thumbnail": "templates/glitter-diary-2004/preview.jpg",
-    "html": "templates/glitter-diary-2004/index.html",
-    "preview": {
-      "background": "#ffc8e2",
-      "surface": "#fff8fd",
-      "accent": "#ff3d9b",
-      "highlight": "#ffbc8f",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "pop-fan-club-2004",
-    "name": "Pop Fan Club 2004",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A sunny Y2K community page with a bright illustrated background, translucent cards, fan updates and a gallery.",
-    "version": "1.0.2",
-    "tags": [
-      "retro",
-      "myspace-era",
-      "y2k",
-      "fan-club",
-      "community",
-      "gallery"
-    ],
-    "thumbnail": "templates/pop-fan-club-2004/preview.jpg",
-    "html": "templates/pop-fan-club-2004/index.html",
-    "preview": {
-      "background": "#8bd9ff",
-      "surface": "#ffffff",
-      "accent": "#287be8",
-      "highlight": "#ffe05d",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "kindergarten-family-hq-2005",
-    "name": "Kindergarten Family HQ",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A warm parent-update page for a kindergarten class, with daily rhythm, reminders, family notes and upcoming dates.",
-    "version": "1.0.2",
-    "tags": [
-      "retro",
-      "myspace-era",
-      "kindergarten",
-      "parents",
-      "school",
-      "classroom"
-    ],
-    "thumbnail": "templates/kindergarten-family-hq-2005/preview.jpg",
-    "html": "templates/kindergarten-family-hq-2005/index.html",
-    "preview": {
-      "background": "#fff8ea",
-      "surface": "#fffdf7",
-      "accent": "#59a8e8",
-      "highlight": "#ffb52b",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "platformer-crew-1992",
-    "name": "Platformer Crew",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A pixel-arcade gaming profile for speedruns, level routes, crew roles and live stream updates.",
-    "version": "1.0.2",
-    "tags": [
-      "retro",
-      "myspace-era",
-      "gaming",
-      "platformer",
-      "streaming",
-      "arcade"
-    ],
-    "thumbnail": "templates/platformer-crew-1992/preview.jpg",
-    "html": "templates/platformer-crew-1992/index.html",
-    "preview": {
-      "background": "#111d48",
-      "surface": "#07122c",
-      "accent": "#6ee7ff",
-      "highlight": "#ffe447",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "maze-arcade-1983",
-    "name": "Maze Arcade",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A maze-chase arcade profile for leaderboards, route cards, run roles and stream updates.",
-    "version": "1.0.2",
-    "tags": [
-      "retro",
-      "myspace-era",
-      "gaming",
-      "arcade",
-      "leaderboard",
-      "streaming"
-    ],
-    "thumbnail": "templates/maze-arcade-1983/preview.jpg",
-    "html": "templates/maze-arcade-1983/index.html",
-    "preview": {
-      "background": "#07112a",
-      "surface": "#07122c",
-      "accent": "#1be7ff",
-      "highlight": "#ffe447",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "science-lab-2007",
-    "name": "Science Lab",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A classroom science page with investigation plans, notebook prompts, safety reminders and family material notes.",
-    "version": "1.0.2",
-    "tags": [
-      "retro",
-      "myspace-era",
-      "science",
-      "teacher",
-      "classroom",
-      "school"
-    ],
-    "thumbnail": "templates/science-lab-2007/preview.jpg",
-    "html": "templates/science-lab-2007/index.html",
-    "preview": {
-      "background": "#eafffa",
-      "surface": "#effffc",
-      "accent": "#0a9d9a",
-      "highlight": "#c9ff5a",
-      "layout": "profile"
-    }
-  },
-  {
-    "id": "classroom-hq-2006",
-    "name": "Classroom HQ",
-    "category": "Retro MySpace Inspired Pages",
-    "description": "A family-friendly classroom page with daily schedule, learning updates, reminders and parent notes.",
-    "version": "1.0.2",
-    "tags": [
-      "retro",
-      "myspace-era",
-      "teacher",
-      "classroom",
-      "parents",
-      "school"
-    ],
-    "thumbnail": "templates/classroom-hq-2006/preview.jpg",
-    "html": "templates/classroom-hq-2006/index.html",
-    "preview": {
-      "background": "#f4f8ff",
-      "surface": "#fffdfa",
-      "accent": "#3178cf",
-      "highlight": "#ffe469",
-      "layout": "profile"
-    }
+    "thumbnail": "templates/home-renovation-contractor/preview.webp",
+    "html": "templates/home-renovation-contractor/index.html",
+    "prompt": "templates/home-renovation-contractor/prompt.md"
   },
   {
     "id": "independent-consultant",
     "name": "Independent Consultant",
-    "category": "Professional Services",
+    "category": "Services",
     "description": "An editorial personal-brand website for consultants, advisors, and fractional leaders.",
     "version": 12,
     "tags": [
@@ -527,14 +55,34 @@
     "goals": [
       "calls"
     ],
-    "thumbnail": "templates/independent-consultant/preview.jpg",
+    "thumbnail": "templates/independent-consultant/preview.webp",
     "html": "templates/independent-consultant/index.html",
     "prompt": "templates/independent-consultant/prompt.md"
   },
   {
+    "id": "bookkeeping-firm",
+    "name": "Bookkeeping Firm",
+    "category": "Services",
+    "description": "A calm, discovery-call-led bookkeeping site for small businesses needing regular support or a practical catch-up.",
+    "version": 10,
+    "tags": [
+      "bookkeeping",
+      "accounting",
+      "small-business",
+      "finance",
+      "discovery-call"
+    ],
+    "goals": [
+      "calls"
+    ],
+    "thumbnail": "templates/bookkeeping-firm/preview.webp",
+    "html": "templates/bookkeeping-firm/index.html",
+    "prompt": "templates/bookkeeping-firm/prompt.md"
+  },
+  {
     "id": "luxury-realtor",
     "name": "Luxury Realtor",
-    "category": "Real Estate",
+    "category": "Services",
     "description": "A cinematic property-led website for premium real estate advisors and boutique agencies.",
     "version": 10,
     "tags": [
@@ -548,34 +96,35 @@
       "calls",
       "showcase"
     ],
-    "thumbnail": "templates/luxury-realtor/preview.jpg",
+    "thumbnail": "templates/luxury-realtor/preview.webp",
     "html": "templates/luxury-realtor/index.html",
     "prompt": "templates/luxury-realtor/prompt.md"
   },
   {
-    "id": "modern-restaurant",
-    "name": "Modern Restaurant",
-    "category": "Food & Hospitality",
-    "description": "A warm, reservation-focused restaurant website with a menu, gallery, hours, and location.",
-    "version": 10,
-    "tags": [
-      "restaurant",
-      "food",
-      "menu",
-      "reservation",
-      "hospitality"
-    ],
+    "id": "life-coach-website3",
+    "version": 2,
+    "name": "Life Coach",
+    "category": "Services",
+    "description": "A warm, elegant coaching site with services, process, testimonials and a discovery-call booking.",
+    "thumbnail": "templates/life-coach-website3/preview.webp",
+    "html": "templates/life-coach-website3/template.html",
+    "prompt": "templates/life-coach-website3/prompt.md",
     "goals": [
-      "bookings"
+      "bookings",
+      "calls"
     ],
-    "thumbnail": "templates/modern-restaurant/preview.jpg",
-    "html": "templates/modern-restaurant/index.html",
-    "prompt": "templates/modern-restaurant/prompt.md"
+    "tags": [
+      "coach",
+      "coaching",
+      "life coach",
+      "mindset",
+      "sessions"
+    ]
   },
   {
     "id": "boutique-salon",
     "name": "Boutique Salon",
-    "category": "Beauty & Wellness",
+    "category": "Health and beauty",
     "description": "A warm, appointment-led editorial site for independent hair salons and stylists.",
     "version": 10,
     "tags": [
@@ -588,95 +137,14 @@
     "goals": [
       "bookings"
     ],
-    "thumbnail": "templates/boutique-salon/preview.jpg",
+    "thumbnail": "templates/boutique-salon/preview.webp",
     "html": "templates/boutique-salon/index.html",
     "prompt": "templates/boutique-salon/prompt.md"
   },
   {
-    "id": "wedding-photographer",
-    "name": "Wedding Photographer",
-    "category": "Portfolio",
-    "description": "An image-first documentary wedding portfolio for photographers booking stories across Europe.",
-    "version": 10,
-    "tags": [
-      "photographer",
-      "wedding",
-      "portfolio",
-      "photography",
-      "creative"
-    ],
-    "goals": [
-      "showcase",
-      "calls"
-    ],
-    "thumbnail": "templates/wedding-photographer/preview.jpg",
-    "html": "templates/wedding-photographer/index.html",
-    "prompt": "templates/wedding-photographer/prompt.md"
-  },
-  {
-    "id": "community-nonprofit",
-    "name": "Community Nonprofit",
-    "category": "Community & Nonprofit",
-    "description": "A practical, welcoming site for food networks, volunteer groups, and local mutual-aid organisations.",
-    "version": 10,
-    "tags": [
-      "nonprofit",
-      "community",
-      "volunteer",
-      "food",
-      "mutual-aid"
-    ],
-    "goals": [
-      "event"
-    ],
-    "thumbnail": "templates/community-nonprofit/preview.jpg",
-    "html": "templates/community-nonprofit/index.html",
-    "prompt": "templates/community-nonprofit/prompt.md"
-  },
-  {
-    "id": "personal-trainer",
-    "name": "Personal Trainer",
-    "category": "Fitness & Wellness",
-    "description": "A consultation-led strength coaching website for personal trainers who sell practical, sustainable support.",
-    "version": 10,
-    "tags": [
-      "personal-trainer",
-      "fitness",
-      "coaching",
-      "strength",
-      "consultation"
-    ],
-    "goals": [
-      "bookings"
-    ],
-    "thumbnail": "templates/personal-trainer/preview.jpg",
-    "html": "templates/personal-trainer/index.html",
-    "prompt": "templates/personal-trainer/prompt.md"
-  },
-  {
-    "id": "home-renovation-contractor",
-    "name": "Home Renovation Contractor",
-    "category": "Home Services",
-    "description": "A project-led renovation site for contractors who need qualified site-visit and quote requests.",
-    "version": 10,
-    "tags": [
-      "contractor",
-      "renovation",
-      "home",
-      "construction",
-      "quote"
-    ],
-    "goals": [
-      "calls"
-    ],
-    "thumbnail": "templates/home-renovation-contractor/preview.jpg",
-    "html": "templates/home-renovation-contractor/index.html",
-    "prompt": "templates/home-renovation-contractor/prompt.md"
-  },
-  {
     "id": "dental-clinic",
     "name": "Dental Clinic",
-    "category": "Healthcare",
+    "category": "Health and beauty",
     "description": "A reassuring new-patient dental site with appointment, care, and practical visit information.",
     "version": 10,
     "tags": [
@@ -689,75 +157,14 @@
     "goals": [
       "bookings"
     ],
-    "thumbnail": "templates/dental-clinic/preview.jpg",
+    "thumbnail": "templates/dental-clinic/preview.webp",
     "html": "templates/dental-clinic/index.html",
     "prompt": "templates/dental-clinic/prompt.md"
   },
   {
-    "id": "emergency-electrician",
-    "name": "Emergency Electrician",
-    "category": "Home Services",
-    "description": "A 24/7 electrician site built around an urgent click-to-call path, plus planned home and renovation work.",
-    "version": 9,
-    "tags": [
-      "electrician",
-      "electrical",
-      "emergency",
-      "home-service",
-      "call-now"
-    ],
-    "goals": [
-      "calls"
-    ],
-    "thumbnail": "templates/emergency-electrician/preview.jpg",
-    "html": "templates/emergency-electrician/index.html",
-    "prompt": "templates/emergency-electrician/prompt.md"
-  },
-  {
-    "id": "interior-designer",
-    "name": "Interior Designer",
-    "category": "Portfolio",
-    "description": "An image-led interior design studio site that turns a considered home project into a clear enquiry.",
-    "version": 6,
-    "tags": [
-      "interior-design",
-      "designer",
-      "home",
-      "portfolio",
-      "renovation"
-    ],
-    "goals": [
-      "showcase",
-      "calls"
-    ],
-    "thumbnail": "templates/interior-designer/preview.jpg",
-    "html": "templates/interior-designer/index.html",
-    "prompt": "templates/interior-designer/prompt.md"
-  },
-  {
-    "id": "bookkeeping-firm",
-    "name": "Bookkeeping Firm",
-    "category": "Professional Services",
-    "description": "A calm, discovery-call-led bookkeeping site for small businesses needing regular support or a practical catch-up.",
-    "version": 10,
-    "tags": [
-      "bookkeeping",
-      "accounting",
-      "small-business",
-      "finance",
-      "discovery-call"
-    ],
-    "goals": [
-      "calls"
-    ],
-    "thumbnail": "templates/bookkeeping-firm/preview.jpg",
-    "html": "templates/bookkeeping-firm/index.html",
-    "prompt": "templates/bookkeeping-firm/prompt.md"
-  },
-  {
     "id": "handmade-skincare-shop",
     "name": "Handmade Skincare Shop",
-    "category": "Beauty & Wellness",
+    "category": "Health and beauty",
     "description": "A product-led skincare shop that helps customers choose a short routine, understand the ingredients, and place an order.",
     "version": 5,
     "tags": [
@@ -770,160 +177,66 @@
     "goals": [
       "sell"
     ],
-    "thumbnail": "templates/handmade-skincare-shop/preview.jpg",
+    "thumbnail": "templates/handmade-skincare-shop/preview.webp",
     "html": "templates/handmade-skincare-shop/index.html",
     "prompt": "templates/handmade-skincare-shop/prompt.md"
   },
   {
-    "id": "saas-product-launch",
-    "name": "SaaS Product Launch",
-    "category": "Landing Page",
-    "description": "A product-led SaaS launch page that shows the software early and drives visitors toward a sample-project signup.",
-    "version": 5,
+    "id": "personal-trainer",
+    "name": "Personal Trainer",
+    "category": "Fitness and sport",
+    "description": "A consultation-led strength coaching website for personal trainers who sell practical, sustainable support.",
+    "version": 10,
     "tags": [
-      "saas",
-      "software",
-      "startup",
-      "product",
-      "launch"
+      "personal-trainer",
+      "fitness",
+      "coaching",
+      "strength",
+      "consultation"
     ],
     "goals": [
-      "launch"
+      "bookings"
     ],
-    "thumbnail": "templates/saas-product-launch/preview.jpg",
-    "html": "templates/saas-product-launch/index.html",
-    "prompt": "templates/saas-product-launch/prompt.md"
+    "thumbnail": "templates/personal-trainer/preview.webp",
+    "html": "templates/personal-trainer/index.html",
+    "prompt": "templates/personal-trainer/prompt.md"
   },
   {
-    "id": "wedding-event-venue",
-    "name": "Wedding & Event Venue",
-    "category": "Food & Hospitality",
-    "description": "A cinematic venue site that shows the spaces, capacity, package starting prices, and a clear date-and-tour inquiry path.",
-    "version": 4,
+    "id": "yoga-pilates-studio",
+    "version": 3,
+    "name": "Yoga & Pilates Studio",
+    "category": "Fitness and sport",
+    "description": "A calm beginner-friendly studio site with outcome-based class guidance, a clear schedule, first-visit answers, and a three-class intro pass.",
+    "thumbnail": "templates/yoga-pilates-studio/preview.webp",
+    "html": "templates/yoga-pilates-studio/template.html",
+    "prompt": "templates/yoga-pilates-studio/prompt.md",
     "tags": [
-      "wedding",
-      "event",
-      "venue",
-      "hospitality",
-      "tour"
+      "yoga",
+      "pilates",
+      "reformer",
+      "wellness",
+      "classes",
+      "studio"
     ],
     "goals": [
-      "bookings",
-      "event"
+      "bookings"
     ],
-    "thumbnail": "templates/wedding-event-venue/preview.jpg",
-    "html": "templates/wedding-event-venue/index.html",
-    "prompt": "templates/wedding-event-venue/prompt.md"
-  },
-  {
-    "id": "local-service-studio",
-    "version": 3,
-    "name": "Local Service Studio",
-    "category": "Business",
-    "description": "A polished service page for local businesses, consultants, and studios.",
-    "thumbnail": "templates/local-service-studio/preview.jpg",
-    "html": "templates/local-service-studio/template.html",
-    "prompt": "templates/local-service-studio/prompt.md"
-  },
-  {
-    "id": "portfolio-case-study",
-    "version": 3,
-    "name": "Portfolio Case Study",
-    "category": "Portfolio",
-    "description": "A clean personal portfolio with project proof, process, and contact CTA.",
-    "thumbnail": "templates/portfolio-case-study/preview.jpg",
-    "html": "templates/portfolio-case-study/template.html",
-    "prompt": "templates/portfolio-case-study/prompt.md"
-  },
-  {
-    "id": "event-launch-page",
-    "version": 3,
-    "name": "Event Launch Page",
-    "category": "Events",
-    "description": "A conversion-focused event page with schedule, speakers, and registration CTA.",
-    "thumbnail": "templates/event-launch-page/preview.jpg",
-    "html": "templates/event-launch-page/template.html",
-    "prompt": "templates/event-launch-page/prompt.md"
-  },
-  {
-    "id": "course-offer-page",
-    "version": 3,
-    "name": "Course Offer Page",
-    "category": "Education",
-    "description": "A structured course or coaching offer page with modules and outcomes.",
-    "thumbnail": "templates/course-offer-page/preview.jpg",
-    "html": "templates/course-offer-page/template.html",
-    "prompt": "templates/course-offer-page/prompt.md"
-  },
-  {
-    "id": "life-coach-website",
-    "version": 2,
-    "name": "Life Coach Website",
-    "category": "Coaching",
-    "description": "A warm coaching website with services, process, testimonials, FAQ, and booking CTA.",
-    "thumbnail": "templates/life-coach-website/preview.jpg",
-    "html": "templates/life-coach-website/template.html",
-    "prompt": "templates/life-coach-website/prompt.md"
-  },
-  {
-    "id": "life-coach-website2",
-    "version": 2,
-    "name": "Life Coach Website 2",
-    "category": "Coaching",
-    "description": "A fuller premium coaching website using SitesBuddyAI component recipes.",
-    "thumbnail": "templates/life-coach-website2/preview.jpg",
-    "html": "templates/life-coach-website2/template.html",
-    "prompt": "templates/life-coach-website2/prompt.md"
-  },
-  {
-    "id": "life-coach-website3",
-    "version": 2,
-    "name": "Life Coach Website 3",
-    "category": "Coaching",
-    "description": "An elegant editorial life coach website with warm luxury styling and arched portrait imagery.",
-    "thumbnail": "templates/life-coach-website3/preview.jpg",
-    "html": "templates/life-coach-website3/template.html",
-    "prompt": "templates/life-coach-website3/prompt.md"
-  },
-  {
-    "id": "campus-wall-2007",
-    "version": 2,
-    "name": "Campus Wall 2007",
-    "category": "Retro Profiles",
-    "description": "A structured social profile with a personal Wall, information, friends, photo albums, and classic blue chrome.",
-    "html": "templates/campus-wall-2007/template.html",
+    "bestFor": "intro passes and class bookings",
     "preview": {
-      "background": "#f2f2f2",
-      "surface": "#ffffff",
-      "accent": "#3b5998",
-      "highlight": "#d8dfea",
-      "layout": "wall"
-    },
-    "thumbnail": "templates/campus-wall-2007/preview.jpg"
-  },
-  {
-    "id": "status-feed-2009",
-    "version": 2,
-    "name": "Status Feed 2009",
-    "category": "Retro Profiles",
-    "description": "A customizable 140-character microblog profile with posts, replies, favorites, followers, and themed backgrounds.",
-    "html": "templates/status-feed-2009/template.html",
-    "preview": {
-      "background": "#c0deed",
-      "surface": "#ffffff",
-      "accent": "#2d91c2",
-      "highlight": "#eaf5fa",
-      "layout": "feed"
-    },
-    "thumbnail": "templates/status-feed-2009/preview.jpg"
+      "background": "#eee7dc",
+      "surface": "#faf7f1",
+      "accent": "#574252",
+      "highlight": "#b66a4d",
+      "layout": "wellness"
+    }
   },
   {
     "id": "group-fitness-studio",
     "version": 2,
     "name": "Group Fitness Studio",
-    "category": "Fitness & Wellness",
+    "category": "Fitness and sport",
     "description": "An energetic class-led studio site with a readable timetable, intensity labels, first-visit guidance, and a seven-day trial offer.",
-    "thumbnail": "templates/group-fitness-studio/preview.jpg",
+    "thumbnail": "templates/group-fitness-studio/preview.webp",
     "html": "templates/group-fitness-studio/template.html",
     "prompt": "templates/group-fitness-studio/prompt.md",
     "tags": [
@@ -950,9 +263,9 @@
     "id": "independent-dance-school",
     "version": 3,
     "name": "Independent Dance School",
-    "category": "Fitness & Wellness",
+    "category": "Fitness and sport",
     "description": "An editorial dance-school site that helps families choose by age and level, see tuition and term dates, and request a trial class.",
-    "thumbnail": "templates/independent-dance-school/preview.jpg",
+    "thumbnail": "templates/independent-dance-school/preview.webp",
     "html": "templates/independent-dance-school/template.html",
     "prompt": "templates/independent-dance-school/prompt.md",
     "tags": [
@@ -979,9 +292,9 @@
     "id": "open-air-gym",
     "version": 3,
     "name": "Open-Air Gym",
-    "category": "Fitness & Wellness",
+    "category": "Fitness and sport",
     "description": "A rugged local outdoor-gym site with facility zones, weather details, transparent passes, a photo gallery, and first-visit directions.",
-    "thumbnail": "templates/open-air-gym/preview.jpg",
+    "thumbnail": "templates/open-air-gym/preview.webp",
     "html": "templates/open-air-gym/template.html",
     "prompt": "templates/open-air-gym/prompt.md",
     "tags": [
@@ -1009,9 +322,9 @@
     "id": "public-golf-club",
     "version": 3,
     "name": "Public Golf Club",
-    "category": "Fitness & Wellness",
+    "category": "Fitness and sport",
     "description": "A visitor-first golf-club site with tee-time entry, green fees, course details, equipment hire, etiquette, and clubhouse information.",
-    "thumbnail": "templates/public-golf-club/preview.jpg",
+    "thumbnail": "templates/public-golf-club/preview.webp",
     "html": "templates/public-golf-club/template.html",
     "prompt": "templates/public-golf-club/prompt.md",
     "tags": [
@@ -1035,41 +348,262 @@
     }
   },
   {
-    "id": "yoga-pilates-studio",
-    "version": 3,
-    "name": "Yoga & Pilates Studio",
-    "category": "Fitness & Wellness",
-    "description": "A calm beginner-friendly studio site with outcome-based class guidance, a clear schedule, first-visit answers, and a three-class intro pass.",
-    "thumbnail": "templates/yoga-pilates-studio/preview.jpg",
-    "html": "templates/yoga-pilates-studio/template.html",
-    "prompt": "templates/yoga-pilates-studio/prompt.md",
+    "id": "modern-restaurant",
+    "name": "Modern Restaurant",
+    "category": "Food, shops and stays",
+    "description": "A warm, reservation-focused restaurant website with a menu, gallery, hours, and location.",
+    "version": 10,
     "tags": [
-      "yoga",
-      "pilates",
-      "reformer",
-      "wellness",
-      "classes",
-      "studio"
+      "restaurant",
+      "food",
+      "menu",
+      "reservation",
+      "hospitality"
     ],
     "goals": [
       "bookings"
     ],
-    "bestFor": "intro passes and class bookings",
+    "thumbnail": "templates/modern-restaurant/preview.webp",
+    "html": "templates/modern-restaurant/index.html",
+    "prompt": "templates/modern-restaurant/prompt.md"
+  },
+  {
+    "id": "holiday-rental",
+    "name": "Holiday Rental",
+    "description": "A holiday home or small guesthouse page with photos, rooms, amenities, rates and a booking enquiry.",
+    "tags": [
+      "holiday",
+      "rental",
+      "guesthouse",
+      "apartment",
+      "villa",
+      "airbnb",
+      "stay"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "version": 1,
+    "thumbnail": "templates/holiday-rental/preview.webp",
+    "html": "templates/holiday-rental/index.html",
+    "prompt": "templates/holiday-rental/prompt.md",
+    "category": "Food, shops and stays"
+  },
+  {
+    "id": "wedding-event-venue",
+    "name": "Wedding & Event Venue",
+    "category": "Food, shops and stays",
+    "description": "A cinematic venue site that shows the spaces, capacity, package starting prices, and a clear date-and-tour inquiry path.",
+    "version": 4,
+    "tags": [
+      "wedding",
+      "event",
+      "venue",
+      "hospitality",
+      "tour"
+    ],
+    "goals": [
+      "bookings",
+      "event"
+    ],
+    "thumbnail": "templates/wedding-event-venue/preview.webp",
+    "html": "templates/wedding-event-venue/index.html",
+    "prompt": "templates/wedding-event-venue/prompt.md"
+  },
+  {
+    "id": "farm-direct",
+    "name": "Farm Direct",
+    "description": "A farm-to-customer page for weekly produce, pickup days and simple ordering.",
+    "version": 2,
+    "tags": [
+      "farm",
+      "produce",
+      "veg box",
+      "eggs",
+      "pickup",
+      "local food"
+    ],
+    "thumbnail": "templates/farm-direct/preview.webp",
+    "html": "templates/farm-direct/template.html",
+    "prompt": "templates/farm-direct/prompt.md",
+    "category": "Food, shops and stays",
+    "goals": [
+      "sell"
+    ]
+  },
+  {
+    "id": "aquarium-store",
+    "version": 1,
+    "name": "Local Aquarium Store",
+    "category": "Food, shops and stays",
+    "description": "A calm local aquarium-shop site with starter tanks, livestock, care services, store details, and a live aquarium along the bottom of the screen.",
+    "thumbnail": "templates/aquarium-store/preview.webp",
+    "html": "templates/aquarium-store/template.html",
+    "prompt": "templates/aquarium-store/prompt.md",
+    "isNew": true,
+    "tags": [
+      "aquarium",
+      "fish",
+      "pet shop",
+      "aquascaping",
+      "local business",
+      "retail"
+    ],
+    "goals": [
+      "sell",
+      "calls"
+    ],
+    "bestFor": "starter-tank sales and local aquarium services",
     "preview": {
-      "background": "#eee7dc",
-      "surface": "#faf7f1",
-      "accent": "#574252",
-      "highlight": "#b66a4d",
-      "layout": "wellness"
+      "background": "#fbf8ef",
+      "surface": "#fffef8",
+      "accent": "#087b83",
+      "highlight": "#ff7a57",
+      "layout": "retail"
+    }
+  },
+  {
+    "id": "wedding-photographer",
+    "name": "Wedding Photographer",
+    "category": "Portfolio and personal",
+    "description": "An image-first documentary wedding portfolio for photographers booking stories across Europe.",
+    "version": 10,
+    "tags": [
+      "photographer",
+      "wedding",
+      "portfolio",
+      "photography",
+      "creative"
+    ],
+    "goals": [
+      "showcase",
+      "calls"
+    ],
+    "thumbnail": "templates/wedding-photographer/preview.webp",
+    "html": "templates/wedding-photographer/index.html",
+    "prompt": "templates/wedding-photographer/prompt.md"
+  },
+  {
+    "id": "interior-designer",
+    "name": "Interior Designer",
+    "category": "Portfolio and personal",
+    "description": "An image-led interior design studio site that turns a considered home project into a clear enquiry.",
+    "version": 6,
+    "tags": [
+      "interior-design",
+      "designer",
+      "home",
+      "portfolio",
+      "renovation"
+    ],
+    "goals": [
+      "showcase",
+      "calls"
+    ],
+    "thumbnail": "templates/interior-designer/preview.webp",
+    "html": "templates/interior-designer/index.html",
+    "prompt": "templates/interior-designer/prompt.md"
+  },
+  {
+    "id": "resume-cv",
+    "name": "Resume / CV",
+    "description": "A one-page personal resume with experience, skills, selected work and contact details.",
+    "tags": [
+      "resume",
+      "cv",
+      "personal",
+      "job",
+      "career",
+      "portfolio"
+    ],
+    "goals": [
+      "showcase"
+    ],
+    "version": 1,
+    "thumbnail": "templates/resume-cv/preview.webp",
+    "html": "templates/resume-cv/index.html",
+    "prompt": "templates/resume-cv/prompt.md",
+    "category": "Portfolio and personal"
+  },
+  {
+    "id": "playful-social",
+    "name": "Link in Bio",
+    "category": "Portfolio and personal",
+    "description": "A bold, playful about-me page with your links, highlights and contact in one place.",
+    "version": "1.0.2",
+    "tags": [
+      "link in bio",
+      "bio",
+      "social",
+      "creator",
+      "links"
+    ],
+    "thumbnail": "templates/playful-social/preview.webp",
+    "html": "templates/playful-social/template.html",
+    "prompt": "templates/playful-social/prompt.md",
+    "goals": [
+      "showcase"
+    ]
+  },
+  {
+    "id": "online-course",
+    "name": "Online Course",
+    "description": "A course sales page with outcomes, modules, instructor, pricing and FAQ.",
+    "tags": [
+      "course",
+      "class",
+      "training",
+      "lessons",
+      "education",
+      "membership"
+    ],
+    "goals": [
+      "sell",
+      "launch"
+    ],
+    "version": 1,
+    "thumbnail": "templates/online-course/preview.webp",
+    "html": "templates/online-course/index.html",
+    "prompt": "templates/online-course/prompt.md",
+    "category": "Education and community"
+  },
+  {
+    "id": "independent-tutor",
+    "version": 2,
+    "name": "Independent Tutor",
+    "category": "Education and community",
+    "description": "A reassuring tutor website that explains support options, the first-session process, parent updates, transparent rates, and enquiry steps.",
+    "thumbnail": "templates/independent-tutor/preview.webp",
+    "html": "templates/independent-tutor/template.html",
+    "prompt": "templates/independent-tutor/prompt.md",
+    "tags": [
+      "tutor",
+      "maths",
+      "learning support",
+      "parents",
+      "exam preparation",
+      "education"
+    ],
+    "goals": [
+      "calls",
+      "bookings"
+    ],
+    "bestFor": "tutoring enquiries and first-session bookings",
+    "preview": {
+      "background": "#f3eee4",
+      "surface": "#fffaf1",
+      "accent": "#2e5a45",
+      "highlight": "#c76948",
+      "layout": "tutoring"
     }
   },
   {
     "id": "primary-classroom-hq",
     "version": 2,
     "name": "Primary Classroom HQ",
-    "category": "Education",
+    "category": "Education and community",
     "description": "A parent-facing primary classroom hub with this-week learning, important dates, routines, optional home practice, and a clear contact route.",
-    "thumbnail": "templates/primary-classroom-hq/preview.jpg",
+    "thumbnail": "templates/primary-classroom-hq/preview.webp",
     "html": "templates/primary-classroom-hq/template.html",
     "prompt": "templates/primary-classroom-hq/prompt.md",
     "tags": [
@@ -1096,9 +630,9 @@
     "id": "teaching-portfolio",
     "version": 2,
     "name": "Teaching Portfolio",
-    "category": "Education",
+    "category": "Education and community",
     "description": "An editorial teacher portfolio with a clear teaching philosophy, selected unit case studies, professional feedback, experience, and credentials.",
-    "thumbnail": "templates/teaching-portfolio/preview.jpg",
+    "thumbnail": "templates/teaching-portfolio/preview.webp",
     "html": "templates/teaching-portfolio/template.html",
     "prompt": "templates/teaching-portfolio/prompt.md",
     "tags": [
@@ -1122,64 +656,237 @@
     }
   },
   {
-    "id": "independent-tutor",
-    "version": 2,
-    "name": "Independent Tutor",
-    "category": "Education",
-    "description": "A reassuring tutor website that explains support options, the first-session process, parent updates, transparent rates, and enquiry steps.",
-    "thumbnail": "templates/independent-tutor/preview.jpg",
-    "html": "templates/independent-tutor/template.html",
-    "prompt": "templates/independent-tutor/prompt.md",
+    "id": "community-nonprofit",
+    "name": "Community Nonprofit",
+    "category": "Education and community",
+    "description": "A practical, welcoming site for food networks, volunteer groups, and local mutual-aid organisations.",
+    "version": 10,
     "tags": [
-      "tutor",
-      "maths",
-      "learning support",
-      "parents",
-      "exam preparation",
-      "education"
+      "nonprofit",
+      "community",
+      "volunteer",
+      "food",
+      "mutual-aid"
     ],
     "goals": [
-      "calls",
-      "bookings"
+      "event"
     ],
-    "bestFor": "tutoring enquiries and first-session bookings",
-    "preview": {
-      "background": "#f3eee4",
-      "surface": "#fffaf1",
-      "accent": "#2e5a45",
-      "highlight": "#c76948",
-      "layout": "tutoring"
-    }
+    "thumbnail": "templates/community-nonprofit/preview.webp",
+    "html": "templates/community-nonprofit/index.html",
+    "prompt": "templates/community-nonprofit/prompt.md"
   },
   {
-    "id": "aquarium-store",
-    "version": 1,
-    "name": "Local Aquarium Store",
-    "category": "Retail & Local Business",
-    "description": "A calm local aquarium-shop site with starter tanks, livestock, care services, store details, and a live aquarium along the bottom of the screen.",
-    "thumbnail": "templates/aquarium-store/preview.jpg",
-    "html": "templates/aquarium-store/template.html",
-    "prompt": "templates/aquarium-store/prompt.md",
-    "isNew": true,
+    "id": "event-workshop",
+    "name": "Event or Workshop",
+    "description": "A clear event page with date, agenda, speakers, ticket options and a sign-up call to action.",
     "tags": [
-      "aquarium",
-      "fish",
-      "pet shop",
-      "aquascaping",
-      "local business",
-      "retail"
+      "event",
+      "workshop",
+      "meetup",
+      "conference",
+      "tickets",
+      "agenda"
     ],
     "goals": [
-      "sell",
-      "calls"
+      "event",
+      "launch"
     ],
-    "bestFor": "starter-tank sales and local aquarium services",
+    "version": 1,
+    "thumbnail": "templates/event-workshop/preview.webp",
+    "html": "templates/event-workshop/index.html",
+    "prompt": "templates/event-workshop/prompt.md",
+    "category": "Launches and events"
+  },
+  {
+    "id": "saas-product-launch",
+    "name": "SaaS Product Launch",
+    "category": "Launches and events",
+    "description": "A product-led SaaS launch page that shows the software early and drives visitors toward a sample-project signup.",
+    "version": 5,
+    "tags": [
+      "saas",
+      "software",
+      "startup",
+      "product",
+      "launch"
+    ],
+    "goals": [
+      "launch"
+    ],
+    "thumbnail": "templates/saas-product-launch/preview.webp",
+    "html": "templates/saas-product-launch/index.html",
+    "prompt": "templates/saas-product-launch/prompt.md"
+  },
+  {
+    "id": "rock-band-live-2008",
+    "name": "Rock Band Live 2008",
+    "category": "Retro and fun",
+    "description": "A ticket-selling rock band site with live photography, new release, video, tour dates, merch, and social links.",
+    "version": 2,
+    "tags": [
+      "rock",
+      "band",
+      "tickets",
+      "tour",
+      "merch",
+      "music"
+    ],
+    "thumbnail": "templates/rock-band-live-2008/preview.webp",
+    "html": "templates/rock-band-live-2008/index.html",
     "preview": {
-      "background": "#fbf8ef",
-      "surface": "#fffef8",
-      "accent": "#087b83",
-      "highlight": "#ff7a57",
-      "layout": "retail"
-    }
+      "background": "#170d09",
+      "surface": "#f7f0df",
+      "accent": "#da3128",
+      "highlight": "#ff9a34",
+      "layout": "profile",
+      "scene": "rock"
+    },
+    "goals": [
+      "event",
+      "sell"
+    ],
+    "prompt": "templates/rock-band-live-2008/prompt.md"
+  },
+  {
+    "id": "dj-residency-2008",
+    "name": "DJ Residency 2008",
+    "category": "Retro and fun",
+    "description": "A recurring DJ night with guest-list CTA, venue detail, mixes, timetable, partners, and social links.",
+    "version": 2,
+    "tags": [
+      "dj",
+      "club",
+      "guest-list",
+      "residency",
+      "nightlife",
+      "music"
+    ],
+    "thumbnail": "templates/dj-residency-2008/preview.webp",
+    "html": "templates/dj-residency-2008/index.html",
+    "preview": {
+      "background": "#050613",
+      "surface": "#11133a",
+      "accent": "#35b8ff",
+      "highlight": "#fa49ae",
+      "layout": "profile",
+      "scene": "club"
+    },
+    "goals": [
+      "event"
+    ],
+    "prompt": "templates/dj-residency-2008/prompt.md"
+  },
+  {
+    "id": "goa-festival-2008",
+    "name": "Goa Festival 2008",
+    "category": "Retro and fun",
+    "description": "A destination festival site with passes, lineup, stage timetable, stay and travel guide, media, and social links.",
+    "version": 2,
+    "tags": [
+      "festival",
+      "goa",
+      "passes",
+      "lineup",
+      "travel",
+      "electronic"
+    ],
+    "thumbnail": "templates/goa-festival-2008/preview.webp",
+    "html": "templates/goa-festival-2008/index.html",
+    "preview": {
+      "background": "#20122f",
+      "surface": "#fffdef",
+      "accent": "#6a35a4",
+      "highlight": "#ffd55a",
+      "layout": "profile",
+      "scene": "goa"
+    },
+    "goals": [
+      "event"
+    ],
+    "prompt": "templates/goa-festival-2008/prompt.md"
+  },
+  {
+    "id": "top-friends-2005",
+    "name": "Top Friends 2005",
+    "category": "Retro and fun",
+    "description": "A MySpace-era identity page with Top Friends, music and a guestbook. People loved making the page look and sound like them.",
+    "version": 2,
+    "tags": [
+      "retro",
+      "retro profile",
+      "profile",
+      "top-friends",
+      "guestbook",
+      "personal"
+    ],
+    "thumbnail": "templates/top-friends-2005/preview.webp",
+    "html": "templates/top-friends-2005/index.html",
+    "preview": {
+      "background": "#dce8f5",
+      "surface": "#ffffff",
+      "accent": "#1f5c99",
+      "highlight": "#ff8b2d",
+      "layout": "profile"
+    },
+    "goals": [
+      "showcase"
+    ],
+    "prompt": "templates/top-friends-2005/prompt.md"
+  },
+  {
+    "id": "y2k-pop-2004",
+    "name": "Y2K Pop 2004",
+    "category": "Retro and fun",
+    "description": "A glossy Y2K profile with a dreamy pink background, translucent cards, favorite links and a tiny personal blog.",
+    "version": "1.0.2",
+    "tags": [
+      "retro",
+      "retro profile",
+      "y2k",
+      "pop",
+      "personal",
+      "blog"
+    ],
+    "thumbnail": "templates/y2k-pop-2004/preview.webp",
+    "html": "templates/y2k-pop-2004/index.html",
+    "preview": {
+      "background": "#e8c9ff",
+      "surface": "#ffffff",
+      "accent": "#ff218c",
+      "highlight": "#49cbff",
+      "layout": "profile"
+    },
+    "goals": [
+      "showcase"
+    ],
+    "prompt": "templates/y2k-pop-2004/prompt.md"
+  },
+  {
+    "id": "indie-artist-2007",
+    "name": "Indie Artist 2007",
+    "category": "Retro and fun",
+    "description": "A handmade artist profile with demos, a release, journal notes and collaborators. Fans used pages like this to discover scenes through taste.",
+    "version": 2,
+    "tags": [
+      "retro",
+      "retro profile",
+      "indie",
+      "artist",
+      "music",
+      "journal"
+    ],
+    "thumbnail": "templates/indie-artist-2007/preview.webp",
+    "html": "templates/indie-artist-2007/index.html",
+    "preview": {
+      "background": "#c6d2c1",
+      "surface": "#fffdf4",
+      "accent": "#bd6d73",
+      "highlight": "#e8d69d",
+      "layout": "profile"
+    },
+    "goals": [
+      "showcase"
+    ],
+    "prompt": "templates/indie-artist-2007/prompt.md"
   }
 ]

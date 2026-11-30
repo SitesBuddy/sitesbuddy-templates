@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opening Hours</title>
+<style>
+  :root { --w-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --w-text:#16191d; --w-muted:#5f6670; --w-bg:#ffffff; --w-soft:#f4f5f7; --w-primary:#1a73e8; --w-on-primary:#ffffff; --w-border:rgba(22,25,29,.12); --w-radius:12px; }
+  * { box-sizing:border-box; } html,body { margin:0; background:transparent; } body { font-family:var(--w-font); color:var(--w-text); padding:12px; }
+  h2,h3,p { margin:0; } a { color:inherit; }
+  .wh { max-width:420px; margin:auto; padding:20px; border:1px solid var(--w-border); border-radius:var(--w-radius); background:var(--w-bg); }
+  .wh h2 { font-size:18px; display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; } .status { font-size:12px; padding:4px 10px; border-radius:99px; background:var(--w-soft); color:var(--w-muted); }
+  .row { display:flex; justify-content:space-between; padding:8px 10px; border-radius:8px; font-size:15px; } .row span:last-child { color:var(--w-muted); } .row.today { background:var(--w-soft); font-weight:700; } .row.today span:last-child { color:var(--w-text); }
+</style>
+</head>
+<body>
+<div class="wh" data-hours='{"1":"09:00-18:00","2":"09:00-18:00","3":"09:00-18:00","4":"09:00-20:00","5":"09:00-18:00","6":"10:00-14:00","0":"closed"}'>
+  <h2>Opening hours <span class="status" id="st">Open today</span></h2>
+  <div id="rows"></div>
+</div>
+<script>
+(function(){var box=document.querySelector('.wh'),h=JSON.parse(box.dataset.hours),names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],order=[1,2,3,4,5,6,0],now=new Date(),d=now.getDay(),rows=document.getElementById('rows');
+order.forEach(function(i){var r=document.createElement('div');r.className='row'+(i===d?' today':'');r.innerHTML='<span>'+names[i]+'</span><span>'+(h[i]==='closed'?'Closed':h[i].replace('-',' – '))+'</span>';rows.appendChild(r);});
+var t=h[d],st=document.getElementById('st');if(t==='closed'){st.textContent='Closed today';return;}var p=t.split('-'),m=now.getHours()*60+now.getMinutes(),f=function(s){var a=s.split(':');return +a[0]*60+ +a[1];};st.textContent=(m>=f(p[0])&&m<f(p[1]))?'Open now':'Closed now';})();
+</script>
+</body>
+</html>

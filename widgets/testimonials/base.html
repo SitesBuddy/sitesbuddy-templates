@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testimonials</title>
+<style>
+  :root { --w-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --w-text:#16191d; --w-muted:#5f6670; --w-bg:#ffffff; --w-soft:#f4f5f7; --w-primary:#1a73e8; --w-on-primary:#ffffff; --w-border:rgba(22,25,29,.12); --w-radius:12px; }
+  * { box-sizing:border-box; } html,body { margin:0; background:transparent; } body { font-family:var(--w-font); color:var(--w-text); padding:12px; }
+  h2,h3,p { margin:0; } a { color:inherit; }
+  .wt { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; max-width:960px; margin:auto; }
+  .q { padding:20px; border-radius:var(--w-radius); background:var(--w-soft); } .stars { color:#f5a623; letter-spacing:2px; margin-bottom:10px; }
+  .q p { line-height:1.6; font-size:15px; } .who { display:flex; align-items:center; gap:10px; margin-top:14px; font-size:14px; } .who b { display:block; } .who span span { color:var(--w-muted); font-size:13px; }
+  .av { width:38px; height:38px; border-radius:50%; display:grid; place-items:center; background:var(--w-primary); color:var(--w-on-primary); font-weight:700; font-size:14px; }
+  @media(max-width:620px){ .wt { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wt">
+  <figure class="q" style="margin:0"><div class="stars" aria-label="5 out of 5">★★★★★</div><p>"Friendly, quick and the result was even better than I hoped. Already booked my next visit."</p><figcaption class="who"><span class="av">AK</span><span><b>Anna K.</b><span>Regular customer</span></span></figcaption></figure>
+  <figure class="q" style="margin:0"><div class="stars" aria-label="5 out of 5">★★★★★</div><p>"They explained everything clearly and kept to the price they quoted. Highly recommended."</p><figcaption class="who"><span class="av">MP</span><span><b>Marko P.</b><span>First visit</span></span></figcaption></figure>
+  <figure class="q" style="margin:0"><div class="stars" aria-label="5 out of 5">★★★★★</div><p>"The easiest booking I have made all year. Great people, great service."</p><figcaption class="who"><span class="av">LS</span><span><b>Laura S.</b><span>Local resident</span></span></figcaption></figure>
+</div>
+</body>
+</html>
