@@ -4,7 +4,7 @@
     "name": "Emergency Electrician",
     "category": "Services",
     "description": "A 24/7 electrician site built around an urgent click-to-call path, plus planned home and renovation work.",
-    "version": 11,
+    "version": 12,
     "tags": [
       "electrician",
       "electrical",
@@ -24,7 +24,7 @@
     "name": "Home Renovation Contractor",
     "category": "Services",
     "description": "A project-led renovation site for contractors who need qualified site-visit and quote requests.",
-    "version": 12,
+    "version": 13,
     "tags": [
       "contractor",
       "renovation",
@@ -44,7 +44,7 @@
     "name": "Independent Consultant",
     "category": "Services",
     "description": "An editorial personal-brand website for consultants, advisors, and fractional leaders.",
-    "version": 14,
+    "version": 15,
     "tags": [
       "consultant",
       "advisory",
@@ -64,7 +64,7 @@
     "name": "Bookkeeping Firm",
     "category": "Services",
     "description": "A calm, discovery-call-led bookkeeping site for small businesses needing regular support or a practical catch-up.",
-    "version": 12,
+    "version": 13,
     "tags": [
       "bookkeeping",
       "accounting",
@@ -84,7 +84,7 @@
     "name": "Luxury Realtor",
     "category": "Services",
     "description": "A cinematic property-led website for premium real estate advisors and boutique agencies.",
-    "version": 11,
+    "version": 12,
     "tags": [
       "realtor",
       "property",
@@ -146,7 +146,7 @@
     "name": "Dental Clinic",
     "category": "Health and beauty",
     "description": "A reassuring new-patient dental site with appointment, care, and practical visit information.",
-    "version": 12,
+    "version": 13,
     "tags": [
       "dental",
       "dentist",
@@ -186,7 +186,7 @@
     "name": "Personal Trainer",
     "category": "Fitness and sport",
     "description": "A consultation-led strength coaching website for personal trainers who sell practical, sustainable support.",
-    "version": 12,
+    "version": 13,
     "tags": [
       "personal-trainer",
       "fitness",
@@ -203,7 +203,7 @@
   },
   {
     "id": "yoga-pilates-studio",
-    "version": 4,
+    "version": 6,
     "name": "Yoga & Pilates Studio",
     "category": "Fitness and sport",
     "description": "A calm beginner-friendly studio site with outcome-based class guidance, a clear schedule, first-visit answers, and a three-class intro pass.",
@@ -232,7 +232,7 @@
   },
   {
     "id": "group-fitness-studio",
-    "version": 3,
+    "version": 5,
     "name": "Group Fitness Studio",
     "category": "Fitness and sport",
     "description": "An energetic class-led studio site with a readable timetable, intensity labels, first-visit guidance, and a seven-day trial offer.",
@@ -261,7 +261,7 @@
   },
   {
     "id": "independent-dance-school",
-    "version": 4,
+    "version": 6,
     "name": "Independent Dance School",
     "category": "Fitness and sport",
     "description": "An editorial dance-school site that helps families choose by age and level, see tuition and term dates, and request a trial class.",
@@ -290,7 +290,7 @@
   },
   {
     "id": "open-air-gym",
-    "version": 4,
+    "version": 6,
     "name": "Open-Air Gym",
     "category": "Fitness and sport",
     "description": "A rugged local outdoor-gym site with facility zones, weather details, transparent passes, a photo gallery, and first-visit directions.",
@@ -320,7 +320,7 @@
   },
   {
     "id": "public-golf-club",
-    "version": 4,
+    "version": 6,
     "name": "Public Golf Club",
     "category": "Fitness and sport",
     "description": "A visitor-first golf-club site with tee-time entry, green fees, course details, equipment hire, etiquette, and clubhouse information.",
@@ -467,7 +467,7 @@
     "name": "Wedding Photographer",
     "category": "Portfolio and personal",
     "description": "An image-first documentary wedding portfolio for photographers booking stories across Europe.",
-    "version": 12,
+    "version": 13,
     "tags": [
       "photographer",
       "wedding",
@@ -488,7 +488,7 @@
     "name": "Interior Designer",
     "category": "Portfolio and personal",
     "description": "An image-led interior design studio site that turns a considered home project into a clear enquiry.",
-    "version": 8,
+    "version": 9,
     "tags": [
       "interior-design",
       "designer",
@@ -561,7 +561,7 @@
       "sell",
       "launch"
     ],
-    "version": 1,
+    "version": 2,
     "thumbnail": "templates/online-course/preview.webp",
     "html": "templates/online-course/index.html",
     "prompt": "templates/online-course/prompt.md",
@@ -569,7 +569,7 @@
   },
   {
     "id": "independent-tutor",
-    "version": 3,
+    "version": 4,
     "name": "Independent Tutor",
     "category": "Education and community",
     "description": "A reassuring tutor website that explains support options, the first-session process, parent updates, transparent rates, and enquiry steps.",
@@ -628,7 +628,7 @@
   },
   {
     "id": "teaching-portfolio",
-    "version": 3,
+    "version": 4,
     "name": "Teaching Portfolio",
     "category": "Education and community",
     "description": "An editorial teacher portfolio with a clear teaching philosophy, selected unit case studies, professional feedback, experience, and credentials.",
@@ -660,7 +660,7 @@
     "name": "Community Nonprofit",
     "category": "Education and community",
     "description": "A practical, welcoming site for food networks, volunteer groups, and local mutual-aid organisations.",
-    "version": 12,
+    "version": 13,
     "tags": [
       "nonprofit",
       "community",
@@ -691,7 +691,7 @@
       "event",
       "launch"
     ],
-    "version": 2,
+    "version": 3,
     "thumbnail": "templates/event-workshop/preview.webp",
     "html": "templates/event-workshop/index.html",
     "prompt": "templates/event-workshop/prompt.md",
@@ -702,7 +702,7 @@
     "name": "SaaS Product Launch",
     "category": "Launches and events",
     "description": "A product-led SaaS launch page that shows the software early and drives visitors toward a sample-project signup.",
-    "version": 6,
+    "version": 7,
     "tags": [
       "saas",
       "software",
