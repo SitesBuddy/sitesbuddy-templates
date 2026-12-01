@@ -203,7 +203,7 @@
   },
   {
     "id": "yoga-pilates-studio",
-    "version": 6,
+    "version": 7,
     "name": "Yoga & Pilates Studio",
     "category": "Fitness and sport",
     "description": "A calm beginner-friendly studio site with outcome-based class guidance, a clear schedule, first-visit answers, and a three-class intro pass.",
@@ -232,7 +232,7 @@
   },
   {
     "id": "group-fitness-studio",
-    "version": 5,
+    "version": 6,
     "name": "Group Fitness Studio",
     "category": "Fitness and sport",
     "description": "An energetic class-led studio site with a readable timetable, intensity labels, first-visit guidance, and a seven-day trial offer.",
@@ -261,7 +261,7 @@
   },
   {
     "id": "independent-dance-school",
-    "version": 6,
+    "version": 7,
     "name": "Independent Dance School",
     "category": "Fitness and sport",
     "description": "An editorial dance-school site that helps families choose by age and level, see tuition and term dates, and request a trial class.",
@@ -290,7 +290,7 @@
   },
   {
     "id": "open-air-gym",
-    "version": 6,
+    "version": 7,
     "name": "Open-Air Gym",
     "category": "Fitness and sport",
     "description": "A rugged local outdoor-gym site with facility zones, weather details, transparent passes, a photo gallery, and first-visit directions.",
@@ -320,7 +320,7 @@
   },
   {
     "id": "public-golf-club",
-    "version": 6,
+    "version": 7,
     "name": "Public Golf Club",
     "category": "Fitness and sport",
     "description": "A visitor-first golf-club site with tee-time entry, green fees, course details, equipment hire, etiquette, and clubhouse information.",
