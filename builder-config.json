@@ -15,6 +15,7 @@
     "share": true,
     "saveToMyDesigns": true,
     "eyedropper": true,
+    "sitesButton": true,
     "helpButton": true
   },
   "news": {
@@ -42,7 +43,8 @@
     "editorCss": ""
   },
   "links": {
-    "help": "https://groups.google.com/g/sitesbuddy"
+    "help": "https://groups.google.com/g/sitesbuddy",
+    "sites": "https://sites.google.com/new"
   },
   "labels": {},
   "editorToolbar": {
