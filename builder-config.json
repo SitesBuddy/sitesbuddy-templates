@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "note": "Online settings for the SitesBuddy AI Builder extension. How to edit: see BUILDER-CONFIG.md. Empty values mean 'use what is built into the extension'. Users get changes within about 30 minutes.",
+  "features": {
+    "stockPhotos": true,
+    "templateSuggestions": true,
+    "logoOffer": true,
+    "chatgptSignIn": true,
+    "imageUpload": true,
+    "smallEdits": true,
+    "textOnlyEdits": true,
+    "pageAutoFix": true,
+    "quickEditButton": true,
+    "share": true,
+    "saveToMyDesigns": true,
+    "eyedropper": true
+  },
+  "news": {
+    "id": "",
+    "text": "",
+    "link": "",
+    "linkText": "",
+    "until": "",
+    "showEveryTime": false
+  },
+  "prompts": {
+    "add": {
+      "all": "",
+      "page": "",
+      "widget": "",
+      "edit": "",
+      "text": ""
+    },
+    "replace": []
+  },
+  "look": {
+    "dark": {},
+    "light": {},
+    "sidebarCss": "",
+    "editorCss": ""
+  },
+  "labels": {},
+  "editorToolbar": {
+    "hide": [],
+    "order": []
+  },
+  "topBar": {
+    "hide": []
+  },
+  "library": {
+    "order": [],
+    "rename": {},
+    "hide": [],
+    "add": [],
+    "shelfNames": {}
+  },
+  "versions": {}
+}
