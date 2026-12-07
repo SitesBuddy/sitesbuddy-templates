@@ -12,7 +12,7 @@
     "textOnlyEdits": true,
     "pageAutoFix": true,
     "quickEditButton": true,
-    "share": true,
+    "share": false,
     "saveToMyDesigns": true,
     "eyedropper": true
   },
