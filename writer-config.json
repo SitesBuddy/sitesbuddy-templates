@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "note": "Online settings for the SitesBuddy Writer extension. How to edit: see BUILDER-CONFIG.md, section 'SitesBuddy Writer'. Empty values mean 'use what is built into the extension'.",
+  "features": {
+    "pageButton": true,
+    "quickActions": true,
+    "sitesButton": true,
+    "helpButton": true
+  },
+  "news": {
+    "id": "",
+    "text": "",
+    "link": "",
+    "linkText": "",
+    "until": "",
+    "showEveryTime": false
+  },
+  "prompts": {
+    "add": {
+      "all": "",
+      "rewrite": "",
+      "chat": ""
+    },
+    "replace": [],
+    "modes": {
+      "improve": "",
+      "shorten": "",
+      "grammar": "",
+      "friendly": "",
+      "professional": "",
+      "seo": "",
+      "humanize": ""
+    }
+  },
+  "quickActions": [],
+  "look": {
+    "dark": {},
+    "light": {},
+    "sidebarCss": "",
+    "editorCss": ""
+  },
+  "links": {
+    "help": "https://groups.google.com/g/sitesbuddy",
+    "sites": "https://sites.google.com/new"
+  },
+  "labels": {},
+  "versions": {}
+}

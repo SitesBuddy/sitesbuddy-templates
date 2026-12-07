@@ -3,6 +3,8 @@
 `builder-config.json` changes the AI Builder for every user without a Chrome Web Store update.
 Edit it on GitHub. Users get the change within about 30 minutes.
 
+SitesBuddy Writer has its own file, `writer-config.json`: see the last section.
+
 ## How to edit
 
 1. Open `builder-config.json` on GitHub and click the pencil (Edit).
@@ -189,3 +191,53 @@ For a problem in one store version only, put any of the sections above under tha
 
 Anything that changes how the extension works, such as bug fixes in its code, new buttons or tools, changed click
 behavior or new permissions. Chrome doesn't allow extensions to download new code.
+
+---
+
+# SitesBuddy Writer: `writer-config.json`
+
+Writer reads its own file, `writer-config.json`, in this same folder. You edit it the same way, and the same safety rules apply. Users get changes when they next open Writer or load a Google Sites page (about 5 to 15 minutes).
+
+What it can change:
+
+**Feature switches (`features`)**
+
+| Switch | What it controls |
+|---|---|
+| `pageButton` | "Rewrite" button next to text on the Google Sites page, and its on/off toggle in the panel. |
+| `quickActions` | The row of quick action buttons above the chat. |
+| `sitesButton` | Google Sites button in the top bar. |
+| `helpButton` | "?" Help & feedback button in the top bar. |
+
+**Chat note (`news`)**: same as the Builder's (shown once per `id`).
+
+**AI instructions (`prompts`)**
+
+- `add.all`: every request. `add.rewrite`: rewriting text on the page. `add.chat`: advice answers (reviews, SEO ideas).
+- `replace`: fix one exact sentence of the built-in instructions, same as the Builder (`in` can be `rewrite` or `chat`).
+- `modes`: new wording for a rewrite style. Empty = built in.
+  Styles: `improve`, `shorten`, `grammar`, `friendly`, `professional`, `seo`, `humanize`.
+
+```json
+"modes": { "grammar": "Fix grammar, spelling and punctuation. Keep British spelling." }
+```
+
+**Quick action buttons (`quickActions`)**: a list replaces the whole built-in row (empty `[]` = built in).
+`label` is the button text, `prompt` is what it sends to the chat.
+
+```json
+"quickActions": [
+  { "label": "Fix grammar", "prompt": "Fix grammar, spelling and punctuation on this page without changing the meaning." },
+  { "label": "Make shorter", "prompt": "Shorten this page while keeping the key points." }
+]
+```
+
+**Look (`look`)**: `dark` / `light` colors (`--accent`, `--bg`, `--surface`, `--text`, `--border`…), `sidebarCss` for the panel,
+`editorCss` for the Rewrite button on the Google Sites page (its id is `sitesbuddywriter-rewrite-button`).
+
+**Links (`links`)**: `help` and `sites`, where the two top bar buttons go (must start with `https://`).
+
+**Words (`labels`)**: by element name, same as the Builder. Useful names: `chat-input` (placeholder), `send-chat`,
+`clear-chat`, `btn-sites`, `btn-help`, `settings-toggle`, `refresh-page`, `rewrite-button-toggle`.
+
+**One version only (`versions`)**: same as the Builder (Writer's current version is `1.0.1`).
