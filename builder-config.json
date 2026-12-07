@@ -14,7 +14,9 @@
     "quickEditButton": true,
     "share": true,
     "saveToMyDesigns": true,
-    "eyedropper": true
+    "eyedropper": true,
+    "sitesButton": true,
+    "helpButton": true
   },
   "news": {
     "id": "",
@@ -39,6 +41,10 @@
     "light": {},
     "sidebarCss": "",
     "editorCss": ""
+  },
+  "links": {
+    "help": "https://groups.google.com/g/sitesbuddy",
+    "sites": "https://sites.google.com/new"
   },
   "labels": {},
   "editorToolbar": {

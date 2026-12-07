@@ -40,6 +40,8 @@ Set a switch to `false` to turn a feature off for everyone. Set it back to `true
 | `share` | Share screenshot button in the editor. |
 | `saveToMyDesigns` | Save button in the editor top bar. |
 | `eyedropper` | Color picker in the editor top bar. |
+| `sitesButton` | Google Sites button in the side panel top bar (opens Google Sites). |
+| `helpButton` | "?" Help & feedback button in the side panel top bar. |
 
 ### 2. A note in the chat (`news`)
 
@@ -113,6 +115,17 @@ The built-in design rules always stay. These only add to them or change single l
 
 For safety, links to outside files (`url(...)`, `@import`) are removed.
 
+### Top bar links (`links`)
+
+Where the side panel's top bar buttons go, in a new tab (must start with `https://`): `help` is the "?" Help & feedback button, `sites` the Google Sites button.
+
+```json
+"links": {
+  "help": "https://groups.google.com/g/sitesbuddy",
+  "sites": "https://sites.google.com/new"
+}
+```
+
 ### 5. Button words and tooltips (`labels`)
 
 Each entry is an element name, then what to change: `text`, `title` (the tooltip) or `placeholder` (the grey hint in a box).
@@ -128,7 +141,7 @@ Each entry is an element name, then what to change: `text`, `title` (the tooltip
 }
 ```
 
-Side panel: `chat-input`, `btn-send`, `btn-stop`, `btn-new`, `btn-settings`, `btn-more`, `menu-faq`, `btn-pro`,
+Side panel: `btn-sites`, `btn-help`, `chat-input`, `btn-send`, `btn-stop`, `btn-new`, `btn-settings`, `btn-more`, `menu-faq`, `btn-pro`,
 `menu-billing`, `model-picker-btn`, `btn-text-size`.
 
 Editor top bar: `sbai-copy-html-btn`, `sbai-topbar-gallery` (Library), `sbai-topbar-save`, `sbai-edit-toggle`,
