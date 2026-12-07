@@ -12,7 +12,7 @@
       "gradient",
       "cta"
     ],
-    "thumbnail": "widgets/button-dark-gradient/thumbnail.png",
+    "thumbnail": "widgets/button-dark-gradient/thumbnail.webp",
     "html": "widgets/button-dark-gradient/base.html",
     "thumbnail_bg": "#111827"
   },
@@ -29,7 +29,7 @@
       "outline",
       "cta"
     ],
-    "thumbnail": "widgets/button-minimal-outline/thumbnail.png",
+    "thumbnail": "widgets/button-minimal-outline/thumbnail.webp",
     "html": "widgets/button-minimal-outline/base.html"
   },
   {
@@ -62,7 +62,7 @@
       "timer",
       "launch"
     ],
-    "thumbnail": "widgets/countdown-card/thumbnail.png",
+    "thumbnail": "widgets/countdown-card/thumbnail.webp",
     "html": "widgets/countdown-card/base.html"
   },
   {
@@ -126,7 +126,7 @@
       "announcement",
       "promo"
     ],
-    "thumbnail": "widgets/marquee-colorful/thumbnail.png",
+    "thumbnail": "widgets/marquee-colorful/thumbnail.webp",
     "html": "widgets/marquee-colorful/base.html",
     "thumbnail_bg": "#0f172a",
     "thumbnail_delay": 2000
@@ -210,7 +210,7 @@
       "circle",
       "minimal"
     ],
-    "thumbnail": "widgets/spinning-text-bw/thumbnail.png",
+    "thumbnail": "widgets/spinning-text-bw/thumbnail.webp",
     "html": "widgets/spinning-text-bw/base.html"
   },
   {
