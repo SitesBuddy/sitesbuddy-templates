@@ -221,7 +221,7 @@
         { block: 'hero-bigtype', c: { title: 'Open Day. Come and play!', lead: 'Saturday June 14, 10:00 – 15:00. Try football, tennis and golf for free with our coaches. All ages 6 to 14.', cta: { label: 'Sign up free' }, cta2: { label: 'See the program', href: '#process' }, photo: 'club--2', alt: 'Children at football training with a coach' } },
         { block: 'marquee', c: { words: ['Free entry', 'Ages 6 to 14', 'Football', 'Tennis', 'Golf', 'Snacks and prizes'] } },
         { block: 'svc-cards', c: { id: 'services', kicker: 'Activities', title: 'Try three sports in one day', items: [
-          { name: 'Football', desc: 'Fun drills and a short match on the big pitch.', photo: 'club--4', alt: 'Coach talking young players through a football drill' },
+          { name: 'Football', desc: 'Fun drills and a short match on the big field.', photo: 'club--4', alt: 'Coach talking young players through a football drill' },
           { name: 'Tennis', desc: 'Rackets provided. Learn your first serve.', photo: 'club--3', alt: 'Children holding tennis rackets' },
           { name: 'Golf', desc: 'Putting and short swings on the practice green.', photo: 'club--1', alt: 'Children on a golf course' },
         ] } },

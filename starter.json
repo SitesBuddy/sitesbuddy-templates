@@ -875,7 +875,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium club page with green fees, lessons, visitor questions and contact.",
-    "version": "c55b29acf4",
+    "version": "e71fd597c8",
     "tags": [
       "golf",
       "club",
@@ -1694,7 +1694,7 @@
     "starter": true,
     "style": "retro70",
     "description": "A cheerful event page for a school or club open day: what to try, the day’s program, practical info and sign-up.",
-    "version": "d32fc98273",
+    "version": "d7fe1822d2",
     "tags": [
       "school",
       "club",
@@ -2291,7 +2291,7 @@
     "starter": true,
     "style": "bigtype",
     "description": "A conference page: a hanging name badge in the hero, the agenda day by day, speakers with their talks, lanyard ticket passes, venue info and a closing call.",
-    "version": "d4d76e3e1e",
+    "version": "2446674b0f",
     "tags": [
       "conference",
       "event",
@@ -2317,7 +2317,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A charity page: a photo hero with a donate card, what each gift pays for, how to volunteer step by step, ways to help, the story and the team, and a closing call.",
-    "version": "dd712a30d0",
+    "version": "795a421b87",
     "tags": [
       "charity",
       "nonprofit",
@@ -2458,5 +2458,411 @@
     "thumbnail": "starter/online-trainer/preview.webp",
     "html": "starter/online-trainer/index.html",
     "prompt": "starter/online-trainer/prompt.md"
+  },
+  {
+    "id": "accounting-firm",
+    "name": "Ledgerline Accounting Firm",
+    "category": "Services",
+    "starter": true,
+    "style": "trust",
+    "description": "An accounting firm page: hero with a checklist card, numbered services, a plan comparison table, how onboarding works, the team, FAQ and a request form that opens an email.",
+    "version": "ac74e2d8e1",
+    "tags": [
+      "accounting",
+      "accountant",
+      "bookkeeping",
+      "tax",
+      "cpa",
+      "payroll",
+      "firm",
+      "finance"
+    ],
+    "goals": [
+      "calls"
+    ],
+    "thumbnail": "starter/accounting-firm/preview.webp",
+    "html": "starter/accounting-firm/index.html",
+    "prompt": "starter/accounting-firm/prompt.md"
+  },
+  {
+    "id": "business-law-firm",
+    "name": "Harbor & Vale Business Law Firm",
+    "category": "Services",
+    "starter": true,
+    "style": "luxeserif",
+    "description": "A business law firm page: a photo band hero with key facts, practice areas with what each covers, how fees work, lawyer profiles, FAQ and a consultation request form.",
+    "version": "2524ea78c5",
+    "tags": [
+      "law",
+      "lawyer",
+      "attorney",
+      "legal",
+      "law firm",
+      "contracts",
+      "business law",
+      "counsel"
+    ],
+    "goals": [
+      "calls"
+    ],
+    "thumbnail": "starter/business-law-firm/preview.webp",
+    "html": "starter/business-law-firm/index.html",
+    "prompt": "starter/business-law-firm/prompt.md"
+  },
+  {
+    "id": "managed-it",
+    "name": "Northbeam Managed IT Services",
+    "category": "Services",
+    "starter": true,
+    "style": "product",
+    "description": "A managed IT services page: a hero with a support checklist, services, per-user plans in a comparison table, how switching works, about the team, FAQ and a quote form.",
+    "version": "a92c239fc2",
+    "tags": [
+      "it services",
+      "managed it",
+      "it support",
+      "msp",
+      "cybersecurity",
+      "help desk",
+      "cloud",
+      "tech support"
+    ],
+    "goals": [
+      "quotes"
+    ],
+    "thumbnail": "starter/managed-it/preview.webp",
+    "html": "starter/managed-it/index.html",
+    "prompt": "starter/managed-it/prompt.md"
+  },
+  {
+    "id": "freight-logistics",
+    "name": "Crossway Freight and Logistics",
+    "category": "Services",
+    "starter": true,
+    "style": "bigtype",
+    "description": "A freight and logistics page: a full photo band hero with service facts, freight services, a drawn coverage map with regions, how shipping works, warehouse split, FAQ and a freight quote form.",
+    "version": "2882335d24",
+    "tags": [
+      "logistics",
+      "freight",
+      "shipping",
+      "trucking",
+      "warehouse",
+      "transport",
+      "delivery",
+      "supply chain"
+    ],
+    "goals": [
+      "quotes"
+    ],
+    "thumbnail": "starter/freight-logistics/preview.webp",
+    "html": "starter/freight-logistics/index.html",
+    "prompt": "starter/freight-logistics/prompt.md"
+  },
+  {
+    "id": "metal-manufacturing",
+    "name": "Ironfield Metal Manufacturing",
+    "category": "Services",
+    "starter": true,
+    "style": "swiss",
+    "description": "A contract manufacturing page: hero with a capabilities card, what the factory makes, a specification list next to a photo, industries served as tiles, quality steps, FAQ and a request-for-quote form.",
+    "version": "ccb9d8181d",
+    "tags": [
+      "manufacturing",
+      "factory",
+      "metal",
+      "fabrication",
+      "cnc",
+      "machining",
+      "welding",
+      "industrial",
+      "b2b"
+    ],
+    "goals": [
+      "quotes"
+    ],
+    "thumbnail": "starter/metal-manufacturing/preview.webp",
+    "html": "starter/metal-manufacturing/index.html",
+    "prompt": "starter/metal-manufacturing/prompt.md"
+  },
+  {
+    "id": "architecture-engineering",
+    "name": "Fieldnote Architecture and Engineering",
+    "category": "Services",
+    "starter": true,
+    "style": "gallery",
+    "description": "An architecture and engineering firm page: hero photo with a services card, services, project cards with photos and drawn icons, project stages, the studio, FAQ and a project enquiry form.",
+    "version": "780a4a2fac",
+    "tags": [
+      "architecture",
+      "architect",
+      "engineering",
+      "structural",
+      "design",
+      "building",
+      "planning",
+      "construction"
+    ],
+    "goals": [
+      "inquiries"
+    ],
+    "thumbnail": "starter/architecture-engineering/preview.webp",
+    "html": "starter/architecture-engineering/index.html",
+    "prompt": "starter/architecture-engineering/prompt.md"
+  },
+  {
+    "id": "insurance-agency",
+    "name": "Kindred Insurance Agency",
+    "category": "Services",
+    "starter": true,
+    "style": "softpastel",
+    "description": "An independent insurance agency page: hero with a checklist card, cover cards that list what each type covers, how a review works, the team, FAQ and a quote request form.",
+    "version": "5c11cab9e9",
+    "tags": [
+      "insurance",
+      "insurance agent",
+      "broker",
+      "home insurance",
+      "car insurance",
+      "business insurance",
+      "life insurance",
+      "agency"
+    ],
+    "goals": [
+      "quotes"
+    ],
+    "thumbnail": "starter/insurance-agency/preview.webp",
+    "html": "starter/insurance-agency/index.html",
+    "prompt": "starter/insurance-agency/prompt.md"
+  },
+  {
+    "id": "recruiting-agency",
+    "name": "Brightpath Recruiting and Staffing",
+    "category": "Services",
+    "starter": true,
+    "style": "energy",
+    "description": "A recruiting and staffing agency page: hero for both job seekers and employers, a job board with working search and filters, services for employers, how hiring works, about, FAQ and a hiring request form.",
+    "version": "0976a643e6",
+    "tags": [
+      "recruiting",
+      "recruitment",
+      "staffing",
+      "hiring",
+      "jobs",
+      "careers",
+      "headhunter",
+      "temp agency"
+    ],
+    "goals": [
+      "applications",
+      "inquiries"
+    ],
+    "thumbnail": "starter/recruiting-agency/preview.webp",
+    "html": "starter/recruiting-agency/index.html",
+    "prompt": "starter/recruiting-agency/prompt.md"
+  },
+  {
+    "id": "b2b-saas",
+    "name": "Tidyflow Invoicing Software",
+    "category": "Selling and events",
+    "starter": true,
+    "style": "bento",
+    "description": "A B2B software page: a hero with a drawn app window, feature list, how it works, pricing table with a feature comparison, a team photo split, FAQ and a demo request form.",
+    "version": "7ee8bfcc89",
+    "tags": [
+      "saas",
+      "software",
+      "b2b",
+      "app",
+      "startup",
+      "invoicing",
+      "product",
+      "tool",
+      "platform"
+    ],
+    "goals": [
+      "signups",
+      "demos"
+    ],
+    "thumbnail": "starter/b2b-saas/preview.webp",
+    "html": "starter/b2b-saas/index.html",
+    "prompt": "starter/b2b-saas/prompt.md"
+  },
+  {
+    "id": "company-intranet",
+    "name": "Company Intranet Home",
+    "category": "Intranets",
+    "starter": true,
+    "style": "scandi",
+    "description": "A company intranet home page: a greeting by time of day with a working quick-link search, company news, upcoming events, a people directory with search and team filters, and key documents.",
+    "version": "016e1f85cd",
+    "tags": [
+      "intranet",
+      "company",
+      "internal",
+      "staff",
+      "employees",
+      "portal",
+      "hub",
+      "workplace",
+      "google sites intranet"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/company-intranet/preview.webp",
+    "html": "starter/company-intranet/index.html",
+    "prompt": "starter/company-intranet/prompt.md"
+  },
+  {
+    "id": "employee-onboarding",
+    "name": "Employee Onboarding Hub",
+    "category": "Intranets",
+    "starter": true,
+    "style": "colorblock",
+    "description": "A new-starter onboarding page: welcome hero with key facts, a first-week checklist that saves progress on the device, a first-week schedule in day tabs, the people to know, a welcome note and common questions.",
+    "version": "e77f01b2aa",
+    "tags": [
+      "onboarding",
+      "new hire",
+      "new starter",
+      "welcome",
+      "first day",
+      "employee",
+      "hr",
+      "intranet"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/employee-onboarding/preview.webp",
+    "html": "starter/employee-onboarding/index.html",
+    "prompt": "starter/employee-onboarding/prompt.md"
+  },
+  {
+    "id": "hr-benefits",
+    "name": "HR Policies and Benefits Hub",
+    "category": "Intranets",
+    "starter": true,
+    "style": "calmnature",
+    "description": "An internal HR page: hero with key dates, benefit cards, policies in tabs with questions that open, forms to download, the HR team and a short about note.",
+    "version": "d563392625",
+    "tags": [
+      "hr",
+      "human resources",
+      "benefits",
+      "policies",
+      "handbook",
+      "time off",
+      "employees",
+      "intranet"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/hr-benefits/preview.webp",
+    "html": "starter/hr-benefits/index.html",
+    "prompt": "starter/hr-benefits/prompt.md"
+  },
+  {
+    "id": "team-page",
+    "name": "Marketing Team Department Page",
+    "category": "Intranets",
+    "starter": true,
+    "style": "craft",
+    "description": "An internal team page: hero with team facts, what the team does, members with search, this quarter’s priorities as a now/next/later board, how to ask the team for help, and team events.",
+    "version": "7be1756833",
+    "tags": [
+      "team",
+      "department",
+      "marketing team",
+      "internal",
+      "intranet",
+      "org",
+      "squad",
+      "group"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/team-page/preview.webp",
+    "html": "starter/team-page/index.html",
+    "prompt": "starter/team-page/prompt.md"
+  },
+  {
+    "id": "project-status",
+    "name": "Project Status Hub",
+    "category": "Intranets",
+    "starter": true,
+    "style": "darkphoto",
+    "description": "An internal project page: hero with owner and dates, overall status with a workstream table and open risks, a milestone timeline, the project team, files and a project summary.",
+    "version": "286cc19aa8",
+    "tags": [
+      "project",
+      "status",
+      "project management",
+      "tracker",
+      "roadmap",
+      "milestones",
+      "internal",
+      "intranet",
+      "pmo"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/project-status/preview.webp",
+    "html": "starter/project-status/index.html",
+    "prompt": "starter/project-status/prompt.md"
+  },
+  {
+    "id": "company-offsite",
+    "name": "Company Offsite Event Page",
+    "category": "Intranets",
+    "starter": true,
+    "style": "retro70",
+    "description": "An internal event page for a company offsite: photo band hero with dates and place, the agenda in day tabs, a packing list that saves progress, the venue, travel info and questions.",
+    "version": "56a21a4700",
+    "tags": [
+      "offsite",
+      "retreat",
+      "company event",
+      "team building",
+      "internal event",
+      "all hands",
+      "intranet",
+      "summit"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/company-offsite/preview.webp",
+    "html": "starter/company-offsite/index.html",
+    "prompt": "starter/company-offsite/prompt.md"
+  },
+  {
+    "id": "investor-relations",
+    "name": "Investor Relations and Annual Report",
+    "category": "Intranets",
+    "starter": true,
+    "style": "magazine",
+    "description": "An investor relations page: hero with report facts, key figures with fill-in placeholders, a letter from the CEO, reports and filings to download, the financial calendar, leadership and an investor contact form.",
+    "version": "7ada35506e",
+    "tags": [
+      "investor relations",
+      "annual report",
+      "investors",
+      "shareholders",
+      "financial results",
+      "ir",
+      "board",
+      "company"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/investor-relations/preview.webp",
+    "html": "starter/investor-relations/index.html",
+    "prompt": "starter/investor-relations/prompt.md"
   }
 ]
