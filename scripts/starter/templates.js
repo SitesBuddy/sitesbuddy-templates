@@ -31,7 +31,7 @@
     prompt: 'Primary outcome: get people to book a free first session and pick a plan.',
     sections: [
       { block: 'nav', c: { brand: 'Open Yard Fitness', links: [{ id: 'plans', label: 'Plans' }, { id: 'gallery', label: 'The yard' }, { id: 'how', label: 'How it works' }, { id: 'faq', label: 'FAQ' }], cta: { label: 'Free trial' } } },
-      { block: 'hero-fullbleed', c: { title: 'Train outside. Every day.', lead: 'Group sessions in an open-air yard, rain or shine. Coaches on site from 6 am, beginners welcome.', cta: { label: 'Book a free session' }, cta2: { label: 'See plans', href: '#plans' }, photo: 'open-air-gym--hero-yard', alt: 'Group of people in sportswear warming up outdoors' } },
+      { block: 'hero-fullbleed', c: { title: 'Train outside. Every day.', lead: 'Group sessions in an open-air yard, rain or shine. Coaches on site from 6 am, beginners welcome.', cta: { label: 'Book a free session' }, cta2: { label: 'See plans', href: '#plans' }, photo: 'open-air-gym--hero-group', alt: 'Group training session warming up outdoors in the sun' } },
       { block: 'svc-packages', c: { id: 'plans', kicker: 'Plans', title: 'Pick how often you want to train', intro: 'No joining fee. Pause any plan for up to a month a year.', items: [
         { name: 'Drop in', price: '$14', per: '/ session', desc: 'Come when it suits you.', points: ['Any group session', 'Coach on every session', 'Pay at the yard'], cta: 'Book a session' },
         { name: 'Regular', price: '$59', per: '/ month', desc: 'Two to three times a week.', points: ['12 sessions a month', 'Book a week ahead', 'Free body check every 3 months'], cta: 'Start Regular', main: true },
