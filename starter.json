@@ -7,7 +7,7 @@
     "kind": "style",
     "style": "bento",
     "description": "Modern product-site look: a grid of rounded tiles in mixed sizes, calm light ground, one punchy accent.",
-    "version": "0943cb9077",
+    "version": "71a3b84504",
     "tags": [
       "tech",
       "agency",
@@ -33,7 +33,7 @@
     "kind": "style",
     "style": "bigtype",
     "description": "Confident and loud: giant headline type does the design, black on white with one bright accent.",
-    "version": "98124941b9",
+    "version": "03deb70324",
     "tags": [
       "creative",
       "agency",
@@ -59,7 +59,7 @@
     "kind": "style",
     "style": "softpastel",
     "description": "Friendly and fresh: soft pastel colour blocks, chunky rounded type, pill buttons.",
-    "version": "8906e474db",
+    "version": "6630b7719f",
     "tags": [
       "kids",
       "pets",
@@ -85,7 +85,7 @@
     "kind": "style",
     "style": "darkphoto",
     "description": "Moody and premium: near-black page, big full-bleed photos, light type, one warm accent.",
-    "version": "5ffa9851a2",
+    "version": "9d78749f48",
     "tags": [
       "restaurant",
       "bar",
@@ -112,7 +112,7 @@
     "kind": "style",
     "style": "swiss",
     "description": "Precise and trustworthy: white, strict grid, crisp grotesk type, one strong signal colour.",
-    "version": "623e9dec46",
+    "version": "faf7956824",
     "tags": [
       "architect",
       "clinic",
@@ -138,7 +138,7 @@
     "kind": "style",
     "style": "luxeserif",
     "description": "Quiet luxury: lots of space, fine serif display, thin lines, restrained colour.",
-    "version": "e72dd09857",
+    "version": "fa1c74f784",
     "tags": [
       "spa",
       "hotel",
@@ -165,7 +165,7 @@
     "kind": "style",
     "style": "colorblock",
     "description": "Energetic and graphic: full-width saturated colour bands, big sans type, flat shapes.",
-    "version": "39159a6725",
+    "version": "880102ab67",
     "tags": [
       "coffee",
       "events",
@@ -191,7 +191,7 @@
     "kind": "style",
     "style": "retro70",
     "description": "70s warmth done tastefully: mustard, rust and olive, soft serif display, arches and curves.",
-    "version": "fba23303e9",
+    "version": "821d1634ab",
     "tags": [
       "bakery",
       "cafe",
@@ -217,7 +217,7 @@
     "kind": "style",
     "style": "magazine",
     "description": "Editorial and thoughtful: serif headlines with a clean sans, multi-column text, hairline rules.",
-    "version": "18db32fab2",
+    "version": "ff7c9e4825",
     "tags": [
       "writer",
       "consultant",
@@ -243,7 +243,7 @@
     "kind": "style",
     "style": "calmnature",
     "description": "Soft and grounding: sage and linen tones, gentle rounded sans, organic shapes.",
-    "version": "3d263de21c",
+    "version": "ac42810424",
     "tags": [
       "yoga",
       "therapy",
@@ -269,7 +269,7 @@
     "kind": "style",
     "style": "product",
     "description": "Crisp startup look: white with light grey sections, neat rounded frames, one bright accent.",
-    "version": "6c0dbcc79b",
+    "version": "ac136ed3fe",
     "tags": [
       "app",
       "saas",
@@ -294,7 +294,7 @@
     "kind": "style",
     "style": "energy",
     "description": "Strong and sporty: dark charcoal, tall condensed headings, a bold yellow or orange accent, diagonal cuts.",
-    "version": "0e7707cb21",
+    "version": "90f11f7408",
     "tags": [
       "gym",
       "sports club",
@@ -319,7 +319,7 @@
     "kind": "style",
     "style": "craft",
     "description": "Handmade and cheerful: warm cream, 2px dark outlines, hard offset shadows, rounded friendly type.",
-    "version": "9d8887d9cf",
+    "version": "fb40247fb5",
     "tags": [
       "pets",
       "dog grooming",
@@ -344,7 +344,7 @@
     "kind": "style",
     "style": "gallery",
     "description": "Let the work speak: black and white, edge-to-edge images, tiny captions, wide white space.",
-    "version": "3f74f2d86a",
+    "version": "b2fa8adbbe",
     "tags": [
       "photographer",
       "artist",
@@ -369,7 +369,7 @@
     "kind": "style",
     "style": "scandi",
     "description": "Light, warm and tidy: oat and stone tones, soft blue-grey accent, balanced rounded shapes.",
-    "version": "b12a8496a1",
+    "version": "83ca0954ad",
     "tags": [
       "furniture",
       "dentist",
@@ -394,7 +394,7 @@
     "kind": "style",
     "style": "trust",
     "description": "Straightforward local business: clean white, deep navy, a safety orange call button, phone number always visible.",
-    "version": "4ab2c24353",
+    "version": "654fd0ef88",
     "tags": [
       "plumber",
       "electrician",
@@ -420,7 +420,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "A calm studio page with a class price list, a first-visit guide and opening hours.",
-    "version": "6fc36f75f3",
+    "version": "f32d546f5b",
     "tags": [
       "yoga",
       "pilates",
@@ -443,7 +443,7 @@
     "starter": true,
     "style": "energy",
     "description": "A bold training page with membership plans, a photo strip and a first-week timeline.",
-    "version": "4bcecc6418",
+    "version": "898d96d083",
     "tags": [
       "gym",
       "fitness",
@@ -467,7 +467,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium club page with green fees, lessons, visitor questions and contact.",
-    "version": "3c69408799",
+    "version": "c1deeba228",
     "tags": [
       "golf",
       "club",
@@ -490,7 +490,7 @@
     "starter": true,
     "style": "bento",
     "description": "A friendly salon page with a clear price list, the stylist story and online booking.",
-    "version": "ba39c7cb36",
+    "version": "5b14a928da",
     "tags": [
       "salon",
       "hair",
@@ -512,7 +512,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A calm clinic page with treatments and prices, a first-visit timeline and clear contact details.",
-    "version": "2a99bc86ea",
+    "version": "5c08d44667",
     "tags": [
       "dentist",
       "dental",
@@ -534,7 +534,7 @@
     "starter": true,
     "style": "trust",
     "description": "A straight-talking trades page: common jobs with prices, how a call-out works and a big call button.",
-    "version": "75cf925ed2",
+    "version": "4846a9ffe8",
     "tags": [
       "electrician",
       "plumber",
@@ -557,7 +557,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A precise, trustworthy page for an accountant: monthly plans, how switching works and a contact form.",
-    "version": "c0266ccb1f",
+    "version": "2a8de8fe5e",
     "tags": [
       "accountant",
       "bookkeeping",
@@ -580,7 +580,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "A moody restaurant page with a short menu, photos of the room and table booking.",
-    "version": "8ebc5a6a5c",
+    "version": "9990500144",
     "tags": [
       "restaurant",
       "bistro",
@@ -603,7 +603,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium holiday rental page with the house, the rooms, guest questions and direct booking.",
-    "version": "5f6d140189",
+    "version": "5366018e30",
     "tags": [
       "villa",
       "holiday",
@@ -626,7 +626,7 @@
     "starter": true,
     "style": "gallery",
     "description": "A quiet portfolio for a photographer: big images, simple packages and an enquiry form.",
-    "version": "8a894fc9b4",
+    "version": "e62df8b984",
     "tags": [
       "photographer",
       "wedding",
@@ -648,7 +648,7 @@
     "starter": true,
     "style": "magazine",
     "description": "An editorial page for a designer: big headline, a studio story, services and how a project runs.",
-    "version": "2a86815be2",
+    "version": "f22bea6cf2",
     "tags": [
       "interior",
       "designer",
@@ -671,7 +671,7 @@
     "starter": true,
     "style": "product",
     "description": "A clear tutor page with lesson plans, how lessons work, parent questions and a booking button.",
-    "version": "75635098d2",
+    "version": "c4d1129c7c",
     "tags": [
       "tutor",
       "teacher",
@@ -694,7 +694,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A warm, bold page for a community group: what you do, how to help, and how to get food or give it.",
-    "version": "4bf8b29542",
+    "version": "6e281d1fe2",
     "tags": [
       "nonprofit",
       "charity",
@@ -718,7 +718,7 @@
     "starter": true,
     "style": "bigtype",
     "description": "A loud event page with the programme, what to expect and a ticket button.",
-    "version": "e5fdd6fe0e",
+    "version": "ba1308ae08",
     "tags": [
       "event",
       "workshop",
@@ -741,7 +741,7 @@
     "starter": true,
     "style": "bento",
     "description": "A modern launch page for an app or online product: what it does, pricing and a sign-up button.",
-    "version": "a46cddfe54",
+    "version": "05fc035466",
     "tags": [
       "app",
       "saas",
@@ -756,5 +756,315 @@
     "thumbnail": "starter/app-launch/preview.webp",
     "html": "starter/app-launch/index.html",
     "prompt": "starter/app-launch/prompt.md"
+  },
+  {
+    "id": "home-renovation",
+    "name": "North & Beam",
+    "category": "Services",
+    "starter": true,
+    "style": "trust",
+    "description": "A renovation company page: kitchens, bathrooms and whole homes, a four-step process and a site-visit request.",
+    "version": "95dcbe1c9c",
+    "tags": [
+      "renovation",
+      "builder",
+      "contractor",
+      "kitchen",
+      "bathroom",
+      "home"
+    ],
+    "goals": [
+      "calls"
+    ],
+    "thumbnail": "starter/home-renovation/preview.webp",
+    "html": "starter/home-renovation/index.html",
+    "prompt": "starter/home-renovation/prompt.md"
+  },
+  {
+    "id": "strategy-consultant",
+    "name": "Mara Ellis",
+    "category": "Services",
+    "starter": true,
+    "style": "scandi",
+    "description": "A one-person consultancy page: who it helps, three ways to work together and a calm way to get in touch.",
+    "version": "66da99d075",
+    "tags": [
+      "consultant",
+      "coach",
+      "strategy",
+      "advisor",
+      "freelance"
+    ],
+    "goals": [
+      "calls"
+    ],
+    "thumbnail": "starter/strategy-consultant/preview.webp",
+    "html": "starter/strategy-consultant/index.html",
+    "prompt": "starter/strategy-consultant/prompt.md"
+  },
+  {
+    "id": "property-advisor",
+    "name": "Avery Cole",
+    "category": "Services",
+    "starter": true,
+    "style": "luxeserif",
+    "description": "A property advisor page with homes for sale, buying and selling help and a private first conversation.",
+    "version": "5f210abbde",
+    "tags": [
+      "realtor",
+      "real estate",
+      "property",
+      "homes",
+      "agent"
+    ],
+    "goals": [
+      "calls"
+    ],
+    "thumbnail": "starter/property-advisor/preview.webp",
+    "html": "starter/property-advisor/index.html",
+    "prompt": "starter/property-advisor/prompt.md"
+  },
+  {
+    "id": "skincare-shop",
+    "name": "Wildwell",
+    "category": "Health and beauty",
+    "starter": true,
+    "style": "softpastel",
+    "description": "A small-batch skincare shop: routines by skin need, three products with prices, ingredients in plain words.",
+    "version": "91e6830cae",
+    "tags": [
+      "skincare",
+      "shop",
+      "cosmetics",
+      "handmade",
+      "beauty"
+    ],
+    "goals": [
+      "sell"
+    ],
+    "thumbnail": "starter/skincare-shop/preview.webp",
+    "html": "starter/skincare-shop/index.html",
+    "prompt": "starter/skincare-shop/prompt.md"
+  },
+  {
+    "id": "personal-coach",
+    "name": "Jordan Reed",
+    "category": "Fitness and sport",
+    "starter": true,
+    "style": "energy",
+    "description": "A personal trainer page: who it is for, three ways to train, a simple process and a free intro call.",
+    "version": "15666c72d7",
+    "tags": [
+      "personal trainer",
+      "coach",
+      "fitness",
+      "strength",
+      "gym"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/personal-coach/preview.webp",
+    "html": "starter/personal-coach/index.html",
+    "prompt": "starter/personal-coach/prompt.md"
+  },
+  {
+    "id": "group-fitness",
+    "name": "Pulse Room",
+    "category": "Fitness and sport",
+    "starter": true,
+    "style": "bigtype",
+    "description": "A loud, friendly group fitness studio: this week’s classes, three kinds of class, first-visit help and a 7-day offer.",
+    "version": "53e49fc121",
+    "tags": [
+      "fitness",
+      "studio",
+      "classes",
+      "dance",
+      "hiit",
+      "gym"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/group-fitness/preview.webp",
+    "html": "starter/group-fitness/index.html",
+    "prompt": "starter/group-fitness/prompt.md"
+  },
+  {
+    "id": "dance-school",
+    "name": "Common Ground",
+    "category": "Fitness and sport",
+    "starter": true,
+    "style": "retro70",
+    "description": "An independent dance school for children, teens and adults: classes by age, a readable schedule, fees and parent questions.",
+    "version": "ec3dd44ff5",
+    "tags": [
+      "dance",
+      "ballet",
+      "school",
+      "children",
+      "classes"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/dance-school/preview.webp",
+    "html": "starter/dance-school/index.html",
+    "prompt": "starter/dance-school/prompt.md"
+  },
+  {
+    "id": "event-venue",
+    "name": "Stillhouse Estate",
+    "category": "Food, shops and stays",
+    "starter": true,
+    "style": "magazine",
+    "description": "A private estate for weddings: the spaces, clear packages, how the day runs and a date check.",
+    "version": "d467528a40",
+    "tags": [
+      "wedding",
+      "venue",
+      "events",
+      "estate",
+      "celebration"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/event-venue/preview.webp",
+    "html": "starter/event-venue/index.html",
+    "prompt": "starter/event-venue/prompt.md"
+  },
+  {
+    "id": "farm-box",
+    "name": "Greenfield Farm",
+    "category": "Food, shops and stays",
+    "starter": true,
+    "style": "colorblock",
+    "description": "A farm selling direct: what is ready this week, how ordering and Saturday pickup work, and the farm story.",
+    "version": "2f4f0f15e7",
+    "tags": [
+      "farm",
+      "vegetables",
+      "eggs",
+      "local food",
+      "shop"
+    ],
+    "goals": [
+      "sell"
+    ],
+    "thumbnail": "starter/farm-box/preview.webp",
+    "html": "starter/farm-box/index.html",
+    "prompt": "starter/farm-box/prompt.md"
+  },
+  {
+    "id": "aquarium-shop",
+    "name": "Blue Current",
+    "category": "Food, shops and stays",
+    "starter": true,
+    "style": "product",
+    "description": "A neighbourhood aquarium shop: first tanks, aquascaping and tank care, example packages and opening hours.",
+    "version": "45484c6ec4",
+    "tags": [
+      "aquarium",
+      "fish",
+      "pet shop",
+      "aquascaping",
+      "shop"
+    ],
+    "goals": [
+      "sell"
+    ],
+    "thumbnail": "starter/aquarium-shop/preview.webp",
+    "html": "starter/aquarium-shop/index.html",
+    "prompt": "starter/aquarium-shop/prompt.md"
+  },
+  {
+    "id": "resume",
+    "name": "Sam Novak",
+    "category": "Portfolio and personal",
+    "starter": true,
+    "style": "swiss",
+    "description": "A clean one-page CV: role and location, experience timeline, skills, selected work and a contact call.",
+    "version": "d44f8f3bb2",
+    "tags": [
+      "resume",
+      "cv",
+      "portfolio",
+      "job",
+      "personal"
+    ],
+    "goals": [
+      "showcase"
+    ],
+    "thumbnail": "starter/resume/preview.webp",
+    "html": "starter/resume/index.html",
+    "prompt": "starter/resume/prompt.md"
+  },
+  {
+    "id": "cooking-course",
+    "name": "Plant Based Kitchen",
+    "category": "Education and community",
+    "starter": true,
+    "style": "softpastel",
+    "description": "An online course page: what you will learn, six modules, the teacher, the price and questions.",
+    "version": "ec5c30b4af",
+    "tags": [
+      "online course",
+      "cooking",
+      "class",
+      "learning",
+      "workshop"
+    ],
+    "goals": [
+      "sell"
+    ],
+    "thumbnail": "starter/cooking-course/preview.webp",
+    "html": "starter/cooking-course/index.html",
+    "prompt": "starter/cooking-course/prompt.md"
+  },
+  {
+    "id": "class-page",
+    "name": "Bluebird Class",
+    "category": "Education and community",
+    "starter": true,
+    "style": "craft",
+    "description": "A primary class page for families: this week’s learning, dates, routines, resources and how to ask a question.",
+    "version": "0006b90ec0",
+    "tags": [
+      "school",
+      "class",
+      "teacher",
+      "primary",
+      "parents"
+    ],
+    "goals": [
+      "showcase"
+    ],
+    "thumbnail": "starter/class-page/preview.webp",
+    "html": "starter/class-page/index.html",
+    "prompt": "starter/class-page/prompt.md"
+  },
+  {
+    "id": "teacher-portfolio",
+    "name": "Elena Maren",
+    "category": "Education and community",
+    "starter": true,
+    "style": "magazine",
+    "description": "A teacher’s portfolio: teaching approach, three units of work, experience and a contact call.",
+    "version": "34b737c3a2",
+    "tags": [
+      "teacher",
+      "portfolio",
+      "education",
+      "cv",
+      "school"
+    ],
+    "goals": [
+      "showcase"
+    ],
+    "thumbnail": "starter/teacher-portfolio/preview.webp",
+    "html": "starter/teacher-portfolio/index.html",
+    "prompt": "starter/teacher-portfolio/prompt.md"
   }
 ]

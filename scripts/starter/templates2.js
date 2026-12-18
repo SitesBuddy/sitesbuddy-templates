@@ -231,7 +231,7 @@
       prompt: 'Primary outcome: get visitors to start a free trial.',
       sections: [
         nav('Planwell', L, 'Start free'),
-        { block: 'hero-bento', c: { title: 'Plan your team’s week in minutes.', lead: 'Shifts, tasks and time off in one simple board. Made for small teams who hate spreadsheets.', cta: { label: 'Start free' }, cta2: { label: 'See pricing', href: '#services' }, photo: 'home-renovation-contractor--2', alt: 'Two people planning the week together', badge: { ring: 'new · just launched · new · just launched · ', mid: '★' }, tiles: [{ name: '14 days free', text: 'No card needed to start.' }, { name: 'Works on phones', text: 'Your team sees the plan wherever they are.' }] } },
+        { block: 'hero-bento', c: { title: 'Plan your team’s week in minutes.', lead: 'Shifts, tasks and time off in one simple board. Made for small teams who hate spreadsheets.', cta: { label: 'Start free' }, cta2: { label: 'See pricing', href: '#services' }, photo: 'event-workshop--1', alt: 'Small team planning around a laptop', badge: { ring: 'new · just launched · new · just launched · ', mid: '★' }, tiles: [{ name: '14 days free', text: 'No card needed to start.' }, { name: 'Works on phones', text: 'Your team sees the plan wherever they are.' }] } },
         { block: 'svc-packages', c: { id: 'services', kicker: 'Pricing', title: 'Simple plans', items: [
           { name: 'Small', price: '€0', per: '/ month', desc: 'Up to 5 people.', points: ['Weekly board', 'Time-off requests', 'Phone app'], cta: 'Start free' },
           { name: 'Team', price: '€4', per: '/ person / month', desc: 'For growing teams.', points: ['Everything in Small', 'Shift swaps', 'Reports'], cta: 'Start 14-day trial', main: true },

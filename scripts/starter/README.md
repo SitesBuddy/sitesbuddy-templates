@@ -11,6 +11,16 @@ AI Builder can switch the look (16 styles), colours (3 per style) and fonts
 - `photos/`: Pexels photos as WebP (credits in PHOTO-CREDITS-pexels.txt). Files named
   `<old-template>--N.webp` are the photos already baked into that existing template, reused.
 - `templates2.js`: the second batch of example pages (12, about two per Library category).
+- `templates3.js`: the old Library templates rebuilt on these blocks (their own text and photos;
+  old invented numbers and customer quotes left out). Life Coach and Lana Social were dropped.
+- `blocks-more.js`: more section designs (footers, bottom calls to action, services, about,
+  reviews, FAQ, galleries, trust strip) and the width rules.
+- `variety.js`: per-page recipes for the older example pages (switch a section to another
+  design with the same content, add sections, widths, footer), so no two pages share a pattern.
+
+Widths: each style has its own page width (`--wrap`); a section can be `w: 'narrow' | 'wide' |
+'full' | 'inset'`. Templates can set `p` and `f` (palette and font index) to use another colour
+set of their style.
 
 Build: `node scripts/starter/build.js` (writes `starter/<id>/` and `starter.json`),
 make `preview.webp` (480x600, top of the page), then run

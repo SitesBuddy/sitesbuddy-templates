@@ -42,7 +42,9 @@
 
     'proc-timeline': (c) => sec(c.id || 'process', 'sb-timeline', `<div class="sb-tl-side">${head(c)}</div><ol class="sb-tl">${c.steps.map((s) => `<li><p class="sb-tl-when">${esc(s.when)}</p><h3 class="sb-h3">${esc(s.name)}</h3><p>${esc(s.text)}</p></li>`).join('')}</ol>`),
 
-    'gal-strip': (c, P) => sec(c.id || 'gallery', 'sb-strip', `<div class="sb-head sb-head-row">${head(c)}</div><div class="sb-strip-row" tabindex="0" aria-label="${esc(c.title)}">${c.photos.map((p) => `<figure>${img(P[p.photo], p.alt)}<figcaption>${esc(p.cap)}</figcaption></figure>`).join('')}</div>`),
+    // Photo scroller (Robert 2026-12-18: the plain grey scrollbar looked unfinished): bleeds to the
+    // page edge, hidden native scrollbar, an accent progress line that follows the scroll, a hint.
+    'gal-strip': (c, P) => sec(c.id || 'gallery', 'sb-strip', `<div class="sb-head sb-strip-head"><div>${head(c)}</div><p class="sb-strip-hint" aria-hidden="true">${esc(c.hint || 'Scroll')} <span>→</span></p></div><div class="sb-strip-row" tabindex="0" aria-label="${esc(c.title)}">${c.photos.map((p, i) => `<figure><span class="sb-strip-n">${String(i + 1).padStart(2, '0')}</span>${img(P[p.photo], p.alt)}<figcaption>${esc(p.cap)}</figcaption></figure>`).join('')}</div><div class="sb-strip-bar" aria-hidden="true"><i></i></div>`),
 
     'rev-single': (c) => sec(c.id || 'reviews', 'sb-review', `<p class="sb-kicker">${esc(c.kicker)}</p><blockquote class="sb-rv-text">${esc(c.text)}</blockquote><p class="sb-qby">${esc(c.by)}</p>${c.note ? `<p class="sb-note">${esc(c.note)}</p>` : ''}`),
 
@@ -59,9 +61,9 @@
     // ── Heroes added for the style Starter Templates ──
     'hero-split': (c, P) => sec('top', 'sb-hero sb-hero-split', `<div class="sb-hsp-text">${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div>${c.note ? `<p class="sb-note">${esc(c.note)}</p>` : ''}</div>${img(P[c.photo], c.alt, 'sb-hsp-photo')}`),
 
-    'hero-bigtype': (c, P) => sec('top', 'sb-hero sb-hero-big', `<h1 class="sb-h1 sb-big-h">${esc(c.title)}</h1><div class="sb-big-row"><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div>${img(P[c.photo], c.alt, 'sb-big-photo')}`),
+    'hero-bigtype': (c, P) => sec('top', 'sb-hero sb-hero-big', `<h1 class="sb-h1 sb-big-h">${esc(c.title)}</h1><div class="sb-big-row"><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div>${c.photo ? img(P[c.photo], c.alt, 'sb-big-photo') : ''}`),
 
-    'hero-centered': (c, P) => sec('top', 'sb-hero sb-hero-center', `${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div><div class="sb-hcn-frame">${img(P[c.photo], c.alt)}</div>`),
+    'hero-centered': (c, P) => sec('top', 'sb-hero sb-hero-center', `${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div>${c.photo ? `<div class="sb-hcn-frame">${img(P[c.photo], c.alt)}</div>` : ''}`),
 
     'hero-bento': (c, P) => sec('top', 'sb-hero sb-hero-bento', `<div class="sb-bt-main"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div><div class="sb-bt-photo">${img(P[c.photo], c.alt)}${badge(c.badge)}</div>${c.tiles.map((t, i) => `<div class="sb-bt-tile${i === 0 ? ' sb-bt-accent' : ''}"><p class="sb-h3">${esc(t.name)}</p><p>${esc(t.text)}</p></div>`).join('')}`),
 
@@ -86,7 +88,7 @@
 .sb-page img{display:block;width:100%;height:100%;object-fit:cover}
 .sb-page a{color:inherit}
 .sb-page [hidden]{display:none!important}
-.sb-wrap{max-width:1200px;margin:0 auto;padding:0 clamp(18px,4cqi,40px)}
+.sb-wrap{max-width:var(--wrap,1200px);margin:0 auto;padding:0 clamp(18px,4cqi,40px)}
 .sb-section{padding:var(--pad) 0}
 .sb-h1,.sb-h2,.sb-h3,.sb-band-h,.sb-bigquote,.sb-brand,.sb-pk-price,.sb-fact-big,.sb-rv-text{font-family:var(--fh),Georgia,serif;font-weight:var(--hw);letter-spacing:var(--ls);text-transform:var(--tt);margin:0}
 .sb-h1{font-size:clamp(2.6rem,1rem + 6.2cqi,var(--hs));line-height:var(--lh1)}
@@ -194,10 +196,23 @@
 .sb-tl p{color:var(--muted)}
 @container (max-width:760px){.sb-timeline .sb-wrap{grid-template-columns:1fr}}
 
-.sb-strip-row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
-.sb-strip-row figure{flex:0 0 min(78%,420px);margin:0;scroll-snap-align:start}
+.sb-strip{timeline-scope:--sbstrip}
+.sb-strip-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 40px}
+.sb-strip-hint{margin:0;font-weight:600;font-size:.95rem;color:var(--muted);display:flex;align-items:center;gap:10px}
+.sb-strip-hint span{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1.5px solid currentColor;color:var(--ink);animation:sbnudge 2.4s ease-in-out infinite}
+@keyframes sbnudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+.sb-strip-row{display:flex;gap:clamp(12px,1.6cqi,20px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:0;scrollbar-width:none;margin-right:calc((100% - 100cqi) / 2);padding-right:clamp(18px,4cqi,40px);scroll-timeline:--sbstrip x}
+.sb-strip-row::-webkit-scrollbar{display:none}
+.sb-strip-row:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
+.sb-strip-row figure{flex:0 0 clamp(240px,30cqi,400px);margin:0;scroll-snap-align:start;position:relative}
 .sb-strip-row img{aspect-ratio:3/4;height:auto;border-radius:var(--ri)}
-.sb-strip-row figcaption{margin-top:10px;color:var(--muted);font-size:.92rem}
+.sb-strip-n{position:absolute;z-index:1;top:12px;left:12px;background:var(--bg);color:var(--ink);font-weight:600;font-size:.8rem;padding:3px 9px;border-radius:var(--rb)}
+.sb-strip-row figcaption{margin-top:12px;color:var(--muted);font-size:.95rem}
+.sb-strip-bar{margin-top:22px;height:3px;border-radius:3px;background:color-mix(in srgb,var(--ink) 12%,transparent);overflow:hidden;max-width:420px}
+.sb-strip-bar i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(.25)}
+@supports (animation-timeline:scroll()){.sb-strip-bar i{animation:sbstripbar linear both;animation-timeline:--sbstrip}}
+@keyframes sbstripbar{from{transform:scaleX(.18)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.sb-strip-hint span{animation:none}}
 
 .sb-review .sb-wrap{max-width:900px}
 .sb-rv-text{font-size:clamp(1.6rem,1rem + 2.4cqi,2.6rem);line-height:1.25;margin:0;border-left:4px solid var(--accent);padding-left:clamp(18px,3cqi,32px)}
@@ -353,18 +368,27 @@
 .sb-page[data-sb-style="energy"] .sb-band,.sb-page[data-sb-style="energy"] .sb-cb{clip-path:polygon(0 4%,100% 0,100% 96%,0 100%);padding:calc(var(--pad) + 30px) 0}
 .sb-page[data-sb-style="energy"] .sb-h3{text-transform:uppercase;font-family:var(--fh);font-weight:var(--hw);font-size:1.5rem;letter-spacing:.01em}
 .sb-page[data-sb-style="luxeserif"] .sb-btn{background:transparent;color:var(--ink)!important;border:1px solid currentColor}
+.sb-page[data-sb-style="luxeserif"] :is(.sb-hero-full,.sb-cs-text) .sb-btn{color:#fff!important;border-color:rgba(255,255,255,.85)}
+.sb-page[data-sb-style="luxeserif"] .sb-cs-text .sb-btn{color:var(--inv-ink)!important}
 .sb-page[data-sb-style="luxeserif"] .sb-hs-band .sb-btn{color:var(--inv-ink)!important;background:transparent}
 .sb-page[data-sb-style="luxeserif"] .sb-h3{font-family:var(--fh);font-weight:500;font-size:1.6rem}
 .sb-page[data-sb-style="calmnature"] .sb-hours,.sb-page[data-sb-style="calmnature"] .sb-pk{border-radius:28px}
 .sb-page[data-sb-style="retro70"] .sb-hc-photo{border-radius:50%}
 `;
 
+  // More section designs live in blocks-more.js (footers, bottom calls to action, ...).
+  const MORE = root.SBST_MORE || require('./blocks-more.js');
+  Object.assign(BLOCKS, MORE.blocks({ esc, img, btn, head, sec, ghost }));
+  const ALL_CSS = CSS + MORE.css;
+
   // look = { style (deck entry), palette, fonts: [head, body] }; photos = { key: dataURI }
   function render(template, look, photos) {
     const body = template.sections.map((s) => {
       const fn = BLOCKS[s.block];
       if (!fn) throw new Error('Unknown block ' + s.block);
-      return fn(s.c, photos);
+      const out = fn(s.c, photos);
+      // Section width: narrow, wide, full (edge to edge) or inset (a rounded panel).
+      return s.w ? out.replace('class="sb-section ', `class="sb-section sb-w-${s.w} `) : out;
     }).join('\n');
     const p = Math.max(0, look.style.palettes.indexOf(look.palette));
     const f = Math.max(0, look.style.fonts.indexOf(look.fonts));
@@ -374,9 +398,9 @@
   // Full HTML document, ready for a Google Sites full-page embed.
   function renderDocument(template, look, photos) {
     return `<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(template.name)}</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="sb-fonts" rel="stylesheet" href="${L.sbaiLookFontsUrl(look.fonts)}"><style>html,body{margin:0}${CSS}</style></head><body>\n${render(template, look, photos)}\n</body></html>`;
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="sb-fonts" rel="stylesheet" href="${L.sbaiLookFontsUrl(look.fonts)}"><style>html,body{margin:0}${ALL_CSS}</style></head><body>\n${render(template, look, photos)}\n</body></html>`;
   }
 
-  root.SBST = { BLOCKS, CSS, render, renderDocument };
+  root.SBST = { BLOCKS, CSS: ALL_CSS, render, renderDocument };
   if (typeof module !== 'undefined') module.exports = root.SBST;
 })(typeof globalThis !== 'undefined' ? globalThis : this);
