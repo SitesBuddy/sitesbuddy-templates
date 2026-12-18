@@ -12,7 +12,26 @@ require('./looks.js');
 const SBST = require('./blocks.js');
 const W = require('./wireframes.js');
 const V = require('./variety.js');
-const T = [...W.build(SBAI_STYLE_DECK), ...[...require('./templates.js'), ...require('./templates2.js'), ...require('./templates3.js'), ...require('./templates4.js'), ...require('./templates5.js')].map(V.apply)];
+const T = [...W.build(SBAI_STYLE_DECK), ...[...require('./templates.js'), ...require('./templates2.js'), ...require('./templates3.js'), ...require('./templates4.js'), ...require('./templates5.js')].map(V.apply).map(addFaq)];
+
+/* FAQ on every example page (faqs.js): an existing FAQ block keeps its layout and gets
+   the new questions; a page without one gets the named block before its contact section. */
+function addFaq(t) {
+  const f = require('./faqs.js')[t.id];
+  if (!f) return t;
+  const isFaq = (s) => s && /(^|-)faq/.test(s.block);
+  const has = t.sections.some(isFaq);
+  const merge = (c) => ({ ...c, ...(f.kicker ? { kicker: f.kicker } : {}), ...(f.title ? { title: f.title } : {}), items: f.items });
+  if (has) return { ...t, sections: t.sections.map((s) => (isFaq(s) ? { ...s, c: merge(s.c) } : s)) };
+  if (!f.block) throw new Error('FAQ: ' + t.id + ' has no FAQ block, name one in faqs.js');
+  const { block, items, ...rest } = f;
+  const sec = { block, c: { id: 'faq', ...rest, items } };
+  const at = t.sections.findIndex((s) => /^(contact|cta-|k-join)/.test(s.block));
+  const i = at >= 0 ? at : t.sections.findIndex((s) => /footer/.test(s.block));
+  const sections = [...t.sections];
+  sections.splice(i, 0, sec);
+  return { ...t, sections };
+}
 
 const photos = {};
 for (const f of fs.readdirSync(path.join(here, 'photos'))) {

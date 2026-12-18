@@ -71,7 +71,7 @@
 
       'k-hero-frame': (c, P) => `<section id="top" class="sb-section sb-k sb-khf"><div class="sb-wrap"><div class="sb-khf-text">${c.kicker ? `<p class="sb-kchip"><i></i>${esc(c.kicker)}</p>` : ''}<h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div><div class="sb-khf-art"><figure class="sb-kframe sb-kframe-a"><span class="sb-ktape"></span>${img(P[c.photos[0]], c.alt)}</figure><figure class="sb-kframe sb-kframe-b"><span class="sb-ktape"></span>${img(P[c.photos[1]], c.alt2 || c.alt)}</figure>${c.note ? `<p class="sb-khf-note">${esc(c.note)}</p>${DOODLE.arrow}` : ''}${icon(c.icon || 'spark', 'sb-ki sb-khf-ic')}</div></div></section>`,
 
-      'k-ribbons': (c) => { const row = (w) => w.map((x) => `<span>${esc(x)}</span><i aria-hidden="true">✺</i>`).join(''); return `<div class="sb-kribbons" aria-label="${esc(c.words.join(', '))}"><div class="sb-krb sb-krb-a" aria-hidden="true"><div>${row(c.words)}${row(c.words)}</div></div><div class="sb-krb sb-krb-b" aria-hidden="true"><div>${row(c.words2 || c.words)}${row(c.words2 || c.words)}</div></div></div>`; },
+      'k-ribbons': (c) => { const row = (w) => w.map((x) => `<span>${esc(x)}</span><i aria-hidden="true">✺</i>`).join(''); const half = (w) => `<p>${row(w).repeat(6)}</p>`; return `<div class="sb-kribbons" aria-label="${esc(c.words.join(', '))}"><div class="sb-krb sb-krb-a" aria-hidden="true"><div>${half(c.words)}${half(c.words)}</div></div><div class="sb-krb sb-krb-b" aria-hidden="true"><div>${half(c.words2 || c.words)}${half(c.words2 || c.words)}</div></div></div>`; },
 
       'k-styles': (c) => ksec(c.id || 'classes', 'sb-kstyles', `${kh(c)}<div class="sb-ks">${c.items.map((i) => `<article class="sb-ks-card"><div class="sb-ks-art">${icon(i.icon)}</div><h3 class="sb-h3">${esc(i.name)}</h3><p>${esc(i.text)}</p><p class="sb-ks-meta">${i.level ? dots(i.level) : ''}<span>${esc(i.meta || '')}</span></p></article>`).join('')}</div>`),
 
@@ -204,7 +204,9 @@
 /* Two crossing ribbons */
 .sb-kribbons{position:relative;height:150px;overflow:hidden;margin:-10px 0}
 .sb-krb{position:absolute;left:-5%;right:-5%;top:50%;overflow:hidden;white-space:nowrap;padding:14px 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:clamp(1.1rem,2.4cqi,1.6rem)}
-.sb-krb>div{display:inline-flex;gap:24px;align-items:center;animation:sbKrb 34s linear infinite}
+/* Two equal halves (words x6 each, wider than any screen), each ending in one gap, so -50% lands exactly on the start of the second half. */
+.sb-krb>div{display:inline-flex;align-items:center;animation:sbKrb 204s linear infinite}
+.sb-krb>div>p{display:inline-flex;align-items:center;gap:24px;padding-right:24px;margin:0}
 .sb-krb span{white-space:nowrap}
 .sb-krb i{font-style:normal;opacity:.7}
 .sb-krb-a{background:var(--accent);color:var(--accent-ink);transform:translateY(-50%) rotate(-3deg);z-index:2}
