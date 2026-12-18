@@ -17,7 +17,8 @@
   const sec = (id, cls, inner, extra = '') => `<section id="${id}" class="sb-section ${cls}"${extra}><div class="sb-wrap">${inner}</div></section>`;
 
   const BLOCKS = {
-    nav: (c) => `<header class="sb-nav"><div class="sb-wrap sb-nav-in"><a class="sb-brand" href="#top">${esc(c.brand)}</a><nav class="sb-links">${c.links.map((l) => `<a href="#${l.id}">${esc(l.label)}</a>`).join('')}</nav>${btn(c.cta)}</div></header>`,
+    // Desktop links + a phone menu (<details>, works without scripts).
+    nav: (c) => { const links = c.links.map((l) => `<a href="#${l.id}">${esc(l.label)}</a>`).join(''); return `<header class="sb-nav"><div class="sb-wrap"><div class="sb-nav-in"><a class="sb-brand" href="#top">${esc(c.brand)}</a><nav class="sb-links" aria-label="Main">${links}</nav>${btn(c.cta)}<details class="sb-navmenu"><summary aria-label="Menu"><span></span></summary><nav class="sb-navmenu-panel" aria-label="Menu">${links}${btn(c.cta)}</nav></details></div></div></header>`; },
 
     'hero-circle': (c, P) => sec('top', 'sb-hero sb-hero-circle', `<div class="sb-hc-text"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div>${c.note ? `<p class="sb-note">${esc(c.note)}</p>` : ''}</div>
 <div class="sb-hc-art"><svg class="sb-hc-ring" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="sbRing" d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"/></defs><text><textPath href="#sbRing">${esc(c.ring)}</textPath></text></svg>${img(P[c.photo], c.alt, 'sb-hc-photo')}</div>`),
@@ -44,7 +45,7 @@
 
     // Photo scroller (Robert 2026-12-18: the plain grey scrollbar looked unfinished): bleeds to the
     // page edge, hidden native scrollbar, an accent progress line that follows the scroll, a hint.
-    'gal-strip': (c, P) => sec(c.id || 'gallery', 'sb-strip', `<div class="sb-head sb-strip-head"><div>${head(c)}</div><p class="sb-strip-hint" aria-hidden="true">${esc(c.hint || 'Scroll')} <span>→</span></p></div><div class="sb-strip-row" tabindex="0" aria-label="${esc(c.title)}">${c.photos.map((p, i) => `<figure><span class="sb-strip-n">${String(i + 1).padStart(2, '0')}</span>${img(P[p.photo], p.alt)}<figcaption>${esc(p.cap)}</figcaption></figure>`).join('')}</div><div class="sb-strip-bar" aria-hidden="true"><i></i></div>`),
+    'gal-strip': (c, P) => sec(c.id || 'gallery', 'sb-strip', `<div class="sb-head sb-strip-head"><div>${head(c)}</div><div class="sb-strip-ctrl"><button type="button" class="sb-strip-btn" data-sb-dir="-1" aria-label="Previous photos">←</button><button type="button" class="sb-strip-btn" data-sb-dir="1" aria-label="Next photos">→</button></div></div><div class="sb-strip-row" tabindex="0" aria-label="${esc(c.title)}">${c.photos.map((p, i) => `<figure><span class="sb-strip-n">${String(i + 1).padStart(2, '0')}</span>${img(P[p.photo], p.alt)}<figcaption>${esc(p.cap)}</figcaption></figure>`).join('')}</div><div class="sb-strip-bar" aria-hidden="true"><i></i></div>`),
 
     'rev-single': (c) => sec(c.id || 'reviews', 'sb-review', `<p class="sb-kicker">${esc(c.kicker)}</p><blockquote class="sb-rv-text">${esc(c.text)}</blockquote><p class="sb-qby">${esc(c.by)}</p>${c.note ? `<p class="sb-note">${esc(c.note)}</p>` : ''}`),
 
@@ -103,14 +104,28 @@
 .sb-btn:hover{transform:translateY(-2px)}
 .sb-ghost{background:transparent;color:var(--ink)!important;border:1.5px solid currentColor;box-shadow:none}
 .sb-link{color:var(--accent-text,var(--accent))!important;font-weight:600;text-underline-offset:4px}
-.sb-nav{background:var(--bg);border-bottom:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
+.sb-nav{position:relative;z-index:5;background:var(--bg);border-bottom:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
 .sb-nav-in{display:flex;align-items:center;gap:24px;min-height:76px}
 .sb-brand{font-size:1.3rem;text-decoration:none;text-transform:none;letter-spacing:-0.01em}
 .sb-links{display:flex;gap:22px;margin-left:auto;font-size:.95rem}
-.sb-links a{text-decoration:none;color:var(--muted)}
+.sb-links a{text-decoration:none;color:var(--muted);transition:color .15s}
 .sb-links a:hover{color:var(--ink)}
 .sb-nav .sb-btn{min-height:42px;padding:0 18px}
-@container (max-width:760px){.sb-links{display:none}.sb-nav .sb-btn{margin-left:auto}}
+.sb-navmenu{display:none}
+.sb-navmenu summary{list-style:none;display:grid;place-items:center;width:44px;height:44px;border-radius:var(--rb);cursor:pointer;border:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+.sb-navmenu summary::-webkit-details-marker{display:none}
+.sb-navmenu summary span,.sb-navmenu summary span::before,.sb-navmenu summary span::after{display:block;width:18px;height:2px;border-radius:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+.sb-navmenu summary span{position:relative}
+.sb-navmenu summary span::before,.sb-navmenu summary span::after{content:"";position:absolute;left:0}
+.sb-navmenu summary span::before{top:-6px}.sb-navmenu summary span::after{top:6px}
+.sb-navmenu[open] summary span{background:transparent}
+.sb-navmenu[open] summary span::before{transform:translateY(6px) rotate(45deg)}
+.sb-navmenu[open] summary span::after{transform:translateY(-6px) rotate(-45deg)}
+.sb-navmenu-panel{position:absolute;left:0;right:0;top:100%;display:flex;flex-direction:column;gap:4px;padding:12px clamp(18px,4cqi,40px) 22px;background:var(--bg);color:var(--ink);border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent);box-shadow:0 18px 30px -18px rgba(0,0,0,.25)}
+.sb-navmenu-panel a:not(.sb-btn){padding:12px 0;font-family:var(--fh),system-ui,sans-serif;font-size:1.35rem;text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--ink) 9%,transparent)}
+.sb-navmenu-panel .sb-btn{margin-top:14px;justify-content:center;min-height:50px}
+@container (max-width:760px){.sb-links{display:none}.sb-nav-in>.sb-btn{margin-left:auto}.sb-navmenu{display:block}.sb-nav-in{gap:12px;min-height:68px}}
+@container (max-width:420px){.sb-nav-in>.sb-btn{display:none}.sb-navmenu{margin-left:auto}}
 
 .sb-hero-circle .sb-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6cqi,80px);align-items:center}
 .sb-hc-art{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
@@ -198,9 +213,12 @@
 
 .sb-strip{timeline-scope:--sbstrip}
 .sb-strip-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 40px}
-.sb-strip-hint{margin:0;font-weight:600;font-size:.95rem;color:var(--muted);display:flex;align-items:center;gap:10px}
-.sb-strip-hint span{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1.5px solid currentColor;color:var(--ink);animation:sbnudge 2.4s ease-in-out infinite}
-@keyframes sbnudge{0%,100%{transform:translateX(0)}50%{transform:translateX(6px)}}
+.sb-strip-ctrl{display:flex;gap:10px}
+.sb-strip-btn{display:grid;place-items:center;width:48px;height:48px;padding:0;border-radius:var(--rb);border:1.5px solid color-mix(in srgb,var(--ink) 30%,transparent);background:transparent;color:var(--ink);font:600 1.15rem/1 system-ui,sans-serif;cursor:pointer;transition:background .15s,color .15s,border-color .15s,opacity .15s}
+.sb-strip-btn:hover:not(:disabled){background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sb-strip-btn:disabled{opacity:.35;cursor:default}
+.sb-strip-fits :is(.sb-strip-ctrl,.sb-strip-bar){display:none}
+.sb-strip-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .sb-strip-row{display:flex;gap:clamp(12px,1.6cqi,20px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:0;scrollbar-width:none;margin-right:calc((100% - 100cqi) / 2);padding-right:clamp(18px,4cqi,40px);scroll-timeline:--sbstrip x}
 .sb-strip-row::-webkit-scrollbar{display:none}
 .sb-strip-row:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
@@ -212,7 +230,7 @@
 .sb-strip-bar i{display:block;height:100%;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(.25)}
 @supports (animation-timeline:scroll()){.sb-strip-bar i{animation:sbstripbar linear both;animation-timeline:--sbstrip}}
 @keyframes sbstripbar{from{transform:scaleX(.18)}to{transform:scaleX(1)}}
-@media (prefers-reduced-motion:reduce){.sb-strip-hint span{animation:none}}
+@container (max-width:560px){.sb-strip-row figure{flex-basis:78%}.sb-strip-btn{width:42px;height:42px}}
 
 .sb-review .sb-wrap{max-width:900px}
 .sb-rv-text{font-size:clamp(1.6rem,1rem + 2.4cqi,2.6rem);line-height:1.25;margin:0;border-left:4px solid var(--accent);padding-left:clamp(18px,3cqi,32px)}
@@ -383,22 +401,31 @@
 
   // look = { style (deck entry), palette, fonts: [head, body] }; photos = { key: dataURI }
   function render(template, look, photos) {
+    const used = new Set();
     const body = template.sections.map((s) => {
       const fn = BLOCKS[s.block];
       if (!fn) throw new Error('Unknown block ' + s.block);
-      const out = fn(s.c, photos);
-      // Section width: narrow, wide, full (edge to edge) or inset (a rounded panel).
-      return s.w ? out.replace('class="sb-section ', `class="sb-section sb-w-${s.w} `) : out;
+      // Sections share the page width (Robert 2026-12-18: cohesive pages; the
+      // width varies per template instead). Section ids stay unique.
+      return fn(s.c, photos).replace(/^(<(?:section|header|footer)[^>]*\sid=")([^"]+)"/, (m, pre, id) => {
+        let n = id, k = 2;
+        while (used.has(n)) n = id + '-' + k++;
+        used.add(n);
+        return pre + n + '"';
+      });
     }).join('\n');
     const p = Math.max(0, look.style.palettes.indexOf(look.palette));
     const f = Math.max(0, look.style.fonts.indexOf(look.fonts));
-    return `<main class="sb-page" data-sb-template="${template.id}" data-sb-style="${look.style.id}" data-sb-palette="${p}" data-sb-fonts="${f}" style="${L.sbaiLookVars(look.style, look.palette, look.fonts)}">\n${body}\n</main>`;
+    return `<main class="sb-page" data-sb-template="${template.id}"${template.width ? ` data-sb-width="${template.width}"` : ''} data-sb-style="${look.style.id}" data-sb-palette="${p}" data-sb-fonts="${f}" style="${L.sbaiLookVars(look.style, look.palette, look.fonts)}">\n${body}\n</main>`;
   }
+
+  // Small page script: photo strip arrows, and the phone menu closes after a tap.
+  const PAGE_JS = "(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();";
 
   // Full HTML document, ready for a Google Sites full-page embed.
   function renderDocument(template, look, photos) {
     return `<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(template.name)}</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="sb-fonts" rel="stylesheet" href="${L.sbaiLookFontsUrl(look.fonts)}"><style>html,body{margin:0}${ALL_CSS}</style></head><body>\n${render(template, look, photos)}\n</body></html>`;
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="sb-fonts" rel="stylesheet" href="${L.sbaiLookFontsUrl(look.fonts)}"><style>html,body{margin:0}${ALL_CSS}</style></head><body>\n${render(template, look, photos)}\n<script>${PAGE_JS}</script>\n</body></html>`;
   }
 
   root.SBST = { BLOCKS, CSS: ALL_CSS, render, renderDocument };

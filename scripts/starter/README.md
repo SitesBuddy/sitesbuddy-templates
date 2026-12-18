@@ -30,3 +30,11 @@ No invented reviews, awards or numbers in template text.
 ## Style Starter Templates (wireframes.js)
 
 One page per style in the style deck (`style-<id>`), not tied to any business. Placeholder text says what goes where; photo slots are SVG placeholders (`data:image/svg+xml`) that the page CSS tints in the page colours. They appear in starter.json with `"kind": "style"`. The card shows preview.webp at once (800x500, top of the page at 1280x800, palette 1 + fonts 1), then the live page fades in over it (colours + fonts switch on the card, "Use this" opens the page with that look). The yoga, gym and golf pages keep their own Library categories.
+
+## Page rules (2026-12-18)
+
+- Sections on one page share the page width. Width varies per template instead (`data-sb-width` = full, wide or narrow on `<main>`, set by niche in `variety.js`).
+- Every page has an About section (`ABOUT` in `variety.js` adds one where the template has none, plus a menu link).
+- Navigation design and section heading layout follow the style (`data-sb-style`), so they change with the look switch. Phones get a menu button (`<details class="sb-navmenu">`).
+- The photo strip has working arrow buttons (small page script `PAGE_JS` in `blocks.js`) and swipes on phones; the arrows hide when all photos fit.
+- `--accent-text` and `--accent-ink` are picked for contrast in `looks.js` (keep the extension's `js/starter-looks.js` in sync).

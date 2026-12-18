@@ -7,7 +7,7 @@
 
   // Sample hero headline per style (as on the style sheet), hero and section picks.
   const STYLES = {
-    bento:      { h: 'Fresh cuts, no waiting.',          hero: 'hero-bento',    badge: true,    order: ['svc-bento', 'proc-cards', 'gal-grid', 'rev-cards', 'faq-cards', 'cta-boxed'], foot: 'footer-columns', w: { 'gal-grid': 'inset', 'faq-cards': 'narrow' } },
+    bento:      { h: 'Fresh cuts, no waiting.',          hero: 'hero-bento',    badge: true,    order: ['svc-bento', 'about-letter', 'proc-cards', 'gal-grid', 'rev-cards', 'faq-cards', 'cta-boxed'], foot: 'footer-columns', w: { 'gal-grid': 'inset', 'faq-cards': 'narrow' } },
     bigtype:    { h: 'Loud ideas. Clean work.',          hero: 'hero-bigtype',  ghost: 'Why us', order: ['marquee', 'svc-numbered', 'about-band', 'gal-strip', 'faq-split', 'cta-giant'], foot: 'footer-big', w: { 'svc-numbered': 'wide' } },
     softpastel: { h: 'Happy paws start here.',           hero: 'hero-collage',  badge: true,  order: ['svc-cards', 'about-wide', 'proc-cards', 'rev-center', 'faq-accordion', 'contact-cards'], foot: 'footer-center', w: { 'about-wide': 'wide', 'rev-center': 'narrow' } },
     darkphoto:  { h: 'Dinner by candlelight.',           hero: 'hero-fullbleed', order: ['gal-masonry', 'svc-menu', 'about-quote', 'rev-center', 'contact-photo'], foot: 'footer-strip', w: { 'gal-masonry': 'full', 'svc-menu': 'inset' } },
@@ -17,7 +17,7 @@
     retro70:    { h: 'Warm bread since sunrise.',        hero: 'hero-circle',   order: ['svc-menu', 'about-letter', 'gal-strip', 'rev-center', 'faq-accordion', 'contact-cards'], foot: 'footer-center', w: { 'svc-menu': 'inset' } },
     magazine:   { h: 'Stories worth slowing down for.',  hero: 'hero-mosaic',   ghost: 'About',   order: ['about-twocol', 'svc-altrows', 'gal-duo', 'rev-center', 'faq-split', 'contact-hours'], foot: 'footer-columns', w: { 'about-twocol': 'wide', 'gal-duo': 'full', 'rev-center': 'narrow' } },
     calmnature: { h: 'Breathe, then begin.',             hero: 'hero-split',    order: ['svc-checklist', 'about-wide', 'proc-row', 'faq-accordion', 'contact-hours'], foot: 'footer-center', w: { 'svc-checklist': 'narrow', 'about-wide': 'full', 'faq-accordion': 'narrow' } },
-    product:    { h: 'Plan your week in minutes.',       hero: 'hero-centered', order: ['trust-strip', 'svc-checklist', 'svc-packages', 'proc-cards', 'rev-cards', 'faq-cards', 'cta-boxed'], foot: 'footer-columns', w: { 'svc-packages': 'inset', 'rev-cards': 'wide', 'faq-cards': 'narrow' } },
+    product:    { h: 'Plan your week in minutes.',       hero: 'hero-centered', order: ['trust-strip', 'svc-checklist', 'svc-packages', 'proc-cards', 'about-twocol', 'rev-cards', 'faq-cards', 'cta-boxed'], foot: 'footer-columns', w: { 'svc-packages': 'inset', 'rev-cards': 'wide', 'faq-cards': 'narrow' } },
     energy:     { h: 'Train hard. Feel it.',             hero: 'hero-slides',   ghost: 'Go', order: ['marquee', 'svc-packages', 'gal-auto', 'proc-timeline', 'about-band', 'faq-split', 'cta-giant'], foot: 'footer-big', w: { 'proc-timeline': 'inset' } },
     craft:      { h: 'Clean, fluffy, happy dogs.',       hero: 'hero-collage',  badge: true, order: ['marquee', 'svc-cards', 'gal-masonry', 'about-letter', 'rev-cards', 'contact-cards'], foot: 'footer-center', w: { 'gal-masonry': 'inset', 'about-letter': 'narrow' } },
     gallery:    { h: 'Light, space and people.',         hero: 'hero-mosaic',   order: ['gal-masonry', 'about-quote', 'svc-numbered', 'gal-duo', 'cta-split'], foot: 'footer-strip', w: { 'gal-masonry': 'full', 'gal-duo': 'full', 'svc-numbered': 'narrow' } },
@@ -123,11 +123,14 @@
   function build(deck) {
     return deck.map((style) => {
       const s = STYLES[style.id];
+      // Menu links only to sections the page has.
+      const has = new Set(s.order.map((b) => SECTIONS[b]().id).filter(Boolean));
+      const links = LINKS.filter((l) => has.has(l.id));
       const sections = [
-        { block: 'nav', c: { brand: 'Brand', links: LINKS, cta: CTA } },
+        { block: 'nav', c: { brand: 'Brand', links, cta: CTA } },
         { block: s.hero, c: hero(s.hero, s.h, s) },
         ...s.order.map((b) => ({ block: b, w: s.w && s.w[b], c: { ...SECTIONS[b](), ...(s.ghost && /^about-(band|quote)$/.test(b) ? { ghost: s.ghost } : {}) } })),
-        { block: s.foot || 'footer', c: { brand: 'Brand', text: 'One line about what you do and where.', links: LINKS, small: 'Street and number, town · +00 000 000 000', cols: [{ title: 'Visit', lines: ['Street and number', 'Town'] }, { title: 'Contact', lines: ['+00 000 000 000', 'hello@yourbusiness.com'] }] } },
+        { block: s.foot || 'footer', c: { brand: 'Brand', text: 'One line about what you do and where.', links, small: 'Street and number, town · +00 000 000 000', cols: [{ title: 'Visit', lines: ['Street and number', 'Town'] }, { title: 'Contact', lines: ['+00 000 000 000', 'hello@yourbusiness.com'] }] } },
       ];
       return {
         id: 'style-' + style.id, name: style.name, style: style.id, kind: 'style',
