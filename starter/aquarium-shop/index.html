@@ -587,6 +587,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 /* Floating pill menus over a full photo hero: the pill sits on the photo, no page-colour strip behind it. */
 .sb-page:is([data-sb-style="bento"],[data-sb-style="softpastel"],[data-sb-style="product"],[data-sb-style="retro70"],[data-sb-style="craft"]){position:relative}
 .sb-page:is([data-sb-style="bento"],[data-sb-style="softpastel"],[data-sb-style="product"],[data-sb-style="retro70"],[data-sb-style="craft"]) .sb-nav:has(+ .sb-hero-full){position:absolute;top:0;left:0;right:0;background:transparent;border:0;box-shadow:none;padding-top:16px}
+@container (max-width:760px){.sb-page:is([data-sb-style="bento"],[data-sb-style="softpastel"],[data-sb-style="product"],[data-sb-style="retro70"],[data-sb-style="craft"]) .sb-nav:has(+ .sb-hero-side){position:absolute;top:0;left:0;right:0;background:transparent;border:0;box-shadow:none;padding-top:16px}.sb-page:is([data-sb-style="bento"],[data-sb-style="softpastel"],[data-sb-style="product"],[data-sb-style="retro70"],[data-sb-style="craft"]) .sb-nav+.sb-hero-side .sb-hs-photo{height:380px}}
 /* Long business names on phones: smaller brand, tight lines. */
 @container (max-width:560px){.sb-page .sb-brand,.sb-page .sb-kn-brand{font-size:clamp(1rem,4.8cqi,1.3rem)!important;line-height:1.15!important;letter-spacing:0!important}}
 /* FAQ list sits centred under a centred heading. */
@@ -618,6 +619,8 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 
 /* Nav: a floating rounded bar */
 .sb-knav{position:relative;z-index:6;padding:14px 0 0}
+.sb-page:has(>.sb-knav+.sb-kst){position:relative}
+.sb-knav:has(+ .sb-kst){position:absolute;top:0;left:0;right:0}
 .sb-kn{display:flex;align-items:center;gap:22px;min-height:64px;padding:8px 8px 8px 18px;border-radius:calc(var(--rb) + 8px);background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);box-shadow:0 10px 30px -18px color-mix(in srgb,var(--ink) 40%,transparent)}
 .sb-kn-brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--fh),sans-serif;font-weight:var(--hw);font-size:1.15rem;letter-spacing:-.01em;white-space:nowrap;text-decoration:none}
 .sb-kn-mark{display:grid;place-items:center;width:36px;height:36px;padding:6px;border-radius:50%;background:color-mix(in srgb,var(--accent) 20%,var(--surface))}

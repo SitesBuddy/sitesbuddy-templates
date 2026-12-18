@@ -123,6 +123,8 @@
 
 /* Nav: a floating rounded bar */
 .sb-knav{position:relative;z-index:6;padding:14px 0 0}
+.sb-page:has(>.sb-knav+.sb-kst){position:relative}
+.sb-knav:has(+ .sb-kst){position:absolute;top:0;left:0;right:0}
 .sb-kn{display:flex;align-items:center;gap:22px;min-height:64px;padding:8px 8px 8px 18px;border-radius:calc(var(--rb) + 8px);background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);box-shadow:0 10px 30px -18px color-mix(in srgb,var(--ink) 40%,transparent)}
 .sb-kn-brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--fh),sans-serif;font-weight:var(--hw);font-size:1.15rem;letter-spacing:-.01em;white-space:nowrap;text-decoration:none}
 .sb-kn-mark{display:grid;place-items:center;width:36px;height:36px;padding:6px;border-radius:50%;background:color-mix(in srgb,var(--accent) 20%,var(--surface))}

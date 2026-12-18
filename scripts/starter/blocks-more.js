@@ -338,6 +338,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 /* Floating pill menus over a full photo hero: the pill sits on the photo, no page-colour strip behind it. */
 .sb-page:is([data-sb-style="bento"],[data-sb-style="softpastel"],[data-sb-style="product"],[data-sb-style="retro70"],[data-sb-style="craft"]){position:relative}
 .sb-page:is([data-sb-style="bento"],[data-sb-style="softpastel"],[data-sb-style="product"],[data-sb-style="retro70"],[data-sb-style="craft"]) .sb-nav:has(+ .sb-hero-full){position:absolute;top:0;left:0;right:0;background:transparent;border:0;box-shadow:none;padding-top:16px}
+@container (max-width:760px){.sb-page:is([data-sb-style="bento"],[data-sb-style="softpastel"],[data-sb-style="product"],[data-sb-style="retro70"],[data-sb-style="craft"]) .sb-nav:has(+ .sb-hero-side){position:absolute;top:0;left:0;right:0;background:transparent;border:0;box-shadow:none;padding-top:16px}.sb-page:is([data-sb-style="bento"],[data-sb-style="softpastel"],[data-sb-style="product"],[data-sb-style="retro70"],[data-sb-style="craft"]) .sb-nav+.sb-hero-side .sb-hs-photo{height:380px}}
 /* Long business names on phones: smaller brand, tight lines. */
 @container (max-width:560px){.sb-page .sb-brand,.sb-page .sb-kn-brand{font-size:clamp(1rem,4.8cqi,1.3rem)!important;line-height:1.15!important;letter-spacing:0!important}}
 /* FAQ list sits centred under a centred heading. */
