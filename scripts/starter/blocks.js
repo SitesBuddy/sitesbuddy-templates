@@ -108,7 +108,7 @@
 .sb-nav-in{display:flex;align-items:center;gap:24px;min-height:76px}
 .sb-brand{font-size:1.3rem;text-decoration:none;text-transform:none;letter-spacing:-0.01em}
 .sb-links{display:flex;gap:22px;margin-left:auto;font-size:.95rem}
-.sb-links a{text-decoration:none;color:var(--muted);transition:color .15s}
+.sb-links a{text-decoration:none;white-space:nowrap;color:var(--muted);transition:color .15s}
 .sb-links a:hover{color:var(--ink)}
 .sb-nav .sb-btn{min-height:42px;padding:0 18px}
 .sb-navmenu{display:none}
@@ -389,6 +389,7 @@
 .sb-page[data-sb-style="luxeserif"] :is(.sb-hero-full,.sb-cs-text) .sb-btn{color:#fff!important;border-color:rgba(255,255,255,.85)}
 .sb-page[data-sb-style="luxeserif"] .sb-cs-text .sb-btn{color:var(--inv-ink)!important}
 .sb-page[data-sb-style="luxeserif"] .sb-hs-band .sb-btn{color:var(--inv-ink)!important;background:transparent}
+.sb-page[data-sb-style="luxeserif"] .sb-cc-main .sb-btn{background:var(--accent-ink);color:var(--accent)!important;border-color:var(--accent-ink)}
 .sb-page[data-sb-style="luxeserif"] .sb-h3{font-family:var(--fh);font-weight:500;font-size:1.6rem}
 .sb-page[data-sb-style="calmnature"] .sb-hours,.sb-page[data-sb-style="calmnature"] .sb-pk{border-radius:28px}
 .sb-page[data-sb-style="retro70"] .sb-hc-photo{border-radius:50%}

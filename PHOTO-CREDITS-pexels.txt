@@ -12,3 +12,33 @@ public-golf-club/clubhouse-terrace.jpg, https://www.pexels.com/photo/people-drin
 independent-tutor/tutoring-session.jpg, https://www.pexels.com/photo/teen-tutoring-session-at-home-study-table-36812775/, Vitaly Gariev
 primary-classroom-hq/classroom-hero.jpg, https://www.pexels.com/photo/wooden-tables-and-chairs-inside-a-classroom-8499580/, RDNE Stock project
 teaching-portfolio/teacher-portrait.jpg, https://www.pexels.com/photo/a-happy-woman-in-a-black-blazer-and-eyeglasses-6981004/, Mikhail Nilov
+starter/cafe--1.webp, https://www.pexels.com/photo/woman-wearing-black-shirt-in-a-coffee-shop-1137745/, Lisa Fotios
+starter/cafe--2.webp, https://www.pexels.com/photo/pastry-shop-3639541/, Lina Kivaka
+starter/cafe--3.webp, https://www.pexels.com/photo/a-woman-brewing-coffee-6612597/, Pavel Danilyuk
+starter/cleaning--1.webp, https://www.pexels.com/photo/women-in-working-clothes-cleaning-the-house-6197117/, Tima Miroshnichenko
+starter/cleaning--2.webp, https://www.pexels.com/photo/crop-housekeeper-cleaning-handle-with-rag-4239032/, kaboompics
+starter/cleaning--3.webp, https://www.pexels.com/photo/woman-in-gray-shirt-and-orange-jumpsuit-6195118/, Tima Miroshnichenko
+starter/plumber--1.webp, https://www.pexels.com/photo/plumber-installs-pipe-fittings-6419128/, Anıl Karakaya
+starter/plumber--2.webp, https://www.pexels.com/photo/plumber-repairing-power-source-7859953/, Heiko Ruth
+starter/plumber--3.webp, https://www.pexels.com/photo/hammer-and-mallets-hanging-on-the-wall-7484795/, cottonbro studio
+starter/vet--1.webp, https://www.pexels.com/photo/man-in-blue-scrub-suit-checking-up-a-dog-6235114/, Tima Miroshnichenko
+starter/vet--2.webp, https://www.pexels.com/photo/dog-groomer-at-work-19145893/, Goochie Poochie Grooming
+starter/vet--3.webp, https://www.pexels.com/photo/pet-owner-and-veterinarian-having-a-conversation-while-looking-at-the-pomeranian-dog-on-the-table-6235011/, Tima Miroshnichenko
+starter/physio--1.webp, https://www.pexels.com/photo/physiotherapist-massaging-leg-20860592/, Funkcinės Terapijos Centras
+starter/physio--2.webp, https://www.pexels.com/photo/physiotherapist-at-work-5793695/, Yan Krukau
+starter/physio--3.webp, https://www.pexels.com/photo/a-woman-having-a-massage-6628601/, KoolShooters
+starter/lawyer--1.webp, https://www.pexels.com/photo/woman-in-black-blazer-sitting-on-black-leather-chair-6170859/, RDNE Stock project
+starter/lawyer--2.webp, https://www.pexels.com/photo/man-and-woman-having-discussion-together-7841459/, RDNE Stock project
+starter/lawyer--3.webp, https://www.pexels.com/photo/a-person-holding-a-the-law-book-8731037/, Mikhail Nilov
+starter/nails--1.webp, https://www.pexels.com/photo/a-person-doing-a-manicure-14267565/, Viktorya  Sergeeva 🫂
+starter/nails--2.webp, https://www.pexels.com/photo/a-manicurist-cleaning-a-woman-s-fingernails-7446914/, Gustavo Fring
+starter/nails--3.webp, https://www.pexels.com/photo/beautician-showing-woman-results-of-cosmetic-treatment-12115016/, Denys Mikhalevych
+starter/garage--1.webp, https://www.pexels.com/photo/man-in-blue-coverall-standing-near-a-white-car-8986132/, Artem Podrez
+starter/garage--2.webp, https://www.pexels.com/photo/happy-mechanic-working-in-auto-repair-shop-40658647/, Anna Kapustina
+starter/garage--3.webp, https://www.pexels.com/photo/mechanic-in-a-garage-8985517/, Artem Podrez
+starter/community--1.webp, https://www.pexels.com/photo/volunteers-happily-assisting-an-old-man-on-a-wheelchair-for-charity-6646916/, RDNE Stock project
+starter/community--2.webp, https://www.pexels.com/photo/congregation-gathered-in-church-auditorium-29422233/, Andrew DeGarde
+starter/community--3.webp, https://www.pexels.com/photo/volunteer-men-cleaning-the-kitchen-6647050/, RDNE Stock project
+starter/club--1.webp, https://www.pexels.com/photo/siblings-holding-each-other-s-hands-while-carrying-a-golf-club-9207306/, Mikhail Nilov
+starter/club--2.webp, https://www.pexels.com/photo/coach-and-his-players-8941620/, Kampus Production
+starter/club--3.webp, https://www.pexels.com/photo/girls-holding-tennis-rackets-9648669/, cottonbro studio
