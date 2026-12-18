@@ -410,7 +410,14 @@
   // Class and studio designs (dance schools, workshops) live in blocks-classes.js.
   const CLASSES = root.SBST_CLASSES || require('./blocks-classes.js');
   Object.assign(BLOCKS, CLASSES.blocks({ esc, img, btn, head, sec, ghost }));
+  // Music and creator designs (bands, DJs, podcasts, link in bio) live in blocks-stage.js.
+  const STAGE = root.SBST_STAGE || require('./blocks-stage.js');
+  Object.assign(BLOCKS, STAGE.blocks({ esc, img, btn, head, sec, ghost }));
   const ALL_CSS = CSS + MORE.css + CLASSES.css;
+  // The music and creator CSS only goes into pages that use those sections,
+  // so older pages stay exactly as they were (and keep their size).
+  const usesStage = (t) => t.sections.some((s) => /^m-/.test(s.block));
+  const pageCss = (t) => ALL_CSS + (usesStage(t) ? STAGE.css : '');
 
   // look = { style (deck entry), palette, fonts: [head, body] }; photos = { key: dataURI }
   function render(template, look, photos) {
@@ -438,9 +445,9 @@
   // Full HTML document, ready for a Google Sites full-page embed.
   function renderDocument(template, look, photos) {
     return `<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(template.name)}</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="sb-fonts" rel="stylesheet" href="${L.sbaiLookFontsUrl(look.fonts)}"><style>html,body{margin:0}${ALL_CSS}</style></head><body>\n${render(template, look, photos)}\n<script>${PAGE_JS}</script>\n</body></html>`;
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="sb-fonts" rel="stylesheet" href="${L.sbaiLookFontsUrl(look.fonts)}"><style>html,body{margin:0}${pageCss(template)}</style></head><body>\n${render(template, look, photos)}\n<script>${usesStage(template) ? PAGE_JS.replace(".sb-kn-panel a'", ".sb-kn-panel a,.sb-mbar-panel a'") : PAGE_JS}</script>\n</body></html>`;
   }
 
-  root.SBST = { BLOCKS, CSS: ALL_CSS, render, renderDocument };
+  root.SBST = { BLOCKS, CSS: ALL_CSS + STAGE.css, render, renderDocument };
   if (typeof module !== 'undefined') module.exports = root.SBST;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

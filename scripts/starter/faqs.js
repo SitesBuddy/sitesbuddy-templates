@@ -403,4 +403,53 @@ F['dance-school'] = { items: [
   q('Is performing compulsory?', 'No. The open studio sharing is optional, and nobody is put on stage before they feel ready. Many dancers love it, others prefer to watch the first time. Both are completely fine.'),
 ] };
 
+/* ---------- Music and creators (batch 6) ---------- */
+F['indie-band'] = { items: [
+  q('What time do the doors open and when do you go on?', 'Doors usually open at 19:30 and we start around 21:00, after the support band. Exact times are on each venue’s ticket page and on our Instagram on the day. We play for about 90 minutes, encore included, so plan your last train with that in mind.'),
+  q('Are the shows all ages?', 'It depends on the venue, not on us. Most club shows are 16+ and some are 18+, and the age rule is always written on the ticket page. If you are under 18 and unsure, check with the venue before you buy, because they will ask for ID at the door.'),
+  q('Will there be merch and vinyl at the show?', 'Yes. We bring vinyl, CDs, T-shirts and tote bags to every show, and one of us is usually at the merch table after the set. We take cards and cash. If something sells out on tour, it is back in our Bandcamp shop a few weeks later.'),
+  q('Can you play our festival, venue or private party?', 'Very likely. Write to booking@paperlanterns.com with the date, the place, the length of the set and your budget. We play full band sets of 45 to 90 minutes and travel with our own backline. You will get an answer within two days.'),
+  q('Can we use your music in our video or film?', 'Often yes, and we like hearing what people make. Write to us with a short description of the project and where it will be shown. For small personal and student projects we usually say yes for free; for ads and commercial work we agree a fair licence fee.'),
+] };
+
+F['party-dj'] = { items: [
+  q('How far ahead should we book?', 'Most couples book 9 to 12 months ahead, and Saturdays from May to September go first. Party and company dates are usually free with a few weeks’ notice. Send your date and venue and I will tell you straight away if I am available. A deposit of $200 holds the date.'),
+  q('Can we choose the songs?', 'Yes, as much or as little as you like. A month before the day we go through your must-play list, your do-not-play list and the moments that matter: first dance, cake, last song. On the night I fill the gaps by reading the floor, and I take guest requests if you want me to.'),
+  q('What do you bring?', 'A professional sound system sized to your room, dance-floor lights, a wireless microphone for speeches and a backup of everything. I arrive at least 90 minutes before guests, set up quietly and keep cables tidy and taped down. All you need to give me is a table and a power socket.'),
+  q('Can you play the ceremony and dinner music too?', 'Yes, that is part of the Wedding package. I play soft music while guests arrive, your entrance and signing songs, and background music for dinner at a volume where people can still talk. Then the tempo goes up when you are ready to open the floor.'),
+  q('What if our venue has a sound limit?', 'Many venues do, and it is not a problem. I bring a sound meter and keep the volume under the limit all night, and I use speakers that sound good at lower levels. Tell me the venue when you book and I will check their rules with them.'),
+] };
+
+F['singer-songwriter'] = { items: [
+  q('Can you sing at our wedding ceremony?', 'Yes, it is one of my favourite things to do. I can sing your walk-in song, a song or two while you sign, and something joyful as you leave. We will pick the songs together, and I can learn one new song for you if it is not already on my list.'),
+  q('Do you bring your own sound equipment?', 'Yes. I bring a small, quiet PA, a microphone and my guitar, and I only need a power socket and a little space. For outdoor ceremonies far from power, I have a battery speaker. Everything sets up in about 20 minutes and looks neat in photos.'),
+  q('How much does a private gig cost?', 'Prices depend on the length, the day and how far I travel. As a guide, ceremony music starts at $350 and a two-hour drinks reception set at $600, travel within London included. Ask for the song list and I will send the full prices with it.'),
+  q('Where can I buy your music?', 'You can stream everything on Spotify, Apple Music and YouTube. If you want to support me directly, buy the songs or the vinyl on Bandcamp, or come to a show, where I sell CDs and vinyl at the merch table. Every purchase helps me make the next record.'),
+  q('Will you play a house concert in my living room?', 'I would love to. House concerts work best with 15 to 40 guests who come to listen. You provide the room and the people, I provide about 90 minutes of songs and stories. Write to me with your town and a few possible dates.'),
+] };
+
+F['music-school'] = { items: [
+  q('What age can my child start?', 'Our Little Musicians group class is for ages 4 to 6, with songs, rhythm games and percussion. One-to-one lessons start at 6 for piano, 7 for guitar and drums, and 8 for voice. If your child is a bit younger and very keen, book a free trial and the teacher will tell you honestly if they are ready.'),
+  q('Do we need our own instrument?', 'Not for the first term. We lend keyboards, guitars and practice pads so you can see if your child sticks with it before you buy. Your teacher will help you choose the right instrument when the time comes, and tell you what to avoid.'),
+  q('How much practice is needed?', 'Little and often works best. For beginners, 10 to 15 minutes on most days is plenty. Every student gets a simple practice plan after each lesson, so they know exactly what to play at home, and parents know what to listen for.'),
+  q('Do you teach adults?', 'Yes, and many of our students are adults who always wanted to play, or played as a child and want to start again. Evening lessons run until 20:00 on weekdays. Lessons are one-to-one, so you go at your own pace with nobody watching.'),
+  q('What happens if we miss a lesson?', 'Let us know at least 24 hours before and we will move the lesson to another time in the same week, or add it to the end of the term. Lessons cancelled later than that, or missed without notice, are counted, because the teacher’s time was kept free for you.'),
+] };
+
+F['shop-podcast'] = { items: [
+  q('Where can I listen?', 'Everywhere you get podcasts: Spotify, Apple Podcasts, YouTube and any app that takes an RSS feed. Search for Small Shop Talk and press follow, and each new episode lands on your phone on Tuesday morning. You can also play every episode right here on this page.'),
+  q('Is the show only for shop owners?', 'It is made with small shop owners in mind, but most of what we talk about works for any small business: cafés, studios, salons, freelancers. If you serve customers yourself and worry about money and time, you will feel at home here.'),
+  q('How do I become a guest?', 'Send us a short email to guests@smallshoptalk.com: what your business is, how long you have run it, and the one story or lesson you would share. We read every pitch. If it is a good fit, we book an hour to record, online or in our studio.'),
+  q('Can I sponsor an episode?', 'Yes, if your product is something small shop owners really use. Sponsorship is a short read by one of the hosts at the start of the episode, plus a line in the show notes and the newsletter. Write to us for the guide with dates and prices.'),
+  q('Can I send a question for the show?', 'Please do. At the end of each month we answer listener questions about pricing, staff, marketing and the rest. Email us or send a voice note, and tell us if you would like us to keep your name and business private.'),
+] };
+
+F['artist-link-page'] = { items: [
+  q('How do commissions work?', 'Send me a few photos and tell me the size you would like. I reply with a price and a date, and I start once you pay a 50% deposit. You see a sketch before I paint, and the rest is paid when the painting is finished and you are happy with it.'),
+  q('How much does a commission cost?', 'Small paintings start at $450, and the price grows with the size and the detail. Portraits with more than one person or pet cost a little more. You always get a fixed price before I start, so there are no surprises at the end.'),
+  q('How long does a commission take?', 'Usually four to six weeks from the sketch to the finished painting, plus shipping. Around the holidays my list fills up fast, so if the painting is a gift, write to me at least two months before you need it.'),
+  q('Do you ship prints abroad?', 'Yes, prints go everywhere. They are packed flat between card in a waterproof sleeve. Shipping is free on orders over $80, and every parcel has tracking. Customs fees outside the US are paid by the buyer, depending on your country.'),
+  q('Can I come to a workshop if I have never painted?', 'Yes, most people who come have not painted since school. Workshops are on Saturday mornings in my studio, for up to eight people. All paints, brushes and paper are included, and you take your painting home the same day.'),
+] };
+
 module.exports = F;

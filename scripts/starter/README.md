@@ -49,6 +49,16 @@ A separate set of section designs, made for dance schools and creative classes a
 
 The drawn illustrations live in `ICONS` and are coloured by the look variables. Write `*word*` in a title to add the hand-drawn underline. The pages are in templates5.js.
 
+## Music and creator family (blocks-stage.js, 2026-12-18)
+
+A third family of section designs for bands, DJs, singers, music schools, podcasts and link-in-bio pages, made so these pages do not reuse the older patterns. Class names start with `sb-m`, block names with `m-`. Its CSS is only added to pages that use `m-` blocks, so older pages stay byte for byte the same.
+
+- `m-nav` (label bar with an equalizer mark, phone menu), `m-footer` (equalizer skyline, or `edge: 'plain'`)
+- Heroes: `m-hero-poster` (gig poster + next show), `m-hero-cover` (record sleeve + vinyl + now playing), `m-hero-onair` (podcast player card), `m-hero-keys` (drawn keyboard + round photos), `m-links` (link in bio)
+- `m-listen`, `m-releases` (record sleeves; drawn covers via `art: rings | stripes | sun | grid | half`), `m-tour`, `m-tracks`, `m-episodes`, `m-video`, `m-about` (liner notes), `m-members`, `m-lessons`, `m-rates` (cassette price cards), `m-night` (timeline as bars), `m-booking` (+ press kit), `m-subscribe`, `m-feature`, `m-picks`, `m-faq`, `m-contact`
+
+Pages: templates6.js (band, DJ, singer-songwriter, music school, podcast, link in bio). Wireframes: `wire-music`, `wire-performer`, `wire-podcast`, `wire-biolink`. Library category: "Music and creators".
+
 ## Rules for every new template (Robert 2026-12-18; follow these when building)
 
 Content

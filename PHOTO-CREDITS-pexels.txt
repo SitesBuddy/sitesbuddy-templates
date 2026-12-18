@@ -111,3 +111,21 @@ starter/swing--5.webp, https://www.pexels.com/photo/couple-dancing-on-a-parquet-
 starter/vet--7.webp, https://www.pexels.com/photo/a-dog-at-the-clinic-6235650/, Tima Miroshnichenko
 starter/vet--8.webp, https://www.pexels.com/photo/man-holding-dog-while-talking-to-a-woman-6235124/, Tima Miroshnichenko
 starter/vet--9.webp, https://www.pexels.com/photo/terrier-dog-being-groomed-by-a-professional-groomer-6131008/, Tima Miroshnichenko
+starter/band--rehearsal.webp, https://www.pexels.com/photo/a-band-performing-on-the-stage-7803619/, Pavel Danilyuk
+starter/music-school--piano.webp, https://www.pexels.com/photo/woman-watching-the-girl-playing-piano-7714141/, Boris Pavlikovsky
+starter/music-school--drums.webp, https://www.pexels.com/photo/photograph-of-a-kid-with-drumsticks-playing-the-drums-9643921/, cottonbro studio
+starter/singer--live.webp, https://www.pexels.com/photo/audience-looking-at-a-man-and-a-woman-on-stage-6173859/, RDNE Stock project
+starter/biolink--wall.webp, https://www.pexels.com/photo/artistic-gallery-wall-with-botanical-and-modern-prints-34673857/, betül nur akyürek
+starter/music-school--voice.webp, https://www.pexels.com/photo/girl-on-singing-lesson-7521352/, Pavel Danilyuk
+starter/biolink--studio.webp, https://www.pexels.com/photo/woman-in-white-dress-painting-8036845/, Kampus Production
+starter/dj--dancefloor.webp, https://www.pexels.com/photo/joyful-wedding-celebration-dance-floor-scene-28588868/, BR1 FDS
+starter/band--stage.webp, https://www.pexels.com/photo/band-performing-at-the-stage-6270155/, Artem Podrez
+starter/biolink--avatar.webp, https://www.pexels.com/photo/smiling-woman-holding-paintbrushes-near-her-face-6925419/, Pavel Danilyuk
+starter/band--portrait.webp, https://www.pexels.com/photo/man-in-black-crew-neck-t-shirt-12427774/, Ryan Hiebendahl
+starter/dj--decks.webp, https://www.pexels.com/photo/a-person-using-an-audio-mixer-and-turntable-12005683/, Yaw Afari
+starter/podcast--mic.webp, https://www.pexels.com/photo/microphone-and-headphones-in-music-studio-10933701/, John Taran
+starter/podcast--hosts.webp, https://www.pexels.com/photo/women-in-a-studio-7598556/, cottonbro studio
+starter/singer--hero.webp, https://www.pexels.com/photo/woman-standing-and-playing-guitar-and-singing-15789086/, Viktorya  Sergeeva 🫂
+starter/dj--mix.webp, https://www.pexels.com/photo/person-playing-dj-controller-1540319/, Wendy Wei
+starter/singer--home.webp, https://www.pexels.com/photo/a-woman-playing-an-acoustic-guitar-7715033/, Boris Pavlikovsky
+starter/biolink--print.webp, https://www.pexels.com/photo/interior-of-a-modern-bedroom-with-colorful-elements-20604657/, TurnKey Apartments

@@ -542,6 +542,142 @@
     "prompt": "starter/wire-event/prompt.md"
   },
   {
+    "id": "wire-music",
+    "name": "Band or music artist",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "band",
+      "musician",
+      "artist",
+      "tour",
+      "concert",
+      "album",
+      "singer"
+    ],
+    "style": "darkphoto",
+    "description": "For bands and artists: a gig-poster hero with the next show, where to listen, releases as record sleeves, tour dates, a video, the members and booking with a press kit.",
+    "version": "25f1e1ff12",
+    "tags": [
+      "band",
+      "musician",
+      "artist",
+      "tour",
+      "concert",
+      "album",
+      "singer",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-music/preview.webp",
+    "html": "starter/wire-music/index.html",
+    "prompt": "starter/wire-music/prompt.md"
+  },
+  {
+    "id": "wire-performer",
+    "name": "Performer for events",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "dj",
+      "wedding singer",
+      "performer",
+      "entertainment",
+      "party",
+      "events",
+      "band for hire"
+    ],
+    "style": "energy",
+    "description": "For DJs, wedding singers and event performers: a record-sleeve hero, the night hour by hour, packages as cassette tapes, sample mixes or songs and a date check.",
+    "version": "65b2ff3095",
+    "tags": [
+      "dj",
+      "wedding singer",
+      "performer",
+      "entertainment",
+      "party",
+      "events",
+      "band for hire",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-performer/preview.webp",
+    "html": "starter/wire-performer/index.html",
+    "prompt": "starter/wire-performer/prompt.md"
+  },
+  {
+    "id": "wire-podcast",
+    "name": "Podcast",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "podcast",
+      "show",
+      "episodes",
+      "audio",
+      "interviews",
+      "radio",
+      "creator"
+    ],
+    "style": "bento",
+    "description": "For a podcast or show: an on-air hero with a player card, episodes, the hosts, a guest and sponsor panel and a newsletter.",
+    "version": "37e6f5acbc",
+    "tags": [
+      "podcast",
+      "show",
+      "episodes",
+      "audio",
+      "interviews",
+      "radio",
+      "creator",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-podcast/preview.webp",
+    "html": "starter/wire-podcast/index.html",
+    "prompt": "starter/wire-podcast/prompt.md"
+  },
+  {
+    "id": "wire-biolink",
+    "name": "Link in bio",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "link in bio",
+      "bio link",
+      "linktree",
+      "creator",
+      "instagram",
+      "influencer",
+      "artist"
+    ],
+    "style": "softpastel",
+    "description": "One short page to link from social media: photo, name, short bio, social links and big link buttons, then the newest work, a few products and a newsletter.",
+    "version": "ae419b2536",
+    "tags": [
+      "link in bio",
+      "bio link",
+      "linktree",
+      "creator",
+      "instagram",
+      "influencer",
+      "artist",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-biolink/preview.webp",
+    "html": "starter/wire-biolink/index.html",
+    "prompt": "starter/wire-biolink/prompt.md"
+  },
+  {
     "id": "studio-calm",
     "name": "Sage Yoga & Pilates",
     "category": "Health and beauty",
@@ -1709,5 +1845,152 @@
     "thumbnail": "starter/floristry-workshops/preview.webp",
     "html": "starter/floristry-workshops/index.html",
     "prompt": "starter/floristry-workshops/prompt.md"
+  },
+  {
+    "id": "indie-band",
+    "name": "Paper Lanterns Indie Band",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "darkphoto",
+    "description": "A gig-poster page for a band: new music, tour dates with ticket links, a live video, the members, booking and a press kit.",
+    "version": "6c728ab3f3",
+    "tags": [
+      "band",
+      "music",
+      "rock",
+      "indie",
+      "concert",
+      "tour",
+      "gig",
+      "musicians"
+    ],
+    "goals": [
+      "tickets"
+    ],
+    "thumbnail": "starter/indie-band/preview.webp",
+    "html": "starter/indie-band/index.html",
+    "prompt": "starter/indie-band/prompt.md"
+  },
+  {
+    "id": "party-dj",
+    "name": "Nova Sound Wedding & Party DJ",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "energy",
+    "description": "A wedding and party DJ page: the night planned hour by hour, packages as cassette tapes, sample mixes, how the DJ reads a room and a date check.",
+    "version": "76e925fe2f",
+    "tags": [
+      "dj",
+      "wedding dj",
+      "party",
+      "events",
+      "music",
+      "disco",
+      "entertainment"
+    ],
+    "goals": [
+      "leads"
+    ],
+    "thumbnail": "starter/party-dj/preview.webp",
+    "html": "starter/party-dj/index.html",
+    "prompt": "starter/party-dj/prompt.md"
+  },
+  {
+    "id": "singer-songwriter",
+    "name": "Ellie Rowan, Singer-Songwriter",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "luxeserif",
+    "description": "A warm page for a solo singer: the new single with a record sleeve hero, music, upcoming shows, a live video and private gig bookings.",
+    "version": "c58298aeab",
+    "tags": [
+      "singer",
+      "songwriter",
+      "musician",
+      "acoustic",
+      "folk",
+      "wedding singer",
+      "artist"
+    ],
+    "goals": [
+      "listens",
+      "bookings"
+    ],
+    "thumbnail": "starter/singer-songwriter/preview.webp",
+    "html": "starter/singer-songwriter/index.html",
+    "prompt": "starter/singer-songwriter/prompt.md"
+  },
+  {
+    "id": "music-school",
+    "name": "Upbeat Music School",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "craft",
+    "description": "A friendly music school page with a drawn keyboard hero: piano, voice, guitar and drum lessons, the first term step by step, prices and the teachers.",
+    "version": "524b518149",
+    "tags": [
+      "music school",
+      "music lessons",
+      "piano lessons",
+      "singing lessons",
+      "guitar lessons",
+      "drum lessons",
+      "kids"
+    ],
+    "goals": [
+      "signups"
+    ],
+    "thumbnail": "starter/music-school/preview.webp",
+    "html": "starter/music-school/index.html",
+    "prompt": "starter/music-school/prompt.md"
+  },
+  {
+    "id": "shop-podcast",
+    "name": "Small Shop Talk Podcast",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "bento",
+    "description": "A podcast page with an on-air player card: where to listen, latest episodes, the hosts, a guest and sponsor panel and a newsletter.",
+    "version": "4d1347294c",
+    "tags": [
+      "podcast",
+      "show",
+      "episodes",
+      "audio",
+      "interviews",
+      "creator",
+      "small business"
+    ],
+    "goals": [
+      "listens"
+    ],
+    "thumbnail": "starter/shop-podcast/preview.webp",
+    "html": "starter/shop-podcast/index.html",
+    "prompt": "starter/shop-podcast/prompt.md"
+  },
+  {
+    "id": "artist-link-page",
+    "name": "Maya Brooks Painter Link Page",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "softpastel",
+    "description": "A link-in-bio page for an artist or creator: photo, short bio, social links, big link buttons, the newest work, a few prints for sale and commission questions.",
+    "version": "712d09a854",
+    "tags": [
+      "link in bio",
+      "bio link",
+      "linktree",
+      "creator",
+      "artist",
+      "instagram",
+      "influencer",
+      "painter"
+    ],
+    "goals": [
+      "clicks"
+    ],
+    "thumbnail": "starter/artist-link-page/preview.webp",
+    "html": "starter/artist-link-page/index.html",
+    "prompt": "starter/artist-link-page/prompt.md"
   }
 ]
