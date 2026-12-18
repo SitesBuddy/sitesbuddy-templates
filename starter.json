@@ -7,7 +7,7 @@
     "kind": "style",
     "style": "bento",
     "description": "Modern product-site look: a grid of rounded tiles in mixed sizes, calm light ground, one punchy accent.",
-    "version": "6ce91cb834",
+    "version": "0943cb9077",
     "tags": [
       "tech",
       "agency",
@@ -33,7 +33,7 @@
     "kind": "style",
     "style": "bigtype",
     "description": "Confident and loud: giant headline type does the design, black on white with one bright accent.",
-    "version": "6c45c65e5b",
+    "version": "98124941b9",
     "tags": [
       "creative",
       "agency",
@@ -59,7 +59,7 @@
     "kind": "style",
     "style": "softpastel",
     "description": "Friendly and fresh: soft pastel colour blocks, chunky rounded type, pill buttons.",
-    "version": "33c2aa8a7e",
+    "version": "8906e474db",
     "tags": [
       "kids",
       "pets",
@@ -85,7 +85,7 @@
     "kind": "style",
     "style": "darkphoto",
     "description": "Moody and premium: near-black page, big full-bleed photos, light type, one warm accent.",
-    "version": "da5562658c",
+    "version": "5ffa9851a2",
     "tags": [
       "restaurant",
       "bar",
@@ -112,7 +112,7 @@
     "kind": "style",
     "style": "swiss",
     "description": "Precise and trustworthy: white, strict grid, crisp grotesk type, one strong signal colour.",
-    "version": "8113211e5e",
+    "version": "623e9dec46",
     "tags": [
       "architect",
       "clinic",
@@ -138,7 +138,7 @@
     "kind": "style",
     "style": "luxeserif",
     "description": "Quiet luxury: lots of space, fine serif display, thin lines, restrained colour.",
-    "version": "2d48bf8be9",
+    "version": "e72dd09857",
     "tags": [
       "spa",
       "hotel",
@@ -165,7 +165,7 @@
     "kind": "style",
     "style": "colorblock",
     "description": "Energetic and graphic: full-width saturated colour bands, big sans type, flat shapes.",
-    "version": "21513db055",
+    "version": "39159a6725",
     "tags": [
       "coffee",
       "events",
@@ -191,7 +191,7 @@
     "kind": "style",
     "style": "retro70",
     "description": "70s warmth done tastefully: mustard, rust and olive, soft serif display, arches and curves.",
-    "version": "a1f80e5e9a",
+    "version": "fba23303e9",
     "tags": [
       "bakery",
       "cafe",
@@ -217,7 +217,7 @@
     "kind": "style",
     "style": "magazine",
     "description": "Editorial and thoughtful: serif headlines with a clean sans, multi-column text, hairline rules.",
-    "version": "1de78ed7b4",
+    "version": "18db32fab2",
     "tags": [
       "writer",
       "consultant",
@@ -243,7 +243,7 @@
     "kind": "style",
     "style": "calmnature",
     "description": "Soft and grounding: sage and linen tones, gentle rounded sans, organic shapes.",
-    "version": "49b1750b02",
+    "version": "3d263de21c",
     "tags": [
       "yoga",
       "therapy",
@@ -269,7 +269,7 @@
     "kind": "style",
     "style": "product",
     "description": "Crisp startup look: white with light grey sections, neat rounded frames, one bright accent.",
-    "version": "86e59147f8",
+    "version": "6c0dbcc79b",
     "tags": [
       "app",
       "saas",
@@ -294,7 +294,7 @@
     "kind": "style",
     "style": "energy",
     "description": "Strong and sporty: dark charcoal, tall condensed headings, a bold yellow or orange accent, diagonal cuts.",
-    "version": "e306f873c4",
+    "version": "0e7707cb21",
     "tags": [
       "gym",
       "sports club",
@@ -319,7 +319,7 @@
     "kind": "style",
     "style": "craft",
     "description": "Handmade and cheerful: warm cream, 2px dark outlines, hard offset shadows, rounded friendly type.",
-    "version": "9928030321",
+    "version": "9d8887d9cf",
     "tags": [
       "pets",
       "dog grooming",
@@ -344,7 +344,7 @@
     "kind": "style",
     "style": "gallery",
     "description": "Let the work speak: black and white, edge-to-edge images, tiny captions, wide white space.",
-    "version": "fe10950596",
+    "version": "3f74f2d86a",
     "tags": [
       "photographer",
       "artist",
@@ -369,7 +369,7 @@
     "kind": "style",
     "style": "scandi",
     "description": "Light, warm and tidy: oat and stone tones, soft blue-grey accent, balanced rounded shapes.",
-    "version": "38f90a02e3",
+    "version": "b12a8496a1",
     "tags": [
       "furniture",
       "dentist",
@@ -394,7 +394,7 @@
     "kind": "style",
     "style": "trust",
     "description": "Straightforward local business: clean white, deep navy, a safety orange call button, phone number always visible.",
-    "version": "3a9391219e",
+    "version": "4ab2c24353",
     "tags": [
       "plumber",
       "electrician",
@@ -420,7 +420,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "A calm studio page with a class price list, a first-visit guide and opening hours.",
-    "version": "1faf72fd5f",
+    "version": "6fc36f75f3",
     "tags": [
       "yoga",
       "pilates",
@@ -443,7 +443,7 @@
     "starter": true,
     "style": "energy",
     "description": "A bold training page with membership plans, a photo strip and a first-week timeline.",
-    "version": "10096d3004",
+    "version": "4bcecc6418",
     "tags": [
       "gym",
       "fitness",
@@ -467,7 +467,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium club page with green fees, lessons, visitor questions and contact.",
-    "version": "f7d93b040b",
+    "version": "3c69408799",
     "tags": [
       "golf",
       "club",

@@ -10,6 +10,10 @@
   const img = (src, alt, cls = '') => `<img class="${cls}" src="${src}" alt="${esc(alt)}" loading="lazy">`;
   const btn = (b, ghost) => b ? `<a class="sb-btn${ghost ? ' sb-ghost' : ''}" href="${esc(b.href || '#contact')}">${esc(b.label)}</a>` : '';
   const head = (c) => `${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h2 class="sb-h2">${esc(c.title)}</h2>${c.intro ? `<p class="sb-intro">${esc(c.intro)}</p>` : ''}`;
+  // Small round sticker with circle text (hero corner). CSS-only spin, stops for reduced motion.
+  const badge = (b) => b ? `<div class="sb-badge" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="sbBadgeRing" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#sbBadgeRing">${esc(b.ring)}</textPath></text></svg><span>${esc(b.mid || '✦')}</span></div>` : '';
+  // Giant outline word behind a section.
+  const ghost = (w) => w ? `<span class="sb-ghost-word" aria-hidden="true">${esc(w)}</span>` : '';
   const sec = (id, cls, inner, extra = '') => `<section id="${id}" class="sb-section ${cls}"${extra}><div class="sb-wrap">${inner}</div></section>`;
 
   const BLOCKS = {
@@ -30,9 +34,9 @@
 
     'about-letter': (c, P) => sec(c.id || 'about', 'sb-letter', `${img(P[c.photo], c.alt, 'sb-lt-photo')}<div class="sb-lt-text">${head(c)}${c.paras.map((p) => `<p>${esc(p)}</p>`).join('')}<p class="sb-sign">${esc(c.sign)}</p></div>`),
 
-    'about-quote': (c) => sec(c.id || 'about', 'sb-quote', `<p class="sb-kicker">${esc(c.kicker)}</p><blockquote class="sb-bigquote">${esc(c.quote)}</blockquote><p class="sb-qby">${esc(c.by)}</p>`),
+    'about-quote': (c) => sec(c.id || 'about', 'sb-quote' + (c.ghost ? ' sb-has-ghost' : ''), `${ghost(c.ghost)}<p class="sb-kicker">${esc(c.kicker)}</p><blockquote class="sb-bigquote">${esc(c.quote)}</blockquote><p class="sb-qby">${esc(c.by)}</p>`),
 
-    'about-band': (c) => sec(c.id || 'about', 'sb-band', `<h2 class="sb-band-h">${esc(c.title)}</h2><div class="sb-facts">${c.facts.map((f) => `<div><p class="sb-fact-big">${esc(f.big)}</p><p>${esc(f.text)}</p></div>`).join('')}</div>`),
+    'about-band': (c) => sec(c.id || 'about', 'sb-band' + (c.ghost ? ' sb-has-ghost' : ''), `${ghost(c.ghost)}<h2 class="sb-band-h">${esc(c.title)}</h2><div class="sb-facts">${c.facts.map((f) => `<div><p class="sb-fact-big">${esc(f.big)}</p><p>${esc(f.text)}</p></div>`).join('')}</div>`),
 
     'proc-row': (c) => sec(c.id || 'process', 'sb-steps', `<div class="sb-head">${head(c)}</div><ol class="sb-st-row">${c.steps.map((s) => `<li><span class="sb-dot" aria-hidden="true"></span><h3 class="sb-h3">${esc(s.name)}</h3><p>${esc(s.text)}</p></li>`).join('')}</ol>`),
 
@@ -59,15 +63,16 @@
 
     'hero-centered': (c, P) => sec('top', 'sb-hero sb-hero-center', `${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div><div class="sb-hcn-frame">${img(P[c.photo], c.alt)}</div>`),
 
-    'hero-bento': (c, P) => sec('top', 'sb-hero sb-hero-bento', `<div class="sb-bt-main"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div><div class="sb-bt-photo">${img(P[c.photo], c.alt)}</div>${c.tiles.map((t, i) => `<div class="sb-bt-tile${i === 0 ? ' sb-bt-accent' : ''}"><p class="sb-h3">${esc(t.name)}</p><p>${esc(t.text)}</p></div>`).join('')}`),
+    'hero-bento': (c, P) => sec('top', 'sb-hero sb-hero-bento', `<div class="sb-bt-main"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div><div class="sb-bt-photo">${img(P[c.photo], c.alt)}${badge(c.badge)}</div>${c.tiles.map((t, i) => `<div class="sb-bt-tile${i === 0 ? ' sb-bt-accent' : ''}"><p class="sb-h3">${esc(t.name)}</p><p>${esc(t.text)}</p></div>`).join('')}`),
 
-    'hero-collage': (c, P) => sec('top', 'sb-hero sb-hero-collage', `<div class="sb-cl-a">${img(P[c.photos[0]], c.alt)}</div><div class="sb-cl-text"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div><div class="sb-cl-b">${img(P[c.photos[1]], c.alt)}</div><div class="sb-cl-c">${img(P[c.photos[2]], c.alt)}</div>`),
+    'hero-collage': (c, P) => sec('top', 'sb-hero sb-hero-collage', `<div class="sb-cl-a">${img(P[c.photos[0]], c.alt)}</div><div class="sb-cl-text"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div><div class="sb-cl-b">${img(P[c.photos[1]], c.alt)}</div>${badge(c.badge)}<div class="sb-cl-c">${img(P[c.photos[2]], c.alt)}</div>`),
 
     'hero-mosaic': (c, P) => sec('top', 'sb-hero sb-hero-mosaic', `<div class="sb-ms-text"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}</div></div>${c.photos.map((k, i) => `<div class="sb-ms-p sb-ms-p${i + 1}">${img(P[k], c.alt)}</div>`).join('')}`),
 
     'hero-slides': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-full sb-hero-slides"><div class="sb-hf-bg">${c.photos.map((k) => `<div class="sb-sl">${img(P[k], c.alt)}</div>`).join('')}</div><div class="sb-wrap sb-hf-in"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></section>`,
 
     // ── More sections ──
+    'marquee': (c) => { const row = c.words.map((w) => `<span>${esc(w)}</span><i aria-hidden="true">✦</i>`).join(''); return `<div class="sb-marquee" role="marquee" aria-label="${esc(c.words.join(', '))}"><div class="sb-mq-track" aria-hidden="true"><div>${row}</div><div>${row}</div></div></div>`; },
     'svc-cards': (c, P) => sec(c.id || 'services', 'sb-cards', `<div class="sb-head">${head(c)}</div><div class="sb-cd-grid">${c.items.map((i) => `<div class="sb-cd">${img(P[i.photo], i.alt, 'sb-cd-photo')}<div class="sb-cd-body"><h3 class="sb-h3">${esc(i.name)}</h3><p>${esc(i.desc)}</p>${i.price ? `<p class="sb-cd-price">${esc(i.price)}</p>` : ''}</div></div>`).join('')}</div>`),
 
     'gal-grid': (c, P) => sec(c.id || 'gallery', 'sb-galgrid', `<div class="sb-head">${head(c)}</div><div class="sb-gg">${c.photos.map((p, i) => `<figure class="sb-gg-${i + 1}">${img(P[p.photo], p.alt)}${p.cap ? `<figcaption>${esc(p.cap)}</figcaption>` : ''}</figure>`).join('')}</div>`),
@@ -304,6 +309,40 @@
 .sb-gg-1{grid-row:span 2}
 .sb-gg figcaption{position:absolute;left:10px;bottom:10px;background:var(--bg);color:var(--ink);font-size:.85rem;padding:4px 10px;border-radius:var(--rb)}
 @container (max-width:760px){.sb-gg{grid-template-columns:1fr 1fr}.sb-gg-1{grid-row:auto;grid-column:span 2}}
+
+/* Modern details (Robert 2026-12-18): marquee band, spinning badge, outline word, hover polish. CSS only. */
+.sb-marquee{background:var(--accent);color:var(--accent-ink);overflow:hidden;padding:clamp(14px,2cqi,22px) 0;border-block:var(--bd)}
+.sb-mq-track{display:flex;width:max-content;animation:sbmarquee 32s linear infinite}
+.sb-mq-track>div{display:flex;align-items:center;gap:clamp(18px,2.4cqi,32px);padding-right:clamp(18px,2.4cqi,32px)}
+.sb-mq-track span{font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(1.4rem,1rem + 2.2cqi,2.6rem);line-height:1;white-space:nowrap}
+.sb-mq-track i{font-style:normal;font-size:clamp(1rem,.8rem + 1cqi,1.5rem);opacity:.8}
+.sb-marquee:hover .sb-mq-track{animation-play-state:paused}
+@keyframes sbmarquee{to{transform:translateX(-50%)}}
+
+.sb-badge{position:absolute;z-index:2;width:clamp(96px,11cqi,132px);aspect-ratio:1;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;top:-18px;right:-18px;box-shadow:var(--bsh)}
+.sb-badge svg{position:absolute;inset:0;width:100%;height:100%;animation:sbspin 16s linear infinite;fill:currentColor;font-family:var(--fb),sans-serif;font-size:19px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.sb-badge span{font-size:1.4rem;line-height:1}
+.sb-bt-photo{position:relative;overflow:visible!important}
+.sb-bt-photo>img{border-radius:var(--rc)}
+.sb-hero-bento .sb-badge{top:auto;bottom:-22px;right:22px}
+.sb-hero-collage .sb-wrap{position:relative}
+.sb-hero-collage .sb-badge{top:auto;right:auto;left:clamp(0px,1cqi,16px);bottom:-14px}
+@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;bottom:auto;top:-30px}}
+
+.sb-has-ghost{position:relative;overflow:hidden;isolation:isolate}
+.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(7rem,4rem + 18cqi,19rem);line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
+
+.sb-btn{gap:0}
+.sb-btn:not(.sb-ghost)::after{content:"→";display:inline-block;max-width:0;overflow:hidden;opacity:0;transition:max-width .2s,margin .2s,opacity .2s}
+.sb-btn:not(.sb-ghost):hover::after{max-width:1.2em;margin-left:.5em;opacity:1}
+.sb-cd,.sb-pk{transition:transform .25s,box-shadow .25s}
+.sb-cd:hover,.sb-pk:hover{transform:translateY(-4px);box-shadow:var(--sh),0 14px 30px color-mix(in srgb,var(--ink) 12%,transparent)}
+.sb-cd{overflow:hidden}
+.sb-cd-photo,.sb-gg img,.sb-ar-photo,.sb-strip-row img{transition:transform .5s ease}
+.sb-cd:hover .sb-cd-photo,.sb-gg figure:hover img{transform:scale(1.04)}
+.sb-strip-row figure{overflow:hidden;border-radius:var(--ri)}
+.sb-strip-row figure:hover img{transform:scale(1.03)}
+@media (prefers-reduced-motion:reduce){.sb-mq-track,.sb-badge svg{animation:none}.sb-btn::after,.sb-cd,.sb-pk,.sb-cd-photo,.sb-gg img,.sb-ar-photo,.sb-strip-row img{transition:none}}
 
 /* Style accents */
 .sb-page[data-sb-style="colorblock"] :is(.sb-cd,.sb-hours,.sb-pk:not(.sb-pk-main),.sb-letter,.sb-timeline,.sb-bt-main,.sb-bt-tile:not(.sb-bt-accent)){color:var(--bg)}

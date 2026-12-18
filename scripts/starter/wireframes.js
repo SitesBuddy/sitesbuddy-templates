@@ -7,19 +7,19 @@
 
   // Sample hero headline per style (as on the style sheet), hero and section picks.
   const STYLES = {
-    bento:      { h: 'Fresh cuts, no waiting.',          hero: 'hero-bento',    order: ['svc-cards', 'proc-row', 'gal-grid', 'rev-single', 'faq-accordion', 'contact-hours'] },
-    bigtype:    { h: 'Loud ideas. Clean work.',          hero: 'hero-bigtype',  order: ['svc-pricelist', 'about-band', 'gal-strip', 'faq-split', 'contact-band'] },
-    softpastel: { h: 'Happy paws start here.',           hero: 'hero-collage',  order: ['svc-cards', 'about-letter', 'proc-row', 'rev-single', 'faq-accordion', 'contact-hours'] },
+    bento:      { h: 'Fresh cuts, no waiting.',          hero: 'hero-bento',    badge: true,    order: ['svc-cards', 'proc-row', 'gal-grid', 'rev-single', 'faq-accordion', 'contact-hours'] },
+    bigtype:    { h: 'Loud ideas. Clean work.',          hero: 'hero-bigtype',  ghost: 'Why us', order: ['marquee', 'svc-pricelist', 'about-band', 'gal-strip', 'faq-split', 'contact-band'] },
+    softpastel: { h: 'Happy paws start here.',           hero: 'hero-collage',  badge: true,  order: ['svc-cards', 'about-letter', 'proc-row', 'rev-single', 'faq-accordion', 'contact-hours'] },
     darkphoto:  { h: 'Dinner by candlelight.',           hero: 'hero-fullbleed', order: ['gal-grid', 'svc-altrows', 'about-quote', 'rev-single', 'contact-photo'] },
     swiss:      { h: 'Clear plans. Built right.',        hero: 'hero-split',    order: ['svc-pricelist', 'proc-timeline', 'about-letter', 'faq-split', 'contact-hours'] },
     luxeserif:  { h: 'Slow mornings, sea views.',        hero: 'hero-sideband', order: ['about-quote', 'svc-altrows', 'gal-strip', 'faq-accordion', 'contact-photo'] },
-    colorblock: { h: 'Coffee that wakes the street.',    hero: 'hero-bigtype',  order: ['svc-cards', 'about-band', 'proc-row', 'rev-single', 'contact-band'] },
+    colorblock: { h: 'Coffee that wakes the street.',    hero: 'hero-bigtype',  order: ['svc-cards', 'marquee', 'about-band', 'proc-row', 'rev-single', 'contact-band'] },
     retro70:    { h: 'Warm bread since sunrise.',        hero: 'hero-circle',   order: ['svc-pricelist', 'about-letter', 'gal-strip', 'faq-accordion', 'contact-hours'] },
-    magazine:   { h: 'Stories worth slowing down for.',  hero: 'hero-mosaic',   order: ['about-quote', 'svc-altrows', 'rev-single', 'faq-split', 'contact-hours'] },
+    magazine:   { h: 'Stories worth slowing down for.',  hero: 'hero-mosaic',   ghost: 'About',   order: ['about-quote', 'svc-altrows', 'rev-single', 'faq-split', 'contact-hours'] },
     calmnature: { h: 'Breathe, then begin.',             hero: 'hero-split',    order: ['svc-cards', 'about-letter', 'proc-row', 'faq-accordion', 'contact-hours'] },
     product:    { h: 'Plan your week in minutes.',       hero: 'hero-centered', order: ['svc-packages', 'proc-row', 'rev-single', 'faq-accordion', 'contact-band'] },
-    energy:     { h: 'Train hard. Feel it.',             hero: 'hero-slides',   order: ['svc-packages', 'gal-strip', 'proc-timeline', 'about-band', 'faq-split', 'contact-band'] },
-    craft:      { h: 'Clean, fluffy, happy dogs.',       hero: 'hero-collage',  order: ['svc-cards', 'gal-grid', 'about-letter', 'rev-single', 'contact-hours'] },
+    energy:     { h: 'Train hard. Feel it.',             hero: 'hero-slides',   ghost: 'Go', order: ['marquee', 'svc-packages', 'gal-strip', 'proc-timeline', 'about-band', 'faq-split', 'contact-band'] },
+    craft:      { h: 'Clean, fluffy, happy dogs.',       hero: 'hero-collage',  badge: true, order: ['marquee', 'svc-cards', 'gal-grid', 'about-letter', 'rev-single', 'contact-hours'] },
     gallery:    { h: 'Light, space and people.',         hero: 'hero-mosaic',   order: ['gal-grid', 'about-quote', 'svc-pricelist', 'contact-photo'] },
     scandi:     { h: 'Calm care for the whole family.',  hero: 'hero-circle',   order: ['svc-cards', 'about-letter', 'proc-timeline', 'faq-accordion', 'contact-hours'] },
     trust:      { h: 'Leaky pipe? We come today.',       hero: 'hero-sideband', order: ['svc-cards', 'proc-row', 'about-band', 'rev-single', 'faq-split', 'contact-band'] },
@@ -48,6 +48,7 @@
   const LINKS = [{ id: 'services', label: 'Services' }, { id: 'about', label: 'About' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Contact' }];
 
   const SECTIONS = {
+    'marquee': () => ({ words: ['Your first service', 'Your second service', 'A third service', 'Book today'] }),
     'svc-cards': () => ({ id: 'services', kicker: 'Services', title: 'What you can book', intro: 'Three things you are best at. Each with a photo, a short line and a price.', items: SVC3.map((x) => ({ ...x, photo: PH, alt: 'Photo of this service' })) }),
     'svc-pricelist': () => ({ id: 'services', kicker: 'Services', title: 'What you can book', intro: 'A clear price list. Group it if you offer many things.', groups: [
       { name: 'First group', items: SVC3.map((x) => ({ name: x.name, desc: x.desc, price: '€00' })) },
@@ -77,8 +78,8 @@
     'contact-photo': () => ({ kicker: 'Contact', title: 'Come and see us', intro: 'One line about where you are and how to get there.', address: 'Street and number, town', phone: '+00 000 000 000', email: 'hello@yourbusiness.com', hours: [['Monday to Friday', '9:00 – 18:00'], ['Saturday', '9:00 – 13:00']], cta: CTA, photo: PH, alt: 'Photo of your place' }),
   };
 
-  function hero(block, h) {
-    const base = { title: h, lead: LEAD, cta: CTA, cta2: CTA2, photo: PH, alt: 'Main photo' };
+  function hero(block, h, s) {
+    const base = { title: h, lead: LEAD, cta: CTA, cta2: CTA2, photo: PH, alt: 'Main photo', ...(s && s.badge ? { badge: { ring: 'your words here · your words here · ', mid: '✦' } } : {}) };
     if (block === 'hero-bento') return { ...base, tiles: [{ name: 'Open today', text: 'Your opening hours or the next free slot.' }, { name: 'Short fact', text: 'Something true that helps people choose you.' }] };
     if (block === 'hero-collage') return { ...base, photos: [PH, PH, PH] };
     if (block === 'hero-mosaic') return { ...base, photos: [PH, PH, PH, PH, PH] };
@@ -94,8 +95,8 @@
       const s = STYLES[style.id];
       const sections = [
         { block: 'nav', c: { brand: 'Brand', links: LINKS, cta: CTA } },
-        { block: s.hero, c: hero(s.hero, s.h) },
-        ...s.order.map((b) => ({ block: b, c: SECTIONS[b]() })),
+        { block: s.hero, c: hero(s.hero, s.h, s) },
+        ...s.order.map((b) => ({ block: b, c: { ...SECTIONS[b](), ...(s.ghost && /^about-(band|quote)$/.test(b) ? { ghost: s.ghost } : {}) } })),
         { block: 'footer', c: { brand: 'Brand', text: 'One line about what you do and where.', links: LINKS, small: 'Street and number, town · +00 000 000 000' } },
       ];
       return {

@@ -230,6 +230,40 @@
 .sb-gg figcaption{position:absolute;left:10px;bottom:10px;background:var(--bg);color:var(--ink);font-size:.85rem;padding:4px 10px;border-radius:var(--rb)}
 @container (max-width:760px){.sb-gg{grid-template-columns:1fr 1fr}.sb-gg-1{grid-row:auto;grid-column:span 2}}
 
+/* Modern details (Robert 2026-12-18): marquee band, spinning badge, outline word, hover polish. CSS only. */
+.sb-marquee{background:var(--accent);color:var(--accent-ink);overflow:hidden;padding:clamp(14px,2cqi,22px) 0;border-block:var(--bd)}
+.sb-mq-track{display:flex;width:max-content;animation:sbmarquee 32s linear infinite}
+.sb-mq-track>div{display:flex;align-items:center;gap:clamp(18px,2.4cqi,32px);padding-right:clamp(18px,2.4cqi,32px)}
+.sb-mq-track span{font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(1.4rem,1rem + 2.2cqi,2.6rem);line-height:1;white-space:nowrap}
+.sb-mq-track i{font-style:normal;font-size:clamp(1rem,.8rem + 1cqi,1.5rem);opacity:.8}
+.sb-marquee:hover .sb-mq-track{animation-play-state:paused}
+@keyframes sbmarquee{to{transform:translateX(-50%)}}
+
+.sb-badge{position:absolute;z-index:2;width:clamp(96px,11cqi,132px);aspect-ratio:1;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;top:-18px;right:-18px;box-shadow:var(--bsh)}
+.sb-badge svg{position:absolute;inset:0;width:100%;height:100%;animation:sbspin 16s linear infinite;fill:currentColor;font-family:var(--fb),sans-serif;font-size:19px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.sb-badge span{font-size:1.4rem;line-height:1}
+.sb-bt-photo{position:relative;overflow:visible!important}
+.sb-bt-photo>img{border-radius:var(--rc)}
+.sb-hero-bento .sb-badge{top:auto;bottom:-22px;right:22px}
+.sb-hero-collage .sb-wrap{position:relative}
+.sb-hero-collage .sb-badge{top:auto;right:auto;left:clamp(0px,1cqi,16px);bottom:-14px}
+@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;bottom:auto;top:-30px}}
+
+.sb-has-ghost{position:relative;overflow:hidden;isolation:isolate}
+.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(7rem,4rem + 18cqi,19rem);line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
+
+.sb-btn{gap:0}
+.sb-btn:not(.sb-ghost)::after{content:"→";display:inline-block;max-width:0;overflow:hidden;opacity:0;transition:max-width .2s,margin .2s,opacity .2s}
+.sb-btn:not(.sb-ghost):hover::after{max-width:1.2em;margin-left:.5em;opacity:1}
+.sb-cd,.sb-pk{transition:transform .25s,box-shadow .25s}
+.sb-cd:hover,.sb-pk:hover{transform:translateY(-4px);box-shadow:var(--sh),0 14px 30px color-mix(in srgb,var(--ink) 12%,transparent)}
+.sb-cd{overflow:hidden}
+.sb-cd-photo,.sb-gg img,.sb-ar-photo,.sb-strip-row img{transition:transform .5s ease}
+.sb-cd:hover .sb-cd-photo,.sb-gg figure:hover img{transform:scale(1.04)}
+.sb-strip-row figure{overflow:hidden;border-radius:var(--ri)}
+.sb-strip-row figure:hover img{transform:scale(1.03)}
+@media (prefers-reduced-motion:reduce){.sb-mq-track,.sb-badge svg{animation:none}.sb-btn::after,.sb-cd,.sb-pk,.sb-cd-photo,.sb-gg img,.sb-ar-photo,.sb-strip-row img{transition:none}}
+
 /* Style accents */
 .sb-page[data-sb-style="colorblock"] :is(.sb-cd,.sb-hours,.sb-pk:not(.sb-pk-main),.sb-letter,.sb-timeline,.sb-bt-main,.sb-bt-tile:not(.sb-bt-accent)){color:var(--bg)}
 .sb-page[data-sb-style="colorblock"] :is(.sb-cd,.sb-hours,.sb-pk:not(.sb-pk-main),.sb-letter,.sb-timeline,.sb-bt-main,.sb-bt-tile:not(.sb-bt-accent)) :is(p,li,.sb-lead,.sb-intro){color:color-mix(in srgb,var(--bg) 84%,transparent)}
