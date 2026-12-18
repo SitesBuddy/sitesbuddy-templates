@@ -7,22 +7,22 @@
 
   // Sample hero headline per style (as on the style sheet), hero and section picks.
   const STYLES = {
-    bento:      { h: 'Fresh cuts, no waiting.',          hero: 'hero-bento',    badge: true,    order: ['svc-cards', 'proc-row', 'gal-grid', 'rev-single', 'faq-accordion', 'contact-hours'] },
-    bigtype:    { h: 'Loud ideas. Clean work.',          hero: 'hero-bigtype',  ghost: 'Why us', order: ['marquee', 'svc-pricelist', 'about-band', 'gal-strip', 'faq-split', 'contact-band'] },
-    softpastel: { h: 'Happy paws start here.',           hero: 'hero-collage',  badge: true,  order: ['svc-cards', 'about-letter', 'proc-row', 'rev-single', 'faq-accordion', 'contact-hours'] },
-    darkphoto:  { h: 'Dinner by candlelight.',           hero: 'hero-fullbleed', order: ['gal-grid', 'svc-altrows', 'about-quote', 'rev-single', 'contact-photo'] },
-    swiss:      { h: 'Clear plans. Built right.',        hero: 'hero-split',    order: ['svc-pricelist', 'proc-timeline', 'about-letter', 'faq-split', 'contact-hours'] },
-    luxeserif:  { h: 'Slow mornings, sea views.',        hero: 'hero-sideband', order: ['about-quote', 'svc-altrows', 'gal-strip', 'faq-accordion', 'contact-photo'] },
-    colorblock: { h: 'Coffee that wakes the street.',    hero: 'hero-bigtype',  order: ['svc-cards', 'marquee', 'about-band', 'proc-row', 'rev-single', 'contact-band'] },
-    retro70:    { h: 'Warm bread since sunrise.',        hero: 'hero-circle',   order: ['svc-pricelist', 'about-letter', 'gal-strip', 'faq-accordion', 'contact-hours'] },
-    magazine:   { h: 'Stories worth slowing down for.',  hero: 'hero-mosaic',   ghost: 'About',   order: ['about-quote', 'svc-altrows', 'rev-single', 'faq-split', 'contact-hours'] },
-    calmnature: { h: 'Breathe, then begin.',             hero: 'hero-split',    order: ['svc-cards', 'about-letter', 'proc-row', 'faq-accordion', 'contact-hours'] },
-    product:    { h: 'Plan your week in minutes.',       hero: 'hero-centered', order: ['svc-packages', 'proc-row', 'rev-single', 'faq-accordion', 'contact-band'] },
-    energy:     { h: 'Train hard. Feel it.',             hero: 'hero-slides',   ghost: 'Go', order: ['marquee', 'svc-packages', 'gal-strip', 'proc-timeline', 'about-band', 'faq-split', 'contact-band'] },
-    craft:      { h: 'Clean, fluffy, happy dogs.',       hero: 'hero-collage',  badge: true, order: ['marquee', 'svc-cards', 'gal-grid', 'about-letter', 'rev-single', 'contact-hours'] },
-    gallery:    { h: 'Light, space and people.',         hero: 'hero-mosaic',   order: ['gal-grid', 'about-quote', 'svc-pricelist', 'contact-photo'] },
-    scandi:     { h: 'Calm care for the whole family.',  hero: 'hero-circle',   order: ['svc-cards', 'about-letter', 'proc-timeline', 'faq-accordion', 'contact-hours'] },
-    trust:      { h: 'Leaky pipe? We come today.',       hero: 'hero-sideband', order: ['svc-cards', 'proc-row', 'about-band', 'rev-single', 'faq-split', 'contact-band'] },
+    bento:      { h: 'Fresh cuts, no waiting.',          hero: 'hero-bento',    badge: true,    order: ['svc-bento', 'proc-cards', 'gal-grid', 'rev-cards', 'faq-cards', 'cta-boxed'], foot: 'footer-columns', w: { 'gal-grid': 'inset', 'faq-cards': 'narrow' } },
+    bigtype:    { h: 'Loud ideas. Clean work.',          hero: 'hero-bigtype',  ghost: 'Why us', order: ['marquee', 'svc-numbered', 'about-band', 'gal-strip', 'faq-split', 'cta-giant'], foot: 'footer-big', w: { 'svc-numbered': 'wide' } },
+    softpastel: { h: 'Happy paws start here.',           hero: 'hero-collage',  badge: true,  order: ['svc-cards', 'about-wide', 'proc-cards', 'rev-center', 'faq-accordion', 'contact-cards'], foot: 'footer-center', w: { 'about-wide': 'wide', 'rev-center': 'narrow' } },
+    darkphoto:  { h: 'Dinner by candlelight.',           hero: 'hero-fullbleed', order: ['gal-masonry', 'svc-menu', 'about-quote', 'rev-center', 'contact-photo'], foot: 'footer-strip', w: { 'gal-masonry': 'full', 'svc-menu': 'inset' } },
+    swiss:      { h: 'Clear plans. Built right.',        hero: 'hero-split',    order: ['trust-strip', 'svc-numbered', 'proc-timeline', 'about-twocol', 'faq-split', 'contact-hours'], foot: 'footer-columns', w: { 'proc-timeline': 'full', 'about-twocol': 'narrow' } },
+    luxeserif:  { h: 'Slow mornings, sea views.',        hero: 'hero-sideband', order: ['about-quote', 'svc-altrows', 'gal-duo', 'faq-accordion', 'contact-photo'], foot: 'footer-center', w: { 'about-quote': 'narrow', 'gal-duo': 'wide', 'faq-accordion': 'narrow' } },
+    colorblock: { h: 'Coffee that wakes the street.',    hero: 'hero-bigtype',  order: ['svc-bento', 'marquee', 'about-values', 'proc-row', 'rev-cards', 'cta-split'], foot: 'footer-big', w: { 'svc-bento': 'wide', 'rev-cards': 'inset' } },
+    retro70:    { h: 'Warm bread since sunrise.',        hero: 'hero-circle',   order: ['svc-menu', 'about-letter', 'gal-strip', 'rev-center', 'faq-accordion', 'contact-cards'], foot: 'footer-center', w: { 'svc-menu': 'inset' } },
+    magazine:   { h: 'Stories worth slowing down for.',  hero: 'hero-mosaic',   ghost: 'About',   order: ['about-twocol', 'svc-altrows', 'gal-duo', 'rev-center', 'faq-split', 'contact-hours'], foot: 'footer-columns', w: { 'about-twocol': 'wide', 'gal-duo': 'full', 'rev-center': 'narrow' } },
+    calmnature: { h: 'Breathe, then begin.',             hero: 'hero-split',    order: ['svc-checklist', 'about-wide', 'proc-row', 'faq-accordion', 'contact-hours'], foot: 'footer-center', w: { 'svc-checklist': 'narrow', 'about-wide': 'full', 'faq-accordion': 'narrow' } },
+    product:    { h: 'Plan your week in minutes.',       hero: 'hero-centered', order: ['trust-strip', 'svc-checklist', 'svc-packages', 'proc-cards', 'rev-cards', 'faq-cards', 'cta-boxed'], foot: 'footer-columns', w: { 'svc-packages': 'inset', 'rev-cards': 'wide', 'faq-cards': 'narrow' } },
+    energy:     { h: 'Train hard. Feel it.',             hero: 'hero-slides',   ghost: 'Go', order: ['marquee', 'svc-packages', 'gal-auto', 'proc-timeline', 'about-band', 'faq-split', 'cta-giant'], foot: 'footer-big', w: { 'proc-timeline': 'inset' } },
+    craft:      { h: 'Clean, fluffy, happy dogs.',       hero: 'hero-collage',  badge: true, order: ['marquee', 'svc-cards', 'gal-masonry', 'about-letter', 'rev-cards', 'contact-cards'], foot: 'footer-center', w: { 'gal-masonry': 'inset', 'about-letter': 'narrow' } },
+    gallery:    { h: 'Light, space and people.',         hero: 'hero-mosaic',   order: ['gal-masonry', 'about-quote', 'svc-numbered', 'gal-duo', 'cta-split'], foot: 'footer-strip', w: { 'gal-masonry': 'full', 'gal-duo': 'full', 'svc-numbered': 'narrow' } },
+    scandi:     { h: 'Calm care for the whole family.',  hero: 'hero-circle',   order: ['svc-checklist', 'about-values', 'proc-timeline', 'faq-accordion', 'contact-hours'], foot: 'footer-strip', w: { 'about-values': 'inset', 'proc-timeline': 'narrow' } },
+    trust:      { h: 'Leaky pipe? We come today.',       hero: 'hero-sideband', order: ['trust-strip', 'svc-cards', 'proc-cards', 'about-band', 'rev-cards', 'faq-split', 'cta-boxed'], foot: 'footer-columns', w: { 'svc-cards': 'wide', 'rev-cards': 'inset' } },
   };
 
   const PH = 'ph';
@@ -76,6 +76,36 @@
     'contact-hours': () => ({ kicker: 'Contact', title: 'Come and see us', intro: 'One line about where you are and how to get there.', address: 'Street and number, town', phone: '+00 000 000 000', email: 'hello@yourbusiness.com', cta: CTA, hours: [['Monday to Friday', '9:00 – 18:00'], ['Saturday', '9:00 – 13:00'], ['Sunday', 'Closed']] }),
     'contact-band': () => ({ title: 'Ready when you are.', lead: 'One sentence that invites people to book, call or visit.', cta: CTA, cta2: { label: 'Call us' }, address: 'Street and number, town', phone: '+00 000 000 000', hours: 'Mon–Fri 9–18' }),
     'contact-photo': () => ({ kicker: 'Contact', title: 'Come and see us', intro: 'One line about where you are and how to get there.', address: 'Street and number, town', phone: '+00 000 000 000', email: 'hello@yourbusiness.com', hours: [['Monday to Friday', '9:00 – 18:00'], ['Saturday', '9:00 – 13:00']], cta: CTA, photo: PH, alt: 'Photo of your place' }),
+    'trust-strip': () => ({ items: ['A short promise', 'Another reason to trust you', 'How fast you reply', 'Where you work'] }),
+    'svc-numbered': () => ({ id: 'services', kicker: 'Services', title: 'What you can book', intro: 'A numbered list reads fast. Lead with what people ask for most.', items: [...SVC3, { name: 'Your fourth service', desc: 'Add or remove rows to match what you offer.', price: 'From €00' }] }),
+    'svc-bento': () => ({ id: 'services', kicker: 'Services', title: 'What you can book', items: [
+      { name: 'Your main service', desc: 'The thing most people come for, with a photo behind it.', price: 'From €00', photo: PH, alt: 'Photo of the main service' },
+      { name: 'Your second service', desc: 'One or two lines about it.', price: 'From €00' },
+      { name: 'Third service', desc: 'Short and clear.' },
+      { name: 'Fourth service', desc: 'Short and clear.' },
+    ] }),
+    'svc-checklist': () => ({ id: 'services', kicker: 'Services', title: 'What you get', intro: 'Four to six things you do, each with one plain line.', cta: CTA, items: [
+      { name: 'Your first service', desc: 'What it is and who it helps.' }, { name: 'Your second service', desc: 'What it is and who it helps.' },
+      { name: 'Your third service', desc: 'What it is and who it helps.' }, { name: 'Your fourth service', desc: 'What it is and who it helps.' },
+    ] }),
+    'svc-menu': () => ({ id: 'services', kicker: 'Menu', title: 'What we make', intro: 'Name, one short line, price. Group it the way people order.', groups: [
+      { name: 'First group', items: [{ name: 'Something you make', desc: 'One short line about it.', price: '€0' }, { name: 'Another favourite', desc: 'One short line about it.', price: '€0' }, { name: 'A third thing', price: '€0' }] },
+      { name: 'Second group', items: [{ name: 'Something you make', desc: 'One short line about it.', price: '€0' }, { name: 'Another favourite', price: '€0' }, { name: 'A bigger one to share', desc: 'Say how many it serves.', price: '€00' }] },
+    ], foot: 'Add a note about allergies, seasons or ordering ahead.' }),
+    'about-twocol': () => ({ id: 'about', kicker: 'About', title: 'One sentence that says who you are and why you do this.', paras: ['Tell your story in a few sentences: why you started, what you care about and what makes you different.', 'Then say what a visitor can expect when they come to you for the first time.'], sign: 'Your name, owner' }),
+    'about-wide': () => ({ id: 'about', kicker: 'About', title: 'Who is behind it', paras: ['Tell your story in a few sentences: why you started and what you care about.', 'Say what a first visit is like.'], sign: 'Your name, owner', photo: PH, alt: 'Photo of your place or team' }),
+    'about-values': () => ({ id: 'about', kicker: 'Why us', title: 'What you can count on', items: [{ name: 'Something you promise', text: 'One line that explains it.' }, { name: 'How you work', text: 'One line that explains it.' }, { name: 'What makes you different', text: 'One line that explains it.' }] }),
+    'proc-cards': () => ({ id: 'process', kicker: 'How it works', title: 'Three easy steps', steps: STEPS }),
+    'gal-masonry': () => ({ id: 'gallery', kicker: 'Gallery', title: 'Show your best work', intro: 'Six photos: your place, your work, your people.', photos: [1, 2, 3, 4, 5, 6].map((n) => ({ photo: PH, alt: 'Gallery photo ' + n })) }),
+    'gal-auto': () => ({ id: 'gallery', kicker: 'Gallery', title: 'Show your best work', photos: [1, 2, 3, 4, 5, 6].map((n) => ({ photo: PH, alt: 'Gallery photo ' + n, cap: 'A short caption' })) }),
+    'gal-duo': () => ({ id: 'gallery', kicker: 'Gallery', title: 'Two photos that say it all', photos: [{ photo: PH, alt: 'Large photo', cap: 'A short caption' }, { photo: PH, alt: 'Second photo', cap: 'A short caption' }] }),
+    'rev-cards': () => ({ id: 'reviews', kicker: 'What customers say', title: 'Kind words', items: [1, 2, 3].map(() => ({ text: 'Add a short review from a real customer here.', by: 'Customer name · what they booked' })), note: 'Tip: copy reviews from your Google profile, with permission.' }),
+    'rev-center': () => ({ id: 'reviews', kicker: 'What customers say', text: 'Add a short review from a real customer here. One or two honest sentences work best.', by: 'Customer name · what they booked', note: 'Tip: copy a review from your Google profile, with permission.' }),
+    'faq-cards': () => ({ id: 'faq', kicker: 'Questions', title: 'Good to know', items: FAQ }),
+    'cta-boxed': () => ({ title: 'Ready when you are.', lead: 'One sentence that invites people to book, call or visit.', cta: CTA, cta2: { label: 'Call us' }, info: 'Street and number, town · +00 000 000 000 · Mon–Fri 9–18' }),
+    'cta-split': () => ({ kicker: 'Contact', title: 'Ready when you are.', lead: 'One sentence that invites people to book, call or visit.', cta: CTA, cta2: { label: 'Call us' }, info: 'Street and number, town · +00 000 000 000', photo: PH, alt: 'Photo of your place' }),
+    'cta-giant': () => ({ title: 'Ready when you are.', cta: CTA, cta2: { label: 'Call us' }, info: 'Street and number, town · +00 000 000 000 · Mon–Fri 9–18' }),
+    'contact-cards': () => ({ kicker: 'Contact', title: 'Come and see us', phone: '+00 000 000 000', phoneNote: 'When you pick up', email: 'hello@yourbusiness.com', emailNote: 'How fast you reply', address: 'Street and number, town', hours: 'Mon–Fri 9–18 · Sat 9–13', cta: CTA }),
   };
 
   function hero(block, h, s) {
@@ -96,8 +126,8 @@
       const sections = [
         { block: 'nav', c: { brand: 'Brand', links: LINKS, cta: CTA } },
         { block: s.hero, c: hero(s.hero, s.h, s) },
-        ...s.order.map((b) => ({ block: b, c: { ...SECTIONS[b](), ...(s.ghost && /^about-(band|quote)$/.test(b) ? { ghost: s.ghost } : {}) } })),
-        { block: 'footer', c: { brand: 'Brand', text: 'One line about what you do and where.', links: LINKS, small: 'Street and number, town · +00 000 000 000' } },
+        ...s.order.map((b) => ({ block: b, w: s.w && s.w[b], c: { ...SECTIONS[b](), ...(s.ghost && /^about-(band|quote)$/.test(b) ? { ghost: s.ghost } : {}) } })),
+        { block: s.foot || 'footer', c: { brand: 'Brand', text: 'One line about what you do and where.', links: LINKS, small: 'Street and number, town · +00 000 000 000', cols: [{ title: 'Visit', lines: ['Street and number', 'Town'] }, { title: 'Contact', lines: ['+00 000 000 000', 'hello@yourbusiness.com'] }] } },
       ];
       return {
         id: 'style-' + style.id, name: style.name, style: style.id, kind: 'style',

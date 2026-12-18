@@ -11,7 +11,8 @@ globalThis.SBAI_STYLE_DECK = SBAI_STYLE_DECK;
 require('./looks.js');
 const SBST = require('./blocks.js');
 const W = require('./wireframes.js');
-const T = [...W.build(SBAI_STYLE_DECK), ...require('./templates.js'), ...require('./templates2.js')];
+const V = require('./variety.js');
+const T = [...W.build(SBAI_STYLE_DECK), ...[...require('./templates.js'), ...require('./templates2.js'), ...require('./templates3.js')].map(V.apply)];
 
 const photos = {};
 for (const f of fs.readdirSync(path.join(here, 'photos'))) {
@@ -21,7 +22,7 @@ for (const f of fs.readdirSync(path.join(here, 'photos'))) {
 const index = [];
 for (const t of T) {
   const style = SBAI_STYLE_DECK.find((s) => s.id === t.style);
-  const html = SBST.renderDocument(t, { style, palette: style.palettes[0], fonts: style.fonts[0] }, t.kind === 'style' ? W.PHOTOS : photos);
+  const html = SBST.renderDocument(t, { style, palette: style.palettes[t.p || 0], fonts: style.fonts[t.f || 0] }, t.kind === 'style' ? W.PHOTOS : photos);
   const dir = path.join('starter', t.id);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), html);
