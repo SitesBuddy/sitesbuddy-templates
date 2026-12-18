@@ -23,7 +23,8 @@ Widths: each style has its own page width (`--wrap`); a section can be `w: 'narr
 set of their style.
 
 Build: `node scripts/starter/build.js` (writes `starter/<id>/` and `starter.json`),
-make `preview.webp` (480x600, top of the page), then run
+make `preview.webp` (480x600, top of the page) and `preview-tall.webp`
+(`node scripts/starter/tall-previews.js <id>`, whole page 400px wide, for the Library hover preview), then run
 `python3 scripts/check_templates.py` and state the result in the PR.
 No invented reviews, awards or numbers in template text.
 
