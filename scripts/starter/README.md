@@ -14,3 +14,7 @@ Build: `node scripts/starter/build.js` (writes `starter/<id>/` and `starter.json
 make `preview.webp` (480x600, top of the page), then run
 `python3 scripts/check_templates.py` and state the result in the PR.
 No invented reviews, awards or numbers in template text.
+
+## Style Starter Templates (wireframes.js)
+
+One page per style in the style deck (`style-<id>`), not tied to any business. Placeholder text says what goes where; photo slots are SVG placeholders (`data:image/svg+xml`) that the page CSS tints in the page colours. They appear in starter.json with `"kind": "style"` and no thumbnail: the extension shows them as live style cards (colours + fonts switch on the card, "Use this" opens the page with that look). The yoga, gym and golf pages keep their own Library categories.

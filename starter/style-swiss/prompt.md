@@ -1,0 +1,4 @@
+# Swiss Clean
+
+Starter Template in the "Swiss Clean" style. All text is placeholder text that says what goes where; replace every bit of it with real content for the user's business. Replace every placeholder photo (src starts with data:image/svg+xml) by setting data-sbai-image-query with 2 to 5 English search words for that spot.
+The page is a SitesBuddy Starter Template: its design runs on the CSS variables in the style attribute of <main class="sb-page">. Keep that element, its data-sb-* attributes and the variables as they are unless the user asks for a different look. Write plain, warm, specific copy. Never invent reviews, awards or numbers.
