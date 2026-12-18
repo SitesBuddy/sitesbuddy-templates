@@ -278,10 +278,11 @@
 .sb-hero-bento .sb-badge{top:auto;bottom:-22px;right:22px}
 .sb-hero-collage .sb-wrap{position:relative}
 .sb-hero-collage .sb-badge{top:auto;right:auto;left:clamp(0px,1cqi,16px);bottom:-14px}
-@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;bottom:auto;top:-30px}}
+@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;top:auto;bottom:-24px}}
 
 .sb-has-ghost{position:relative;overflow:hidden;isolation:isolate}
-.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(7rem,4rem + 18cqi,19rem);line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
+@container (max-width:600px){.sb-page .sb-has-ghost{padding-bottom:calc(var(--pad) + 22cqi)}}
+.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:min(clamp(7rem,4rem + 18cqi,19rem),calc(150cqi / var(--n,6)));line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
 
 .sb-btn{gap:0}
 .sb-btn:not(.sb-ghost)::after{content:"→";display:inline-block;max-width:0;overflow:hidden;opacity:0;transition:max-width .2s,margin .2s,opacity .2s}
@@ -343,6 +344,8 @@
 .sb-sb-2{grid-column:span 2;background:var(--accent);color:var(--accent-ink)}
 .sb-sb-2 .sb-sb-body p{color:color-mix(in srgb,var(--accent-ink) 82%,transparent)}
 .sb-sb-5{grid-column:span 2}
+.sb-sb-5:last-child{grid-column:1/-1}
+.sb-sb-6:last-child{grid-column:span 2}
 .sb-sb-ph{color:#fff}
 .sb-sb-ph>img{position:absolute;inset:0;z-index:-1;transition:transform .5s}
 .sb-sb-ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,0) 62%)}
@@ -453,6 +456,7 @@
 a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-cc-k{margin:0 0 30px;font-weight:600;color:var(--accent-text,var(--accent))}
 .sb-cc-v{margin:0;font-family:var(--fh);font-weight:var(--hw);font-size:1.3rem;line-height:1.3;overflow-wrap:anywhere}
+.sb-cc-mail{overflow-wrap:break-word;font-size:clamp(1.05rem,.9rem + .5cqi,1.3rem)}
 .sb-cc-s{margin:8px 0 0;color:var(--muted);font-size:.95rem}
 .sb-cc-main{background:var(--accent);color:var(--accent-ink)}
 .sb-cc-main .sb-cc-k,.sb-cc-main .sb-cc-s{color:color-mix(in srgb,var(--accent-ink) 80%,transparent)}
@@ -463,13 +467,14 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-fb-top .sb-ft-text{margin:0}
 .sb-fb-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .sb-fb-links a{text-decoration:none;color:color-mix(in srgb,var(--inv-ink) 82%,transparent)}
-.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:clamp(4rem,1rem + 16cqi,15rem);line-height:.86;white-space:nowrap;padding-bottom:.02em}
+.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:min(clamp(4rem,1rem + 16cqi,15rem),calc(140cqi / var(--n,8)));line-height:.86;white-space:nowrap;padding-bottom:.02em}
 @container (max-width:760px){.sb-fb-top{grid-template-columns:1fr}}
 
 .sb-fcols{padding:64px 0 28px}
 .sb-fc-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
 .sb-fc-t{margin:0 0 12px;font-weight:600;font-size:.9rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 .sb-fcols .sb-ft-text{margin:0 0 6px}
+.sb-footer .sb-ft-text,.sb-footer .sb-ft-small,.sb-page a[href^="mailto:"]{overflow-wrap:break-word}
 .sb-fc-small{margin:48px 0 0;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--inv-ink) 16%,transparent);font-size:.88rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 @container (max-width:760px){.sb-fc-grid{grid-template-columns:1fr 1fr}.sb-fc-grid>div:first-child{grid-column:1 / -1}}
 
@@ -701,7 +706,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-khf-note{position:absolute;right:2%;top:2%;max-width:15ch;margin:0;font-family:var(--fh),serif;font-size:1.15rem;line-height:1.2;transform:rotate(4deg);text-align:right}
 .sb-khf .sb-kd-ar{width:90px;right:16%;top:13%;transform:scaleX(-1) rotate(-20deg)}
 .sb-khf-ic{position:absolute;left:52%;top:-2%;width:64px!important;height:64px!important;transform:rotate(12deg)}
-@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}}
+@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}.sb-khf-ic{left:34%;top:-4%;width:48px!important;height:48px!important}}
 
 /* Two crossing ribbons */
 .sb-kribbons{position:relative;height:150px;overflow:hidden;margin:-10px 0}
@@ -873,7 +878,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-kfoot-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .sb-kfoot-links a{text-decoration:none;opacity:.85}
 .sb-kfoot-links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
-.sb-kfoot-word{margin:clamp(24px,4cqi,40px) 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:clamp(3.4rem,13cqi,11rem);line-height:.85;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--inv-ink) 45%,transparent)}
+.sb-kfoot-word{margin:clamp(24px,4cqi,40px) 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:min(clamp(3.4rem,13cqi,11rem),calc(140cqi / var(--n,8)));line-height:.85;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--inv-ink) 45%,transparent)}
 .sb-kfoot-small{margin:18px 0 0;font-size:.85rem;opacity:.65}
 
 @media (prefers-reduced-motion:reduce){.sb-kseal,.sb-krb>div{animation:none}.sb-ks-card,.sb-kw figure,.sb-kb-ic,.sb-km-art>svg,.sb-ktt-c{transition:none}}
@@ -887,8 +892,8 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 <section id="about" class="sb-section sb-quote"><div class="sb-wrap"><p class="sb-kicker">Our story</p><blockquote class="sb-bigquote">We got tired of food that had been on a truck for three days. So we started growing our own, and then our neighbours wanted some too.</blockquote><p class="sb-qby">Tom and Aoife, Greenfield Farm</p></div></section>
 <section id="reviews" class="sb-section sb-rcards"><div class="sb-wrap"><div class="sb-head"><p class="sb-kicker">What customers say</p><h2 class="sb-h2">From the farm gate</h2></div><div class="sb-rc"><figure><blockquote>Add a short review from a real customer here.</blockquote><figcaption>Customer name · village</figcaption></figure><figure><blockquote>Add a short review from a real customer here.</blockquote><figcaption>Customer name · village</figcaption></figure><figure><blockquote>Add a short review from a real customer here.</blockquote><figcaption>Customer name · village</figcaption></figure></div><p class="sb-note">Tip: copy a review from your Google profile, with permission.</p></div></section>
 <section id="faq" class="sb-section sb-faqsplit"><div class="sb-wrap"><div class="sb-fs-side"><p class="sb-kicker">Questions</p><h2 class="sb-h2">How the farm box works</h2><a class="sb-btn" href="#contact">Order this week’s box</a></div><div class="sb-fs-list"><div class="sb-fs-item"><h3 class="sb-h3">How do I order?</h3><p>Email or message us your list before midnight on Thursday. Pick anything from this week’s list, in any amount, and tell us your name and phone number. You get a short reply to confirm, and if something sells out we tell you before Saturday.</p></div><div class="sb-fs-item"><h3 class="sb-h3">When and where do I pick up?</h3><p>Every Saturday between 8:00 and 12:00 at the farm gate on Farm Lane. Your order waits in a labelled bag with your name on it. If you cannot make it, a neighbour or friend can collect it for you: just tell us their name.</p></div><div class="sb-fs-item"><h3 class="sb-h3">How do I pay?</h3><p>You pay at the gate when you collect, by card or cash. There is no subscription and no minimum order, so you only buy what you want each week.</p></div><div class="sb-fs-item"><h3 class="sb-h3">Why does the list change every week?</h3><p>Because we only sell what is ready in our fields. Everything is picked on Friday morning or on the morning of pickup, so the list follows the seasons: salads and greens in spring, tomatoes and courgettes in summer, squash and roots in autumn.</p></div><div class="sb-fs-item"><h3 class="sb-h3">Do you use sprays or chemicals?</h3><p>We grow without synthetic pesticides or fertilisers, using compost, crop rotation and a lot of hand weeding. We are a small farm and not certified organic, but you are welcome to walk around the fields on a Saturday and ask us anything.</p></div></div></div></section>
-<section id="contact" class="sb-section sb-ccards"><div class="sb-wrap"><div class="sb-head sb-head-c"><p class="sb-kicker">Order</p><h2 class="sb-h2">Order this week’s harvest.</h2><p class="sb-intro">Orders close Thursday midnight. Pay at the gate.</p></div><div class="sb-cc"><a class="sb-cc-t" href="tel:+353870000000"><p class="sb-cc-k">Call</p><p class="sb-cc-v">+353 87 000 0000</p><p class="sb-cc-s">Call or WhatsApp</p></a><a class="sb-cc-t" href="mailto:farm@greenfield.ie"><p class="sb-cc-k">Write</p><p class="sb-cc-v">farm@greenfield.ie</p><p class="sb-cc-s">Email your order</p></a><div class="sb-cc-t sb-cc-main"><p class="sb-cc-k">Visit</p><p class="sb-cc-v">123 Farm Lane, Millbrook</p><p class="sb-cc-s">Pickup Saturday 8:00 – 12:00</p><a class="sb-btn" href="#contact">Email your order</a></div></div></div></section>
-<footer class="sb-footer sb-fbig"><div class="sb-wrap"><div class="sb-fb-top"><p class="sb-ft-text">Vegetables and eggs from our farm, every Saturday.</p><nav class="sb-fb-links"><a href="#services">This week</a><a href="#process">How it works</a><a href="#about">Our story</a><a href="#contact">Order</a></nav><p class="sb-ft-text">123 Farm Lane, Millbrook · farm@greenfield.ie</p></div><p class="sb-fb-word" aria-hidden="true">Greenfield</p></div></footer>
+<section id="contact" class="sb-section sb-ccards"><div class="sb-wrap"><div class="sb-head sb-head-c"><p class="sb-kicker">Order</p><h2 class="sb-h2">Order this week’s harvest.</h2><p class="sb-intro">Orders close Thursday midnight. Pay at the gate.</p></div><div class="sb-cc"><a class="sb-cc-t" href="tel:+353875550182"><p class="sb-cc-k">Call</p><p class="sb-cc-v">+353 87 555 0182</p><p class="sb-cc-s">Call or WhatsApp</p></a><a class="sb-cc-t" href="mailto:farm@greenfield.ie"><p class="sb-cc-k">Write</p><p class="sb-cc-v sb-cc-mail">farm<wbr>@greenfield.ie</p><p class="sb-cc-s">Email your order</p></a><div class="sb-cc-t sb-cc-main"><p class="sb-cc-k">Visit</p><p class="sb-cc-v">123 Farm Lane, Millbrook</p><p class="sb-cc-s">Pickup Saturday 8:00 – 12:00</p><a class="sb-btn" href="#contact">Email your order</a></div></div></div></section>
+<footer class="sb-footer sb-fbig"><div class="sb-wrap"><div class="sb-fb-top"><p class="sb-ft-text">Vegetables and eggs from our farm, every Saturday.</p><nav class="sb-fb-links"><a href="#services">This week</a><a href="#process">How it works</a><a href="#about">Our story</a><a href="#contact">Order</a></nav><p class="sb-ft-text">123 Farm Lane, Millbrook · farm<wbr>@greenfield.ie</p></div><p class="sb-fb-word" aria-hidden="true" style="--n:10">Greenfield</p></div></footer>
 </main>
 <script>(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a,.sb-kn-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();</script>
 </body></html>

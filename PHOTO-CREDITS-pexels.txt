@@ -79,3 +79,35 @@ starter/floristry--1.webp, https://www.pexels.com/photo/female-florists-arrangin
 starter/floristry--2.webp, https://www.pexels.com/photo/florist-workshop-creating-beautiful-flower-arrangements-38506764/, Pew Nguyen
 starter/floristry--3.webp, https://www.pexels.com/photo/person-s-hand-near-flowers-1458282/, Adrienn
 starter/open-air-gym--hero-group.webp, https://www.pexels.com/photo/people-jogging-in-place-6150627/, AirFit
+starter/cafe--4.webp, https://www.pexels.com/photo/artisan-bakery-interior-with-freshly-baked-bread-29380155/, Valeria Boltneva
+starter/cafe--5.webp, https://www.pexels.com/photo/rustic-bread-display-on-wooden-shelves-35993723/, wal_ 172619
+starter/cafe--6.webp, https://www.pexels.com/photo/barista-using-coffee-machine-in-cafe-13735849/, Mizuno K
+starter/floristry--4.webp, https://www.pexels.com/photo/happy-ethnic-florist-wrapping-bouquet-in-paper-5409690/, Amina Filkins
+starter/floristry--5.webp, https://www.pexels.com/photo/women-holding-bouquet-of-flowers-12074473/, Anastasia Koren
+starter/floristry--6.webp, https://www.pexels.com/photo/focused-florists-working-in-creative-floral-shop-5414007/, Amina Filkins
+starter/public-golf-club--3.webp, https://www.pexels.com/photo/cottage-on-grassy-hill-near-golf-course-under-cloudless-blue-sky-6871281/, Matt Barnard
+starter/public-golf-club--4.webp, https://www.pexels.com/photo/a-golf-cart-parked-beside-a-golf-field-6360039/, Magda Ehlers
+starter/vet--4.webp, https://www.pexels.com/photo/veterinarian-combing-a-small-dog-6816848/, Gustavo Fring
+starter/vet--5.webp, https://www.pexels.com/photo/terrier-dog-being-groomed-by-a-professional-groomer-6131149/, Tima Miroshnichenko
+starter/vet--6.webp, https://www.pexels.com/photo/man-checking-on-a-dog-7468978/, Mikhail Nilov
+starter/club--4.webp, https://www.pexels.com/photo/a-man-in-blue-shirt-coaching-a-group-of-kids-standing-on-a-soccer-field-8941613/, Kampus Production
+starter/plumber--4.webp, https://www.pexels.com/photo/professional-plumber-installing-a-radiator-pipe-29226620/, Sergei Starostin
+starter/modern-restaurant--6.webp, https://www.pexels.com/photo/person-holding-pastry-dishes-on-white-ceramic-plates-262978/, Pixabay
+starter/event-workshop--3.webp, https://www.pexels.com/photo/man-in-black-blazer-having-a-presentation-8761327/, Pavel Danilyuk
+starter/hiphop--4.webp, https://www.pexels.com/photo/women-posing-near-the-window-10264562/, cottonbro studio
+starter/hiphop--5.webp, https://www.pexels.com/photo/people-dancing-inside-the-room-5935969/, David Awokoya
+starter/ballet--4.webp, https://www.pexels.com/photo/girls-n-pink-dress-practicing-ballet-in-the-studio-6753535/, cottonbro studio
+starter/ballet--5.webp, https://www.pexels.com/photo/little-girls-on-a-ballet-class-5635564/, Gustavo Fring
+starter/personal-trainer--3.webp, https://www.pexels.com/photo/strong-sportsman-doing-exercises-with-instructor-5646004/, Justin L U C K
+starter/photowalk--4.webp, https://www.pexels.com/photo/elderly-tourists-taking-pictures-with-cameras-17428146/, Lisa Fotios
+starter/photowalk--5.webp, https://www.pexels.com/photo/photographer-taking-photos-standing-with-the-group-17547736/, Heber Vazquez
+starter/pottery--4.webp, https://www.pexels.com/photo/diverse-group-engaged-in-pottery-workshop-40895264/, Vitaly Gariev
+starter/pottery--5.webp, https://www.pexels.com/photo/hands-on-pottery-class-with-experienced-instructor-40618664/, Рибченко Анастасия
+starter/pottery--6.webp, https://www.pexels.com/photo/pottery-class-with-students-sculpting-ceramics-40895300/, Vitaly Gariev
+starter/salsa--4.webp, https://www.pexels.com/photo/band-playing-music-and-a-couple-dancing-11605478/, Mehmet Turgut  Kirkgoz
+starter/salsa--5.webp, https://www.pexels.com/photo/woman-and-man-dancing-under-light-2188012/, Marko Zirdum
+starter/swing--4.webp, https://www.pexels.com/photo/happy-man-and-woman-dancing-holding-hands-outdoors-15641379/, Joel Santos
+starter/swing--5.webp, https://www.pexels.com/photo/couple-dancing-on-a-parquet-10273381/, cottonbro studio
+starter/vet--7.webp, https://www.pexels.com/photo/a-dog-at-the-clinic-6235650/, Tima Miroshnichenko
+starter/vet--8.webp, https://www.pexels.com/photo/man-holding-dog-while-talking-to-a-woman-6235124/, Tima Miroshnichenko
+starter/vet--9.webp, https://www.pexels.com/photo/terrier-dog-being-groomed-by-a-professional-groomer-6131008/, Tima Miroshnichenko

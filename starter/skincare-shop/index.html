@@ -278,10 +278,11 @@
 .sb-hero-bento .sb-badge{top:auto;bottom:-22px;right:22px}
 .sb-hero-collage .sb-wrap{position:relative}
 .sb-hero-collage .sb-badge{top:auto;right:auto;left:clamp(0px,1cqi,16px);bottom:-14px}
-@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;bottom:auto;top:-30px}}
+@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;top:auto;bottom:-24px}}
 
 .sb-has-ghost{position:relative;overflow:hidden;isolation:isolate}
-.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(7rem,4rem + 18cqi,19rem);line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
+@container (max-width:600px){.sb-page .sb-has-ghost{padding-bottom:calc(var(--pad) + 22cqi)}}
+.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:min(clamp(7rem,4rem + 18cqi,19rem),calc(150cqi / var(--n,6)));line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
 
 .sb-btn{gap:0}
 .sb-btn:not(.sb-ghost)::after{content:"→";display:inline-block;max-width:0;overflow:hidden;opacity:0;transition:max-width .2s,margin .2s,opacity .2s}
@@ -343,6 +344,8 @@
 .sb-sb-2{grid-column:span 2;background:var(--accent);color:var(--accent-ink)}
 .sb-sb-2 .sb-sb-body p{color:color-mix(in srgb,var(--accent-ink) 82%,transparent)}
 .sb-sb-5{grid-column:span 2}
+.sb-sb-5:last-child{grid-column:1/-1}
+.sb-sb-6:last-child{grid-column:span 2}
 .sb-sb-ph{color:#fff}
 .sb-sb-ph>img{position:absolute;inset:0;z-index:-1;transition:transform .5s}
 .sb-sb-ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,0) 62%)}
@@ -453,6 +456,7 @@
 a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-cc-k{margin:0 0 30px;font-weight:600;color:var(--accent-text,var(--accent))}
 .sb-cc-v{margin:0;font-family:var(--fh);font-weight:var(--hw);font-size:1.3rem;line-height:1.3;overflow-wrap:anywhere}
+.sb-cc-mail{overflow-wrap:break-word;font-size:clamp(1.05rem,.9rem + .5cqi,1.3rem)}
 .sb-cc-s{margin:8px 0 0;color:var(--muted);font-size:.95rem}
 .sb-cc-main{background:var(--accent);color:var(--accent-ink)}
 .sb-cc-main .sb-cc-k,.sb-cc-main .sb-cc-s{color:color-mix(in srgb,var(--accent-ink) 80%,transparent)}
@@ -463,13 +467,14 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-fb-top .sb-ft-text{margin:0}
 .sb-fb-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .sb-fb-links a{text-decoration:none;color:color-mix(in srgb,var(--inv-ink) 82%,transparent)}
-.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:clamp(4rem,1rem + 16cqi,15rem);line-height:.86;white-space:nowrap;padding-bottom:.02em}
+.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:min(clamp(4rem,1rem + 16cqi,15rem),calc(140cqi / var(--n,8)));line-height:.86;white-space:nowrap;padding-bottom:.02em}
 @container (max-width:760px){.sb-fb-top{grid-template-columns:1fr}}
 
 .sb-fcols{padding:64px 0 28px}
 .sb-fc-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
 .sb-fc-t{margin:0 0 12px;font-weight:600;font-size:.9rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 .sb-fcols .sb-ft-text{margin:0 0 6px}
+.sb-footer .sb-ft-text,.sb-footer .sb-ft-small,.sb-page a[href^="mailto:"]{overflow-wrap:break-word}
 .sb-fc-small{margin:48px 0 0;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--inv-ink) 16%,transparent);font-size:.88rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 @container (max-width:760px){.sb-fc-grid{grid-template-columns:1fr 1fr}.sb-fc-grid>div:first-child{grid-column:1 / -1}}
 
@@ -701,7 +706,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-khf-note{position:absolute;right:2%;top:2%;max-width:15ch;margin:0;font-family:var(--fh),serif;font-size:1.15rem;line-height:1.2;transform:rotate(4deg);text-align:right}
 .sb-khf .sb-kd-ar{width:90px;right:16%;top:13%;transform:scaleX(-1) rotate(-20deg)}
 .sb-khf-ic{position:absolute;left:52%;top:-2%;width:64px!important;height:64px!important;transform:rotate(12deg)}
-@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}}
+@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}.sb-khf-ic{left:34%;top:-4%;width:48px!important;height:48px!important}}
 
 /* Two crossing ribbons */
 .sb-kribbons{position:relative;height:150px;overflow:hidden;margin:-10px 0}
@@ -873,7 +878,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-kfoot-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .sb-kfoot-links a{text-decoration:none;opacity:.85}
 .sb-kfoot-links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
-.sb-kfoot-word{margin:clamp(24px,4cqi,40px) 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:clamp(3.4rem,13cqi,11rem);line-height:.85;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--inv-ink) 45%,transparent)}
+.sb-kfoot-word{margin:clamp(24px,4cqi,40px) 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:min(clamp(3.4rem,13cqi,11rem),calc(140cqi / var(--n,8)));line-height:.85;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--inv-ink) 45%,transparent)}
 .sb-kfoot-small{margin:18px 0 0;font-size:.85rem;opacity:.65}
 
 @media (prefers-reduced-motion:reduce){.sb-kseal,.sb-krb>div{animation:none}.sb-ks-card,.sb-kw figure,.sb-kb-ic,.sb-km-art>svg,.sb-ktt-c{transition:none}}
@@ -889,7 +894,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 <section id="reviews" class="sb-section sb-rcards"><div class="sb-wrap"><div class="sb-head"><p class="sb-kicker">Notes from bathroom shelves</p><h2 class="sb-h2">The routine people finish.</h2></div><div class="sb-rc"><figure><blockquote>Add a short review from a real customer here.</blockquote><figcaption>Customer name</figcaption></figure><figure><blockquote>Add a short review from a real customer here.</blockquote><figcaption>Customer name</figcaption></figure><figure><blockquote>Add a short review from a real customer here.</blockquote><figcaption>Customer name</figcaption></figure></div><p class="sb-note">Tip: copy a review from your Google profile, with permission.</p></div></section>
 <section id="faq" class="sb-section sb-faq"><div class="sb-wrap"><div class="sb-head"><p class="sb-kicker">Questions</p><h2 class="sb-h2">Good to know before you order</h2></div><div class="sb-acc"><details open><summary>Which product should I start with?</summary><p>If you are not sure, start with the Cloud Rest Cream: it suits almost every skin type and is gentle enough for reactive skin. If your skin feels tight after washing, add the Soft Start Cleansing Balm. Or send us one sentence about how your skin feels, and we will reply with a short routine for free.</p></details><details><summary>Is it suitable for sensitive or reactive skin?</summary><p>Our formulas are short and fragrance-free, and we print every ingredient with the reason it is there. That said, every skin is different. Try a small amount on the inside of your arm for two days before using it on your face, especially if you react easily.</p></details><details><summary>How long does a jar last once opened?</summary><p>Because we make small batches without harsh preservatives, use each product within six months of opening. A jar of cream used morning and evening lasts about two months, the face oil about three months, and the balm about two months.</p></details><details><summary>How fast is delivery?</summary><p>We pack orders by hand and send them within two working days. Delivery is free on orders over $45. You get a tracking link by email as soon as your parcel leaves our workshop.</p></details><details><summary>What if a product does not suit me?</summary><p>Tell us within 30 days and we will refund you, even if the jar is opened. We would also like to hear how your skin reacted, so we can suggest something that works better, or tell you honestly if our products are not the right fit.</p></details></div></div></section>
 <section id="contact" class="sb-section sb-cboxed"><div class="sb-wrap"><div class="sb-cbx"><div><h2 class="sb-h2">Tell us how your skin feels at 3 p.m.</h2><p class="sb-lead">Send one sentence about your skin and what you use now. We reply with a short routine and tell you which product you can skip.</p></div><div class="sb-row"><a class="sb-btn" href="#contact">Ask for my routine</a></div><p class="sb-cbx-info">Free routine note · reply within two working days · no purchase needed</p></div></div></section>
-<footer class="sb-fcenter"><div class="sb-wrap"><p class="sb-brand">Wildwell Natural Skincare</p><p class="sb-fce-text">Small-batch skin care, made in Utrecht.</p><nav class="sb-fce-links"><a href="#services">Find your routine</a><a href="#shop">Shop</a><a href="#about">Ingredients</a><a href="#contact">Ask us</a></nav><p class="sb-fce-small">hello@wildwell.nl</p></div></footer>
+<footer class="sb-fcenter"><div class="sb-wrap"><p class="sb-brand">Wildwell Natural Skincare</p><p class="sb-fce-text">Small-batch skin care, made in Utrecht.</p><nav class="sb-fce-links"><a href="#services">Find your routine</a><a href="#shop">Shop</a><a href="#about">Ingredients</a><a href="#contact">Ask us</a></nav><p class="sb-fce-small">hello<wbr>@wildwell.nl</p></div></footer>
 </main>
 <script>(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a,.sb-kn-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();</script>
 </body></html>

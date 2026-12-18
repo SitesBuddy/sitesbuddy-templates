@@ -278,10 +278,11 @@
 .sb-hero-bento .sb-badge{top:auto;bottom:-22px;right:22px}
 .sb-hero-collage .sb-wrap{position:relative}
 .sb-hero-collage .sb-badge{top:auto;right:auto;left:clamp(0px,1cqi,16px);bottom:-14px}
-@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;bottom:auto;top:-30px}}
+@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;top:auto;bottom:-24px}}
 
 .sb-has-ghost{position:relative;overflow:hidden;isolation:isolate}
-.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(7rem,4rem + 18cqi,19rem);line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
+@container (max-width:600px){.sb-page .sb-has-ghost{padding-bottom:calc(var(--pad) + 22cqi)}}
+.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:min(clamp(7rem,4rem + 18cqi,19rem),calc(150cqi / var(--n,6)));line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
 
 .sb-btn{gap:0}
 .sb-btn:not(.sb-ghost)::after{content:"→";display:inline-block;max-width:0;overflow:hidden;opacity:0;transition:max-width .2s,margin .2s,opacity .2s}
@@ -343,6 +344,8 @@
 .sb-sb-2{grid-column:span 2;background:var(--accent);color:var(--accent-ink)}
 .sb-sb-2 .sb-sb-body p{color:color-mix(in srgb,var(--accent-ink) 82%,transparent)}
 .sb-sb-5{grid-column:span 2}
+.sb-sb-5:last-child{grid-column:1/-1}
+.sb-sb-6:last-child{grid-column:span 2}
 .sb-sb-ph{color:#fff}
 .sb-sb-ph>img{position:absolute;inset:0;z-index:-1;transition:transform .5s}
 .sb-sb-ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,0) 62%)}
@@ -453,6 +456,7 @@
 a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-cc-k{margin:0 0 30px;font-weight:600;color:var(--accent-text,var(--accent))}
 .sb-cc-v{margin:0;font-family:var(--fh);font-weight:var(--hw);font-size:1.3rem;line-height:1.3;overflow-wrap:anywhere}
+.sb-cc-mail{overflow-wrap:break-word;font-size:clamp(1.05rem,.9rem + .5cqi,1.3rem)}
 .sb-cc-s{margin:8px 0 0;color:var(--muted);font-size:.95rem}
 .sb-cc-main{background:var(--accent);color:var(--accent-ink)}
 .sb-cc-main .sb-cc-k,.sb-cc-main .sb-cc-s{color:color-mix(in srgb,var(--accent-ink) 80%,transparent)}
@@ -463,13 +467,14 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-fb-top .sb-ft-text{margin:0}
 .sb-fb-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .sb-fb-links a{text-decoration:none;color:color-mix(in srgb,var(--inv-ink) 82%,transparent)}
-.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:clamp(4rem,1rem + 16cqi,15rem);line-height:.86;white-space:nowrap;padding-bottom:.02em}
+.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:min(clamp(4rem,1rem + 16cqi,15rem),calc(140cqi / var(--n,8)));line-height:.86;white-space:nowrap;padding-bottom:.02em}
 @container (max-width:760px){.sb-fb-top{grid-template-columns:1fr}}
 
 .sb-fcols{padding:64px 0 28px}
 .sb-fc-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
 .sb-fc-t{margin:0 0 12px;font-weight:600;font-size:.9rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 .sb-fcols .sb-ft-text{margin:0 0 6px}
+.sb-footer .sb-ft-text,.sb-footer .sb-ft-small,.sb-page a[href^="mailto:"]{overflow-wrap:break-word}
 .sb-fc-small{margin:48px 0 0;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--inv-ink) 16%,transparent);font-size:.88rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 @container (max-width:760px){.sb-fc-grid{grid-template-columns:1fr 1fr}.sb-fc-grid>div:first-child{grid-column:1 / -1}}
 
@@ -701,7 +706,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-khf-note{position:absolute;right:2%;top:2%;max-width:15ch;margin:0;font-family:var(--fh),serif;font-size:1.15rem;line-height:1.2;transform:rotate(4deg);text-align:right}
 .sb-khf .sb-kd-ar{width:90px;right:16%;top:13%;transform:scaleX(-1) rotate(-20deg)}
 .sb-khf-ic{position:absolute;left:52%;top:-2%;width:64px!important;height:64px!important;transform:rotate(12deg)}
-@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}}
+@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}.sb-khf-ic{left:34%;top:-4%;width:48px!important;height:48px!important}}
 
 /* Two crossing ribbons */
 .sb-kribbons{position:relative;height:150px;overflow:hidden;margin:-10px 0}
@@ -873,7 +878,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-kfoot-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .sb-kfoot-links a{text-decoration:none;opacity:.85}
 .sb-kfoot-links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
-.sb-kfoot-word{margin:clamp(24px,4cqi,40px) 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:clamp(3.4rem,13cqi,11rem);line-height:.85;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--inv-ink) 45%,transparent)}
+.sb-kfoot-word{margin:clamp(24px,4cqi,40px) 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:min(clamp(3.4rem,13cqi,11rem),calc(140cqi / var(--n,8)));line-height:.85;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--inv-ink) 45%,transparent)}
 .sb-kfoot-small{margin:18px 0 0;font-size:.85rem;opacity:.65}
 
 @media (prefers-reduced-motion:reduce){.sb-kseal,.sb-krb>div{animation:none}.sb-ks-card,.sb-kw figure,.sb-kb-ic,.sb-km-art>svg,.sb-ktt-c{transition:none}}
@@ -885,8 +890,8 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 <section id="services" class="sb-section sb-numbered"><div class="sb-wrap"><div class="sb-head sb-head-split"><p class="sb-kicker">Services</p><h2 class="sb-h2">Ways to work together</h2></div><ol class="sb-nb"><li><span class="sb-nb-n">01</span><div><h3 class="sb-h3">Home consultation</h3><p>Two hours at your place, notes the next day.</p></div><p class="sb-nb-price">$150</p></li><li><span class="sb-nb-n">02</span><div><h3 class="sb-h3">Colour and materials plan</h3><p>One room, samples included.</p></div><p class="sb-nb-price">$350</p></li><li><span class="sb-nb-n">03</span><div><h3 class="sb-h3">One room</h3><p>Layout, shopping list and 3D views.</p></div><p class="sb-nb-price">from $900</p></li><li><span class="sb-nb-n">04</span><div><h3 class="sb-h3">Full home</h3><p>Design and site visits during the works.</p></div><p class="sb-nb-price">on request</p></li></ol></div></section>
 <section id="process" class="sb-section sb-pcards"><div class="sb-wrap"><div class="sb-head"><p class="sb-kicker">Process</p><h2 class="sb-h2">How a project runs</h2></div><ol class="sb-pc"><li><span class="sb-pc-n">1</span><h3 class="sb-h3">Consultation</h3><p>We visit, listen and measure.</p></li><li><span class="sb-pc-n">2</span><h3 class="sb-h3">Design</h3><p>Two layout options, materials and a full price list.</p></li><li><span class="sb-pc-n">3</span><h3 class="sb-h3">Making it real</h3><p>We order, check deliveries and visit the site.</p></li></ol></div></section>
 <section id="faq" class="sb-section sb-faqsplit"><div class="sb-wrap"><div class="sb-fs-side"><p class="sb-kicker">Questions</p><h2 class="sb-h2">Good to know</h2><a class="sb-btn" href="#contact">Ask us</a></div><div class="sb-fs-list"><div class="sb-fs-item"><h3 class="sb-h3">Do we have to redo the whole house?</h3><p>Not at all. Many projects are a single room, or even just a colour and materials plan. A two-hour home consultation for $150 is a good place to start: we walk through the space, talk about what bothers you, and you get notes and ideas the next day.</p></div><div class="sb-fs-item"><h3 class="sb-h3">How do you handle the budget?</h3><p>We agree on a budget together before any design work starts, and every option we show you fits inside it. The design comes with a full price list, item by item, so you can see where the money goes and choose where to save or spend.</p></div><div class="sb-fs-item"><h3 class="sb-h3">Can we keep our own furniture?</h3><p>Yes, and we usually encourage it. Good pieces you already love give a room its character. We plan around them, and suggest new things only where they make a real difference.</p></div><div class="sb-fs-item"><h3 class="sb-h3">Can we use our own builder?</h3><p>Of course. We send your builder clear drawings, a materials list and specifications they can work from, and we are happy to answer their questions during the works. On full-home projects we also visit the site to check the details.</p></div><div class="sb-fs-item"><h3 class="sb-h3">Do you work outside the city, and how far ahead do you book?</h3><p>We work anywhere within a day’s drive, and online for single rooms, with a video call and a box of samples by post. We usually book new projects four to six weeks ahead.</p></div></div></div></section>
-<section id="contact" class="sb-section sb-ccards"><div class="sb-wrap"><div class="sb-head sb-head-c"><p class="sb-kicker">Contact</p><h2 class="sb-h2">Tell us about your space</h2><p class="sb-intro">Photos and a rough budget help us reply faster.</p></div><div class="sb-cc"><a class="sb-cc-t" href="tel:5550180"><p class="sb-cc-k">Call</p><p class="sb-cc-v">555 0180</p><p class="sb-cc-s">Mon–Fri, office hours</p></a><a class="sb-cc-t" href="mailto:studio@studionord.com"><p class="sb-cc-k">Write</p><p class="sb-cc-v">studio@studionord.com</p><p class="sb-cc-s">Send photos and a rough budget</p></a><div class="sb-cc-t sb-cc-main"><p class="sb-cc-k">Visit</p><p class="sb-cc-v">9 Garden Row</p><p class="sb-cc-s">Mon–Fri 9–17</p><a class="sb-btn" href="#contact">Book a consultation</a></div></div></div></section>
-<footer class="sb-footer sb-fcols"><div class="sb-wrap"><div class="sb-fc-grid"><div><p class="sb-brand">Studio Nord Interior Design</p><p class="sb-ft-text">Interior design for homes and workplaces.</p></div><div><p class="sb-fc-t">Pages</p><nav class="sb-ft-links"><a href="#about">Studio</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></nav></div><div><p class="sb-fc-t">Studio</p><p class="sb-ft-text">9 Garden Row</p><p class="sb-ft-text">City centre</p></div><div><p class="sb-fc-t">Contact</p><p class="sb-ft-text">555 0180</p><p class="sb-ft-text">studio@studionord.com</p></div></div><p class="sb-fc-small">9 Garden Row · 555 0180</p></div></footer>
+<section id="contact" class="sb-section sb-ccards"><div class="sb-wrap"><div class="sb-head sb-head-c"><p class="sb-kicker">Contact</p><h2 class="sb-h2">Tell us about your space</h2><p class="sb-intro">Photos and a rough budget help us reply faster.</p></div><div class="sb-cc"><a class="sb-cc-t" href="tel:5550180"><p class="sb-cc-k">Call</p><p class="sb-cc-v">555 0180</p><p class="sb-cc-s">Mon–Fri, office hours</p></a><a class="sb-cc-t" href="mailto:studio@studionord.com"><p class="sb-cc-k">Write</p><p class="sb-cc-v sb-cc-mail">studio<wbr>@studionord.com</p><p class="sb-cc-s">Send photos and a rough budget</p></a><div class="sb-cc-t sb-cc-main"><p class="sb-cc-k">Visit</p><p class="sb-cc-v">9 Garden Row</p><p class="sb-cc-s">Mon–Fri 9–17</p><a class="sb-btn" href="#contact">Book a consultation</a></div></div></div></section>
+<footer class="sb-footer sb-fcols"><div class="sb-wrap"><div class="sb-fc-grid"><div><p class="sb-brand">Studio Nord Interior Design</p><p class="sb-ft-text">Interior design for homes and workplaces.</p></div><div><p class="sb-fc-t">Pages</p><nav class="sb-ft-links"><a href="#about">Studio</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></nav></div><div><p class="sb-fc-t">Studio</p><p class="sb-ft-text">9 Garden Row</p><p class="sb-ft-text">City centre</p></div><div><p class="sb-fc-t">Contact</p><p class="sb-ft-text">555 0180</p><p class="sb-ft-text">studio<wbr>@studionord.com</p></div></div><p class="sb-fc-small">9 Garden Row · 555 0180</p></div></footer>
 </main>
 <script>(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a,.sb-kn-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();</script>
 </body></html>

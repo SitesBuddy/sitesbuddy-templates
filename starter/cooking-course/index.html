@@ -278,10 +278,11 @@
 .sb-hero-bento .sb-badge{top:auto;bottom:-22px;right:22px}
 .sb-hero-collage .sb-wrap{position:relative}
 .sb-hero-collage .sb-badge{top:auto;right:auto;left:clamp(0px,1cqi,16px);bottom:-14px}
-@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;bottom:auto;top:-30px}}
+@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;top:auto;bottom:-24px}}
 
 .sb-has-ghost{position:relative;overflow:hidden;isolation:isolate}
-.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(7rem,4rem + 18cqi,19rem);line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
+@container (max-width:600px){.sb-page .sb-has-ghost{padding-bottom:calc(var(--pad) + 22cqi)}}
+.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:min(clamp(7rem,4rem + 18cqi,19rem),calc(150cqi / var(--n,6)));line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
 
 .sb-btn{gap:0}
 .sb-btn:not(.sb-ghost)::after{content:"→";display:inline-block;max-width:0;overflow:hidden;opacity:0;transition:max-width .2s,margin .2s,opacity .2s}
@@ -343,6 +344,8 @@
 .sb-sb-2{grid-column:span 2;background:var(--accent);color:var(--accent-ink)}
 .sb-sb-2 .sb-sb-body p{color:color-mix(in srgb,var(--accent-ink) 82%,transparent)}
 .sb-sb-5{grid-column:span 2}
+.sb-sb-5:last-child{grid-column:1/-1}
+.sb-sb-6:last-child{grid-column:span 2}
 .sb-sb-ph{color:#fff}
 .sb-sb-ph>img{position:absolute;inset:0;z-index:-1;transition:transform .5s}
 .sb-sb-ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,0) 62%)}
@@ -453,6 +456,7 @@
 a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-cc-k{margin:0 0 30px;font-weight:600;color:var(--accent-text,var(--accent))}
 .sb-cc-v{margin:0;font-family:var(--fh);font-weight:var(--hw);font-size:1.3rem;line-height:1.3;overflow-wrap:anywhere}
+.sb-cc-mail{overflow-wrap:break-word;font-size:clamp(1.05rem,.9rem + .5cqi,1.3rem)}
 .sb-cc-s{margin:8px 0 0;color:var(--muted);font-size:.95rem}
 .sb-cc-main{background:var(--accent);color:var(--accent-ink)}
 .sb-cc-main .sb-cc-k,.sb-cc-main .sb-cc-s{color:color-mix(in srgb,var(--accent-ink) 80%,transparent)}
@@ -463,13 +467,14 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-fb-top .sb-ft-text{margin:0}
 .sb-fb-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .sb-fb-links a{text-decoration:none;color:color-mix(in srgb,var(--inv-ink) 82%,transparent)}
-.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:clamp(4rem,1rem + 16cqi,15rem);line-height:.86;white-space:nowrap;padding-bottom:.02em}
+.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:min(clamp(4rem,1rem + 16cqi,15rem),calc(140cqi / var(--n,8)));line-height:.86;white-space:nowrap;padding-bottom:.02em}
 @container (max-width:760px){.sb-fb-top{grid-template-columns:1fr}}
 
 .sb-fcols{padding:64px 0 28px}
 .sb-fc-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
 .sb-fc-t{margin:0 0 12px;font-weight:600;font-size:.9rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 .sb-fcols .sb-ft-text{margin:0 0 6px}
+.sb-footer .sb-ft-text,.sb-footer .sb-ft-small,.sb-page a[href^="mailto:"]{overflow-wrap:break-word}
 .sb-fc-small{margin:48px 0 0;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--inv-ink) 16%,transparent);font-size:.88rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 @container (max-width:760px){.sb-fc-grid{grid-template-columns:1fr 1fr}.sb-fc-grid>div:first-child{grid-column:1 / -1}}
 
@@ -701,7 +706,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-khf-note{position:absolute;right:2%;top:2%;max-width:15ch;margin:0;font-family:var(--fh),serif;font-size:1.15rem;line-height:1.2;transform:rotate(4deg);text-align:right}
 .sb-khf .sb-kd-ar{width:90px;right:16%;top:13%;transform:scaleX(-1) rotate(-20deg)}
 .sb-khf-ic{position:absolute;left:52%;top:-2%;width:64px!important;height:64px!important;transform:rotate(12deg)}
-@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}}
+@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}.sb-khf-ic{left:34%;top:-4%;width:48px!important;height:48px!important}}
 
 /* Two crossing ribbons */
 .sb-kribbons{position:relative;height:150px;overflow:hidden;margin:-10px 0}
@@ -873,7 +878,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-kfoot-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .sb-kfoot-links a{text-decoration:none;opacity:.85}
 .sb-kfoot-links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
-.sb-kfoot-word{margin:clamp(24px,4cqi,40px) 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:clamp(3.4rem,13cqi,11rem);line-height:.85;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--inv-ink) 45%,transparent)}
+.sb-kfoot-word{margin:clamp(24px,4cqi,40px) 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:min(clamp(3.4rem,13cqi,11rem),calc(140cqi / var(--n,8)));line-height:.85;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--inv-ink) 45%,transparent)}
 .sb-kfoot-small{margin:18px 0 0;font-size:.85rem;opacity:.65}
 
 @media (prefers-reduced-motion:reduce){.sb-kseal,.sb-krb>div{animation:none}.sb-ks-card,.sb-kw figure,.sb-kb-ic,.sb-km-art>svg,.sb-ktt-c{transition:none}}
@@ -887,8 +892,8 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 <section id="about" class="sb-section sb-twocol"><div class="sb-wrap"><p class="sb-kicker">Your teacher</p><div class="sb-tc"><h2 class="sb-h2 sb-tc-h">Hi, I’m Maya Lindqvist.</h2><div class="sb-tc-p"><p>I cooked in restaurant kitchens for years before switching to plants. I teach the techniques chefs use, without the fuss.</p><p>The biggest change for most students is not the recipes. It is the confidence to cook without one.</p><p class="sb-sign">Maya</p></div></div></div></section>
 <section id="reviews" class="sb-section sb-rcards"><div class="sb-wrap"><div class="sb-head"><p class="sb-kicker">Students say</p><h2 class="sb-h2">From the last group</h2></div><div class="sb-rc"><figure><blockquote>Add a short review from a real student here.</blockquote><figcaption>Student name · city</figcaption></figure><figure><blockquote>Add a short review from a real student here.</blockquote><figcaption>Student name · city</figcaption></figure></div><p class="sb-note">Tip: copy a review from your Google profile, with permission.</p></div></section>
 <section id="faq" class="sb-section sb-fcards"><div class="sb-wrap"><div class="sb-head sb-head-c"><p class="sb-kicker">Questions</p><h2 class="sb-h2">Before you enrol</h2></div><div class="sb-fc"><div><h3 class="sb-h3">Do I need to be vegan or vegetarian?</h3><p>No. Most students simply want to eat more plants, cook more at home or have a few good meat-free dinners in their week. The course teaches techniques, not rules, so you can use them however you like.</p></div><div><h3 class="sb-h3">How much time does it take each week?</h3><p>Plan for about two hours a week: around 40 minutes of short video lessons, plus cooking one or two recipes you would make for dinner anyway. The live Q&amp;A is one hour, and it is recorded if you cannot make it.</p></div><div><h3 class="sb-h3">What if I miss a live session?</h3><p>Every Q&amp;A is recorded and added to the course the same day. You can post your question in the group beforehand, and Maya will answer it in the session. You keep lifetime access, so you can catch up whenever you want.</p></div><div><h3 class="sb-h3">What do I need in my kitchen?</h3><p>A normal home kitchen: a good knife, a chopping board, a big pan, a pot and an oven tray. No blender or special gadgets are needed. Each week comes with a printable shopping list that fits in one trip to an ordinary supermarket.</p></div><div><h3 class="sb-h3">Can I get a refund?</h3><p>Yes. If the course is not for you, email us within 30 days of the start and you get a full refund, no questions asked.</p></div></div></div></section>
-<section id="contact" class="sb-section sb-cboxed"><div class="sb-wrap"><div class="sb-cbx"><div><h2 class="sb-h2">Join the February group · $149</h2><p class="sb-lead">Video lessons, recipes and shopping lists, weekly live Q&amp;A, lifetime access.</p></div><div class="sb-row"><a class="sb-btn" href="#contact">Enrol now</a><a class="sb-btn sb-ghost" href="#contact">Ask a question</a></div><p class="sb-cbx-info">30-day money-back guarantee · hello@plantbasedkitchen.com</p></div></div></section>
-<footer class="sb-footer sb-fcols"><div class="sb-wrap"><div class="sb-fc-grid"><div><p class="sb-brand">Plant Based Cooking Course</p><p class="sb-ft-text">A six-week online cooking course.</p></div><div><p class="sb-fc-t">Pages</p><nav class="sb-ft-links"><a href="#services">What you’ll learn</a><a href="#modules">Modules</a><a href="#about">Your teacher</a><a href="#contact">Enrol</a></nav></div><div><p class="sb-fc-t">Next group</p><p class="sb-ft-text">Starts 1 February</p><p class="sb-ft-text">6 weeks</p></div><div><p class="sb-fc-t">Contact</p><p class="sb-ft-text">hello@plantbasedkitchen.com</p></div></div><p class="sb-fc-small">© Plant Based Kitchen</p></div></footer>
+<section id="contact" class="sb-section sb-cboxed"><div class="sb-wrap"><div class="sb-cbx"><div><h2 class="sb-h2">Join the February group · $149</h2><p class="sb-lead">Video lessons, recipes and shopping lists, weekly live Q&amp;A, lifetime access.</p></div><div class="sb-row"><a class="sb-btn" href="#contact">Enrol now</a><a class="sb-btn sb-ghost" href="#contact">Ask a question</a></div><p class="sb-cbx-info">30-day money-back guarantee · hello<wbr>@plantbasedkitchen.com</p></div></div></section>
+<footer class="sb-footer sb-fcols"><div class="sb-wrap"><div class="sb-fc-grid"><div><p class="sb-brand">Plant Based Cooking Course</p><p class="sb-ft-text">A six-week online cooking course.</p></div><div><p class="sb-fc-t">Pages</p><nav class="sb-ft-links"><a href="#services">What you’ll learn</a><a href="#modules">Modules</a><a href="#about">Your teacher</a><a href="#contact">Enrol</a></nav></div><div><p class="sb-fc-t">Next group</p><p class="sb-ft-text">Starts 1 February</p><p class="sb-ft-text">6 weeks</p></div><div><p class="sb-fc-t">Contact</p><p class="sb-ft-text">hello<wbr>@plantbasedkitchen.com</p></div></div><p class="sb-fc-small">© Plant Based Kitchen</p></div></footer>
 </main>
 <script>(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a,.sb-kn-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();</script>
 </body></html>

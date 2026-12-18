@@ -49,9 +49,9 @@
 
       'cta-giant': (c) => sec('contact', 'sb-cgiant', `<h2 class="sb-cg-h">${esc(c.title)}</h2><div class="sb-cg-row">${c.info ? `<p class="sb-cg-info">${esc(c.info)}</p>` : '<span></span>'}<div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div>`),
 
-      'contact-cards': (c) => sec('contact', 'sb-ccards', `<div class="sb-head sb-head-c">${head(c)}</div><div class="sb-cc"><a class="sb-cc-t" href="${tel(c.phone)}"><p class="sb-cc-k">Call</p><p class="sb-cc-v">${esc(c.phone)}</p>${c.phoneNote ? `<p class="sb-cc-s">${esc(c.phoneNote)}</p>` : ''}</a><a class="sb-cc-t" href="mailto:${esc(c.email)}"><p class="sb-cc-k">Write</p><p class="sb-cc-v">${esc(c.email)}</p>${c.emailNote ? `<p class="sb-cc-s">${esc(c.emailNote)}</p>` : ''}</a><div class="sb-cc-t sb-cc-main"><p class="sb-cc-k">Visit</p><p class="sb-cc-v">${esc(c.address)}</p>${c.hours ? `<p class="sb-cc-s">${esc(c.hours)}</p>` : ''}${c.cta ? btn(c.cta) : ''}</div></div>`),
+      'contact-cards': (c) => sec('contact', 'sb-ccards', `<div class="sb-head sb-head-c">${head(c)}</div><div class="sb-cc"><a class="sb-cc-t" href="${tel(c.phone)}"><p class="sb-cc-k">Call</p><p class="sb-cc-v">${esc(c.phone)}</p>${c.phoneNote ? `<p class="sb-cc-s">${esc(c.phoneNote)}</p>` : ''}</a><a class="sb-cc-t" href="mailto:${esc(c.email)}"><p class="sb-cc-k">Write</p><p class="sb-cc-v sb-cc-mail">${esc(c.email).replace('@', '<wbr>@')}</p>${c.emailNote ? `<p class="sb-cc-s">${esc(c.emailNote)}</p>` : ''}</a><div class="sb-cc-t sb-cc-main"><p class="sb-cc-k">Visit</p><p class="sb-cc-v">${esc(c.address)}</p>${c.hours ? `<p class="sb-cc-s">${esc(c.hours)}</p>` : ''}${c.cta ? btn(c.cta) : ''}</div></div>`),
 
-      'footer-big': (c) => `<footer class="sb-footer sb-fbig"><div class="sb-wrap"><div class="sb-fb-top"><p class="sb-ft-text">${esc(c.text)}</p><nav class="sb-fb-links">${links(c)}</nav><p class="sb-ft-text">${esc(c.small)}</p></div><p class="sb-fb-word" aria-hidden="true">${esc(c.brand)}</p></div></footer>`,
+      'footer-big': (c) => `<footer class="sb-footer sb-fbig"><div class="sb-wrap"><div class="sb-fb-top"><p class="sb-ft-text">${esc(c.text)}</p><nav class="sb-fb-links">${links(c)}</nav><p class="sb-ft-text">${esc(c.small)}</p></div><p class="sb-fb-word" aria-hidden="true" style="--n:${Math.max(8, String(c.brand).length)}">${esc(c.brand)}</p></div></footer>`,
 
       'footer-columns': (c) => `<footer class="sb-footer sb-fcols"><div class="sb-wrap"><div class="sb-fc-grid"><div><p class="sb-brand">${esc(c.brand)}</p><p class="sb-ft-text">${esc(c.text)}</p></div><div><p class="sb-fc-t">Pages</p><nav class="sb-ft-links">${links(c)}</nav></div>${(c.cols || []).map((col) => `<div><p class="sb-fc-t">${esc(col.title)}</p>${col.lines.map((l) => `<p class="sb-ft-text">${esc(l)}</p>`).join('')}</div>`).join('')}</div><p class="sb-fc-small">${esc(c.small)}</p></div></footer>`,
 
@@ -93,6 +93,8 @@
 .sb-sb-2{grid-column:span 2;background:var(--accent);color:var(--accent-ink)}
 .sb-sb-2 .sb-sb-body p{color:color-mix(in srgb,var(--accent-ink) 82%,transparent)}
 .sb-sb-5{grid-column:span 2}
+.sb-sb-5:last-child{grid-column:1/-1}
+.sb-sb-6:last-child{grid-column:span 2}
 .sb-sb-ph{color:#fff}
 .sb-sb-ph>img{position:absolute;inset:0;z-index:-1;transition:transform .5s}
 .sb-sb-ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,0) 62%)}
@@ -203,6 +205,7 @@
 a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-cc-k{margin:0 0 30px;font-weight:600;color:var(--accent-text,var(--accent))}
 .sb-cc-v{margin:0;font-family:var(--fh);font-weight:var(--hw);font-size:1.3rem;line-height:1.3;overflow-wrap:anywhere}
+.sb-cc-mail{overflow-wrap:break-word;font-size:clamp(1.05rem,.9rem + .5cqi,1.3rem)}
 .sb-cc-s{margin:8px 0 0;color:var(--muted);font-size:.95rem}
 .sb-cc-main{background:var(--accent);color:var(--accent-ink)}
 .sb-cc-main .sb-cc-k,.sb-cc-main .sb-cc-s{color:color-mix(in srgb,var(--accent-ink) 80%,transparent)}
@@ -213,13 +216,14 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-fb-top .sb-ft-text{margin:0}
 .sb-fb-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .sb-fb-links a{text-decoration:none;color:color-mix(in srgb,var(--inv-ink) 82%,transparent)}
-.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:clamp(4rem,1rem + 16cqi,15rem);line-height:.86;white-space:nowrap;padding-bottom:.02em}
+.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:min(clamp(4rem,1rem + 16cqi,15rem),calc(140cqi / var(--n,8)));line-height:.86;white-space:nowrap;padding-bottom:.02em}
 @container (max-width:760px){.sb-fb-top{grid-template-columns:1fr}}
 
 .sb-fcols{padding:64px 0 28px}
 .sb-fc-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
 .sb-fc-t{margin:0 0 12px;font-weight:600;font-size:.9rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 .sb-fcols .sb-ft-text{margin:0 0 6px}
+.sb-footer .sb-ft-text,.sb-footer .sb-ft-small,.sb-page a[href^="mailto:"]{overflow-wrap:break-word}
 .sb-fc-small{margin:48px 0 0;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--inv-ink) 16%,transparent);font-size:.88rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 @container (max-width:760px){.sb-fc-grid{grid-template-columns:1fr 1fr}.sb-fc-grid>div:first-child{grid-column:1 / -1}}
 

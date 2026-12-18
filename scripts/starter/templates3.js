@@ -256,7 +256,7 @@
         ] } },
         { block: 'about-quote', w: 'narrow', c: { id: 'about', kicker: 'Our story', quote: 'We got tired of food that had been on a truck for three days. So we started growing our own, and then our neighbours wanted some too.', by: 'Tom and Aoife, Greenfield Farm' } },
         { block: 'rev-cards', c: { id: 'reviews', kicker: 'What customers say', title: 'From the farm gate', items: [1, 2, 3].map(() => ({ text: 'Add a short review from a real customer here.', by: 'Customer name · village' })), note: TIP } },
-        { block: 'contact-cards', c: { kicker: 'Order', title: 'Order this week’s harvest.', intro: 'Orders close Thursday midnight. Pay at the gate.', phone: '+353 87 000 0000', phoneNote: 'Call or WhatsApp', email: 'farm@greenfield.ie', emailNote: 'Email your order', address: '123 Farm Lane, Millbrook', hours: 'Pickup Saturday 8:00 – 12:00', cta: { label: 'Email your order' } } },
+        { block: 'contact-cards', c: { kicker: 'Order', title: 'Order this week’s harvest.', intro: 'Orders close Thursday midnight. Pay at the gate.', phone: '+353 87 555 0182', phoneNote: 'Call or WhatsApp', email: 'farm@greenfield.ie', emailNote: 'Email your order', address: '123 Farm Lane, Millbrook', hours: 'Pickup Saturday 8:00 – 12:00', cta: { label: 'Email your order' } } },
         { block: 'footer-big', c: { brand: 'Greenfield', text: 'Vegetables and eggs from our farm, every Saturday.', links: L, small: '123 Farm Lane, Millbrook · farm@greenfield.ie' } },
       ] });
   }
@@ -310,7 +310,7 @@
           { name: 'Warehouse layout', desc: 'Redesigned picking zones to cut walking time.', price: 'Ask me' },
           { name: 'Training programme', desc: 'A two-week onboarding plan now used at other sites.', price: 'Ask me' },
         ] } },
-        { block: 'cta-giant', c: { title: 'Let’s talk about your team.', cta: { label: 'Email me' }, cta2: { label: 'LinkedIn' }, info: 'sam@taylor.si · I reply to every message within a day.' } },
+        { block: 'cta-giant', c: { title: 'Let’s talk about your team.', cta: { label: 'Email me' }, cta2: { label: 'LinkedIn' }, info: 'hello@samtaylor.com · I reply to every message within a day.' } },
         { block: 'footer-strip', c: { brand: 'Sam Taylor', links: L, small: 'Operations manager' } },
       ] });
   }
