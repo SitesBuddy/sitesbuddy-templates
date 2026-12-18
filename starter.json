@@ -696,7 +696,7 @@
     ],
     "style": "magazine",
     "description": "A long page that sells one product, book or offer: price next to the button, before and after, what is inside, who it is for, a letter from the maker, a ticket-style offer with a promise and a closing call.",
-    "version": "120ac2fd4b",
+    "version": "f0558e1dd1",
     "tags": [
       "sales page",
       "landing page",
@@ -732,7 +732,7 @@
     ],
     "style": "calmnature",
     "description": "For coaches, therapists and counsellors: an arched portrait, topics you help with, who it is for, the first session step by step, a personal letter, packages and a booking card with free times.",
-    "version": "bfea68363a",
+    "version": "dd737c061a",
     "tags": [
       "coach",
       "life coach",
@@ -768,7 +768,7 @@
     ],
     "style": "trust",
     "description": "For estate agents, rentals and anything with listings: a big photo with a search bar, cards with price, place and specs, areas on a drawn map, services, the team and a booking card.",
-    "version": "acbd6e80b0",
+    "version": "fa2c8dfdbd",
     "tags": [
       "real estate",
       "realtor",
@@ -2144,7 +2144,7 @@
     "starter": true,
     "style": "magazine",
     "description": "A long sales page for one product, here a cookbook: price next to the button, before and after, what is inside, who it is for, a letter from the author, a ticket-style offer and a closing call.",
-    "version": "b18f4fe750",
+    "version": "5c817b549e",
     "tags": [
       "sales page",
       "landing page",
@@ -2169,7 +2169,7 @@
     "starter": true,
     "style": "product",
     "description": "An online course page: a course player card in the hero, what you get, modules that open to show each lesson, how it works, the teacher, plans and a free first lesson.",
-    "version": "4f477ab2ad",
+    "version": "67e64e1048",
     "tags": [
       "online course",
       "course",
@@ -2194,7 +2194,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A calm page for a life or career coach: arched portrait, who it is for as sticky notes, the coaching path, packages as folders, a personal letter and a booking card for a free call.",
-    "version": "01a9434d38",
+    "version": "c3b4c1bafe",
     "tags": [
       "life coach",
       "career coach",
@@ -2217,7 +2217,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "A quiet page for a therapist or counsellor: arched portrait, what you can help with as soft tags, what the first session is like, a personal letter, fees and a gentle booking card.",
-    "version": "ef8e88a4fa",
+    "version": "0762338c87",
     "tags": [
       "therapist",
       "counsellor",
@@ -2241,7 +2241,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A portfolio and sales page for a freelancer: a fan of project cards, case studies in browser windows, services with tools, the process, fixed-price packages and a call booking card.",
-    "version": "ac3dba5a78",
+    "version": "b4325b7e5b",
     "tags": [
       "freelancer",
       "web designer",
@@ -2266,7 +2266,7 @@
     "starter": true,
     "style": "trust",
     "description": "A listings page for an estate agent: a big photo with a property search bar, home cards with price and specs, the neighbourhoods on a drawn map, selling services, the agent and a valuation booking.",
-    "version": "b05f4f743c",
+    "version": "9efd4ad57d",
     "tags": [
       "real estate",
       "realtor",
