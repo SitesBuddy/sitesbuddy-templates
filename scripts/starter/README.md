@@ -17,4 +17,4 @@ No invented reviews, awards or numbers in template text.
 
 ## Style Starter Templates (wireframes.js)
 
-One page per style in the style deck (`style-<id>`), not tied to any business. Placeholder text says what goes where; photo slots are SVG placeholders (`data:image/svg+xml`) that the page CSS tints in the page colours. They appear in starter.json with `"kind": "style"` and no thumbnail: the extension shows them as live style cards (colours + fonts switch on the card, "Use this" opens the page with that look). The yoga, gym and golf pages keep their own Library categories.
+One page per style in the style deck (`style-<id>`), not tied to any business. Placeholder text says what goes where; photo slots are SVG placeholders (`data:image/svg+xml`) that the page CSS tints in the page colours. They appear in starter.json with `"kind": "style"`. The card shows preview.webp at once (800x500, top of the page at 1280x800, palette 1 + fonts 1), then the live page fades in over it (colours + fonts switch on the card, "Use this" opens the page with that look). The yoga, gym and golf pages keep their own Library categories.
