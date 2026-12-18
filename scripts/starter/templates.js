@@ -6,7 +6,7 @@
   const T = [];
 
   T.push({
-    id: 'studio-calm', name: 'Sage Yoga & Pilates', category: 'Health and beauty', niche: 'Yoga & pilates studio', style: 'calmnature',
+    id: 'studio-calm', name: 'Sage Yoga & Pilates', category: 'Health, beauty and fitness', niche: 'Yoga & pilates studio', style: 'calmnature',
     description: 'A calm studio page with a class price list, a first-visit guide and opening hours.', tags: ['yoga', 'pilates', 'studio', 'wellness', 'classes', 'starter'], goals: ['bookings'],
     prompt: 'Primary outcome: help a beginner pick a first class and book it.',
     sections: [
@@ -26,7 +26,7 @@
   });
 
   T.push({
-    id: 'outdoor-gym', name: 'Open Yard Fitness', category: 'Fitness and sport', niche: 'Outdoor gym & group training', style: 'energy',
+    id: 'outdoor-gym', name: 'Open Yard Fitness', category: 'Health, beauty and fitness', niche: 'Outdoor gym & group training', style: 'energy',
     description: 'A bold training page with membership plans, a photo strip and a first-week timeline.', tags: ['gym', 'fitness', 'training', 'bootcamp', 'sport', 'starter'], goals: ['bookings', 'sell'],
     prompt: 'Primary outcome: get people to book a free first session and pick a plan.',
     sections: [
@@ -47,7 +47,7 @@
   });
 
   T.push({
-    id: 'golf-club', name: 'Hillside Golf Club', category: 'Fitness and sport', niche: 'Golf club', style: 'luxeserif',
+    id: 'golf-club', name: 'Hillside Golf Club', category: 'Health, beauty and fitness', niche: 'Golf club', style: 'luxeserif',
     description: 'A quiet, premium club page with green fees, lessons, visitor questions and contact.', tags: ['golf', 'club', 'sport', 'course', 'hospitality', 'starter'], goals: ['bookings'],
     prompt: 'Primary outcome: get visitors to book a tee time or a lesson.',
     sections: [

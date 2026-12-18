@@ -128,7 +128,7 @@
   // ── Health and beauty ──
   {
     const L = [{ id: 'services', label: 'Care' }, { id: 'about', label: 'About us' }, { id: 'gallery', label: 'Clinic' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'pet-clinic', name: 'Paws & Whiskers Vet & Grooming', category: 'Health and beauty', niche: 'Vet and pet groomer', style: 'softpastel',
+    T.push({ id: 'pet-clinic', name: 'Paws & Whiskers Vet & Grooming', category: 'Health, beauty and fitness', niche: 'Vet and pet groomer', style: 'softpastel',
       description: 'A friendly vet and grooming page: check-ups and grooming prices, the team, and easy booking.', tags: ['vet', 'veterinarian', 'pet', 'dog', 'cat', 'grooming', 'groomer'], goals: ['bookings'],
       prompt: 'Primary outcome: get pet owners to book a check-up or a grooming appointment.',
       sections: [
@@ -149,7 +149,7 @@
   }
   {
     const L = [{ id: 'services', label: 'Treatments' }, { id: 'process', label: 'First visit' }, { id: 'about', label: 'About me' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'physio-studio', name: 'Move Well Physiotherapy', category: 'Health and beauty', niche: 'Physio and massage', style: 'calmnature', p: 1, width: 'narrow',
+    T.push({ id: 'physio-studio', name: 'Move Well Physiotherapy', category: 'Health, beauty and fitness', niche: 'Physio and massage', style: 'calmnature', p: 1, width: 'narrow',
       description: 'A calm page for a physiotherapist or massage therapist: treatments and prices, the first visit and online booking.', tags: ['physio', 'physiotherapy', 'massage', 'therapist', 'rehab', 'sports injury', 'back pain'], goals: ['bookings'],
       prompt: 'Primary outcome: get the visitor to book a first assessment.',
       sections: [
@@ -169,7 +169,7 @@
   }
   {
     const L = [{ id: 'services', label: 'Price list' }, { id: 'about', label: 'About' }, { id: 'gallery', label: 'Salon' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'nail-salon', name: 'Polish Room Nail Salon', category: 'Health and beauty', niche: 'Nail and beauty salon', style: 'bento', p: 2,
+    T.push({ id: 'nail-salon', name: 'Polish Room Nail Salon', category: 'Health, beauty and fitness', niche: 'Nail and beauty salon', style: 'bento', p: 2,
       description: 'A pretty nail and beauty salon page: a clear price list, the salon story and online booking.', tags: ['nails', 'manicure', 'pedicure', 'beauty', 'salon', 'facial', 'lashes'], goals: ['bookings'],
       prompt: 'Primary outcome: get visitors to book a manicure or treatment.',
       sections: [
@@ -213,7 +213,7 @@
   // ── Launches and events ──
   {
     const L = [{ id: 'services', label: 'Activities' }, { id: 'process', label: 'Program' }, { id: 'about', label: 'About the club' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Sign up' }];
-    T.push({ id: 'club-open-day', name: 'Riverside Sports Club Open Day', category: 'Launches and events', niche: 'School or club event', style: 'retro70', width: 'full',
+    T.push({ id: 'club-open-day', name: 'Riverside Sports Club Open Day', category: 'Selling and events', niche: 'School or club event', style: 'retro70', width: 'full',
       description: 'A cheerful event page for a school or club open day: what to try, the day’s program, practical info and sign-up.', tags: ['school', 'club', 'event', 'open day', 'sports day', 'kids', 'summer camp'], goals: ['signups'],
       prompt: 'Primary outcome: get families to sign up for the open day.',
       sections: [
@@ -221,7 +221,7 @@
         { block: 'hero-bigtype', c: { title: 'Open Day. Come and play!', lead: 'Saturday June 14, 10:00 – 15:00. Try football, tennis and golf for free with our coaches. All ages 6 to 14.', cta: { label: 'Sign up free' }, cta2: { label: 'See the program', href: '#process' }, photo: 'club--2', alt: 'Children at football training with a coach' } },
         { block: 'marquee', c: { words: ['Free entry', 'Ages 6 to 14', 'Football', 'Tennis', 'Golf', 'Snacks and prizes'] } },
         { block: 'svc-cards', c: { id: 'services', kicker: 'Activities', title: 'Try three sports in one day', items: [
-          { name: 'Football', desc: 'Fun drills and a short match on the big pitch.', photo: 'club--4', alt: 'Coach talking young players through a football drill' },
+          { name: 'Football', desc: 'Fun drills and a short match on the big field.', photo: 'club--4', alt: 'Coach talking young players through a football drill' },
           { name: 'Tennis', desc: 'Rackets provided. Learn your first serve.', photo: 'club--3', alt: 'Children holding tennis rackets' },
           { name: 'Golf', desc: 'Putting and short swings on the practice green.', photo: 'club--1', alt: 'Children on a golf course' },
         ] } },

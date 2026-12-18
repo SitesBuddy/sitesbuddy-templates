@@ -14,12 +14,12 @@
   // ── Conference ──
   {
     const L = [{ id: 'agenda', label: 'Agenda' }, { id: 'speakers', label: 'Speakers' }, { id: 'tickets', label: 'Tickets' }, { id: 'info', label: 'Venue' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'web-conference', name: 'Small Web Days Conference', category: 'Launches and events', niche: 'Conference or event', style: 'bigtype', width: 'wide',
+    T.push({ id: 'web-conference', name: 'Small Web Days Conference', category: 'Selling and events', niche: 'Conference or event', style: 'bigtype', width: 'wide',
       description: 'A conference page: a hanging name badge in the hero, the agenda day by day, speakers with their talks, lanyard ticket passes, venue info and a closing call.', tags: ['conference', 'event', 'summit', 'meetup', 'festival', 'workshop', 'tickets', 'speakers', 'agenda'], goals: ['tickets'],
       prompt: 'Primary outcome: sell tickets. Dates, place and the ticket button stay easy to find.',
       sections: [
         nav('Small Web Days Conference', L, 'Get tickets', '#tickets'),
-        { block: 'z-hero-event', c: { kicker: 'Two days in Rotterdam · 14 and May 15', title: 'Two days about building a *calmer* web.', lead: 'Talks and hands-on workshops for designers and developers who make small, fast and friendly websites. Around 300 people, one stage, long coffee breaks.', cta: { label: 'Get tickets', href: '#tickets' }, cta2: { label: 'See the agenda', href: '#agenda' }, badge: { event: 'Small Web Days', date: '14 and May 15 · Rotterdam', name: 'Your name', role: 'Attendee' }, photo: 'conference--stage', alt: 'A speaker on stage in front of a large screen', facts: [{ k: 'When', v: '14 and May 15' }, { k: 'Where', v: 'Harbor Hall, Rotterdam' }, { k: 'Format', v: 'Talks and workshops' }, { k: 'Language', v: 'English' }] } },
+        { block: 'z-hero-event', c: { kicker: 'Two days in Rotterdam · May 14 and 15', title: 'Two days about building a *calmer* web.', lead: 'Talks and hands-on workshops for designers and developers who make small, fast and friendly websites. Around 300 people, one stage, long coffee breaks.', cta: { label: 'Get tickets', href: '#tickets' }, cta2: { label: 'See the agenda', href: '#agenda' }, badge: { event: 'Small Web Days', date: 'May 14 and 15 · Rotterdam', name: 'Your name', role: 'Attendee' }, photo: 'conference--stage', alt: 'A speaker on stage in front of a large screen', facts: [{ k: 'When', v: 'May 14 and 15' }, { k: 'Where', v: 'Harbor Hall, Rotterdam' }, { k: 'Format', v: 'Talks and workshops' }, { k: 'Language', v: 'English' }] } },
         { block: 'z-agenda', c: { id: 'agenda', kicker: 'Agenda', title: 'Two days, one *stage*', intro: 'Talks in the morning, workshops in the afternoon, and time to talk in between.', days: [
           { label: 'Day 1', date: 'Thursday May 14', items: [{ time: '9:00', title: 'Doors open and breakfast', tag: 'Break' }, { time: '10:00', title: 'Small is a feature', who: 'Ada Brennan', tag: 'Talk' }, { time: '11:00', title: 'Fast pages without a framework', who: 'Tomas Weber', tag: 'Talk' }, { time: '12:30', title: 'Lunch in the garden', tag: 'Break' }, { time: '14:00', title: 'Writing for screens', who: 'Lena Park', tag: 'Workshop' }, { time: '17:00', title: 'Drinks by the water', tag: 'Break' }] },
           { label: 'Day 2', date: 'Friday May 15', items: [{ time: '9:30', title: 'Coffee and pastries', tag: 'Break' }, { time: '10:00', title: 'Accessible by default', who: 'Jonah Reyes', tag: 'Talk' }, { time: '11:00', title: 'The case for boring tools', who: 'Mira Holt', tag: 'Talk' }, { time: '12:30', title: 'Lunch', tag: 'Break' }, { time: '14:00', title: 'Design a one-page site in an afternoon', who: 'Sam Okoro', tag: 'Workshop' }, { time: '16:30', title: 'Closing talk and goodbyes', who: 'Ada Brennan', tag: 'Talk' }] },
@@ -45,7 +45,7 @@
           { icon: 'hands', title: 'Code of conduct', text: 'Everyone should feel welcome. Our team is easy to find in yellow shirts if anything is wrong.' },
         ] } },
         faq('Before you *come*'),
-        { block: 'z-cta', c: { title: 'See you in *Rotterdam*.', lead: 'Tickets are limited to keep the event small. Full passes include a workshop place.', cta: { label: 'Get tickets', href: '#tickets' }, cta2: { label: 'Email the team', href: 'mailto:hello@smallwebdays.com' }, stamp: '14 and May 15' } },
+        { block: 'z-cta', c: { title: 'See you in *Rotterdam*.', lead: 'Tickets are limited to keep the event small. Full passes include a workshop place.', cta: { label: 'Get tickets', href: '#tickets' }, cta2: { label: 'Email the team', href: 'mailto:hello@smallwebdays.com' }, stamp: 'May 14 and 15' } },
         foot({ brand: 'Small Web Days Conference', text: 'A two-day conference about small, fast and friendly websites.', links: L, cols: [{ title: 'Contact', lines: [{ label: 'hello@smallwebdays.com', href: 'mailto:hello@smallwebdays.com' }] }, { title: 'Venue', lines: ['Harbor Hall', '12 Quay Street, Rotterdam'] }], small: '© Small Web Days', socials: SOC('Mastodon', 'LinkedIn', 'YouTube') }),
       ] });
   }
@@ -58,7 +58,7 @@
       prompt: 'Primary outcome: donations, then volunteers. Keep the donate card and the volunteer button easy to find.',
       sections: [
         nav('Clear River Charity', L, 'Donate', '#top'),
-        { block: 'z-hero-cause', c: { kicker: 'Clean rivers, run by volunteers', title: 'Help us give the river *back* to everyone.', lead: 'Every month our volunteers clear rubbish from the river banks, plant trees and teach children why clean water matters. Your gift keeps them going.', cta2: { label: 'Volunteer with us', href: '#how' }, photo: 'charity--river', alt: 'Volunteers picking up rubbish along a river bank', donate: { title: 'Make a gift', freq: ['Monthly', 'Once'], amounts: ['$10', '$25', '$50', '$100'], pick: 1, line: '$25 buys gloves and bags for a whole clean-up team.', cta: { label: 'Donate $25 a month', href: 'mailto:give@clearriver.org?subject=Donation' }, note: 'Secure payment. Cancel a monthly gift any time.' } } },
+        { block: 'z-hero-cause', c: { kicker: 'Clean rivers, run by volunteers', title: 'Help us give the river *back* to everyone.', lead: 'Every month our volunteers clear trash from the river banks, plant trees and teach children why clean water matters. Your gift keeps them going.', cta2: { label: 'Volunteer with us', href: '#how' }, photo: 'charity--river', alt: 'Volunteers picking up trash along a river bank', donate: { title: 'Make a gift', freq: ['Monthly', 'Once'], amounts: ['$10', '$25', '$50', '$100'], pick: 1, line: '$25 buys gloves and bags for a whole clean-up team.', cta: { label: 'Donate $25 a month', href: 'mailto:give@clearriver.org?subject=Donation' }, note: 'Secure payment. Cancel a monthly gift any time.' } } },
         { block: 'z-impact', c: { id: 'impact', kicker: 'Your gift', title: 'What your gift *does*', intro: 'We are a small charity. Most of the work is done by volunteers, so your money goes on tools, trees and transport.', items: [
           { amount: '$10', icon: 'hands', text: 'Gloves, bags and a litter picker for one volunteer.' },
           { amount: '$25', icon: 'people', text: 'Kit for a whole clean-up team of six people.' },
@@ -76,7 +76,7 @@
           { icon: 'gift', title: 'Leave a gift', text: 'Remember the river in your will and help keep it clean for the next generation.' },
           { icon: 'chat', title: 'Spread the word', text: 'Share our clean-up dates with friends, schools and neighbors.' },
         ] } },
-        { block: 'z-about', c: { id: 'about', kicker: 'About us', title: 'Started by *neighbors*.', photo: 'charity--volunteer', alt: 'A smiling volunteer by the river holding a full rubbish bag', stamp: 'Clear River Charity', quote: 'We were tired of walking past plastic in the reeds, so we came back with bags.', paras: ['Clear River began with five neighbors and one shopping trolley full of rubbish. Today we are a registered charity with a small team and a long list of volunteers.', 'We work with the town, local schools and farmers along the river. Every clean-up and every tree is planned with them, so the work lasts.'], facts: [{ k: 'Clean-ups', v: 'Every month' }, { k: 'Run by', v: 'Volunteers' }, { k: 'Registered', v: 'Charity' }] } },
+        { block: 'z-about', c: { id: 'about', kicker: 'About us', title: 'Started by *neighbors*.', photo: 'charity--volunteer', alt: 'A smiling volunteer by the river holding a full trash bag', stamp: 'Clear River Charity', quote: 'We were tired of walking past plastic in the reeds, so we came back with bags.', paras: ['Clear River began with five neighbors and one shopping cart full of trash. Today we are a registered charity with a small team and a long list of volunteers.', 'We work with the town, local schools and farmers along the river. Every clean-up and every tree is planned with them, so the work lasts.'], facts: [{ k: 'Clean-ups', v: 'Every month' }, { k: 'Run by', v: 'Volunteers' }, { k: 'Registered', v: 'Charity' }] } },
         faq('Questions about *giving*'),
         { block: 'z-cta', c: { title: 'The river needs *you*.', lead: 'Give once, give monthly or come along to the next clean-up. Every bit helps.', cta: { label: 'Donate now', href: '#top' }, cta2: { label: 'Volunteer', href: 'mailto:hello@clearriver.org?subject=Volunteer' }, stamp: 'Clean rivers for all' } },
         foot({ brand: 'Clear River Charity', text: 'Clean rivers, run by volunteers.', links: L, cols: [{ title: 'Contact', lines: [{ label: 'hello@clearriver.org', href: 'mailto:hello@clearriver.org' }, { label: '555 0188', href: 'tel:5550188' }] }, { title: 'Office', lines: ['4 Mill Lane', 'Open Tue to Thu'] }], small: '© Clear River Charity · Registered charity', socials: SOC('Instagram', 'Facebook') }),
@@ -118,7 +118,7 @@
   // ── Makeup artist ──
   {
     const L = [{ id: 'prices', label: 'Prices' }, { id: 'gallery', label: 'Work' }, { id: 'how', label: 'Bridal trial' }, { id: 'about', label: 'About' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'makeup-artist', name: 'Iris Lane Makeup Artist', category: 'Health and beauty', niche: 'Makeup artist', style: 'softpastel', width: 'wide',
+    T.push({ id: 'makeup-artist', name: 'Iris Lane Makeup Artist', category: 'Health, beauty and fitness', niche: 'Makeup artist', style: 'softpastel', width: 'wide',
       description: 'A page for a makeup artist: a photo with a turning stamp, a price list with times, a work mosaic, the bridal trial step by step, about, FAQ and a booking card with hours.', tags: ['makeup artist', 'bridal makeup', 'beauty', 'hair and makeup', 'mua', 'salon', 'lashes', 'brows'], goals: ['bookings'],
       prompt: 'Primary outcome: brides and event clients ask for a date.',
       sections: [
@@ -145,7 +145,7 @@
   // ── Tattoo studio ──
   {
     const L = [{ id: 'gallery', label: 'Work' }, { id: 'prices', label: 'Prices' }, { id: 'how', label: 'Booking' }, { id: 'info', label: 'Aftercare' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'tattoo-studio', name: 'Black Lantern Tattoo Studio', category: 'Health and beauty', niche: 'Tattoo studio', style: 'darkphoto', width: 'wide',
+    T.push({ id: 'tattoo-studio', name: 'Black Lantern Tattoo Studio', category: 'Health, beauty and fitness', niche: 'Tattoo studio', style: 'darkphoto', width: 'wide',
       description: 'A tattoo studio page: a photo with a turning stamp, work in a mosaic, prices for flash and custom pieces, booking steps, aftercare notes, about the studio, FAQ and opening hours.', tags: ['tattoo', 'tattoo studio', 'tattoo artist', 'piercing', 'flash', 'body art', 'ink'], goals: ['bookings'],
       prompt: 'Primary outcome: people send a booking request with their idea.',
       sections: [
@@ -205,7 +205,7 @@
   // ── Online personal trainer ──
   {
     const L = [{ id: 'how', label: 'How it works' }, { id: 'plan', label: 'The plan' }, { id: 'tickets', label: 'Prices' }, { id: 'about', label: 'About' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'online-trainer', name: 'Fit at Home Online Personal Training', category: 'Fitness and sport', niche: 'Online personal trainer', style: 'energy', width: 'wide',
+    T.push({ id: 'online-trainer', name: 'Fit at Home Online Personal Training', category: 'Health, beauty and fitness', niche: 'Online personal trainer', style: 'energy', width: 'wide',
       description: 'A page for an online personal trainer: a phone with today\u2019s workout, how it works, a 12-week plan as a bar of phases, plans as passes, about the coach, FAQ and a closing call.', tags: ['personal trainer', 'online coach', 'fitness', 'online training', 'home workouts', 'nutrition coach', 'pt'], goals: ['signups'],
       prompt: 'Primary outcome: people book the free intro call.',
       sections: [

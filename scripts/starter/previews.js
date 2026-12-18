@@ -1,6 +1,6 @@
 // Card previews (preview.webp) after a text change: the top of the page at
 // 1280px wide, saved at the size the file already has (480x600 for pages,
-// 800x500 for style cards).
+// 800x500 for style cards). A page without a preview yet gets 480x600.
 // Usage: node scripts/starter/previews.js id,id,...   (needs playwright + python3 Pillow)
 const { chromium } = require('playwright');
 const fs = require('fs');
@@ -12,7 +12,8 @@ const ids = (process.argv[2] || '').split(',').filter(Boolean);
   const b = await chromium.launch();
   for (const id of ids) {
     const out = path.join(repo, 'starter', id, 'preview.webp');
-    const [w, h] = JSON.parse(execFileSync('python3', ['-c', 'import sys,json\nfrom PIL import Image\nprint(json.dumps(Image.open(sys.argv[1]).size))', out]).toString());
+    // A new page has no preview yet: pages get 480x600.
+    const [w, h] = fs.existsSync(out) ? JSON.parse(execFileSync('python3', ['-c', 'import sys,json\nfrom PIL import Image\nprint(json.dumps(Image.open(sys.argv[1]).size))', out]).toString()) : [480, 600];
     const H = Math.round(1280 * h / w);
     const p = await b.newPage({ viewport: { width: 1280, height: Math.max(800, H) } });
     await p.goto('file://' + path.join(repo, 'starter', id, 'index.html'));

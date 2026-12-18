@@ -6,7 +6,7 @@
 (function (root) {
   'use strict';
   const T = [];
-  const CAT = 'Music and creators';
+  const CAT = 'Creators and portfolios';
   const nav = (brand, links, cta, href) => ({ block: 'm-nav', c: { brand, links, cta: { label: cta, ...(href ? { href } : {}) } } });
   const foot = (brand, text, links, small, socials, edge) => ({ block: 'm-footer', c: { brand, text, links, small, socials, edge } });
   const faq = (title, kicker) => ({ block: 'm-faq', c: { id: 'faq', kicker: kicker || 'Questions', title, items: [] } });

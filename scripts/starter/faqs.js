@@ -26,7 +26,7 @@ F['outdoor-gym'] = { title: 'Good to know', items: [
 F['golf-club'] = { title: 'Before your first round', items: [
   q('Do I need a handicap or a membership?', 'No. Hillside is a public club, so anyone can book a tee time. Complete beginners usually start on the 9-hole loop, and we ask new players to take one short lesson first so you know the basics of safety and pace of play.'),
   q('Is there a dress code?', 'Smart casual. A collared shirt or a neat top, golf pants, chinos or tailored shorts. Please no jeans or sports vests on the course. Soft-spike golf shoes or clean sneakers are both fine.'),
-  q('Can I rent clubs and a trolley?', 'Yes. The pro shop rents full sets and half sets for adults, junior sets for children, plus push trolleys. Book them together with your tee time so they are ready when you arrive, and pick them up at the shop from 8:00.'),
+  q('Can I rent clubs and a cart?', 'Yes. The pro shop rents full sets and half sets for adults, junior sets for children, plus push carts. Book them together with your tee time so they are ready when you arrive, and pick them up at the shop from 8:00.'),
   q('How do lessons work?', 'Group lessons run on Saturday mornings for $25, with no more than six people per coach. Private lessons are $60 and can be booked any day of the week. Clubs for lessons are included, so you do not need your own set to start.'),
   q('Can I come just for lunch on the terrace?', 'Of course. The terrace restaurant is open to everyone from 11:00, golfers or not. It is a lovely spot for a long lunch with a view over the course, and there is free parking at the clubhouse.'),
 ] };
@@ -514,7 +514,7 @@ F['river-charity'] = { items: [
   q('Where does my money go?', 'Almost everything goes straight into the river work: gloves, bags, tools, young trees, skip hire and school river days. Our office is a small room lent by the town, and most of our team are volunteers.'),
   q('Can I cancel a monthly gift?', 'Yes, any time and in one step. Send us an email or cancel through the link in your receipt. There is no minimum period and no questions asked.'),
   q('Do I need experience to volunteer?', 'No. We give a short safety talk at the start of every clean-up and show you how to use the tools. You only need sturdy boots and clothes that can get dirty.'),
-  q('Can children come along?', 'Yes, children are very welcome with an adult. We have small gloves and litter pickers, and the youngest helpers usually find the most rubbish.'),
+  q('Can children come along?', 'Yes, children are very welcome with an adult. We have small gloves and litter pickers, and the youngest helpers usually find the most trash.'),
   q('Can my company volunteer as a team?', 'Yes. We run company days for groups of eight to thirty people from spring to fall. We plan the day and the tools, and ask companies for a donation to cover costs.'),
 ] };
 
@@ -556,6 +556,79 @@ F['online-trainer'] = { items: [
   q('How do the weekly check-ins work?', 'Once a week we have a 15-minute video call. We look at how your workouts went, how you feel and what was hard, and I change your plan for the next week.'),
   q('Can I train with an injury?', 'Often yes, but tell me about it on the intro call. I adapt your workouts around it, and for some injuries I will ask you to check with a doctor or physio first.'),
   q('Is there a contract?', 'No. You pay monthly and can stop or pause any time with one message. Most people stay for the full twelve weeks because that is when the results show.'),
+] };
+
+/* ---------- Companies (batch 9) ---------- */
+F['accounting-firm'] = { title: 'Questions about working with an accountant', items: [
+  q('Do I need to switch to new accounting software?', 'Not always. We work in the common cloud bookkeeping tools, and if you already use one we simply join it. If you are on spreadsheets or a shoebox of receipts, we suggest a tool that fits your business and set it up for you as part of onboarding.'),
+  q('My books are behind. Can you still help?', 'Yes, that is common. We look at what is missing first and send you a fixed quote for the catch-up work, separate from your monthly plan. Most catch-ups are finished within a few weeks, and from then on your books stay current every month.'),
+  q('What do I need to send you each month?', 'Very little. Bank and card feeds come in automatically. You snap photos of receipts in the app and forward any invoices you receive. If something is unclear, your accountant asks you a short question by email instead of sending a long list.'),
+  q('Can I change plans later?', 'Yes. When you hire staff or your business grows, you can move to a bigger plan from the next month. If things get quieter, you can move down too. There is no long contract, just one month\u2019s notice.'),
+  q('Who will I actually talk to?', 'One named accountant who knows your business, backed by a bookkeeper who does the monthly work. You get their direct email and phone number, and they join your quarterly review call on the Growing and Full finance plans.'),
+] };
+
+F['business-law-firm'] = { title: 'Before your first consultation', items: [
+  q('How much does a first consultation cost?', 'The first short call is free. We use it to understand your matter and tell you whether we are the right firm. If we are, you get a written fee estimate before any paid work starts, so you never get a bill you did not expect.'),
+  q('Do you work with individuals or only companies?', 'We work with businesses: founders, owner-run companies, their boards and their teams. For personal matters such as family law or a house purchase, we are happy to recommend a colleague who specializes in that area.'),
+  q('What should I prepare before the call?', 'A short summary of what happened or what you need, the key dates, and the names of the other people or companies involved. Please do not send confidential documents until we have confirmed that we can act for you.'),
+  q('How do fixed and capped fees work?', 'For routine work such as a contract review or setting up a company, we agree a fixed fee up front. For disputes, where the work depends on the other side, we agree a capped fee for each stage. If we expect to go over, we tell you first and ask before going on.'),
+  q('How quickly can you start?', 'Urgent matters such as a court deadline can usually start within a day or two. For other work we agree a timeline in the fee estimate and stick to it. Your lawyer keeps you updated by email at each step.'),
+] };
+
+F['managed-it'] = { title: 'Questions before you switch', items: [
+  q('Do you replace our current IT person?', 'Not necessarily. Many clients keep a person in house who knows the team, and we take care of the security, backups, updates and the problems they do not have time for. Others hand everything to us. We will suggest what fits after the IT check.'),
+  q('How fast do you respond?', 'Most help desk requests get a reply within the hour during business hours, and urgent problems such as a whole office being offline are picked up right away. On the Complete plan the help desk runs day and night.'),
+  q('Is there a minimum contract?', 'No. Plans run month to month with one month\u2019s notice. If you leave, we hand over every password and document we hold, so your next provider can pick up without a gap.'),
+  q('Do you work with Macs and Google Workspace?', 'Yes. We support Windows and Mac laptops, phones and tablets, and both Google Workspace and Microsoft 365. Mixed offices are common, and our engineers work with all of them every day.'),
+  q('What does the free IT check include?', 'An engineer looks at your devices, accounts, Wi-Fi and backups, either on site or remotely. You get a short report in plain English with what is fine, what needs attention and what it would cost to fix. There is no obligation to sign up.'),
+] };
+
+F['freight-logistics'] = { title: 'Shipping questions', items: [
+  q('What information do you need for a quote?', 'The pickup and delivery addresses, the number of pallets or packages, their size and weight, and when you need it moved. If the goods are fragile, chilled or hazardous, please mention it. With that we can usually send a price the same day.'),
+  q('Can I ship a single pallet?', 'Yes. Part loads are shared with other customers on our fixed weekly routes, so you only pay for the space you use. Single pallets within the region usually arrive the next working day.'),
+  q('How do I know where my shipment is?', 'Your contact person sends updates at pickup, on the way and on delivery, and you can call or email them at any time. You also get a signed delivery note by email, with photos if you ask for them.'),
+  q('Do you handle customs paperwork?', 'Yes. For sea freight and international road freight we prepare the customs documents with you and work with licensed customs agents at the border and the port. We tell you up front which papers and codes we need from you.'),
+  q('Are my goods insured?', 'Goods in transit are covered by standard carrier liability. For valuable shipments we recommend extra cargo insurance, which we can add to your booking. Ask for it on your quote and we will show the price.'),
+] };
+
+F['metal-manufacturing'] = { title: 'Before you send a drawing', items: [
+  q('What files should I send?', 'A PDF drawing with dimensions and tolerances, plus a 3D file such as STEP or IGES if you have one. For laser-cut parts a DXF is enough. Add the material, finish and quantity, and we can start the quote right away.'),
+  q('Do you make one-off parts and prototypes?', 'Yes. There is no minimum order for prototypes. For a new part we often make a single piece first, measure it and send you the report, so you can check it before a larger batch.'),
+  q('How long does a quote take?', 'Most quotes are ready within two working days. Complex assemblies can take a little longer, and an engineer will call you if anything on the drawing is unclear rather than guessing.'),
+  q('What lead times can I expect?', 'It depends on the material, the work and the quantity. Your quote always includes a lead time, and that is the date we plan production around. If anything changes, we tell you straight away, not on the delivery day.'),
+  q('Can you finish and assemble the parts too?', 'Yes. We weld and assemble in house, and work with tested partners for powder coating, painting and plating. You get one order, one delivery and one contact for the whole job.'),
+] };
+
+F['architecture-engineering'] = { title: 'Questions about starting a project', items: [
+  q('Why use one studio for architecture and engineering?', 'Because the people who design the building and the people who make it stand up sit at the same table. Structural ideas are checked from the first sketch, so there are fewer surprises later and fewer costly redesigns when the permit drawings are made.'),
+  q('How are your fees set?', 'After the first meeting we send a fee proposal for each stage, from brief to handover. You can start with the early stages only and decide on the rest later. Fees depend on the size and complexity of the project, not on the building cost alone.'),
+  q('Do you help with permits?', 'Yes. We prepare the permit drawings and the application, talk to the planning office when questions come up, and change the design if they ask for it. Timelines depend on the local office, and we give you a realistic estimate at the start.'),
+  q('Can you help us pick a builder?', 'Yes. We put together a tender package, send it to contractors you choose or ones we suggest, compare the prices and help you decide. During building we visit the site regularly to check the work matches the drawings.'),
+  q('Do you take on small projects?', 'Yes, including extensions and renovations. We take on a limited number of projects at a time, so the best way to find out is to tell us about yours. If it is not a good fit, we will say so and suggest someone who is.'),
+] };
+
+F['insurance-agency'] = { title: 'Insurance questions', items: [
+  q('Does it cost more to use an agent?', 'Usually not. Insurers pay us a commission, and the price of the policy is normally the same as buying it directly. What you get on top is a person who compares several insurers for you and helps when you make a claim.'),
+  q('What do I need for a quote?', 'For home cover, the address, the rough age and size of the building and the value of your belongings. For a car, the model, the drivers and their driving history. For a business, what you do and roughly how many people work there. Your current policies help too.'),
+  q('Can you review the policies I already have?', 'Yes, and that is free. Send us your current documents and we will tell you what you are covered for, where there might be gaps and whether another insurer could offer better cover or a better price.'),
+  q('What happens when I need to make a claim?', 'Call us first. We help you report it, tell you which photos and papers the insurer needs and follow up until it is settled. You do not have to sit on hold with a call center alone.'),
+  q('Can I bundle home and car cover?', 'Often yes, and many insurers give a discount for it. We will show you both options, bundled and separate, so you can see whether the bundle is really the better deal for you.'),
+] };
+
+F['recruiting-agency'] = { title: 'Questions from candidates and employers', items: [
+  q('Do candidates pay anything?', 'No, never. Our fees are paid by the employer. If anyone asks you for money to apply for a job, it is not us. Send your resume and we will call you to talk about what you are looking for.'),
+  q('How do employer fees work?', 'For permanent roles you pay a fee only when the person starts, based on their first-year salary. For temporary staff you pay an hourly rate that includes their pay and our costs. We send the terms in writing before we begin.'),
+  q('How quickly can you find someone?', 'Temporary staff can often start within a few days. For permanent roles, most shortlists are ready in two to three weeks, depending on the role. We tell you honestly how hard the search looks after the first call.'),
+  q('What if a new hire leaves early?', 'If a permanent hire leaves within the first three months, we search again at no extra fee. We also check in with both of you after the first weeks, so small problems get sorted before they grow.'),
+  q('Will I hear back after an interview?', 'Yes. Every candidate we put forward hears back, whatever the result, with the feedback the employer shared. If a job is not right, we keep your details and call you when something better comes up.'),
+] };
+
+F['b2b-saas'] = { title: 'Questions before you try it', items: [
+  q('Do I need a card for the free trial?', 'No. You get 14 days with every feature of the plan you pick, and no card is needed. At the end of the trial you choose a plan or your account simply pauses, with your data kept safe for 60 days.'),
+  q('Can I import my clients and invoices?', 'Yes. You can upload a spreadsheet of clients and open invoices, and our team can help you move from another invoicing tool. Most teams are sending their first invoice the same afternoon.'),
+  q('How do clients pay?', 'Each invoice has a pay button. Your clients can pay by card or bank transfer without creating an account, and the invoice is marked as paid automatically when the money arrives.'),
+  q('Can I change or cancel my plan?', 'Any time, from the settings page. Moving up takes effect right away, moving down at the end of your billing month. If you cancel, you can export all your invoices and clients first.'),
+  q('Where is my data stored, and is it safe?', 'Your data is encrypted, backed up every day and stored with a major cloud provider. Only you and the people you invite can see it, and you can export or delete it whenever you want.'),
 ] };
 
 module.exports = F;

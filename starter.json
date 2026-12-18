@@ -824,7 +824,7 @@
   {
     "id": "studio-calm",
     "name": "Sage Yoga & Pilates",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "calmnature",
     "description": "A calm studio page with a class price list, a first-visit guide and opening hours.",
@@ -847,7 +847,7 @@
   {
     "id": "outdoor-gym",
     "name": "Open Yard Fitness",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "energy",
     "description": "A bold training page with membership plans, a photo strip and a first-week timeline.",
@@ -871,11 +871,11 @@
   {
     "id": "golf-club",
     "name": "Hillside Golf Club",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium club page with green fees, lessons, visitor questions and contact.",
-    "version": "c55b29acf4",
+    "version": "e71fd597c8",
     "tags": [
       "golf",
       "club",
@@ -894,7 +894,7 @@
   {
     "id": "hair-studio",
     "name": "Vale Hair Salon",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "bento",
     "description": "A friendly salon page with a clear price list, the stylist story and online booking.",
@@ -916,7 +916,7 @@
   {
     "id": "family-dental",
     "name": "Brightside Dental Clinic",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "scandi",
     "description": "A calm clinic page with treatments and prices, a first-visit timeline and clear contact details.",
@@ -1030,7 +1030,7 @@
   {
     "id": "wedding-photos",
     "name": "Light & Vow Wedding Photography",
-    "category": "Portfolio and personal",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "gallery",
     "description": "A quiet portfolio for a photographer: big images, simple packages and an inquiry form.",
@@ -1052,7 +1052,7 @@
   {
     "id": "interior-studio",
     "name": "Studio Nord Interior Design",
-    "category": "Portfolio and personal",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "magazine",
     "description": "An editorial page for a designer: big headline, a studio story, services and how a project runs.",
@@ -1122,7 +1122,7 @@
   {
     "id": "workshop-day",
     "name": "Small Business Workshop Day",
-    "category": "Launches and events",
+    "category": "Selling and events",
     "starter": true,
     "style": "bigtype",
     "description": "A loud event page with the program, what to expect and a ticket button.",
@@ -1145,7 +1145,7 @@
   {
     "id": "app-launch",
     "name": "Planwell Planner App",
-    "category": "Launches and events",
+    "category": "Selling and events",
     "starter": true,
     "style": "bento",
     "description": "A modern launch page for an app or online product: what it does, pricing and a sign-up button.",
@@ -1235,7 +1235,7 @@
   {
     "id": "skincare-shop",
     "name": "Wildwell Natural Skincare",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "softpastel",
     "description": "A small-batch skincare shop: routines by skin need, three products with prices, ingredients in plain words.",
@@ -1257,7 +1257,7 @@
   {
     "id": "personal-coach",
     "name": "Jordan Reed Personal Training",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "energy",
     "description": "A personal trainer page: who it is for, three ways to train, a simple process and a free intro call.",
@@ -1279,7 +1279,7 @@
   {
     "id": "group-fitness",
     "name": "Pulse Room Fitness Studio",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "bigtype",
     "description": "A loud, friendly group fitness studio: this week’s classes, three kinds of class, first-visit help and a 7-day offer.",
@@ -1302,7 +1302,7 @@
   {
     "id": "dance-school",
     "name": "Common Ground Dance School",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "retro70",
     "description": "An independent dance school for children, teens and adults: classes by age, a readable schedule, fees and parent questions.",
@@ -1390,7 +1390,7 @@
   {
     "id": "resume",
     "name": "Sam Taylor, Operations Manager",
-    "category": "Portfolio and personal",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "swiss",
     "description": "A clean one-page CV: role and location, experience timeline, skills, selected work and a contact call.",
@@ -1594,7 +1594,7 @@
   {
     "id": "pet-clinic",
     "name": "Paws & Whiskers Vet & Grooming",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "softpastel",
     "description": "A friendly vet and grooming page: check-ups and grooming prices, the team, and easy booking.",
@@ -1618,7 +1618,7 @@
   {
     "id": "physio-studio",
     "name": "Move Well Physiotherapy",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "calmnature",
     "description": "A calm page for a physiotherapist or massage therapist: treatments and prices, the first visit and online booking.",
@@ -1642,7 +1642,7 @@
   {
     "id": "nail-salon",
     "name": "Polish Room Nail Salon",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "bento",
     "description": "A pretty nail and beauty salon page: a clear price list, the salon story and online booking.",
@@ -1690,11 +1690,11 @@
   {
     "id": "club-open-day",
     "name": "Riverside Sports Club Open Day",
-    "category": "Launches and events",
+    "category": "Selling and events",
     "starter": true,
     "style": "retro70",
     "description": "A cheerful event page for a school or club open day: what to try, the day’s program, practical info and sign-up.",
-    "version": "d32fc98273",
+    "version": "d7fe1822d2",
     "tags": [
       "school",
       "club",
@@ -1714,7 +1714,7 @@
   {
     "id": "zumba-party",
     "name": "Fiesta Zumba Classes",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "bigtype",
     "description": "A bright, joyful Zumba page: class types, a weekly timetable, the instructor, what to bring and ticket-style prices.",
@@ -1737,7 +1737,7 @@
   {
     "id": "salsa-nights",
     "name": "Noche Salsa School",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "darkphoto",
     "description": "A dark, glamorous salsa school page: the next class as a ticket, levels as a path, the week, social nights and prices.",
@@ -1783,7 +1783,7 @@
   {
     "id": "hiphop-crew",
     "name": "Block Beat Hip-Hop Studio",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "energy",
     "description": "A loud, high-energy hip-hop studio page: stage hero with the next class, weekly classes, styles, crew photos and passes.",
@@ -1806,7 +1806,7 @@
   {
     "id": "tango-school",
     "name": "Abrazo Tango School",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "magazine",
     "description": "An elegant, editorial tango page: a stage hero, the teaching couple, the beginners course, milonga nights and prices.",
@@ -1829,7 +1829,7 @@
   {
     "id": "swing-club",
     "name": "Hop & Swing Dance Club",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "retro70",
     "description": "A retro, playful lindy hop page: taped photo hero, crossing ribbons, a course path, the week and party photos.",
@@ -1973,7 +1973,7 @@
     "starter": true,
     "style": "gallery",
     "description": "An elegant flower-arranging workshop page: taped photo hero, workshops you can book, a photo wall, the florist, dates and prices.",
-    "version": "c7d05e1e7c",
+    "version": "9e20b7afb2",
     "tags": [
       "florist",
       "floristry",
@@ -1993,7 +1993,7 @@
   {
     "id": "indie-band",
     "name": "Paper Lanterns Indie Band",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "darkphoto",
     "description": "A gig-poster page for a band: new music, tour dates with ticket links, a live video, the members, booking and a press kit.",
@@ -2018,7 +2018,7 @@
   {
     "id": "party-dj",
     "name": "Nova Sound Wedding & Party DJ",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "energy",
     "description": "A wedding and party DJ page: the night planned hour by hour, packages as cassette tapes, sample mixes, how the DJ reads a room and a date check.",
@@ -2042,7 +2042,7 @@
   {
     "id": "singer-songwriter",
     "name": "Ellie Rowan, Singer-Songwriter",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "luxeserif",
     "description": "A warm page for a solo singer: the new single with a record sleeve hero, music, upcoming shows, a live video and private gig bookings.",
@@ -2067,7 +2067,7 @@
   {
     "id": "music-school",
     "name": "Upbeat Music School",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "craft",
     "description": "A friendly music school page with a drawn keyboard hero: piano, voice, guitar and drum lessons, the first term step by step, prices and the teachers.",
@@ -2091,7 +2091,7 @@
   {
     "id": "shop-podcast",
     "name": "Small Shop Talk Podcast",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "bento",
     "description": "A podcast page with an on-air player card: where to listen, latest episodes, the hosts, a guest and sponsor panel and a newsletter.",
@@ -2115,7 +2115,7 @@
   {
     "id": "artist-link-page",
     "name": "Maya Brooks Painter Link Page",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "softpastel",
     "description": "A link-in-bio page for an artist or creator: photo, short bio, social links, big link buttons, the newest work, a few prints for sale and commission questions.",
@@ -2140,7 +2140,7 @@
   {
     "id": "cookbook-sales",
     "name": "Weeknight Dinners Cookbook",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "magazine",
     "description": "A long sales page for one product, here a cookbook: price next to the button, before and after, what is inside, who it is for, a letter from the author, a ticket-style offer and a closing call.",
@@ -2165,7 +2165,7 @@
   {
     "id": "spanish-course",
     "name": "Hola Spanish Online Course",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "product",
     "description": "An online course page: a course player card in the hero, what you get, modules that open to show each lesson, how it works, the teacher, plans and a free first lesson.",
@@ -2190,7 +2190,7 @@
   {
     "id": "career-coach",
     "name": "Next Step Career Coaching",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "scandi",
     "description": "A calm page for a life or career coach: arched portrait, who it is for as sticky notes, the coaching path, packages as folders, a personal letter and a booking card for a free call.",
@@ -2213,7 +2213,7 @@
   {
     "id": "therapist-practice",
     "name": "Still Water Therapy Practice",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "calmnature",
     "description": "A quiet page for a therapist or counsellor: arched portrait, what you can help with as soft tags, what the first session is like, a personal letter, fees and a gentle booking card.",
@@ -2237,7 +2237,7 @@
   {
     "id": "freelance-designer",
     "name": "Mara Quinn Freelance Web Designer",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "swiss",
     "description": "A portfolio and sales page for a freelancer: a fan of project cards, case studies in browser windows, services with tools, the process, fixed-price packages and a call booking card.",
@@ -2262,7 +2262,7 @@
   {
     "id": "estate-listings",
     "name": "Harbor & Main Real Estate",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "trust",
     "description": "A listings page for a real estate agent: a big photo with a property search bar, home cards with price and specs, the neighborhoods on a drawn map, selling services, the agent and a valuation booking.",
@@ -2287,11 +2287,11 @@
   {
     "id": "web-conference",
     "name": "Small Web Days Conference",
-    "category": "Launches and events",
+    "category": "Selling and events",
     "starter": true,
     "style": "bigtype",
     "description": "A conference page: a hanging name badge in the hero, the agenda day by day, speakers with their talks, lanyard ticket passes, venue info and a closing call.",
-    "version": "d4d76e3e1e",
+    "version": "2446674b0f",
     "tags": [
       "conference",
       "event",
@@ -2317,7 +2317,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A charity page: a photo hero with a donate card, what each gift pays for, how to volunteer step by step, ways to help, the story and the team, and a closing call.",
-    "version": "dd712a30d0",
+    "version": "795a421b87",
     "tags": [
       "charity",
       "nonprofit",
@@ -2364,7 +2364,7 @@
   {
     "id": "makeup-artist",
     "name": "Iris Lane Makeup Artist",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "softpastel",
     "description": "A page for a makeup artist: a photo with a turning stamp, a price list with times, a work mosaic, the bridal trial step by step, about, FAQ and a booking card with hours.",
@@ -2389,7 +2389,7 @@
   {
     "id": "tattoo-studio",
     "name": "Black Lantern Tattoo Studio",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "darkphoto",
     "description": "A tattoo studio page: a photo with a turning stamp, work in a mosaic, prices for flash and custom pieces, booking steps, aftercare notes, about the studio, FAQ and opening hours.",
@@ -2438,7 +2438,7 @@
   {
     "id": "online-trainer",
     "name": "Fit at Home Online Personal Training",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "energy",
     "description": "A page for an online personal trainer: a phone with today’s workout, how it works, a 12-week plan as a bar of phases, plans as passes, about the coach, FAQ and a closing call.",
@@ -2458,5 +2458,411 @@
     "thumbnail": "starter/online-trainer/preview.webp",
     "html": "starter/online-trainer/index.html",
     "prompt": "starter/online-trainer/prompt.md"
+  },
+  {
+    "id": "accounting-firm",
+    "name": "Ledgerline Accounting Firm",
+    "category": "Services",
+    "starter": true,
+    "style": "trust",
+    "description": "An accounting firm page: hero with a checklist card, numbered services, a plan comparison table, how onboarding works, the team, FAQ and a request form that opens an email.",
+    "version": "ac74e2d8e1",
+    "tags": [
+      "accounting",
+      "accountant",
+      "bookkeeping",
+      "tax",
+      "cpa",
+      "payroll",
+      "firm",
+      "finance"
+    ],
+    "goals": [
+      "calls"
+    ],
+    "thumbnail": "starter/accounting-firm/preview.webp",
+    "html": "starter/accounting-firm/index.html",
+    "prompt": "starter/accounting-firm/prompt.md"
+  },
+  {
+    "id": "business-law-firm",
+    "name": "Harbor & Vale Business Law Firm",
+    "category": "Services",
+    "starter": true,
+    "style": "luxeserif",
+    "description": "A business law firm page: a photo band hero with key facts, practice areas with what each covers, how fees work, lawyer profiles, FAQ and a consultation request form.",
+    "version": "2524ea78c5",
+    "tags": [
+      "law",
+      "lawyer",
+      "attorney",
+      "legal",
+      "law firm",
+      "contracts",
+      "business law",
+      "counsel"
+    ],
+    "goals": [
+      "calls"
+    ],
+    "thumbnail": "starter/business-law-firm/preview.webp",
+    "html": "starter/business-law-firm/index.html",
+    "prompt": "starter/business-law-firm/prompt.md"
+  },
+  {
+    "id": "managed-it",
+    "name": "Northbeam Managed IT Services",
+    "category": "Services",
+    "starter": true,
+    "style": "product",
+    "description": "A managed IT services page: a hero with a support checklist, services, per-user plans in a comparison table, how switching works, about the team, FAQ and a quote form.",
+    "version": "a92c239fc2",
+    "tags": [
+      "it services",
+      "managed it",
+      "it support",
+      "msp",
+      "cybersecurity",
+      "help desk",
+      "cloud",
+      "tech support"
+    ],
+    "goals": [
+      "quotes"
+    ],
+    "thumbnail": "starter/managed-it/preview.webp",
+    "html": "starter/managed-it/index.html",
+    "prompt": "starter/managed-it/prompt.md"
+  },
+  {
+    "id": "freight-logistics",
+    "name": "Crossway Freight and Logistics",
+    "category": "Services",
+    "starter": true,
+    "style": "bigtype",
+    "description": "A freight and logistics page: a full photo band hero with service facts, freight services, a drawn coverage map with regions, how shipping works, warehouse split, FAQ and a freight quote form.",
+    "version": "2882335d24",
+    "tags": [
+      "logistics",
+      "freight",
+      "shipping",
+      "trucking",
+      "warehouse",
+      "transport",
+      "delivery",
+      "supply chain"
+    ],
+    "goals": [
+      "quotes"
+    ],
+    "thumbnail": "starter/freight-logistics/preview.webp",
+    "html": "starter/freight-logistics/index.html",
+    "prompt": "starter/freight-logistics/prompt.md"
+  },
+  {
+    "id": "metal-manufacturing",
+    "name": "Ironfield Metal Manufacturing",
+    "category": "Services",
+    "starter": true,
+    "style": "swiss",
+    "description": "A contract manufacturing page: hero with a capabilities card, what the factory makes, a specification list next to a photo, industries served as tiles, quality steps, FAQ and a request-for-quote form.",
+    "version": "ccb9d8181d",
+    "tags": [
+      "manufacturing",
+      "factory",
+      "metal",
+      "fabrication",
+      "cnc",
+      "machining",
+      "welding",
+      "industrial",
+      "b2b"
+    ],
+    "goals": [
+      "quotes"
+    ],
+    "thumbnail": "starter/metal-manufacturing/preview.webp",
+    "html": "starter/metal-manufacturing/index.html",
+    "prompt": "starter/metal-manufacturing/prompt.md"
+  },
+  {
+    "id": "architecture-engineering",
+    "name": "Fieldnote Architecture and Engineering",
+    "category": "Services",
+    "starter": true,
+    "style": "gallery",
+    "description": "An architecture and engineering firm page: hero photo with a services card, services, project cards with photos and drawn icons, project stages, the studio, FAQ and a project enquiry form.",
+    "version": "780a4a2fac",
+    "tags": [
+      "architecture",
+      "architect",
+      "engineering",
+      "structural",
+      "design",
+      "building",
+      "planning",
+      "construction"
+    ],
+    "goals": [
+      "inquiries"
+    ],
+    "thumbnail": "starter/architecture-engineering/preview.webp",
+    "html": "starter/architecture-engineering/index.html",
+    "prompt": "starter/architecture-engineering/prompt.md"
+  },
+  {
+    "id": "insurance-agency",
+    "name": "Kindred Insurance Agency",
+    "category": "Services",
+    "starter": true,
+    "style": "softpastel",
+    "description": "An independent insurance agency page: hero with a checklist card, cover cards that list what each type covers, how a review works, the team, FAQ and a quote request form.",
+    "version": "5c11cab9e9",
+    "tags": [
+      "insurance",
+      "insurance agent",
+      "broker",
+      "home insurance",
+      "car insurance",
+      "business insurance",
+      "life insurance",
+      "agency"
+    ],
+    "goals": [
+      "quotes"
+    ],
+    "thumbnail": "starter/insurance-agency/preview.webp",
+    "html": "starter/insurance-agency/index.html",
+    "prompt": "starter/insurance-agency/prompt.md"
+  },
+  {
+    "id": "recruiting-agency",
+    "name": "Brightpath Recruiting and Staffing",
+    "category": "Services",
+    "starter": true,
+    "style": "energy",
+    "description": "A recruiting and staffing agency page: hero for both job seekers and employers, a job board with working search and filters, services for employers, how hiring works, about, FAQ and a hiring request form.",
+    "version": "0976a643e6",
+    "tags": [
+      "recruiting",
+      "recruitment",
+      "staffing",
+      "hiring",
+      "jobs",
+      "careers",
+      "headhunter",
+      "temp agency"
+    ],
+    "goals": [
+      "applications",
+      "inquiries"
+    ],
+    "thumbnail": "starter/recruiting-agency/preview.webp",
+    "html": "starter/recruiting-agency/index.html",
+    "prompt": "starter/recruiting-agency/prompt.md"
+  },
+  {
+    "id": "b2b-saas",
+    "name": "Tidyflow Invoicing Software",
+    "category": "Selling and events",
+    "starter": true,
+    "style": "bento",
+    "description": "A B2B software page: a hero with a drawn app window, feature list, how it works, pricing table with a feature comparison, a team photo split, FAQ and a demo request form.",
+    "version": "7ee8bfcc89",
+    "tags": [
+      "saas",
+      "software",
+      "b2b",
+      "app",
+      "startup",
+      "invoicing",
+      "product",
+      "tool",
+      "platform"
+    ],
+    "goals": [
+      "signups",
+      "demos"
+    ],
+    "thumbnail": "starter/b2b-saas/preview.webp",
+    "html": "starter/b2b-saas/index.html",
+    "prompt": "starter/b2b-saas/prompt.md"
+  },
+  {
+    "id": "company-intranet",
+    "name": "Company Intranet Home",
+    "category": "Intranets",
+    "starter": true,
+    "style": "scandi",
+    "description": "A company intranet home page: a greeting by time of day with a working quick-link search, company news, upcoming events, a people directory with search and team filters, and key documents.",
+    "version": "016e1f85cd",
+    "tags": [
+      "intranet",
+      "company",
+      "internal",
+      "staff",
+      "employees",
+      "portal",
+      "hub",
+      "workplace",
+      "google sites intranet"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/company-intranet/preview.webp",
+    "html": "starter/company-intranet/index.html",
+    "prompt": "starter/company-intranet/prompt.md"
+  },
+  {
+    "id": "employee-onboarding",
+    "name": "Employee Onboarding Hub",
+    "category": "Intranets",
+    "starter": true,
+    "style": "colorblock",
+    "description": "A new-starter onboarding page: welcome hero with key facts, a first-week checklist that saves progress on the device, a first-week schedule in day tabs, the people to know, a welcome note and common questions.",
+    "version": "e77f01b2aa",
+    "tags": [
+      "onboarding",
+      "new hire",
+      "new starter",
+      "welcome",
+      "first day",
+      "employee",
+      "hr",
+      "intranet"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/employee-onboarding/preview.webp",
+    "html": "starter/employee-onboarding/index.html",
+    "prompt": "starter/employee-onboarding/prompt.md"
+  },
+  {
+    "id": "hr-benefits",
+    "name": "HR Policies and Benefits Hub",
+    "category": "Intranets",
+    "starter": true,
+    "style": "calmnature",
+    "description": "An internal HR page: hero with key dates, benefit cards, policies in tabs with questions that open, forms to download, the HR team and a short about note.",
+    "version": "d563392625",
+    "tags": [
+      "hr",
+      "human resources",
+      "benefits",
+      "policies",
+      "handbook",
+      "time off",
+      "employees",
+      "intranet"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/hr-benefits/preview.webp",
+    "html": "starter/hr-benefits/index.html",
+    "prompt": "starter/hr-benefits/prompt.md"
+  },
+  {
+    "id": "team-page",
+    "name": "Marketing Team Department Page",
+    "category": "Intranets",
+    "starter": true,
+    "style": "craft",
+    "description": "An internal team page: hero with team facts, what the team does, members with search, this quarter’s priorities as a now/next/later board, how to ask the team for help, and team events.",
+    "version": "7be1756833",
+    "tags": [
+      "team",
+      "department",
+      "marketing team",
+      "internal",
+      "intranet",
+      "org",
+      "squad",
+      "group"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/team-page/preview.webp",
+    "html": "starter/team-page/index.html",
+    "prompt": "starter/team-page/prompt.md"
+  },
+  {
+    "id": "project-status",
+    "name": "Project Status Hub",
+    "category": "Intranets",
+    "starter": true,
+    "style": "darkphoto",
+    "description": "An internal project page: hero with owner and dates, overall status with a workstream table and open risks, a milestone timeline, the project team, files and a project summary.",
+    "version": "286cc19aa8",
+    "tags": [
+      "project",
+      "status",
+      "project management",
+      "tracker",
+      "roadmap",
+      "milestones",
+      "internal",
+      "intranet",
+      "pmo"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/project-status/preview.webp",
+    "html": "starter/project-status/index.html",
+    "prompt": "starter/project-status/prompt.md"
+  },
+  {
+    "id": "company-offsite",
+    "name": "Company Offsite Event Page",
+    "category": "Intranets",
+    "starter": true,
+    "style": "retro70",
+    "description": "An internal event page for a company offsite: photo band hero with dates and place, the agenda in day tabs, a packing list that saves progress, the venue, travel info and questions.",
+    "version": "56a21a4700",
+    "tags": [
+      "offsite",
+      "retreat",
+      "company event",
+      "team building",
+      "internal event",
+      "all hands",
+      "intranet",
+      "summit"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/company-offsite/preview.webp",
+    "html": "starter/company-offsite/index.html",
+    "prompt": "starter/company-offsite/prompt.md"
+  },
+  {
+    "id": "investor-relations",
+    "name": "Investor Relations and Annual Report",
+    "category": "Intranets",
+    "starter": true,
+    "style": "magazine",
+    "description": "An investor relations page: hero with report facts, key figures with fill-in placeholders, a letter from the CEO, reports and filings to download, the financial calendar, leadership and an investor contact form.",
+    "version": "7ada35506e",
+    "tags": [
+      "investor relations",
+      "annual report",
+      "investors",
+      "shareholders",
+      "financial results",
+      "ir",
+      "board",
+      "company"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/investor-relations/preview.webp",
+    "html": "starter/investor-relations/index.html",
+    "prompt": "starter/investor-relations/prompt.md"
   }
 ]

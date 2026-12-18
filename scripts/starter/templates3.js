@@ -88,7 +88,7 @@
   // ── Health and beauty ──
   {
     const L = [{ id: 'services', label: 'Find your routine' }, { id: 'shop', label: 'Shop' }, { id: 'about', label: 'Ingredients' }, { id: 'contact', label: 'Ask us' }];
-    T.push({ id: 'skincare-shop', name: 'Wildwell Natural Skincare', category: 'Health and beauty', niche: 'Handmade skincare shop', style: 'softpastel', p: 1, f: 0,
+    T.push({ id: 'skincare-shop', name: 'Wildwell Natural Skincare', category: 'Health, beauty and fitness', niche: 'Handmade skincare shop', style: 'softpastel', p: 1, f: 0,
       description: 'A small-batch skincare shop: routines by skin need, three products with prices, ingredients in plain words.', tags: ['skincare', 'shop', 'cosmetics', 'handmade', 'beauty'], goals: ['sell'],
       prompt: 'Primary outcome: sell the 3-step routine or a single product.',
       sections: [
@@ -119,7 +119,7 @@
   // ── Fitness and sport ──
   {
     const L = [{ id: 'services', label: 'Coaching' }, { id: 'process', label: 'Approach' }, { id: 'about', label: 'Who it is for' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'personal-coach', name: 'Jordan Reed Personal Training', category: 'Fitness and sport', niche: 'Personal trainer', style: 'energy', p: 2, f: 2,
+    T.push({ id: 'personal-coach', name: 'Jordan Reed Personal Training', category: 'Health, beauty and fitness', niche: 'Personal trainer', style: 'energy', p: 2, f: 2,
       description: 'A personal trainer page: who it is for, three ways to train, a simple process and a free intro call.', tags: ['personal trainer', 'coach', 'fitness', 'strength', 'gym'], goals: ['bookings'],
       prompt: 'Primary outcome: get people to book a free 20-minute call.',
       sections: [
@@ -143,7 +143,7 @@
   }
   {
     const L = [{ id: 'schedule', label: 'Schedule' }, { id: 'services', label: 'Classes' }, { id: 'first', label: 'First visit' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'group-fitness', name: 'Pulse Room Fitness Studio', category: 'Fitness and sport', niche: 'Group fitness studio', style: 'bigtype', p: 1, f: 1,
+    T.push({ id: 'group-fitness', name: 'Pulse Room Fitness Studio', category: 'Health, beauty and fitness', niche: 'Group fitness studio', style: 'bigtype', p: 1, f: 1,
       description: 'A loud, friendly group fitness studio: this week’s classes, three kinds of class, first-visit help and a 7-day offer.', tags: ['fitness', 'studio', 'classes', 'dance', 'hiit', 'gym'], goals: ['bookings'],
       prompt: 'Primary outcome: get newcomers to start the 7-day trial.',
       sections: [
@@ -175,7 +175,7 @@
   }
   {
     const L = [{ id: 'services', label: 'Classes' }, { id: 'schedule', label: 'Schedule' }, { id: 'about', label: 'Our school' }, { id: 'faq', label: 'Parent FAQ' }];
-    T.push({ id: 'dance-school', name: 'Common Ground Dance School', category: 'Fitness and sport', niche: 'Dance school', style: 'retro70', p: 1, f: 1,
+    T.push({ id: 'dance-school', name: 'Common Ground Dance School', category: 'Health, beauty and fitness', niche: 'Dance school', style: 'retro70', p: 1, f: 1,
       description: 'An independent dance school for children, teens and adults: classes by age, a readable schedule, fees and parent questions.', tags: ['dance', 'ballet', 'school', 'children', 'classes'], goals: ['bookings'],
       prompt: 'Primary outcome: get families to book a free trial class.',
       sections: [
@@ -288,7 +288,7 @@
   // ── Portfolio and personal ──
   {
     const L = [{ id: 'experience', label: 'Experience' }, { id: 'skills', label: 'Skills' }, { id: 'work', label: 'Work' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'resume', name: 'Sam Taylor, Operations Manager', category: 'Portfolio and personal', niche: 'Resume / CV', style: 'swiss', p: 1, f: 1,
+    T.push({ id: 'resume', name: 'Sam Taylor, Operations Manager', category: 'Creators and portfolios', niche: 'Resume / CV', style: 'swiss', p: 1, f: 1,
       description: 'A clean one-page CV: role and location, experience timeline, skills, selected work and a contact call.', tags: ['resume', 'cv', 'portfolio', 'job', 'personal'], goals: ['showcase'],
       prompt: 'Primary outcome: get recruiters and hiring managers to get in touch.',
       sections: [

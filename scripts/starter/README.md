@@ -59,7 +59,7 @@ A third family of section designs for bands, DJs, singers, music schools, podcas
 - Heroes: `m-hero-poster` (gig poster + next show), `m-hero-cover` (record sleeve + vinyl + now playing), `m-hero-onair` (podcast player card), `m-hero-keys` (drawn keyboard + round photos), `m-links` (link in bio)
 - `m-listen`, `m-releases` (record sleeves; drawn covers via `art: rings | stripes | sun | grid | half`), `m-tour`, `m-tracks`, `m-episodes`, `m-video`, `m-about` (liner notes), `m-members`, `m-lessons`, `m-rates` (cassette price cards), `m-night` (timeline as bars), `m-booking` (+ press kit), `m-subscribe`, `m-feature`, `m-picks`, `m-faq`, `m-contact`
 
-Pages: templates6.js (band, DJ, singer-songwriter, music school, podcast, link in bio). Wireframes: `wire-music`, `wire-performer`, `wire-podcast`, `wire-biolink`. Library category: "Music and creators".
+Pages: templates6.js (band, DJ, singer-songwriter, music school, podcast, link in bio). Wireframes: `wire-music`, `wire-performer`, `wire-podcast`, `wire-biolink`. Library category: "Creators and portfolios".
 
 ## Selling and coaching family (blocks-sell.js, 2026-12-18)
 
@@ -71,7 +71,7 @@ A fourth family for sales pages, online courses, coaches, therapists, freelancer
 - `*word*` in titles = marker highlight (`.sb-xhl`), not the drawn underline.
 - The property search (`x-hero-search`) and `x-listings` really work in a Sites embed: the search is a form with real dropdowns, and listing cards carry `data-deal/area/type/price`. A small script inside `x-listings` fills empty Area/Type dropdowns from the cards, hides cards that don't match (with a "nothing matches" note), and makes the filter pills work. Price options can be tied to Buy or Rent (`deal`). Give every card a `type`.
 
-Pages: templates7.js (cookbook sales page, Spanish online course, career coach, therapist, freelance web designer, estate agent listings). Wireframes: `wire-sales`, `wire-coach`, `wire-listings`. Library category: "Coaching and selling".
+Pages: templates7.js (cookbook sales page, Spanish online course, career coach, therapist, freelance web designer, estate agent listings). Wireframes: `wire-sales`, `wire-coach`, `wire-listings`. Library category: "Selling and events".
 
 ## Local and events family (blocks-local.js, 2026-12-18)
 
@@ -83,7 +83,11 @@ A fifth family for events, charities, venues, beauty, studios, cafés and online
 - `*word*` in titles = italic accent word with a wavy underline (`.sb-zhl`). Stamp text is repeated and sized to fill its ring once, so short and long words both read well.
 - Links inside cards: `.sb-page a{color:inherit}` beats a one-class rule, so a card that is a link needs `.sb-page .card{color:...}`.
 
-Pages: templates8.js (web conference, river charity, barn wedding venue, makeup artist, tattoo studio, coffee roastery, online personal trainer). Wireframe: `wire-conference`. Categories: existing ones (Launches and events, Education and community, Food, shops and stays, Health and beauty, Fitness and sport).
+Pages: templates8.js (web conference, river charity, barn wedding venue, makeup artist, tattoo studio, coffee roastery, online personal trainer). Wireframe: `wire-conference`. Categories: existing ones.
+
+## Library categories (Robert 2026-12-18: 7 in total)
+
+Services · Food, shops and stays · Education and community · Health, beauty and fitness · Creators and portfolios (music, podcasts, portfolios, resume, and the old Retro and fun pages in templates.json) · Selling and events (sales pages, courses, coaches, therapists, estate agents, launches, conferences) · Wireframes. Use one of these for every new page; don't add a new category for a small group.
 
 ## Rules for every new template (Robert 2026-12-18; follow these when building)
 
