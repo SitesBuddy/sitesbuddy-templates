@@ -38,7 +38,7 @@
     "widget_type": "action-bar",
     "category": "Buttons",
     "description": "Two big buttons for calling and booking, easy to tap on a phone",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "tags": [
       "call",
       "book",
@@ -71,7 +71,7 @@
     "widget_type": "pricing-table",
     "category": "Sales",
     "description": "Three plans side by side with one highlighted",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "tags": [
       "pricing",
       "plans",
@@ -87,7 +87,7 @@
     "widget_type": "testimonials",
     "category": "Sales",
     "description": "Three customer quotes with star ratings",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "tags": [
       "testimonials",
       "reviews",
@@ -169,7 +169,7 @@
     "widget_type": "contact-card",
     "category": "Info",
     "description": "Address, phone, email and a directions button",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "tags": [
       "contact",
       "address",
@@ -186,7 +186,7 @@
     "widget_type": "team-cards",
     "category": "Info",
     "description": "Team members with role and a short line",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "tags": [
       "team",
       "staff",

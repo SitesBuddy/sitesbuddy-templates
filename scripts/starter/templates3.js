@@ -288,12 +288,12 @@
   // ── Portfolio and personal ──
   {
     const L = [{ id: 'experience', label: 'Experience' }, { id: 'skills', label: 'Skills' }, { id: 'work', label: 'Work' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'resume', name: 'Sam Novak, Operations Manager', category: 'Portfolio and personal', niche: 'Resume / CV', style: 'swiss', p: 1, f: 1,
+    T.push({ id: 'resume', name: 'Sam Taylor, Operations Manager', category: 'Portfolio and personal', niche: 'Resume / CV', style: 'swiss', p: 1, f: 1,
       description: 'A clean one-page CV: role and location, experience timeline, skills, selected work and a contact call.', tags: ['resume', 'cv', 'portfolio', 'job', 'personal'], goals: ['showcase'],
       prompt: 'Primary outcome: get recruiters and hiring managers to get in touch.',
       sections: [
-        nav('Sam Novak', L, 'Get in touch'),
-        { block: 'hero-bigtype', c: { title: 'Sam Novak', lead: 'Operations manager in logistics and supply chain. I make warehouses and delivery teams run calmly: clear processes, honest numbers, teams that go home on time.', cta: { label: 'Get in touch' }, cta2: { label: 'See experience', href: '#experience' } } },
+        nav('Sam Taylor', L, 'Get in touch'),
+        { block: 'hero-bigtype', c: { title: 'Sam Taylor', lead: 'Operations manager in logistics and supply chain. I make warehouses and delivery teams run calmly: clear processes, honest numbers, teams that go home on time.', cta: { label: 'Get in touch' }, cta2: { label: 'See experience', href: '#experience' } } },
         { block: 'trust-strip', c: { items: ['Open to new roles', 'Hybrid or on site', 'English, German, Spanish'] } },
         { block: 'proc-timeline', w: 'wide', c: { id: 'experience', kicker: 'Experience', title: 'Where I have worked', steps: [
           { when: '2022 – now', name: 'Operations Manager · Alpe Logistics', text: 'Run the warehouse team, shift planning and delivery performance. Introduced a new scheduling system.' },
@@ -310,8 +310,8 @@
           { name: 'Warehouse layout', desc: 'Redesigned picking zones to cut walking time.', price: 'Ask me' },
           { name: 'Training programme', desc: 'A two-week onboarding plan now used at other sites.', price: 'Ask me' },
         ] } },
-        { block: 'cta-giant', c: { title: 'Let’s talk about your team.', cta: { label: 'Email me' }, cta2: { label: 'LinkedIn' }, info: 'sam@novak.si · I reply to every message within a day.' } },
-        { block: 'footer-strip', c: { brand: 'Sam Novak', links: L, small: 'Operations manager' } },
+        { block: 'cta-giant', c: { title: 'Let’s talk about your team.', cta: { label: 'Email me' }, cta2: { label: 'LinkedIn' }, info: 'sam@taylor.si · I reply to every message within a day.' } },
+        { block: 'footer-strip', c: { brand: 'Sam Taylor', links: L, small: 'Operations manager' } },
       ] });
   }
 

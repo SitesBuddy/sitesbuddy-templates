@@ -85,7 +85,7 @@
           { photo: 'salsa--3', alt: 'Joyful couple dancing in colourful clothes', cap: 'Summer social' },
           { photo: 'salsa--1', alt: 'Dance couple on stage', cap: 'Teacher showcase' },
         ] } },
-        { block: 'k-teacher', c: { id: 'about', kicker: 'Your teachers', title: 'Two teachers, one *rhythm*.', paras: ['We are Ana and Luis. We met on a salsa floor and have taught together ever since.', 'We teach lead and follow side by side, so everyone learns both what to do and why it feels good.'], photo: 'salsa--3', alt: 'Ana and Luis dancing together', tag: 'Ana & Luis', facts: [{ k: 'Teach', v: 'Salsa and bachata' }, { k: 'Rotate partners', v: 'Yes, always optional' }], sign: 'Ana & Luis' } },
+        { block: 'k-teacher', c: { id: 'about', kicker: 'Your teachers', title: 'Two teachers, one *rhythm*.', paras: ['We are Rosa and Luis. We met on a salsa floor and have taught together ever since.', 'We teach lead and follow side by side, so everyone learns both what to do and why it feels good.'], photo: 'salsa--3', alt: 'Rosa and Luis dancing together', tag: 'Rosa & Luis', facts: [{ k: 'Teach', v: 'Salsa and bachata' }, { k: 'Rotate partners', v: 'Yes, always optional' }], sign: 'Rosa & Luis' } },
         { block: 'k-passes', c: { id: 'prices', kicker: 'Prices', title: 'Choose your *rhythm*', items: [
           { name: '8-week course', price: '$120', per: 'one class a week', lines: ['One level, one night a week', 'Free entry to Friday socials'], cta: { label: 'Join a course' }, featured: 'Start here' },
           { name: 'Two courses', price: '$210', per: '8 weeks', lines: ['Salsa and bachata', 'Free Friday socials'], cta: { label: 'Book two' } },

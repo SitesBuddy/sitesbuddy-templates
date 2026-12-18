@@ -420,7 +420,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "A calm studio page with a class price list, a first-visit guide and opening hours.",
-    "version": "976652fb6a",
+    "version": "8c219a49af",
     "tags": [
       "yoga",
       "pilates",
@@ -490,7 +490,7 @@
     "starter": true,
     "style": "bento",
     "description": "A friendly salon page with a clear price list, the stylist story and online booking.",
-    "version": "f9ca3138c3",
+    "version": "6e0597f76f",
     "tags": [
       "salon",
       "hair",
@@ -512,7 +512,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A calm clinic page with treatments and prices, a first-visit timeline and clear contact details.",
-    "version": "53c77a189f",
+    "version": "4b7316f623",
     "tags": [
       "dentist",
       "dental",
@@ -534,7 +534,7 @@
     "starter": true,
     "style": "trust",
     "description": "A straight-talking trades page: common jobs with prices, how a call-out works and a big call button.",
-    "version": "a68e21faff",
+    "version": "e61c143ae3",
     "tags": [
       "electrician",
       "plumber",
@@ -557,7 +557,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A precise, trustworthy page for an accountant: monthly plans, how switching works and a contact form.",
-    "version": "0b75d995a5",
+    "version": "a0a2d9a565",
     "tags": [
       "accountant",
       "bookkeeping",
@@ -580,7 +580,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "A moody restaurant page with a short menu, photos of the room and table booking.",
-    "version": "92ae71a7c4",
+    "version": "0d6824557e",
     "tags": [
       "restaurant",
       "bistro",
@@ -603,7 +603,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium holiday rental page with the house, the rooms, guest questions and direct booking.",
-    "version": "2b455fdadb",
+    "version": "5b2d43490d",
     "tags": [
       "villa",
       "holiday",
@@ -626,7 +626,7 @@
     "starter": true,
     "style": "gallery",
     "description": "A quiet portfolio for a photographer: big images, simple packages and an enquiry form.",
-    "version": "674d7fc0ca",
+    "version": "884c08dd71",
     "tags": [
       "photographer",
       "wedding",
@@ -648,7 +648,7 @@
     "starter": true,
     "style": "magazine",
     "description": "An editorial page for a designer: big headline, a studio story, services and how a project runs.",
-    "version": "d6e71ad320",
+    "version": "6326aa3099",
     "tags": [
       "interior",
       "designer",
@@ -666,12 +666,12 @@
   },
   {
     "id": "maths-tutor",
-    "name": "Maths Tutoring with Mia",
+    "name": "Maths Tutoring with Emily",
     "category": "Education and community",
     "starter": true,
     "style": "product",
     "description": "A clear tutor page with lesson plans, how lessons work, parent questions and a booking button.",
-    "version": "c2c5a6858e",
+    "version": "613c811548",
     "tags": [
       "tutor",
       "teacher",
@@ -981,12 +981,12 @@
   },
   {
     "id": "resume",
-    "name": "Sam Novak, Operations Manager",
+    "name": "Sam Taylor, Operations Manager",
     "category": "Portfolio and personal",
     "starter": true,
     "style": "swiss",
     "description": "A clean one-page CV: role and location, experience timeline, skills, selected work and a contact call.",
-    "version": "f6c942eb51",
+    "version": "7b9dae7373",
     "tags": [
       "resume",
       "cv",
@@ -1097,7 +1097,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A tidy cleaning service page: what is included, clear prices, how booking works and a quote button.",
-    "version": "9a922704f8",
+    "version": "350919f6a8",
     "tags": [
       "cleaning",
       "cleaner",
@@ -1190,7 +1190,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "A friendly vet and grooming page: check-ups and grooming prices, the team, and easy booking.",
-    "version": "93ef6c1907",
+    "version": "24cff64504",
     "tags": [
       "vet",
       "veterinarian",
@@ -1238,7 +1238,7 @@
     "starter": true,
     "style": "bento",
     "description": "A pretty nail and beauty salon page: a clear price list, the salon story and online booking.",
-    "version": "662b43f5f7",
+    "version": "6944cfbdbf",
     "tags": [
       "nails",
       "manicure",
@@ -1333,7 +1333,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "A dark, glamorous salsa school page: the next class as a ticket, levels as a path, the week, social nights and prices.",
-    "version": "1eae6eabea",
+    "version": "e405b094af",
     "tags": [
       "salsa",
       "bachata",
