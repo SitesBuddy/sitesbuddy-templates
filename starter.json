@@ -542,6 +542,250 @@
     "prompt": "starter/wire-event/prompt.md"
   },
   {
+    "id": "wire-music",
+    "name": "Band or music artist",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "band",
+      "musician",
+      "artist",
+      "tour",
+      "concert",
+      "album",
+      "singer"
+    ],
+    "style": "darkphoto",
+    "description": "For bands and artists: a gig-poster hero with the next show, where to listen, releases as record sleeves, tour dates, a video, the members and booking with a press kit.",
+    "version": "25f1e1ff12",
+    "tags": [
+      "band",
+      "musician",
+      "artist",
+      "tour",
+      "concert",
+      "album",
+      "singer",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-music/preview.webp",
+    "html": "starter/wire-music/index.html",
+    "prompt": "starter/wire-music/prompt.md"
+  },
+  {
+    "id": "wire-performer",
+    "name": "Performer for events",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "dj",
+      "wedding singer",
+      "performer",
+      "entertainment",
+      "party",
+      "events",
+      "band for hire"
+    ],
+    "style": "energy",
+    "description": "For DJs, wedding singers and event performers: a record-sleeve hero, the night hour by hour, packages as cassette tapes, sample mixes or songs and a date check.",
+    "version": "65b2ff3095",
+    "tags": [
+      "dj",
+      "wedding singer",
+      "performer",
+      "entertainment",
+      "party",
+      "events",
+      "band for hire",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-performer/preview.webp",
+    "html": "starter/wire-performer/index.html",
+    "prompt": "starter/wire-performer/prompt.md"
+  },
+  {
+    "id": "wire-podcast",
+    "name": "Podcast",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "podcast",
+      "show",
+      "episodes",
+      "audio",
+      "interviews",
+      "radio",
+      "creator"
+    ],
+    "style": "bento",
+    "description": "For a podcast or show: an on-air hero with a player card, episodes, the hosts, a guest and sponsor panel and a newsletter.",
+    "version": "37e6f5acbc",
+    "tags": [
+      "podcast",
+      "show",
+      "episodes",
+      "audio",
+      "interviews",
+      "radio",
+      "creator",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-podcast/preview.webp",
+    "html": "starter/wire-podcast/index.html",
+    "prompt": "starter/wire-podcast/prompt.md"
+  },
+  {
+    "id": "wire-biolink",
+    "name": "Link in bio",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "link in bio",
+      "bio link",
+      "linktree",
+      "creator",
+      "instagram",
+      "influencer",
+      "artist"
+    ],
+    "style": "softpastel",
+    "description": "One short page to link from social media: photo, name, short bio, social links and big link buttons, then the newest work, a few products and a newsletter.",
+    "version": "ae419b2536",
+    "tags": [
+      "link in bio",
+      "bio link",
+      "linktree",
+      "creator",
+      "instagram",
+      "influencer",
+      "artist",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-biolink/preview.webp",
+    "html": "starter/wire-biolink/index.html",
+    "prompt": "starter/wire-biolink/prompt.md"
+  },
+  {
+    "id": "wire-sales",
+    "name": "Sales page",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "sales page",
+      "landing page",
+      "product",
+      "ebook",
+      "book",
+      "offer",
+      "launch",
+      "one product"
+    ],
+    "style": "magazine",
+    "description": "A long page that sells one product, book or offer: price next to the button, before and after, what is inside, who it is for, a letter from the maker, a ticket-style offer with a promise and a closing call.",
+    "version": "120ac2fd4b",
+    "tags": [
+      "sales page",
+      "landing page",
+      "product",
+      "ebook",
+      "book",
+      "offer",
+      "launch",
+      "one product",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-sales/preview.webp",
+    "html": "starter/wire-sales/index.html",
+    "prompt": "starter/wire-sales/prompt.md"
+  },
+  {
+    "id": "wire-coach",
+    "name": "Coach or therapist",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "coach",
+      "life coach",
+      "therapist",
+      "counsellor",
+      "psychologist",
+      "mentor",
+      "consultant",
+      "wellbeing"
+    ],
+    "style": "calmnature",
+    "description": "For coaches, therapists and counsellors: an arched portrait, topics you help with, who it is for, the first session step by step, a personal letter, packages and a booking card with free times.",
+    "version": "bfea68363a",
+    "tags": [
+      "coach",
+      "life coach",
+      "therapist",
+      "counsellor",
+      "psychologist",
+      "mentor",
+      "consultant",
+      "wellbeing",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-coach/preview.webp",
+    "html": "starter/wire-coach/index.html",
+    "prompt": "starter/wire-coach/prompt.md"
+  },
+  {
+    "id": "wire-listings",
+    "name": "Listings",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "real estate",
+      "realtor",
+      "property",
+      "rentals",
+      "listings",
+      "holiday homes",
+      "car dealer",
+      "directory"
+    ],
+    "style": "trust",
+    "description": "For estate agents, rentals and anything with listings: a big photo with a search bar, cards with price, place and specs, areas on a drawn map, services, the team and a booking card.",
+    "version": "acbd6e80b0",
+    "tags": [
+      "real estate",
+      "realtor",
+      "property",
+      "rentals",
+      "listings",
+      "holiday homes",
+      "car dealer",
+      "directory",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-listings/preview.webp",
+    "html": "starter/wire-listings/index.html",
+    "prompt": "starter/wire-listings/prompt.md"
+  },
+  {
     "id": "studio-calm",
     "name": "Sage Yoga & Pilates",
     "category": "Health and beauty",
@@ -1709,5 +1953,299 @@
     "thumbnail": "starter/floristry-workshops/preview.webp",
     "html": "starter/floristry-workshops/index.html",
     "prompt": "starter/floristry-workshops/prompt.md"
+  },
+  {
+    "id": "indie-band",
+    "name": "Paper Lanterns Indie Band",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "darkphoto",
+    "description": "A gig-poster page for a band: new music, tour dates with ticket links, a live video, the members, booking and a press kit.",
+    "version": "6c728ab3f3",
+    "tags": [
+      "band",
+      "music",
+      "rock",
+      "indie",
+      "concert",
+      "tour",
+      "gig",
+      "musicians"
+    ],
+    "goals": [
+      "tickets"
+    ],
+    "thumbnail": "starter/indie-band/preview.webp",
+    "html": "starter/indie-band/index.html",
+    "prompt": "starter/indie-band/prompt.md"
+  },
+  {
+    "id": "party-dj",
+    "name": "Nova Sound Wedding & Party DJ",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "energy",
+    "description": "A wedding and party DJ page: the night planned hour by hour, packages as cassette tapes, sample mixes, how the DJ reads a room and a date check.",
+    "version": "76e925fe2f",
+    "tags": [
+      "dj",
+      "wedding dj",
+      "party",
+      "events",
+      "music",
+      "disco",
+      "entertainment"
+    ],
+    "goals": [
+      "leads"
+    ],
+    "thumbnail": "starter/party-dj/preview.webp",
+    "html": "starter/party-dj/index.html",
+    "prompt": "starter/party-dj/prompt.md"
+  },
+  {
+    "id": "singer-songwriter",
+    "name": "Ellie Rowan, Singer-Songwriter",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "luxeserif",
+    "description": "A warm page for a solo singer: the new single with a record sleeve hero, music, upcoming shows, a live video and private gig bookings.",
+    "version": "c58298aeab",
+    "tags": [
+      "singer",
+      "songwriter",
+      "musician",
+      "acoustic",
+      "folk",
+      "wedding singer",
+      "artist"
+    ],
+    "goals": [
+      "listens",
+      "bookings"
+    ],
+    "thumbnail": "starter/singer-songwriter/preview.webp",
+    "html": "starter/singer-songwriter/index.html",
+    "prompt": "starter/singer-songwriter/prompt.md"
+  },
+  {
+    "id": "music-school",
+    "name": "Upbeat Music School",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "craft",
+    "description": "A friendly music school page with a drawn keyboard hero: piano, voice, guitar and drum lessons, the first term step by step, prices and the teachers.",
+    "version": "524b518149",
+    "tags": [
+      "music school",
+      "music lessons",
+      "piano lessons",
+      "singing lessons",
+      "guitar lessons",
+      "drum lessons",
+      "kids"
+    ],
+    "goals": [
+      "signups"
+    ],
+    "thumbnail": "starter/music-school/preview.webp",
+    "html": "starter/music-school/index.html",
+    "prompt": "starter/music-school/prompt.md"
+  },
+  {
+    "id": "shop-podcast",
+    "name": "Small Shop Talk Podcast",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "bento",
+    "description": "A podcast page with an on-air player card: where to listen, latest episodes, the hosts, a guest and sponsor panel and a newsletter.",
+    "version": "4d1347294c",
+    "tags": [
+      "podcast",
+      "show",
+      "episodes",
+      "audio",
+      "interviews",
+      "creator",
+      "small business"
+    ],
+    "goals": [
+      "listens"
+    ],
+    "thumbnail": "starter/shop-podcast/preview.webp",
+    "html": "starter/shop-podcast/index.html",
+    "prompt": "starter/shop-podcast/prompt.md"
+  },
+  {
+    "id": "artist-link-page",
+    "name": "Maya Brooks Painter Link Page",
+    "category": "Music and creators",
+    "starter": true,
+    "style": "softpastel",
+    "description": "A link-in-bio page for an artist or creator: photo, short bio, social links, big link buttons, the newest work, a few prints for sale and commission questions.",
+    "version": "712d09a854",
+    "tags": [
+      "link in bio",
+      "bio link",
+      "linktree",
+      "creator",
+      "artist",
+      "instagram",
+      "influencer",
+      "painter"
+    ],
+    "goals": [
+      "clicks"
+    ],
+    "thumbnail": "starter/artist-link-page/preview.webp",
+    "html": "starter/artist-link-page/index.html",
+    "prompt": "starter/artist-link-page/prompt.md"
+  },
+  {
+    "id": "cookbook-sales",
+    "name": "Weeknight Dinners Cookbook",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "magazine",
+    "description": "A long sales page for one product, here a cookbook: price next to the button, before and after, what is inside, who it is for, a letter from the author, a ticket-style offer and a closing call.",
+    "version": "b18f4fe750",
+    "tags": [
+      "sales page",
+      "landing page",
+      "product",
+      "book",
+      "cookbook",
+      "ebook",
+      "author",
+      "one product"
+    ],
+    "goals": [
+      "sales"
+    ],
+    "thumbnail": "starter/cookbook-sales/preview.webp",
+    "html": "starter/cookbook-sales/index.html",
+    "prompt": "starter/cookbook-sales/prompt.md"
+  },
+  {
+    "id": "spanish-course",
+    "name": "Hola Spanish Online Course",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "product",
+    "description": "An online course page: a course player card in the hero, what you get, modules that open to show each lesson, how it works, the teacher, plans and a free first lesson.",
+    "version": "4f477ab2ad",
+    "tags": [
+      "online course",
+      "course",
+      "e-learning",
+      "language",
+      "spanish",
+      "lessons",
+      "teacher",
+      "membership"
+    ],
+    "goals": [
+      "signups"
+    ],
+    "thumbnail": "starter/spanish-course/preview.webp",
+    "html": "starter/spanish-course/index.html",
+    "prompt": "starter/spanish-course/prompt.md"
+  },
+  {
+    "id": "career-coach",
+    "name": "Next Step Career Coaching",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "scandi",
+    "description": "A calm page for a life or career coach: arched portrait, who it is for as sticky notes, the coaching path, packages as folders, a personal letter and a booking card for a free call.",
+    "version": "01a9434d38",
+    "tags": [
+      "life coach",
+      "career coach",
+      "coaching",
+      "mentor",
+      "business coach",
+      "personal development"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/career-coach/preview.webp",
+    "html": "starter/career-coach/index.html",
+    "prompt": "starter/career-coach/prompt.md"
+  },
+  {
+    "id": "therapist-practice",
+    "name": "Still Water Therapy Practice",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "calmnature",
+    "description": "A quiet page for a therapist or counsellor: arched portrait, what you can help with as soft tags, what the first session is like, a personal letter, fees and a gentle booking card.",
+    "version": "ef8e88a4fa",
+    "tags": [
+      "therapist",
+      "counsellor",
+      "psychologist",
+      "therapy",
+      "counselling",
+      "mental health",
+      "psychotherapy"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/therapist-practice/preview.webp",
+    "html": "starter/therapist-practice/index.html",
+    "prompt": "starter/therapist-practice/prompt.md"
+  },
+  {
+    "id": "freelance-designer",
+    "name": "Mara Quinn Freelance Web Designer",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "swiss",
+    "description": "A portfolio and sales page for a freelancer: a fan of project cards, case studies in browser windows, services with tools, the process, fixed-price packages and a call booking card.",
+    "version": "ac3dba5a78",
+    "tags": [
+      "freelancer",
+      "web designer",
+      "designer",
+      "developer",
+      "portfolio",
+      "consultant",
+      "copywriter",
+      "agency"
+    ],
+    "goals": [
+      "leads"
+    ],
+    "thumbnail": "starter/freelance-designer/preview.webp",
+    "html": "starter/freelance-designer/index.html",
+    "prompt": "starter/freelance-designer/prompt.md"
+  },
+  {
+    "id": "estate-listings",
+    "name": "Harbor & Main Real Estate",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "trust",
+    "description": "A listings page for an estate agent: a big photo with a property search bar, home cards with price and specs, the neighbourhoods on a drawn map, selling services, the agent and a valuation booking.",
+    "version": "b05f4f743c",
+    "tags": [
+      "real estate",
+      "realtor",
+      "estate agent",
+      "property",
+      "homes for sale",
+      "rentals",
+      "listings",
+      "broker"
+    ],
+    "goals": [
+      "leads"
+    ],
+    "thumbnail": "starter/estate-listings/preview.webp",
+    "html": "starter/estate-listings/index.html",
+    "prompt": "starter/estate-listings/prompt.md"
   }
 ]

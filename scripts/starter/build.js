@@ -12,7 +12,7 @@ require('./looks.js');
 const SBST = require('./blocks.js');
 const W = require('./wireframes.js');
 const V = require('./variety.js');
-const T = [...W.build(SBAI_STYLE_DECK), ...[...require('./templates.js'), ...require('./templates2.js'), ...require('./templates3.js'), ...require('./templates4.js'), ...require('./templates5.js')].map(V.apply).map(addFaq)];
+const T = [...W.build(SBAI_STYLE_DECK), ...[...require('./templates.js'), ...require('./templates2.js'), ...require('./templates3.js'), ...require('./templates4.js'), ...require('./templates5.js'), ...require('./templates6.js'), ...require('./templates7.js')].map(V.apply).map(addFaq)];
 
 /* FAQ on every example page (faqs.js): an existing FAQ block keeps its layout and gets
    the new questions; a page without one gets the named block before its contact section. */

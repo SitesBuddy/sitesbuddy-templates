@@ -111,3 +111,44 @@ starter/swing--5.webp, https://www.pexels.com/photo/couple-dancing-on-a-parquet-
 starter/vet--7.webp, https://www.pexels.com/photo/a-dog-at-the-clinic-6235650/, Tima Miroshnichenko
 starter/vet--8.webp, https://www.pexels.com/photo/man-holding-dog-while-talking-to-a-woman-6235124/, Tima Miroshnichenko
 starter/vet--9.webp, https://www.pexels.com/photo/terrier-dog-being-groomed-by-a-professional-groomer-6131008/, Tima Miroshnichenko
+starter/band--rehearsal.webp, https://www.pexels.com/photo/a-band-performing-on-the-stage-7803619/, Pavel Danilyuk
+starter/music-school--piano.webp, https://www.pexels.com/photo/woman-watching-the-girl-playing-piano-7714141/, Boris Pavlikovsky
+starter/music-school--drums.webp, https://www.pexels.com/photo/photograph-of-a-kid-with-drumsticks-playing-the-drums-9643921/, cottonbro studio
+starter/singer--live.webp, https://www.pexels.com/photo/audience-looking-at-a-man-and-a-woman-on-stage-6173859/, RDNE Stock project
+starter/biolink--wall.webp, https://www.pexels.com/photo/artistic-gallery-wall-with-botanical-and-modern-prints-34673857/, betül nur akyürek
+starter/music-school--voice.webp, https://www.pexels.com/photo/girl-on-singing-lesson-7521352/, Pavel Danilyuk
+starter/biolink--studio.webp, https://www.pexels.com/photo/woman-in-white-dress-painting-8036845/, Kampus Production
+starter/dj--dancefloor.webp, https://www.pexels.com/photo/joyful-wedding-celebration-dance-floor-scene-28588868/, BR1 FDS
+starter/band--stage.webp, https://www.pexels.com/photo/band-performing-at-the-stage-6270155/, Artem Podrez
+starter/biolink--avatar.webp, https://www.pexels.com/photo/smiling-woman-holding-paintbrushes-near-her-face-6925419/, Pavel Danilyuk
+starter/band--portrait.webp, https://www.pexels.com/photo/man-in-black-crew-neck-t-shirt-12427774/, Ryan Hiebendahl
+starter/dj--decks.webp, https://www.pexels.com/photo/a-person-using-an-audio-mixer-and-turntable-12005683/, Yaw Afari
+starter/podcast--mic.webp, https://www.pexels.com/photo/microphone-and-headphones-in-music-studio-10933701/, John Taran
+starter/podcast--hosts.webp, https://www.pexels.com/photo/women-in-a-studio-7598556/, cottonbro studio
+starter/singer--hero.webp, https://www.pexels.com/photo/woman-standing-and-playing-guitar-and-singing-15789086/, Viktorya  Sergeeva 🫂
+starter/dj--mix.webp, https://www.pexels.com/photo/person-playing-dj-controller-1540319/, Wendy Wei
+starter/singer--home.webp, https://www.pexels.com/photo/a-woman-playing-an-acoustic-guitar-7715033/, Boris Pavlikovsky
+starter/biolink--print.webp, https://www.pexels.com/photo/interior-of-a-modern-bedroom-with-colorful-elements-20604657/, TurnKey Apartments
+starter/course--study.webp, https://www.pexels.com/photo/focused-woman-using-laptop-while-attending-online-webinar-4492189/, Artem Podrez
+starter/freelance--studio.webp, https://www.pexels.com/photo/macbook-pro-displaying-website-version-2-on-table-285814/, Tranmautritam
+starter/estate--living.webp, https://www.pexels.com/photo/small-living-room-in-the-apartment-18470969/, Alan Antony
+starter/freelance--shop.webp, https://www.pexels.com/photo/woman-looking-at-the-laptop-with-adoption-website-8524940/, olia danilevich
+starter/freelance--web.webp, https://www.pexels.com/photo/biurko-z-laptopem-na-ktorym-otwarty-jest-edytor-graficzny-sklepu-internetowego-na-platformie-shoper-17485352/, Shoper .pl
+starter/estate--kitchen.webp, https://www.pexels.com/photo/stylish-kitchen-with-wooden-table-7195739/, Max Vakhtbovych
+starter/cookbook--author.webp, https://www.pexels.com/photo/happy-woman-with-rolling-pin-cooking-at-home-3769999/, Andrea Piacquadio
+starter/estate--row.webp, https://www.pexels.com/photo/modern-residential-architecture-in-hauts-de-france-32115995/, Bingqian Li
+starter/estate--hero.webp, https://www.pexels.com/photo/courtyard-of-modern-villa-with-glass-walls-7031604/, Max Vakhtbovych
+starter/therapy--portrait.webp, https://www.pexels.com/photo/therapist-holding-notebook-3958409/, Polina Zimmerman
+starter/estate--doors.webp, https://www.pexels.com/photo/view-of-building-in-a-city-6760950/, Rachel Claire
+starter/estate--brick.webp, https://www.pexels.com/photo/buildings-with-terraces-16345410/, ha ha
+starter/course--teacher.webp, https://www.pexels.com/photo/portrait-photo-of-smiling-woman-in-teal-top-carrying-folders-while-standing-in-front-of-white-background-3762814/, Andrea Piacquadio
+starter/freelance--portrait.webp, https://www.pexels.com/photo/a-man-in-black-shirt-using-laptop-7989037/, Mikhail Nilov
+starter/cookbook--book.webp, https://www.pexels.com/photo/a-cook-book-on-a-stand-8581015/, RDNE Stock project
+starter/coach--portrait.webp, https://www.pexels.com/photo/close-up-shot-of-a-pretty-woman-in-beige-button-up-shirt-smiling-7651649/, Kindel Media
+starter/estate--agent.webp, https://www.pexels.com/photo/a-woman-in-beige-blazer-holding-documents-on-black-folder-8730038/, Kampus Production
+starter/estate--white.webp, https://www.pexels.com/photo/exterior-of-a-modern-style-house-in-a-desert-6342356/, ROMAN ODINTSOV
+starter/coach--session.webp, https://www.pexels.com/photo/bearded-man-and-a-woman-at-the-coffee-shop-4347213/, Edmond Dantès
+starter/therapy--room.webp, https://www.pexels.com/photo/furniture-in-a-living-room-12969046/, Atlantic Ambience
+starter/freelance--typing.webp, https://www.pexels.com/photo/woman-sitting-near-table-using-macbook-1181449/, Christina Morillo
+starter/freelance--desk.webp, https://www.pexels.com/photo/person-holding-a-cup-of-coffee-beside-macbook-461073/, Pixabay
+starter/freelance--cafe.webp, https://www.pexels.com/photo/silver-laptop-computer-beside-white-smartphone-on-brown-wooden-table-69432/, Tranmautritam

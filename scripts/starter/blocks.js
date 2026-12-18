@@ -410,7 +410,23 @@
   // Class and studio designs (dance schools, workshops) live in blocks-classes.js.
   const CLASSES = root.SBST_CLASSES || require('./blocks-classes.js');
   Object.assign(BLOCKS, CLASSES.blocks({ esc, img, btn, head, sec, ghost }));
+  // Music and creator designs (bands, DJs, podcasts, link in bio) live in blocks-stage.js.
+  const STAGE = root.SBST_STAGE || require('./blocks-stage.js');
+  Object.assign(BLOCKS, STAGE.blocks({ esc, img, btn, head, sec, ghost }));
+  // Selling and coaching designs (sales pages, courses, coaches, agents) live in blocks-sell.js.
+  const SELL = root.SBST_SELL || require('./blocks-sell.js');
+  Object.assign(BLOCKS, SELL.blocks({ esc, img, btn, head, sec, ghost }));
   const ALL_CSS = CSS + MORE.css + CLASSES.css;
+  // Newer family CSS only goes into pages that use those sections, so older
+  // pages stay exactly as they were (and keep their size). menu = the family's
+  // phone menu links, closed after a tap by PAGE_JS.
+  const FAMILIES = [
+    { re: /^m-/, css: STAGE.css, menu: '.sb-mbar-panel a' },
+    { re: /^x-/, css: SELL.css, menu: '.sb-xbar-panel a' },
+  ];
+  const famsOf = (t) => FAMILIES.filter((f) => t.sections.some((s) => f.re.test(s.block)));
+  const pageCss = (t) => ALL_CSS + famsOf(t).map((f) => f.css).join('');
+  const pageJs = (t) => { const m = famsOf(t).map((f) => f.menu); return m.length ? PAGE_JS.replace(".sb-kn-panel a'", ['.sb-kn-panel a', ...m].join(',') + "'") : PAGE_JS; };
 
   // look = { style (deck entry), palette, fonts: [head, body] }; photos = { key: dataURI }
   function render(template, look, photos) {
@@ -438,9 +454,9 @@
   // Full HTML document, ready for a Google Sites full-page embed.
   function renderDocument(template, look, photos) {
     return `<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(template.name)}</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="sb-fonts" rel="stylesheet" href="${L.sbaiLookFontsUrl(look.fonts)}"><style>html,body{margin:0}${ALL_CSS}</style></head><body>\n${render(template, look, photos)}\n<script>${PAGE_JS}</script>\n</body></html>`;
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="sb-fonts" rel="stylesheet" href="${L.sbaiLookFontsUrl(look.fonts)}"><style>html,body{margin:0}${pageCss(template)}</style></head><body>\n${render(template, look, photos)}\n<script>${pageJs(template)}</script>\n</body></html>`;
   }
 
-  root.SBST = { BLOCKS, CSS: ALL_CSS, render, renderDocument };
+  root.SBST = { BLOCKS, CSS: ALL_CSS + FAMILIES.map((f) => f.css).join(''), render, renderDocument };
   if (typeof module !== 'undefined') module.exports = root.SBST;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

@@ -403,4 +403,102 @@ F['dance-school'] = { items: [
   q('Is performing compulsory?', 'No. The open studio sharing is optional, and nobody is put on stage before they feel ready. Many dancers love it, others prefer to watch the first time. Both are completely fine.'),
 ] };
 
+/* ---------- Music and creators (batch 6) ---------- */
+F['indie-band'] = { items: [
+  q('What time do the doors open and when do you go on?', 'Doors usually open at 19:30 and we start around 21:00, after the support band. Exact times are on each venue’s ticket page and on our Instagram on the day. We play for about 90 minutes, encore included, so plan your last train with that in mind.'),
+  q('Are the shows all ages?', 'It depends on the venue, not on us. Most club shows are 16+ and some are 18+, and the age rule is always written on the ticket page. If you are under 18 and unsure, check with the venue before you buy, because they will ask for ID at the door.'),
+  q('Will there be merch and vinyl at the show?', 'Yes. We bring vinyl, CDs, T-shirts and tote bags to every show, and one of us is usually at the merch table after the set. We take cards and cash. If something sells out on tour, it is back in our Bandcamp shop a few weeks later.'),
+  q('Can you play our festival, venue or private party?', 'Very likely. Write to booking@paperlanterns.com with the date, the place, the length of the set and your budget. We play full band sets of 45 to 90 minutes and travel with our own backline. You will get an answer within two days.'),
+  q('Can we use your music in our video or film?', 'Often yes, and we like hearing what people make. Write to us with a short description of the project and where it will be shown. For small personal and student projects we usually say yes for free; for ads and commercial work we agree a fair licence fee.'),
+] };
+
+F['party-dj'] = { items: [
+  q('How far ahead should we book?', 'Most couples book 9 to 12 months ahead, and Saturdays from May to September go first. Party and company dates are usually free with a few weeks’ notice. Send your date and venue and I will tell you straight away if I am available. A deposit of $200 holds the date.'),
+  q('Can we choose the songs?', 'Yes, as much or as little as you like. A month before the day we go through your must-play list, your do-not-play list and the moments that matter: first dance, cake, last song. On the night I fill the gaps by reading the floor, and I take guest requests if you want me to.'),
+  q('What do you bring?', 'A professional sound system sized to your room, dance-floor lights, a wireless microphone for speeches and a backup of everything. I arrive at least 90 minutes before guests, set up quietly and keep cables tidy and taped down. All you need to give me is a table and a power socket.'),
+  q('Can you play the ceremony and dinner music too?', 'Yes, that is part of the Wedding package. I play soft music while guests arrive, your entrance and signing songs, and background music for dinner at a volume where people can still talk. Then the tempo goes up when you are ready to open the floor.'),
+  q('What if our venue has a sound limit?', 'Many venues do, and it is not a problem. I bring a sound meter and keep the volume under the limit all night, and I use speakers that sound good at lower levels. Tell me the venue when you book and I will check their rules with them.'),
+] };
+
+F['singer-songwriter'] = { items: [
+  q('Can you sing at our wedding ceremony?', 'Yes, it is one of my favourite things to do. I can sing your walk-in song, a song or two while you sign, and something joyful as you leave. We will pick the songs together, and I can learn one new song for you if it is not already on my list.'),
+  q('Do you bring your own sound equipment?', 'Yes. I bring a small, quiet PA, a microphone and my guitar, and I only need a power socket and a little space. For outdoor ceremonies far from power, I have a battery speaker. Everything sets up in about 20 minutes and looks neat in photos.'),
+  q('How much does a private gig cost?', 'Prices depend on the length, the day and how far I travel. As a guide, ceremony music starts at $350 and a two-hour drinks reception set at $600, travel within London included. Ask for the song list and I will send the full prices with it.'),
+  q('Where can I buy your music?', 'You can stream everything on Spotify, Apple Music and YouTube. If you want to support me directly, buy the songs or the vinyl on Bandcamp, or come to a show, where I sell CDs and vinyl at the merch table. Every purchase helps me make the next record.'),
+  q('Will you play a house concert in my living room?', 'I would love to. House concerts work best with 15 to 40 guests who come to listen. You provide the room and the people, I provide about 90 minutes of songs and stories. Write to me with your town and a few possible dates.'),
+] };
+
+F['music-school'] = { items: [
+  q('What age can my child start?', 'Our Little Musicians group class is for ages 4 to 6, with songs, rhythm games and percussion. One-to-one lessons start at 6 for piano, 7 for guitar and drums, and 8 for voice. If your child is a bit younger and very keen, book a free trial and the teacher will tell you honestly if they are ready.'),
+  q('Do we need our own instrument?', 'Not for the first term. We lend keyboards, guitars and practice pads so you can see if your child sticks with it before you buy. Your teacher will help you choose the right instrument when the time comes, and tell you what to avoid.'),
+  q('How much practice is needed?', 'Little and often works best. For beginners, 10 to 15 minutes on most days is plenty. Every student gets a simple practice plan after each lesson, so they know exactly what to play at home, and parents know what to listen for.'),
+  q('Do you teach adults?', 'Yes, and many of our students are adults who always wanted to play, or played as a child and want to start again. Evening lessons run until 20:00 on weekdays. Lessons are one-to-one, so you go at your own pace with nobody watching.'),
+  q('What happens if we miss a lesson?', 'Let us know at least 24 hours before and we will move the lesson to another time in the same week, or add it to the end of the term. Lessons cancelled later than that, or missed without notice, are counted, because the teacher’s time was kept free for you.'),
+] };
+
+F['shop-podcast'] = { items: [
+  q('Where can I listen?', 'Everywhere you get podcasts: Spotify, Apple Podcasts, YouTube and any app that takes an RSS feed. Search for Small Shop Talk and press follow, and each new episode lands on your phone on Tuesday morning. You can also play every episode right here on this page.'),
+  q('Is the show only for shop owners?', 'It is made with small shop owners in mind, but most of what we talk about works for any small business: cafés, studios, salons, freelancers. If you serve customers yourself and worry about money and time, you will feel at home here.'),
+  q('How do I become a guest?', 'Send us a short email to guests@smallshoptalk.com: what your business is, how long you have run it, and the one story or lesson you would share. We read every pitch. If it is a good fit, we book an hour to record, online or in our studio.'),
+  q('Can I sponsor an episode?', 'Yes, if your product is something small shop owners really use. Sponsorship is a short read by one of the hosts at the start of the episode, plus a line in the show notes and the newsletter. Write to us for the guide with dates and prices.'),
+  q('Can I send a question for the show?', 'Please do. At the end of each month we answer listener questions about pricing, staff, marketing and the rest. Email us or send a voice note, and tell us if you would like us to keep your name and business private.'),
+] };
+
+F['artist-link-page'] = { items: [
+  q('How do commissions work?', 'Send me a few photos and tell me the size you would like. I reply with a price and a date, and I start once you pay a 50% deposit. You see a sketch before I paint, and the rest is paid when the painting is finished and you are happy with it.'),
+  q('How much does a commission cost?', 'Small paintings start at $450, and the price grows with the size and the detail. Portraits with more than one person or pet cost a little more. You always get a fixed price before I start, so there are no surprises at the end.'),
+  q('How long does a commission take?', 'Usually four to six weeks from the sketch to the finished painting, plus shipping. Around the holidays my list fills up fast, so if the painting is a gift, write to me at least two months before you need it.'),
+  q('Do you ship prints abroad?', 'Yes, prints go everywhere. They are packed flat between card in a waterproof sleeve. Shipping is free on orders over $80, and every parcel has tracking. Customs fees outside the US are paid by the buyer, depending on your country.'),
+  q('Can I come to a workshop if I have never painted?', 'Yes, most people who come have not painted since school. Workshops are on Saturday mornings in my studio, for up to eight people. All paints, brushes and paper are included, and you take your painting home the same day.'),
+] };
+
+// ── Batch 7: selling and coaching ──
+F['cookbook-sales'] = { items: [
+  q('Is this book for beginners?', 'Yes. Every recipe uses plain steps, normal supermarket ingredients and no special equipment beyond a good pan, a pot and a baking tray. If you can chop an onion, you can cook everything in the book.'),
+  q('How fast does it ship?', 'Orders ship within three working days with free tracked shipping. Most parcels arrive within a week. The free ebook copy lands in your inbox straight after you order, so you can start cooking tonight.'),
+  q('Are there vegetarian recipes?', 'Sixteen recipes are meat-free, and most others have a simple swap printed next to them, for example beans instead of chicken. Each recipe also shows if it is gluten-free or dairy-free.'),
+  q('Can I get only the ebook?', 'Yes. The ebook costs $15 and works on phones, tablets and computers. It has the same recipes, photos and weekly shopping lists as the printed book, with tap-to-jump links.'),
+  q('What if I do not like it?', 'Cook from it for 30 days. If it does not earn its place in your kitchen, send it back and you get a full refund, shipping included. No questions, no forms.'),
+] };
+
+F['spanish-course'] = { items: [
+  q('I have never learned Spanish. Is that okay?', 'Yes, the course is made for total beginners. The first lesson starts with hello and your name, and every new word is shown, spoken slowly and repeated. You never need to know grammar words.'),
+  q('How much time do I need?', 'About fifteen minutes a day. Each lesson is five to ten minutes, plus a few minutes of speaking practice. Most people finish the course in eight to ten weeks, but you can go at any pace.'),
+  q('Do I keep the course after I pay?', 'Yes. You pay once and keep access to all lessons, phrase sheets and future updates. There is no monthly fee unless you add private lessons.'),
+  q('How do the live practice calls work?', 'They are small group video calls of up to six students, once a week for eight weeks. Sofía gives you a short situation, like ordering at a café, and everyone gets a turn to speak.'),
+  q('Can I get a refund?', 'If the course is not right for you, write within 14 days of buying and you get your money back. That is why the first lesson is free: so you know the teaching style before you pay.'),
+] };
+
+F['career-coach'] = { items: [
+  q('What is the difference between coaching and therapy?', 'Coaching looks forward: what you want next and how to get there. Therapy looks at your wellbeing and the past. If something heavy comes up, I will say so honestly and help you find the right support.'),
+  q('What happens on the free call?', 'Twenty relaxed minutes. You tell me where you are and what feels stuck, I ask a few questions and explain how I work. Then you decide, with no pressure and no sales pitch.'),
+  q('Do I need to know what I want before we start?', 'No. Most people come because they do not know yet. The first weeks of the programme are there exactly for that: finding out what you are good at, what drains you and what you want more of.'),
+  q('Can we meet online?', 'Yes. Most sessions are video calls, which makes it easy to fit them around work. If you prefer to meet in person, my studio is on 48 Market Street, close to the station.'),
+  q('Can I pay in instalments?', 'Yes. The three-month programme can be paid in three monthly payments of $400. Single sessions are paid before each session.'),
+] };
+
+F['therapist-practice'] = { items: [
+  q('Is what I say confidential?', 'Yes. What you share stays between us. The only exceptions are the ones every therapist has: if there is a serious risk to you or someone else. I explain this clearly in the first session, so you know exactly where you stand.'),
+  q('How many sessions will I need?', 'It depends on you and what you are working on. Some people come for six to eight weeks for one problem, others stay longer. We review together every few weeks, and you can stop whenever you want.'),
+  q('Do you offer online sessions?', 'Yes, by secure video. Many people find online therapy just as helpful, and it saves travel. You only need a quiet room and headphones. You can also switch between online and in person.'),
+  q('What if I cancel a session?', 'Please let me know at least 48 hours before. Sessions cancelled later are charged in full, unless something truly unexpected happened. Just tell me, and we will find a fair solution.'),
+  q('What if I am in crisis?', 'This practice is not an emergency service and I may not see messages straight away. If you are in danger or thinking about harming yourself, call your local emergency number or go to the nearest emergency department now.'),
+] };
+
+F['freelance-designer'] = { items: [
+  q('Can I update the website myself?', 'Yes, that is the whole point. I build on tools made for non-designers and give you a recorded training call at launch. Changing text, photos or prices takes minutes.'),
+  q('Do you write the words too?', 'For the business site and shop packages, yes. I interview you, write a first version and we edit it together. For the one-page site I edit the words you send me.'),
+  q('How do payments work?', 'Half when we start, half at launch. Prices are fixed, so they only change if we agree to add something new, and I always ask before doing extra work.'),
+  q('What do I need to have ready?', 'Your logo if you have one, photos of your work or products, and a rough idea of what the site must do. If you are missing something, I can help with photos and words.'),
+  q('What happens after launch?', 'You get 30 days of free fixes for anything that does not work as planned. After that you can book changes by the hour or join the care plan for $120 a month.'),
+] };
+
+F['estate-listings'] = { items: [
+  q('How much does it cost to sell with you?', 'One fixed fee of 1.5% of the sale price, paid only when your home is sold. Photos, floor plan, viewings and paperwork are all included. If the home does not sell, you pay nothing.'),
+  q('How is my home valued?', 'We visit, look at the size, condition and location, and compare it with what similar homes nearby sold for recently. You get an honest price within 48 hours, with the sales we compared it to.'),
+  q('Can I view a home in the evening or at the weekend?', 'Yes. We run viewings until 7 pm on weekdays and on Saturday mornings. Call or email to book, and the agent who knows the home will meet you there.'),
+  q('Do you help with renting too?', 'Yes. We find tenants, check references, prepare the contract and can manage the property for you, including repairs and rent collection.'),
+  q('I am buying my first home. Where do I start?', 'Start by finding out how much you can borrow, then tell us what you need. We send you new homes before they go online and explain each step, from the offer to the keys.'),
+] };
+
 module.exports = F;
