@@ -179,7 +179,7 @@
 .sb-kst .sb-ghost{color:#fff!important;border-color:rgba(255,255,255,.8)}
 .sb-kst .sb-khl path{stroke:var(--accent)}
 [data-sb-palette="0"] .sb-kst .sb-khl path{stroke:currentColor;opacity:.6}
-[data-sb-style="colorblock"][data-sb-palette="0"] :is(.sb-k,.sb-knav,.sb-kfoot){--surface:#EFEFEF}
+[data-sb-style="colorblock"] :is(.sb-k,.sb-knav,.sb-kfoot){--surface:var(--surface-tint,#EFEFEF)}
 .sb-kticket{position:relative;flex:none;width:250px;padding:20px 22px 20px 30px;border-radius:var(--rc);background:var(--surface);color:var(--ink);box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(2deg)}
 .sb-kticket::before{content:"";position:absolute;left:12px;top:14px;bottom:14px;border-left:2px dashed color-mix(in srgb,var(--ink) 25%,transparent)}
 .sb-kticket p{margin:0}

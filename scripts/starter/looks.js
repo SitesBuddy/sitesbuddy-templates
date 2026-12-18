@@ -65,10 +65,21 @@
   }
 
   // Text on an accent fill (buttons, bands): the palette's choice when it
-  // reads (3:1, bold UI text), else the best of the page colours.
+  // reads (4.5:1), else the best of the page colours.
+  // RULE (Robert 2026-12-18): every text colour must reach 4.5:1 on its ground.
   function readableOn(fill, options) {
-    const ok = options.find((c) => c && ratio(c, fill) >= 3);
+    const ok = options.find((c) => c && ratio(c, fill) >= 4.5);
     return ok || options.reduce((best, c) => (ratio(c, fill) > ratio(best, fill) ? c : best), options[0]);
+  }
+
+  // Secondary text: the palette's muted colour, pulled toward the ink until it
+  // reads on both the page ground and the surface (4.5:1).
+  function readableMuted(p) {
+    for (let t = 0; t <= 1.0001; t += 0.05) {
+      const c = t ? mix(p.muted, p.ink, t) : p.muted;
+      if (ratio(c, p.bg) >= 4.5 && ratio(c, p.surface) >= 4.5) return c;
+    }
+    return p.ink;
   }
 
   function sbaiLookVars(style, palette, fonts) {
@@ -78,7 +89,7 @@
     const accentText = readableAccent(p);
     return [
       `--inv-bg:${dark ? p.surface : p.ink}`, `--inv-ink:${dark ? p.ink : p.bg}`,
-      `--bg:${p.bg}`, `--surface:${p.surface}`, `--ink:${p.ink}`, `--muted:${p.muted}`, `--accent:${p.accent}`, `--accent-ink:${readableOn(p.accent, [p.accentInk, p.ink, p.bg, '#ffffff', '#111111'])}`, `--accent-text:${accentText}`,
+      `--bg:${p.bg}`, `--surface:${p.surface}`, `--ink:${p.ink}`, `--muted:${readableMuted(p)}`, `--accent:${p.accent}`, `--accent-ink:${readableOn(p.accent, [p.accentInk, p.ink, p.bg, '#ffffff', '#111111'])}`, `--accent-text:${accentText}`, `--surface-tint:${mix(p.surface, p.bg, 0.88)}`,
       `--fh:'${fonts[0]}'`, `--fb:'${fonts[1]}'`, `--hw:${s.hw}`, `--ls:${s.ls}`, `--tt:${s.tt}`, `--hs:${s.hs}px`, `--lh1:${s.hs >= 90 ? 0.92 : 1.04}`,
       `--rc:${s.rc}`, `--rb:${s.rb}`, `--ri:${s.ri}`, `--bd:${s.bd}`, `--sh:${s.sh}`, `--pad:clamp(64px,8cqi,${s.pad}px)`,
       `--bbd:${style.id === 'craft' ? '2px solid var(--ink)' : '0'}`, `--bsh:${style.id === 'craft' ? '4px 4px 0 var(--ink)' : 'none'}`,

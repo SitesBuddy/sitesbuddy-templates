@@ -48,3 +48,29 @@ A separate set of section designs, made for dance schools and creative classes a
 - `k-ribbons`, `k-styles`, `k-timetable`, `k-passes` (ticket prices), `k-teacher`, `k-path`, `k-wall` (polaroids), `k-bring`, `k-make`, `k-voices`, `k-faq`, `k-join`, `k-footer`
 
 The drawn illustrations live in `ICONS` and are coloured by the look variables. Write `*word*` in a title to add the hand-drawn underline. The pages are in templates5.js.
+
+## Rules for every new template (Robert 2026-12-18; follow these when building)
+
+Content
+- Template names say the niche plainly: brand + niche word ("Open Yard Fitness", "Fiesta Zumba Classes"). Never a brand-only made-up name. Same for the nav and footer brand.
+- No real location of ours: no Croatia, Zagreb, Croatian streets, +385 phones, .hr emails, Croatian people names. Use neutral placeholders (48 Market Street, 555 0130, .com). Other European and US cities are fine.
+- Prices in dollars ($).
+- No invented reviews, awards, ratings or numbers. Reviews use the "add a real review" placeholder.
+- Every page has an About (team or "me") section. Service pages have an FAQ with 5 descriptive questions in the niche's tone (`faqs.js`); resume and teacher portfolio are the exceptions.
+- No photo used twice on one page. Keep photos few (they are baked in as base64): about 3 for photo-light styles.
+
+Wireframes
+- Wireframes open in black, white and grey (colour set 0, `sbaiPalettes` in `looks.js`); example pages keep their own colours (`p` + 1).
+- Every wireframe hero uses "Your headline with one *key* word." The `*word*` gets a drawn underline (`.sb-hl` in `blocks.js`, `.sb-khl` in the class family).
+
+Looks and colours (every look switch must look right)
+- Never set a text colour that only works for one palette. Text on an accent fill uses `--accent-ink`; small accent-coloured text uses `--accent-text`; secondary text uses `--muted`. `looks.js` makes all three reach 4.5:1 on their ground.
+- Text on a dark band or a coloured surface (Color Block tiles, footers, menu notes, featured cards) must follow the band's text colour (`color: inherit` / `currentColor`), including outline (ghost) buttons. Do not hard-code `var(--ink)` there.
+- A new section family that sits on `--surface` must check Color Block (its surface is a strong colour, or dark grey in the grey set). The class family uses `--surface-tint` there.
+- Boxed or pill menus float over full photo heroes (no page-colour strip).
+
+Checks before every template PR (state the results in the PR)
+1. `node scripts/starter/build.js`
+2. `python3 scripts/check_templates.py`
+3. `node scripts/starter/check-contrast.js`: every template in all 16 styles and every colour set, including grey. It must say "Contrast OK".
+4. Screenshots at 1280 and 390 of new or changed pages: no sideways scroll, menus OK, no photo repeats.
