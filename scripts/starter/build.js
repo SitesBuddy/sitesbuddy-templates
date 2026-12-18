@@ -32,7 +32,7 @@ for (const t of T) {
     description: t.description || `${t.niche}. Change the look, colours and fonts in one click.`,
     version,
     tags: t.tags || [], goals: t.goals || [],
-    ...(t.kind === 'style' ? {} : { thumbnail: `starter/${t.id}/preview.webp` }), html: `starter/${t.id}/index.html`, prompt: `starter/${t.id}/prompt.md`,
+    thumbnail: `starter/${t.id}/preview.webp`, html: `starter/${t.id}/index.html`, prompt: `starter/${t.id}/prompt.md`,
   });
   console.log(t.id, Math.round(html.length / 1024) + ' KB');
 }

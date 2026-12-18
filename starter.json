@@ -21,6 +21,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-bento/preview.webp",
     "html": "starter/style-bento/index.html",
     "prompt": "starter/style-bento/prompt.md"
   },
@@ -46,6 +47,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-bigtype/preview.webp",
     "html": "starter/style-bigtype/index.html",
     "prompt": "starter/style-bigtype/prompt.md"
   },
@@ -71,6 +73,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-softpastel/preview.webp",
     "html": "starter/style-softpastel/index.html",
     "prompt": "starter/style-softpastel/prompt.md"
   },
@@ -97,6 +100,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-darkphoto/preview.webp",
     "html": "starter/style-darkphoto/index.html",
     "prompt": "starter/style-darkphoto/prompt.md"
   },
@@ -122,6 +126,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-swiss/preview.webp",
     "html": "starter/style-swiss/index.html",
     "prompt": "starter/style-swiss/prompt.md"
   },
@@ -148,6 +153,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-luxeserif/preview.webp",
     "html": "starter/style-luxeserif/index.html",
     "prompt": "starter/style-luxeserif/prompt.md"
   },
@@ -173,6 +179,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-colorblock/preview.webp",
     "html": "starter/style-colorblock/index.html",
     "prompt": "starter/style-colorblock/prompt.md"
   },
@@ -198,6 +205,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-retro70/preview.webp",
     "html": "starter/style-retro70/index.html",
     "prompt": "starter/style-retro70/prompt.md"
   },
@@ -223,6 +231,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-magazine/preview.webp",
     "html": "starter/style-magazine/index.html",
     "prompt": "starter/style-magazine/prompt.md"
   },
@@ -248,6 +257,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-calmnature/preview.webp",
     "html": "starter/style-calmnature/index.html",
     "prompt": "starter/style-calmnature/prompt.md"
   },
@@ -272,6 +282,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-product/preview.webp",
     "html": "starter/style-product/index.html",
     "prompt": "starter/style-product/prompt.md"
   },
@@ -296,6 +307,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-energy/preview.webp",
     "html": "starter/style-energy/index.html",
     "prompt": "starter/style-energy/prompt.md"
   },
@@ -320,6 +332,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-craft/preview.webp",
     "html": "starter/style-craft/index.html",
     "prompt": "starter/style-craft/prompt.md"
   },
@@ -344,6 +357,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-gallery/preview.webp",
     "html": "starter/style-gallery/index.html",
     "prompt": "starter/style-gallery/prompt.md"
   },
@@ -368,6 +382,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-scandi/preview.webp",
     "html": "starter/style-scandi/index.html",
     "prompt": "starter/style-scandi/prompt.md"
   },
@@ -394,6 +409,7 @@
       "wireframe"
     ],
     "goals": [],
+    "thumbnail": "starter/style-trust/preview.webp",
     "html": "starter/style-trust/index.html",
     "prompt": "starter/style-trust/prompt.md"
   },
