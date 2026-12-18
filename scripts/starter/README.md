@@ -38,3 +38,13 @@ One page per style in the style deck (`style-<id>`), not tied to any business. P
 - Navigation design and section heading layout follow the style (`data-sb-style`), so they change with the look switch. Phones get a menu button (`<details class="sb-navmenu">`).
 - The photo strip has working arrow buttons (small page script `PAGE_JS` in `blocks.js`) and swipes on phones; the arrows hide when all photos fit.
 - `--accent-text` and `--accent-ink` are picked for contrast in `looks.js` (keep the extension's `js/starter-looks.js` in sync).
+
+## Class and studio family (blocks-classes.js, 2026-12-18)
+
+A separate set of section designs, made for dance schools and creative classes and usable later as new Starter Template patterns. Class names start with `sb-k`, block names with `k-`:
+
+- `k-nav`: floating nav with a phone menu
+- Heroes: `k-hero-arch`, `k-hero-stage`, `k-hero-frame`
+- `k-ribbons`, `k-styles`, `k-timetable`, `k-passes` (ticket prices), `k-teacher`, `k-path`, `k-wall` (polaroids), `k-bring`, `k-make`, `k-voices`, `k-faq`, `k-join`, `k-footer`
+
+The drawn illustrations live in `ICONS` and are coloured by the look variables. Write `*word*` in a title to add the hand-drawn underline. The pages are in templates5.js.

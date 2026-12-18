@@ -398,7 +398,10 @@
   // More section designs live in blocks-more.js (footers, bottom calls to action, ...).
   const MORE = root.SBST_MORE || require('./blocks-more.js');
   Object.assign(BLOCKS, MORE.blocks({ esc, img, btn, head, sec, ghost }));
-  const ALL_CSS = CSS + MORE.css;
+  // Class and studio designs (dance schools, workshops) live in blocks-classes.js.
+  const CLASSES = root.SBST_CLASSES || require('./blocks-classes.js');
+  Object.assign(BLOCKS, CLASSES.blocks({ esc, img, btn, head, sec, ghost }));
+  const ALL_CSS = CSS + MORE.css + CLASSES.css;
 
   // look = { style (deck entry), palette, fonts: [head, body] }; photos = { key: dataURI }
   function render(template, look, photos) {
@@ -421,7 +424,7 @@
   }
 
   // Small page script: photo strip arrows, and the phone menu closes after a tap.
-  const PAGE_JS = "(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();";
+  const PAGE_JS = "(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a,.sb-kn-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();";
 
   // Full HTML document, ready for a Google Sites full-page embed.
   function renderDocument(template, look, photos) {

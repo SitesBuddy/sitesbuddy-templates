@@ -12,7 +12,7 @@ require('./looks.js');
 const SBST = require('./blocks.js');
 const W = require('./wireframes.js');
 const V = require('./variety.js');
-const T = [...W.build(SBAI_STYLE_DECK), ...[...require('./templates.js'), ...require('./templates2.js'), ...require('./templates3.js'), ...require('./templates4.js')].map(V.apply)];
+const T = [...W.build(SBAI_STYLE_DECK), ...[...require('./templates.js'), ...require('./templates2.js'), ...require('./templates3.js'), ...require('./templates4.js'), ...require('./templates5.js')].map(V.apply)];
 
 const photos = {};
 for (const f of fs.readdirSync(path.join(here, 'photos'))) {
