@@ -346,6 +346,21 @@
       { block: 'x-book', c: { kicker: 'Book a visit', title: 'Your closing *line*.', lead: 'One sentence about visits or valuations.', cta: { label: 'Book a visit' }, phone: '+00 000 000 000', info: [{ k: 'Office', v: 'Street and number, town' }, { k: 'Email', v: 'hello@yourbusiness.com' }], cal: { title: 'Visit', sub: 'How long', days: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d, k) => ({ d, n: String(12 + k), on: [1, 3, 4].includes(k), pick: k === 3 })), times: ['9:00', '10:30', '12:00', '14:00', '16:00', '17:30'] } } },
       { block: 'x-footer', c: { brand: 'Brand', text: 'One line about what you do and where.', links: L, small: '© Brand · +00 000 000 000' } },
     ], links: [['listings', 'Listings'], ['area', 'Areas'], ['services', 'Services'], ['about', 'About'], ['faq', 'FAQ']] },
+    { id: 'wire-conference', name: 'Conference', style: 'bigtype', description: 'For conferences, summits, meetups and festivals: a hanging name badge with the dates, the agenda day by day, speakers with their talks, ticket passes, venue and travel notes and a closing call.', tags: ['conference', 'event', 'summit', 'meetup', 'festival', 'workshop', 'tickets', 'agenda'], sections: (L) => [
+      { block: 'z-nav', c: { brand: 'Brand', links: L, cta: { label: 'Get tickets', href: '#tickets' } } },
+      { block: 'z-hero-event', c: { kicker: 'Dates and city', title: 'Your headline with one *key* word.', lead: LEAD, cta: { label: 'Get tickets', href: '#tickets' }, cta2: { label: 'See the agenda', href: '#agenda' }, badge: { event: 'Event name', date: 'Dates · City', name: 'Your name', role: 'Attendee' }, photo: PH, alt: 'Main photo', facts: [{ k: 'When', v: 'Dates' }, { k: 'Where', v: 'Venue, city' }, { k: 'Format', v: 'Talks and workshops' }] } },
+      { block: 'z-agenda', c: { id: 'agenda', kicker: 'Agenda', title: 'The *agenda*', intro: 'One line about how the days run.', days: [1, 2].map((n) => ({ label: 'Day ' + n, date: 'Weekday and date', items: [{ time: '9:00', title: 'Doors open', tag: 'Break' }, { time: '10:00', title: 'Talk title', who: 'Speaker name', tag: 'Talk' }, { time: '11:00', title: 'Talk title', who: 'Speaker name', tag: 'Talk' }, { time: '12:30', title: 'Lunch', tag: 'Break' }, { time: '14:00', title: 'Workshop title', who: 'Speaker name', tag: 'Workshop' }] })) } },
+      { block: 'z-speakers', c: { id: 'speakers', kicker: 'Speakers', title: 'Who is *speaking*', items: [1, 2, 3, 4].map((n) => ({ name: 'Speaker Name', role: 'Role or company', talk: 'Talk title' })) } },
+      { block: 'z-passes', c: { id: 'tickets', kicker: 'Tickets', title: 'Pick your *ticket*', intro: 'Say what every ticket includes.', items: [
+        { label: 'One day', name: 'Day ticket', price: '$00', per: 'one day', lines: ['What is included', 'Another thing'], cta: { label: 'Buy a day ticket' } },
+        { featured: 'Most popular', name: 'Full ticket', price: '$00', per: 'all days', lines: ['What is included', 'Another thing', 'One more'], cta: { label: 'Buy a full ticket' } },
+        { label: 'Reduced', name: 'Student ticket', price: '$00', per: 'all days', lines: ['Who it is for'], cta: { label: 'Buy a student ticket' } },
+      ], note: 'One line about group prices or refunds.' } },
+      { block: 'z-notes', c: { id: 'info', kicker: 'Venue', title: 'Good to *know*', items: [{ icon: 'pin', title: 'Venue', text: 'Address and how to get there.' }, { icon: 'cup', title: 'Food', text: 'What is included.' }, { icon: 'people', title: 'Access', text: 'Step-free entry, quiet room, captions.' }] } },
+      { block: 'z-faq', c: { id: 'faq', kicker: 'Questions', title: 'Before you *come*', items: FAQ } },
+      { block: 'z-cta', c: { title: 'Your closing *line*.', lead: 'One sentence that makes people buy now.', cta: { label: 'Get tickets', href: '#tickets' }, cta2: { label: 'Email us' }, stamp: 'Dates and city' } },
+      { block: 'z-footer', c: { brand: 'Brand', text: 'One line about the event.', links: L, small: '© Brand · hello@yourevent.com' } },
+    ], links: [['agenda', 'Agenda'], ['speakers', 'Speakers'], ['tickets', 'Tickets'], ['info', 'Venue'], ['faq', 'FAQ']] },
   ];
 
 
