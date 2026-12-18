@@ -12,3 +12,69 @@ public-golf-club/clubhouse-terrace.jpg, https://www.pexels.com/photo/people-drin
 independent-tutor/tutoring-session.jpg, https://www.pexels.com/photo/teen-tutoring-session-at-home-study-table-36812775/, Vitaly Gariev
 primary-classroom-hq/classroom-hero.jpg, https://www.pexels.com/photo/wooden-tables-and-chairs-inside-a-classroom-8499580/, RDNE Stock project
 teaching-portfolio/teacher-portrait.jpg, https://www.pexels.com/photo/a-happy-woman-in-a-black-blazer-and-eyeglasses-6981004/, Mikhail Nilov
+starter/cafe--1.webp, https://www.pexels.com/photo/woman-wearing-black-shirt-in-a-coffee-shop-1137745/, Lisa Fotios
+starter/cafe--2.webp, https://www.pexels.com/photo/pastry-shop-3639541/, Lina Kivaka
+starter/cafe--3.webp, https://www.pexels.com/photo/a-woman-brewing-coffee-6612597/, Pavel Danilyuk
+starter/cleaning--1.webp, https://www.pexels.com/photo/women-in-working-clothes-cleaning-the-house-6197117/, Tima Miroshnichenko
+starter/cleaning--2.webp, https://www.pexels.com/photo/crop-housekeeper-cleaning-handle-with-rag-4239032/, kaboompics
+starter/cleaning--3.webp, https://www.pexels.com/photo/woman-in-gray-shirt-and-orange-jumpsuit-6195118/, Tima Miroshnichenko
+starter/plumber--1.webp, https://www.pexels.com/photo/plumber-installs-pipe-fittings-6419128/, Anıl Karakaya
+starter/plumber--2.webp, https://www.pexels.com/photo/plumber-repairing-power-source-7859953/, Heiko Ruth
+starter/plumber--3.webp, https://www.pexels.com/photo/hammer-and-mallets-hanging-on-the-wall-7484795/, cottonbro studio
+starter/vet--1.webp, https://www.pexels.com/photo/man-in-blue-scrub-suit-checking-up-a-dog-6235114/, Tima Miroshnichenko
+starter/vet--2.webp, https://www.pexels.com/photo/dog-groomer-at-work-19145893/, Goochie Poochie Grooming
+starter/vet--3.webp, https://www.pexels.com/photo/pet-owner-and-veterinarian-having-a-conversation-while-looking-at-the-pomeranian-dog-on-the-table-6235011/, Tima Miroshnichenko
+starter/physio--1.webp, https://www.pexels.com/photo/physiotherapist-massaging-leg-20860592/, Funkcinės Terapijos Centras
+starter/physio--2.webp, https://www.pexels.com/photo/physiotherapist-at-work-5793695/, Yan Krukau
+starter/physio--3.webp, https://www.pexels.com/photo/a-woman-having-a-massage-6628601/, KoolShooters
+starter/lawyer--1.webp, https://www.pexels.com/photo/woman-in-black-blazer-sitting-on-black-leather-chair-6170859/, RDNE Stock project
+starter/lawyer--2.webp, https://www.pexels.com/photo/man-and-woman-having-discussion-together-7841459/, RDNE Stock project
+starter/lawyer--3.webp, https://www.pexels.com/photo/a-person-holding-a-the-law-book-8731037/, Mikhail Nilov
+starter/nails--1.webp, https://www.pexels.com/photo/a-person-doing-a-manicure-14267565/, Viktorya  Sergeeva 🫂
+starter/nails--2.webp, https://www.pexels.com/photo/a-manicurist-cleaning-a-woman-s-fingernails-7446914/, Gustavo Fring
+starter/nails--3.webp, https://www.pexels.com/photo/beautician-showing-woman-results-of-cosmetic-treatment-12115016/, Denys Mikhalevych
+starter/garage--1.webp, https://www.pexels.com/photo/man-in-blue-coverall-standing-near-a-white-car-8986132/, Artem Podrez
+starter/garage--2.webp, https://www.pexels.com/photo/happy-mechanic-working-in-auto-repair-shop-40658647/, Anna Kapustina
+starter/garage--3.webp, https://www.pexels.com/photo/mechanic-in-a-garage-8985517/, Artem Podrez
+starter/community--1.webp, https://www.pexels.com/photo/volunteers-happily-assisting-an-old-man-on-a-wheelchair-for-charity-6646916/, RDNE Stock project
+starter/community--2.webp, https://www.pexels.com/photo/congregation-gathered-in-church-auditorium-29422233/, Andrew DeGarde
+starter/community--3.webp, https://www.pexels.com/photo/volunteer-men-cleaning-the-kitchen-6647050/, RDNE Stock project
+starter/club--1.webp, https://www.pexels.com/photo/siblings-holding-each-other-s-hands-while-carrying-a-golf-club-9207306/, Mikhail Nilov
+starter/club--2.webp, https://www.pexels.com/photo/coach-and-his-players-8941620/, Kampus Production
+starter/club--3.webp, https://www.pexels.com/photo/girls-holding-tennis-rackets-9648669/, cottonbro studio
+starter/zumba--1.webp, https://www.pexels.com/photo/group-of-women-doing-exercise-3768695/, Andrea Piacquadio
+starter/zumba--2.webp, https://www.pexels.com/photo/women-doing-exercise-while-dancing-8957646/, Kampus Production
+starter/zumba--3.webp, https://www.pexels.com/photo/smiling-women-stretching-their-legs-8957627/, Kampus Production
+starter/salsa--1.webp, https://www.pexels.com/photo/elegant-venezuelan-dance-couple-in-motion-38787639/, Alexander Capodiferro Casado
+starter/salsa--2.webp, https://www.pexels.com/photo/woman-in-dress-dancing-with-man-in-hat-16763609/, Mehmet Turgut  Kirkgoz
+starter/salsa--3.webp, https://www.pexels.com/photo/a-couple-dancing-together-8249231/, RDNE Stock project
+starter/ballet--1.webp, https://www.pexels.com/photo/children-during-ballet-classes-5635577/, Gustavo Fring
+starter/ballet--2.webp, https://www.pexels.com/photo/ballet-dancers-with-their-teacher-5888327/, Gustavo Fring
+starter/ballet--3.webp, https://www.pexels.com/photo/crop-unrecognizable-ballerina-lacing-pointe-shoes-5154031/, Budgeron Bach
+starter/hiphop--1.webp, https://www.pexels.com/photo/photo-of-three-women-dancing-7974876/, cottonbro studio
+starter/hiphop--2.webp, https://www.pexels.com/photo/woman-wearing-camouflage-pants-8112636/, RDNE Stock project
+starter/hiphop--3.webp, https://www.pexels.com/photo/a-man-and-women-dancing-together-10264763/, cottonbro studio
+starter/tango--1.webp, https://www.pexels.com/photo/couple-dancing-under-red-light-8591452/, Marina CHEREDNICHENKO
+starter/tango--2.webp, https://www.pexels.com/photo/tango-dancers-performing-in-mar-del-plata-33731256/, Leonardo Delsabio
+starter/tango--3.webp, https://www.pexels.com/photo/a-person-wearing-black-high-heeled-shoes-beside-a-person-wearing-black-leather-shoes-8281148/, Los Muertos Crew
+starter/swing--1.webp, https://www.pexels.com/photo/two-people-dancing-together-11353654/, Mehmet Turgut  Kirkgoz
+starter/swing--2.webp, https://www.pexels.com/photo/couple-in-a-dance-pose-15044695/, Keith  Pottinger
+starter/swing--3.webp, https://www.pexels.com/photo/a-man-between-women-singing-and-dancing-on-the-stage-9008836/, Yan Krukau
+starter/pottery--1.webp, https://www.pexels.com/photo/close-up-of-hands-shaping-pottery-on-wheel-40895254/, Vitaly Gariev
+starter/pottery--2.webp, https://www.pexels.com/photo/two-potters-crafting-pottery-on-a-wheel-40895282/, Vitaly Gariev
+starter/pottery--3.webp, https://www.pexels.com/photo/a-bearded-man-stacking-bowls-on-shelves-6611108/, Yan Krukau
+starter/painting--1.webp, https://www.pexels.com/photo/art-workshop-with-instructor-and-students-39205348/, Vitaly Gariev
+starter/painting--2.webp, https://www.pexels.com/photo/a-person-doing-painting-on-white-paper-6925327/, Pavel Danilyuk
+starter/painting--3.webp, https://www.pexels.com/photo/close-up-of-creative-workshop-4232974/, Lisa Fotios
+starter/photowalk--1.webp, https://www.pexels.com/photo/woman-standing-near-woman-holding-camera-1615659/, Lisa Fotios
+starter/photowalk--2.webp, https://www.pexels.com/photo/group-of-photographers-at-historic-site-in-mexico-32803247/, Miguel González
+starter/photowalk--3.webp, https://www.pexels.com/photo/hands-of-male-photographer-holding-vintage-camera-10566865/, Reem  Mansour
+starter/guitar--1.webp, https://www.pexels.com/photo/a-man-and-a-young-boy-looking-at-the-musical-sheets-while-playing-guitar-7520982/, Pavel Danilyuk
+starter/guitar--2.webp, https://www.pexels.com/photo/a-woman-teaching-a-boy-how-to-play-a-guitar-8190767/, Yan Krukau
+starter/guitar--3.webp, https://www.pexels.com/photo/close-up-shot-of-a-person-playing-guitar-7120398/, Pavel Danilyuk
+starter/sewing--1.webp, https://www.pexels.com/photo/women-seamstresses-working-together-in-workshop-33354741/, Tahir Xəlfəquliyev
+starter/sewing--2.webp, https://www.pexels.com/photo/close-up-of-sewing-machine-in-use-37232407/, rakhmat suwandi
+starter/sewing--3.webp, https://www.pexels.com/photo/close-up-of-sewing-machine-on-table-34908665/, Letícia Alvares
+starter/floristry--1.webp, https://www.pexels.com/photo/female-florists-arranging-bouquet-of-roses-5413997/, Amina Filkins
+starter/floristry--2.webp, https://www.pexels.com/photo/florist-workshop-creating-beautiful-flower-arrangements-38506764/, Pew Nguyen
+starter/floristry--3.webp, https://www.pexels.com/photo/person-s-hand-near-flowers-1458282/, Adrienn

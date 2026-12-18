@@ -108,7 +108,7 @@
 .sb-nav-in{display:flex;align-items:center;gap:24px;min-height:76px}
 .sb-brand{font-size:1.3rem;text-decoration:none;text-transform:none;letter-spacing:-0.01em}
 .sb-links{display:flex;gap:22px;margin-left:auto;font-size:.95rem}
-.sb-links a{text-decoration:none;color:var(--muted);transition:color .15s}
+.sb-links a{text-decoration:none;white-space:nowrap;color:var(--muted);transition:color .15s}
 .sb-links a:hover{color:var(--ink)}
 .sb-nav .sb-btn{min-height:42px;padding:0 18px}
 .sb-navmenu{display:none}
@@ -389,6 +389,7 @@
 .sb-page[data-sb-style="luxeserif"] :is(.sb-hero-full,.sb-cs-text) .sb-btn{color:#fff!important;border-color:rgba(255,255,255,.85)}
 .sb-page[data-sb-style="luxeserif"] .sb-cs-text .sb-btn{color:var(--inv-ink)!important}
 .sb-page[data-sb-style="luxeserif"] .sb-hs-band .sb-btn{color:var(--inv-ink)!important;background:transparent}
+.sb-page[data-sb-style="luxeserif"] .sb-cc-main .sb-btn{background:var(--accent-ink);color:var(--accent)!important;border-color:var(--accent-ink)}
 .sb-page[data-sb-style="luxeserif"] .sb-h3{font-family:var(--fh);font-weight:500;font-size:1.6rem}
 .sb-page[data-sb-style="calmnature"] .sb-hours,.sb-page[data-sb-style="calmnature"] .sb-pk{border-radius:28px}
 .sb-page[data-sb-style="retro70"] .sb-hc-photo{border-radius:50%}
@@ -397,7 +398,10 @@
   // More section designs live in blocks-more.js (footers, bottom calls to action, ...).
   const MORE = root.SBST_MORE || require('./blocks-more.js');
   Object.assign(BLOCKS, MORE.blocks({ esc, img, btn, head, sec, ghost }));
-  const ALL_CSS = CSS + MORE.css;
+  // Class and studio designs (dance schools, workshops) live in blocks-classes.js.
+  const CLASSES = root.SBST_CLASSES || require('./blocks-classes.js');
+  Object.assign(BLOCKS, CLASSES.blocks({ esc, img, btn, head, sec, ghost }));
+  const ALL_CSS = CSS + MORE.css + CLASSES.css;
 
   // look = { style (deck entry), palette, fonts: [head, body] }; photos = { key: dataURI }
   function render(template, look, photos) {
@@ -420,7 +424,7 @@
   }
 
   // Small page script: photo strip arrows, and the phone menu closes after a tap.
-  const PAGE_JS = "(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();";
+  const PAGE_JS = "(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a,.sb-kn-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();";
 
   // Full HTML document, ready for a Google Sites full-page embed.
   function renderDocument(template, look, photos) {
