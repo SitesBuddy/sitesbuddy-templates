@@ -2466,7 +2466,7 @@
     "starter": true,
     "style": "trust",
     "description": "An accounting firm page: hero with a checklist card, numbered services, a plan comparison table, how onboarding works, the team, FAQ and a request form that opens an email.",
-    "version": "ac74e2d8e1",
+    "version": "7acebbaad2",
     "tags": [
       "accounting",
       "accountant",
@@ -2491,7 +2491,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A business law firm page: a photo band hero with key facts, practice areas with what each covers, how fees work, lawyer profiles, FAQ and a consultation request form.",
-    "version": "2524ea78c5",
+    "version": "97b853cb3d",
     "tags": [
       "law",
       "lawyer",
@@ -2516,7 +2516,7 @@
     "starter": true,
     "style": "product",
     "description": "A managed IT services page: a hero with a support checklist, services, per-user plans in a comparison table, how switching works, about the team, FAQ and a quote form.",
-    "version": "a92c239fc2",
+    "version": "5f81cbc704",
     "tags": [
       "it services",
       "managed it",
@@ -2541,7 +2541,7 @@
     "starter": true,
     "style": "bigtype",
     "description": "A freight and logistics page: a full photo band hero with service facts, freight services, a drawn coverage map with regions, how shipping works, warehouse split, FAQ and a freight quote form.",
-    "version": "2882335d24",
+    "version": "7dab759294",
     "tags": [
       "logistics",
       "freight",
@@ -2566,7 +2566,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A contract manufacturing page: hero with a capabilities card, what the factory makes, a specification list next to a photo, industries served as tiles, quality steps, FAQ and a request-for-quote form.",
-    "version": "ccb9d8181d",
+    "version": "280fe71917",
     "tags": [
       "manufacturing",
       "factory",
@@ -2592,7 +2592,7 @@
     "starter": true,
     "style": "gallery",
     "description": "An architecture and engineering firm page: hero photo with a services card, services, project cards with photos and drawn icons, project stages, the studio, FAQ and a project enquiry form.",
-    "version": "780a4a2fac",
+    "version": "945226d84e",
     "tags": [
       "architecture",
       "architect",
@@ -2617,7 +2617,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "An independent insurance agency page: hero with a checklist card, cover cards that list what each type covers, how a review works, the team, FAQ and a quote request form.",
-    "version": "5c11cab9e9",
+    "version": "85a646f1cc",
     "tags": [
       "insurance",
       "insurance agent",
@@ -2642,7 +2642,7 @@
     "starter": true,
     "style": "energy",
     "description": "A recruiting and staffing agency page: hero for both job seekers and employers, a job board with working search and filters, services for employers, how hiring works, about, FAQ and a hiring request form.",
-    "version": "0976a643e6",
+    "version": "69c9c03aa9",
     "tags": [
       "recruiting",
       "recruitment",
@@ -2668,7 +2668,7 @@
     "starter": true,
     "style": "bento",
     "description": "A B2B software page: a hero with a drawn app window, feature list, how it works, pricing table with a feature comparison, a team photo split, FAQ and a demo request form.",
-    "version": "7ee8bfcc89",
+    "version": "20d88e4a2e",
     "tags": [
       "saas",
       "software",
@@ -2695,7 +2695,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A company intranet home page: a greeting by time of day with a working quick-link search, company news, upcoming events, a people directory with search and team filters, and key documents.",
-    "version": "016e1f85cd",
+    "version": "a6f035f9e5",
     "tags": [
       "intranet",
       "company",
@@ -2721,7 +2721,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A new-starter onboarding page: welcome hero with key facts, a first-week checklist that saves progress on the device, a first-week schedule in day tabs, the people to know, a welcome note and common questions.",
-    "version": "e77f01b2aa",
+    "version": "4ca054a700",
     "tags": [
       "onboarding",
       "new hire",
@@ -2746,7 +2746,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "An internal HR page: hero with key dates, benefit cards, policies in tabs with questions that open, forms to download, the HR team and a short about note.",
-    "version": "d563392625",
+    "version": "3f3262322e",
     "tags": [
       "hr",
       "human resources",
@@ -2771,7 +2771,7 @@
     "starter": true,
     "style": "craft",
     "description": "An internal team page: hero with team facts, what the team does, members with search, this quarter’s priorities as a now/next/later board, how to ask the team for help, and team events.",
-    "version": "7be1756833",
+    "version": "152545e488",
     "tags": [
       "team",
       "department",
@@ -2796,7 +2796,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "An internal project page: hero with owner and dates, overall status with a workstream table and open risks, a milestone timeline, the project team, files and a project summary.",
-    "version": "286cc19aa8",
+    "version": "98b103a6fa",
     "tags": [
       "project",
       "status",
@@ -2822,7 +2822,7 @@
     "starter": true,
     "style": "retro70",
     "description": "An internal event page for a company offsite: photo band hero with dates and place, the agenda in day tabs, a packing list that saves progress, the venue, travel info and questions.",
-    "version": "56a21a4700",
+    "version": "36a866604f",
     "tags": [
       "offsite",
       "retreat",
@@ -2847,7 +2847,7 @@
     "starter": true,
     "style": "magazine",
     "description": "An investor relations page: hero with report facts, key figures with fill-in placeholders, a letter from the CEO, reports and filings to download, the financial calendar, leadership and an investor contact form.",
-    "version": "7ada35506e",
+    "version": "68cc551f1f",
     "tags": [
       "investor relations",
       "annual report",
@@ -2864,5 +2864,280 @@
     "thumbnail": "starter/investor-relations/preview.webp",
     "html": "starter/investor-relations/index.html",
     "prompt": "starter/investor-relations/prompt.md"
+  },
+  {
+    "id": "knowledge-base",
+    "name": "Company Knowledge Base Wiki",
+    "category": "Intranets",
+    "starter": true,
+    "style": "swiss",
+    "description": "An internal knowledge base: a search box that filters articles as you type, how-to guides grouped in tabs, recently updated articles, and a note on how to add or fix a page.",
+    "version": "3aa72e4530",
+    "tags": [
+      "knowledge base",
+      "wiki",
+      "how-to",
+      "documentation",
+      "docs",
+      "help center",
+      "intranet",
+      "internal"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/knowledge-base/preview.webp",
+    "html": "starter/knowledge-base/index.html",
+    "prompt": "starter/knowledge-base/prompt.md"
+  },
+  {
+    "id": "it-help-desk",
+    "name": "IT Help Desk Portal",
+    "category": "Intranets",
+    "starter": true,
+    "style": "product",
+    "description": "An internal IT help desk page: hero with contact options, live-style system status table, self-help answers in tabs, a ticket form that opens a prefilled email, and the support team.",
+    "version": "be94d93486",
+    "tags": [
+      "it help desk",
+      "it support",
+      "helpdesk",
+      "service desk",
+      "tickets",
+      "tech support",
+      "intranet",
+      "internal"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/it-help-desk/preview.webp",
+    "html": "starter/it-help-desk/index.html",
+    "prompt": "starter/it-help-desk/prompt.md"
+  },
+  {
+    "id": "employee-directory",
+    "name": "Employee Directory",
+    "category": "Intranets",
+    "starter": true,
+    "style": "trust",
+    "description": "An internal employee directory: people search with department filters that work as you type, a department overview, and office locations with a photo.",
+    "version": "afab9c3796",
+    "tags": [
+      "employee directory",
+      "staff directory",
+      "people",
+      "org chart",
+      "phone list",
+      "team",
+      "intranet",
+      "internal"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/employee-directory/preview.webp",
+    "html": "starter/employee-directory/index.html",
+    "prompt": "starter/employee-directory/prompt.md"
+  },
+  {
+    "id": "company-news",
+    "name": "Company News and Announcements",
+    "category": "Intranets",
+    "starter": true,
+    "style": "bigtype",
+    "description": "An internal news page: a headline hero, the latest announcements with a lead story, a feature story with a photo, upcoming events and a form to send a story idea.",
+    "version": "9d558bf5c1",
+    "tags": [
+      "company news",
+      "announcements",
+      "internal communications",
+      "newsletter",
+      "updates",
+      "newsroom",
+      "intranet",
+      "internal"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/company-news/preview.webp",
+    "html": "starter/company-news/index.html",
+    "prompt": "starter/company-news/prompt.md"
+  },
+  {
+    "id": "sales-enablement",
+    "name": "Sales Enablement Hub",
+    "category": "Intranets",
+    "starter": true,
+    "style": "energy",
+    "description": "An internal sales hub: hero with the current focus, decks and one-pagers to download, objection answers in tabs, a deal checklist that saves progress, this quarter’s targets as fill-in figures and who to ask.",
+    "version": "8f887a16ff",
+    "tags": [
+      "sales enablement",
+      "sales hub",
+      "sales playbook",
+      "pitch deck",
+      "battlecards",
+      "sales team",
+      "intranet",
+      "internal"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/sales-enablement/preview.webp",
+    "html": "starter/sales-enablement/index.html",
+    "prompt": "starter/sales-enablement/prompt.md"
+  },
+  {
+    "id": "brand-guidelines",
+    "name": "Brand Guidelines and Assets",
+    "category": "Intranets",
+    "starter": true,
+    "style": "gallery",
+    "description": "An internal brand page: hero, brand colors you can click to copy, voice and logo rules in tabs, logo and template downloads, and a design request form.",
+    "version": "9918dc11f7",
+    "tags": [
+      "brand guidelines",
+      "brand book",
+      "style guide",
+      "logo",
+      "marketing assets",
+      "brand colors",
+      "intranet",
+      "internal"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/brand-guidelines/preview.webp",
+    "html": "starter/brand-guidelines/index.html",
+    "prompt": "starter/brand-guidelines/prompt.md"
+  },
+  {
+    "id": "training-portal",
+    "name": "Training and Learning Portal",
+    "category": "Intranets",
+    "starter": true,
+    "style": "softpastel",
+    "description": "An internal learning page: a course catalog with working search and filters, learning paths for each level, the learning budget, and a note from the learning team.",
+    "version": "c7069b8bac",
+    "tags": [
+      "training",
+      "learning",
+      "courses",
+      "lms",
+      "learning and development",
+      "l&d",
+      "upskilling",
+      "intranet",
+      "internal"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/training-portal/preview.webp",
+    "html": "starter/training-portal/index.html",
+    "prompt": "starter/training-portal/prompt.md"
+  },
+  {
+    "id": "office-facilities",
+    "name": "Office and Facilities Info",
+    "category": "Intranets",
+    "starter": true,
+    "style": "calmnature",
+    "description": "An internal office guide: a photo band hero with address and hours, office basics like Wi-Fi and access, the spaces you can book, how-to answers in tabs and the facilities contacts.",
+    "version": "34a0a1aeb6",
+    "tags": [
+      "office",
+      "facilities",
+      "workplace",
+      "office guide",
+      "meeting rooms",
+      "building",
+      "intranet",
+      "internal"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/office-facilities/preview.webp",
+    "html": "starter/office-facilities/index.html",
+    "prompt": "starter/office-facilities/prompt.md"
+  },
+  {
+    "id": "remote-work",
+    "name": "Remote Work Hub",
+    "category": "Intranets",
+    "starter": true,
+    "style": "craft",
+    "description": "An internal page for remote and hybrid staff: hero with core hours, what the company provides, a home setup checklist that saves progress, how remote work runs in tabs, and team rituals.",
+    "version": "ba1609ac52",
+    "tags": [
+      "remote work",
+      "hybrid work",
+      "work from home",
+      "distributed team",
+      "wfh",
+      "intranet",
+      "internal"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/remote-work/preview.webp",
+    "html": "starter/remote-work/index.html",
+    "prompt": "starter/remote-work/prompt.md"
+  },
+  {
+    "id": "school-staff",
+    "name": "School Staff Intranet",
+    "category": "Intranets",
+    "starter": true,
+    "style": "colorblock",
+    "description": "A staff intranet for a school: greeting with quick links that filter as you type, staff notices, bell times in tabs, the school calendar, forms to download and the office team.",
+    "version": "0b39f0653f",
+    "tags": [
+      "school intranet",
+      "staff portal",
+      "teachers",
+      "school",
+      "staff room",
+      "education",
+      "intranet",
+      "internal"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/school-staff/preview.webp",
+    "html": "starter/school-staff/index.html",
+    "prompt": "starter/school-staff/prompt.md"
+  },
+  {
+    "id": "client-portal",
+    "name": "Client Project Portal",
+    "category": "Intranets",
+    "starter": true,
+    "style": "luxeserif",
+    "description": "A client portal page for an agency or consultancy: project hero with key dates, a status table, the project timeline, files and invoices to download, the client’s team and a change request form.",
+    "version": "1f6b1729e2",
+    "tags": [
+      "client portal",
+      "client area",
+      "project portal",
+      "agency",
+      "consulting",
+      "customer portal",
+      "intranet",
+      "deliverables"
+    ],
+    "goals": [
+      "internal"
+    ],
+    "thumbnail": "starter/client-portal/preview.webp",
+    "html": "starter/client-portal/index.html",
+    "prompt": "starter/client-portal/prompt.md"
   }
 ]
