@@ -13,11 +13,11 @@
   // ── Services ──
   {
     const L = [{ id: 'services', label: 'What we build' }, { id: 'process', label: 'How it works' }, { id: 'about', label: 'A recent project' }, { id: 'contact', label: 'Get a quote' }];
-    T.push({ id: 'home-renovation', name: 'North & Beam', category: 'Services', niche: 'Home renovation contractor', style: 'trust', p: 1, f: 1,
+    T.push({ id: 'home-renovation', name: 'North & Beam Renovations', category: 'Services', niche: 'Home renovation contractor', style: 'trust', p: 1, f: 1,
       description: 'A renovation company page: kitchens, bathrooms and whole homes, a four-step process and a site-visit request.', tags: ['renovation', 'builder', 'contractor', 'kitchen', 'bathroom', 'home'], goals: ['calls'],
       prompt: 'Primary outcome: get homeowners to request a site visit.',
       sections: [
-        nav('North & Beam', L, 'Start your project'),
+        nav('North & Beam Renovations', L, 'Start your project'),
         { block: 'hero-fullbleed', c: { title: 'A clearer way to build the room you need.', lead: 'We manage home renovations from the first site visit to the final clean-up. One team, one plan, and straight answers along the way.', cta: { label: 'Talk through your project' }, cta2: { label: 'See what we build', href: '#services' }, photo: 'home-renovation-contractor--1', alt: 'Bright renovated kitchen with oak cabinets' } },
         { block: 'trust-strip', c: { items: ['Kitchens', 'Bathrooms', 'Whole-home renovations', 'Amsterdam area'] } },
         { block: 'svc-numbered', w: 'wide', c: { id: 'services', kicker: 'What we build', title: 'Start with the room that is holding you back.', intro: 'Bring us a problem, a rough plan, or a place you love but cannot quite use. We help you work out the sensible next step.', items: [
@@ -34,16 +34,16 @@
         ] } },
         { block: 'rev-center', w: 'narrow', c: { id: 'reviews', kicker: 'A client perspective', text: realReview('client'), by: 'Client name · type of renovation', note: TIP } },
         { block: 'contact-cards', c: { kicker: 'Start with a site visit', title: 'Tell us what you want the house to do better.', intro: 'Share the room, the rough timing and a few photos if you have them.', phone: '+31 20 555 0118', phoneNote: 'Weekdays, 8:00 – 17:00', email: 'hello@northandbeam.nl', emailNote: 'Reply within two working days', address: 'Amsterdam and nearby towns', hours: 'Site visits Monday to Friday', cta: { label: 'Request a site visit' } } },
-        { block: 'footer-columns', c: { brand: 'North & Beam', text: 'Home renovation across Amsterdam and nearby towns.', links: L, cols: [{ title: 'Contact', lines: ['+31 20 555 0118', 'hello@northandbeam.nl'] }, { title: 'We build', lines: ['Kitchens', 'Bathrooms', 'Whole homes'] }], small: '© North & Beam' } },
+        { block: 'footer-columns', c: { brand: 'North & Beam Renovations', text: 'Home renovation across Amsterdam and nearby towns.', links: L, cols: [{ title: 'Contact', lines: ['+31 20 555 0118', 'hello@northandbeam.nl'] }, { title: 'We build', lines: ['Kitchens', 'Bathrooms', 'Whole homes'] }], small: '© North & Beam' } },
       ] });
   }
   {
     const L = [{ id: 'about', label: 'About' }, { id: 'services', label: 'Services' }, { id: 'process', label: 'Approach' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'strategy-consultant', name: 'Mara Ellis', category: 'Services', niche: 'Independent consultant', style: 'scandi', p: 1, f: 1,
+    T.push({ id: 'strategy-consultant', name: 'Mara Ellis Strategy Consulting', category: 'Services', niche: 'Independent consultant', style: 'scandi', p: 1, f: 1,
       description: 'A one-person consultancy page: who it helps, three ways to work together and a calm way to get in touch.', tags: ['consultant', 'coach', 'strategy', 'advisor', 'freelance'], goals: ['calls'],
       prompt: 'Primary outcome: get founders to send a short note about their situation.',
       sections: [
-        nav('Mara Ellis', L, 'See if we are a fit'),
+        nav('Mara Ellis Strategy Consulting', L, 'See if we are a fit'),
         { block: 'hero-split', c: { kicker: 'For founders at a turning point', title: 'Get the next decision on solid ground.', lead: 'When the path ahead feels crowded, I help you choose where to focus, what to leave alone, and how to bring your team with you.', cta: { label: 'Tell me what is changing' }, cta2: { label: 'How I can help', href: '#services' }, note: 'Amsterdam based · working with teams across Europe', photo: 'independent-consultant--1', alt: 'Mara Ellis at a table with a notebook' } },
         { block: 'about-twocol', w: 'wide', c: { id: 'about', kicker: 'An outside view when it counts', title: 'Make the call you have been circling.', paras: ['I work with leadership teams during the messy middle: a new offer, a growing team, a stalled decision.', 'We name the problem, test the options, and leave with a plan people can use on Monday.'], sign: 'Mara Ellis' } },
         { block: 'svc-checklist', c: { id: 'services', kicker: 'Ways to work together', title: 'Work that earns its place on the calendar.', intro: 'Most work starts with one focused session. We keep going when the work needs a steady hand.', cta: { label: 'Book an intro call' }, items: [
@@ -58,16 +58,16 @@
         ] } },
         { block: 'rev-center', w: 'narrow', c: { id: 'reviews', kicker: 'A client perspective', text: realReview('client'), by: 'Name · role, company', note: TIP } },
         { block: 'cta-boxed', c: { title: 'Talk it through.', lead: 'Tell me what is stuck, shifting or coming up. I reply within two working days.', cta: { label: 'Email Mara' }, cta2: { label: 'Book an intro call' }, info: 'hello@maraellis.com · online worldwide · selected in-person work in Europe' } },
-        { block: 'footer-strip', c: { brand: 'Mara Ellis', links: L, small: 'Independent strategy consultant · Amsterdam' } },
+        { block: 'footer-strip', c: { brand: 'Mara Ellis Strategy Consulting', links: L, small: 'Independent strategy consultant · Amsterdam' } },
       ] });
   }
   {
     const L = [{ id: 'gallery', label: 'Homes' }, { id: 'services', label: 'Services' }, { id: 'about', label: 'About' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'property-advisor', name: 'Avery Cole', category: 'Services', niche: 'Real estate agent', style: 'luxeserif', p: 1, f: 1,
+    T.push({ id: 'property-advisor', name: 'Avery Cole Real Estate', category: 'Services', niche: 'Real estate agent', style: 'luxeserif', p: 1, f: 1,
       description: 'A property advisor page with homes for sale, buying and selling help and a private first conversation.', tags: ['realtor', 'real estate', 'property', 'homes', 'agent'], goals: ['calls'],
       prompt: 'Primary outcome: get buyers and sellers to ask for a private conversation.',
       sections: [
-        nav('Avery Cole', L, 'Talk through your move'),
+        nav('Avery Cole Real Estate', L, 'Talk through your move'),
         { block: 'hero-fullbleed', c: { title: 'Move when the home feels right.', lead: 'Buying or selling a home changes a lot at once. Avery keeps the search, the negotiations and the details moving.', cta: { label: 'Talk through your move' }, cta2: { label: 'See current homes', href: '#gallery' }, photo: 'luxury-realtor--1', alt: 'Modern house by a pool at dusk' } },
         { block: 'about-quote', w: 'narrow', c: { id: 'about', kicker: 'A steady point of view', quote: 'A home should fit the life around it. I know the streets, the agents and the small details that never make it into a listing.', by: 'Avery Cole, property advisor' } },
         { block: 'svc-altrows', w: 'wide', c: { id: 'gallery', kicker: 'Selected homes', title: 'A few homes worth seeing.', items: [
@@ -81,18 +81,18 @@
         ] } },
         { block: 'about-letter', w: 'inset', c: { id: 'meet', kicker: 'Meet Avery', title: 'A calm guide in a busy market.', paras: ['Avery works with a small client list. You get quick answers, proper preparation, and someone who keeps track of the details.', 'From the first viewing to the final signature, the decisions stay clear.'], sign: 'Avery Cole', photo: 'luxury-realtor--5', alt: 'Avery Cole, property advisor' } },
         { block: 'contact-photo', c: { kicker: 'Begin quietly', title: 'Start with a private conversation.', intro: 'Tell Avery what you are looking for. She replies within one working day.', address: 'Keizersgracht 241, Amsterdam', phone: '+31 20 555 0146', email: 'hello@averycole.nl', hours: [['Monday to Friday', '9:00 – 18:00'], ['Saturday', 'Viewings by appointment']], cta: { label: 'Email Avery' }, photo: 'luxury-realtor--3', alt: 'Roof terrace over the city at dusk' } },
-        { block: 'footer-center', c: { brand: 'Avery Cole', text: 'Property advice in Amsterdam and along the coast.', links: L, small: 'Keizersgracht 241, Amsterdam · +31 20 555 0146' } },
+        { block: 'footer-center', c: { brand: 'Avery Cole Real Estate', text: 'Property advice in Amsterdam and along the coast.', links: L, small: 'Keizersgracht 241, Amsterdam · +31 20 555 0146' } },
       ] });
   }
 
   // ── Health and beauty ──
   {
     const L = [{ id: 'services', label: 'Find your routine' }, { id: 'shop', label: 'Shop' }, { id: 'about', label: 'Ingredients' }, { id: 'contact', label: 'Ask us' }];
-    T.push({ id: 'skincare-shop', name: 'Wildwell', category: 'Health and beauty', niche: 'Handmade skincare shop', style: 'softpastel', p: 1, f: 0,
+    T.push({ id: 'skincare-shop', name: 'Wildwell Natural Skincare', category: 'Health and beauty', niche: 'Handmade skincare shop', style: 'softpastel', p: 1, f: 0,
       description: 'A small-batch skincare shop: routines by skin need, three products with prices, ingredients in plain words.', tags: ['skincare', 'shop', 'cosmetics', 'handmade', 'beauty'], goals: ['sell'],
       prompt: 'Primary outcome: sell the 3-step routine or a single product.',
       sections: [
-        nav('Wildwell', L, 'Shop the ritual'),
+        nav('Wildwell Natural Skincare', L, 'Shop the ritual'),
         { block: 'hero-split', c: { kicker: 'Mixed by hand · made for everyday skin', title: 'Three good products. One calmer routine.', lead: 'Gentle skin care in small batches, with ingredients you can pronounce and a routine you can keep.', cta: { label: 'Shop the 3-step ritual', href: '#shop' }, cta2: { label: 'Help me choose', href: '#services' }, note: 'Free delivery over $45 · 30-day returns · made in Utrecht', photo: 'handmade-skincare-shop--1', alt: 'Face oil bottle and cream jar on stone' } },
         { block: 'marquee', c: { words: ['Small batches', 'Fragrance free', 'Full ingredient lists', 'Made in Utrecht'] } },
         { block: 'svc-checklist', w: 'narrow', c: { id: 'services', kicker: 'Start with what your skin is asking for', title: 'Choose by need, not by a ten-step list.', items: [
@@ -112,18 +112,18 @@
         ] } },
         { block: 'rev-cards', c: { id: 'reviews', kicker: 'Notes from bathroom shelves', title: 'The routine people finish.', items: [1, 2, 3].map(() => ({ text: 'Add a short review from a real customer here.', by: 'Customer name' })), note: TIP } },
         { block: 'cta-boxed', c: { title: 'Tell us how your skin feels at 3 p.m.', lead: 'Send one sentence about your skin and what you use now. We reply with a short routine and tell you which product you can skip.', cta: { label: 'Ask for my routine' }, info: 'Free routine note · reply within two working days · no purchase needed' } },
-        { block: 'footer-center', c: { brand: 'Wildwell', text: 'Small-batch skin care, made in Utrecht.', links: L, small: 'hello@wildwell.nl' } },
+        { block: 'footer-center', c: { brand: 'Wildwell Natural Skincare', text: 'Small-batch skin care, made in Utrecht.', links: L, small: 'hello@wildwell.nl' } },
       ] });
   }
 
   // ── Fitness and sport ──
   {
     const L = [{ id: 'services', label: 'Coaching' }, { id: 'process', label: 'Approach' }, { id: 'about', label: 'Who it is for' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'personal-coach', name: 'Jordan Reed', category: 'Fitness and sport', niche: 'Personal trainer', style: 'energy', p: 2, f: 2,
+    T.push({ id: 'personal-coach', name: 'Jordan Reed Personal Training', category: 'Fitness and sport', niche: 'Personal trainer', style: 'energy', p: 2, f: 2,
       description: 'A personal trainer page: who it is for, three ways to train, a simple process and a free intro call.', tags: ['personal trainer', 'coach', 'fitness', 'strength', 'gym'], goals: ['bookings'],
       prompt: 'Primary outcome: get people to book a free 20-minute call.',
       sections: [
-        nav('Jordan Reed', L, 'Book a call'),
+        nav('Jordan Reed Personal Training', L, 'Book a call'),
         { block: 'hero-bigtype', c: { title: 'You do not need another restart.', lead: 'Build strength, energy and a routine that still works when the week goes sideways.', cta: { label: 'Book a 20-minute call' }, cta2: { label: 'See coaching options', href: '#services' }, photo: 'personal-trainer--1', alt: 'Coach helping a client with a kettlebell lift' } },
         { block: 'about-twocol', c: { id: 'about', kicker: 'Who this is for', title: 'You want to feel capable again.', ghost: 'Strong', paras: ['This is not a six-week challenge. It is steady coaching for people who are ready to stop guessing.', 'Maybe plans fell apart after a few weeks before. Maybe you want strength for work, family or sport. You need a coach who adapts the plan instead of blaming you for a missed session.'] } },
         { block: 'svc-numbered', c: { id: 'services', kicker: 'Ways to train', title: 'Start where you are.', intro: 'We pick the format that gives you the right amount of support.', items: [
@@ -138,16 +138,16 @@
         ] } },
         { block: 'rev-center', c: { id: 'reviews', kicker: 'What clients say', text: realReview('client'), by: 'Client name · how long they have trained', note: TIP } },
         { block: 'cta-split', c: { kicker: 'Your first step', title: 'Tell me what you want to feel stronger for.', lead: 'A short call is enough to see if this is the right fit. No hard sell, no workout required.', cta: { label: 'Book your call' }, info: 'Amsterdam or online · weekday mornings, evenings and some Saturdays · +31 20 555 0172', photo: 'personal-trainer--2', alt: 'Small group laughing after a training session' } },
-        { block: 'footer-big', c: { brand: 'Jordan Reed', text: 'Strength and habit coaching in Amsterdam and online.', links: L, small: 'hello@jordanreed.nl · +31 20 555 0172' } },
+        { block: 'footer-big', c: { brand: 'Jordan Reed Personal Training', text: 'Strength and habit coaching in Amsterdam and online.', links: L, small: 'hello@jordanreed.nl · +31 20 555 0172' } },
       ] });
   }
   {
     const L = [{ id: 'schedule', label: 'Schedule' }, { id: 'services', label: 'Classes' }, { id: 'first', label: 'First visit' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'group-fitness', name: 'Pulse Room', category: 'Fitness and sport', niche: 'Group fitness studio', style: 'bigtype', p: 1, f: 1,
+    T.push({ id: 'group-fitness', name: 'Pulse Room Fitness Studio', category: 'Fitness and sport', niche: 'Group fitness studio', style: 'bigtype', p: 1, f: 1,
       description: 'A loud, friendly group fitness studio: this week’s classes, three kinds of class, first-visit help and a 7-day offer.', tags: ['fitness', 'studio', 'classes', 'dance', 'hiit', 'gym'], goals: ['bookings'],
       prompt: 'Primary outcome: get newcomers to start the 7-day trial.',
       sections: [
-        nav('Pulse Room', L, 'Book your first class'),
+        nav('Pulse Room Fitness Studio', L, 'Book your first class'),
         { block: 'hero-bigtype', c: { title: 'Move loud. Feel good.', lead: 'Dance, strength and conditioning classes for people who want more energy, not another intimidating gym.', cta: { label: 'Try 7 days for $19' }, cta2: { label: 'See this week', href: '#schedule' }, photo: 'group-fitness-studio--1', alt: 'Group dance class in a wooden studio' } },
         { block: 'marquee', c: { words: ['First class friendly', 'Clear intensity levels', 'No long contracts', 'Five minutes from Central Station'] } },
         { block: 'svc-menu', w: 'inset', c: { id: 'schedule', kicker: 'This week', title: 'Pick a time that works.', intro: 'Every class shows the pace before you book. New here? Start with Feel-Good Dance or Strength Basics.', groups: [
@@ -170,16 +170,16 @@
           { q: 'Is the studio accessible?', a: 'The entrance, main studio and an accessible changing room are step-free.' },
         ] } },
         { block: 'cta-giant', c: { title: 'Seven days to find your favourites.', cta: { label: 'Start my week · $19' }, info: 'As many classes as you like for one week. No automatic renewal.' } },
-        { block: 'footer-columns', c: { brand: 'Pulse Room', text: 'Group fitness without the pressure.', links: L, cols: [{ title: 'Find us', lines: ['Wibautstraat 84', 'Amsterdam'] }, { title: 'Open', lines: ['Weekdays 6:45 – 21:30', 'Weekends 8:30 – 15:00'] }], small: '© Pulse Room' } },
+        { block: 'footer-columns', c: { brand: 'Pulse Room Fitness Studio', text: 'Group fitness without the pressure.', links: L, cols: [{ title: 'Find us', lines: ['Wibautstraat 84', 'Amsterdam'] }, { title: 'Open', lines: ['Weekdays 6:45 – 21:30', 'Weekends 8:30 – 15:00'] }], small: '© Pulse Room' } },
       ] });
   }
   {
     const L = [{ id: 'services', label: 'Classes' }, { id: 'schedule', label: 'Schedule' }, { id: 'about', label: 'Our school' }, { id: 'faq', label: 'Parent FAQ' }];
-    T.push({ id: 'dance-school', name: 'Common Ground', category: 'Fitness and sport', niche: 'Dance school', style: 'retro70', p: 1, f: 1,
+    T.push({ id: 'dance-school', name: 'Common Ground Dance School', category: 'Fitness and sport', niche: 'Dance school', style: 'retro70', p: 1, f: 1,
       description: 'An independent dance school for children, teens and adults: classes by age, a readable schedule, fees and parent questions.', tags: ['dance', 'ballet', 'school', 'children', 'classes'], goals: ['bookings'],
       prompt: 'Primary outcome: get families to book a free trial class.',
       sections: [
-        nav('Common Ground', L, 'Book a trial class'),
+        nav('Common Ground Dance School', L, 'Book a trial class'),
         { block: 'hero-circle', c: { title: 'Dance grows here.', lead: 'Thoughtful training for children, teens and adults, from a first curious step to focused study.', cta: { label: 'Find the right class', href: '#services' }, cta2: { label: 'Book a trial' }, note: 'Trial before you enrol · autumn term begins 7 September', photo: 'independent-dance-school--3', alt: 'Young ballet pupils at the barre', ring: 'begin · belong · become · begin · belong · become · ' } },
         { block: 'svc-bento', c: { id: 'services', kicker: 'Start with the dancer', title: 'Find a class that fits now.', items: [
           { name: 'Teen Pathways · 11–17', desc: 'Recreational and focused training with clear levels and performance options.', photo: 'independent-dance-school--1', alt: 'Teen dancers rehearsing' },
@@ -203,18 +203,18 @@
           { q: 'Is performing compulsory?', a: 'No. The studio sharing is optional.' },
         ] } },
         { block: 'contact-band', c: { title: 'A first class is enough to begin.', lead: 'Tell us the dancer’s age and what they want to try. We suggest one or two classes with space this week.', cta: { label: 'Find a trial class' }, cta2: { label: 'Call the school' }, address: 'Studio address, town', phone: '+00 000 000 000', hours: 'Office Mon–Fri 14:00–19:00' } },
-        { block: 'footer-center', c: { brand: 'Common Ground', text: 'Independent dance school for all ages.', links: L, small: '© Common Ground Dance School' } },
+        { block: 'footer-center', c: { brand: 'Common Ground Dance School', text: 'Independent dance school for all ages.', links: L, small: '© Common Ground Dance School' } },
       ] });
   }
 
   // ── Food, shops and stays ──
   {
     const L = [{ id: 'services', label: 'The spaces' }, { id: 'packages', label: 'Packages' }, { id: 'process', label: 'The day' }, { id: 'contact', label: 'Visit' }];
-    T.push({ id: 'event-venue', name: 'Stillhouse Estate', category: 'Food, shops and stays', niche: 'Wedding and event venue', style: 'magazine', p: 2, f: 2,
+    T.push({ id: 'event-venue', name: 'Stillhouse Wedding & Event Venue', category: 'Food, shops and stays', niche: 'Wedding and event venue', style: 'magazine', p: 2, f: 2,
       description: 'A private estate for weddings: the spaces, clear packages, how the day runs and a date check.', tags: ['wedding', 'venue', 'events', 'estate', 'celebration'], goals: ['bookings'],
       prompt: 'Primary outcome: get couples to check their date and book a walk-through.',
       sections: [
-        nav('Stillhouse', L, 'Check your date'),
+        nav('Stillhouse Wedding & Event Venue', L, 'Check your date'),
         { block: 'hero-centered', c: { kicker: 'A private estate outside Siena', title: 'A whole weekend, held in one place.', lead: 'A garden ceremony, dinner in the old hall, and a slow morning after.', cta: { label: 'Check your date' }, cta2: { label: 'See the spaces', href: '#services' }, photo: 'wedding-event-venue--1', alt: 'Stone estate house with garden at sunset' } },
         { block: 'trust-strip', c: { items: ['Exclusive weekend use', '18 guest rooms', 'Garden ceremony', 'April to October'] } },
         { block: 'about-twocol', w: 'wide', c: { id: 'about', kicker: 'A place with its own pace', title: 'Your guests arrive once. Then the weekend unfolds.', paras: ['The garden, dining hall, courtyard and guest rooms are a short walk apart. No buses between moments.', 'You have the estate from Friday afternoon until Sunday breakfast, with a venue host who knows which doors to open when the weather changes.'] } },
@@ -233,16 +233,16 @@
           { when: '19:00', name: 'Dinner in the hall', text: 'Long tables, candlelight and a kitchen for your caterer.' }, { when: '23:30', name: 'One more song', text: 'The bar moves to Lantern Court while the rooms stay quiet.' },
         ] } },
         { block: 'cta-split', c: { kicker: 'Book a private walk-through', title: 'Start with your date and guest count.', lead: 'We confirm availability, send the full pricing guide and suggest a tour time.', cta: { label: 'Check this date' }, info: 'We reply within two working days · events@stillhouse.it', photo: 'wedding-event-venue--2', alt: 'Long tables set for dinner in the old hall' } },
-        { block: 'footer-strip', c: { brand: 'Stillhouse', links: L, small: 'Weddings and gatherings near Siena' } },
+        { block: 'footer-strip', c: { brand: 'Stillhouse Wedding & Event Venue', links: L, small: 'Weddings and gatherings near Siena' } },
       ] });
   }
   {
     const L = [{ id: 'services', label: 'This week' }, { id: 'process', label: 'How it works' }, { id: 'about', label: 'Our story' }, { id: 'contact', label: 'Order' }];
-    T.push({ id: 'farm-box', name: 'Greenfield Farm', category: 'Food, shops and stays', niche: 'Farm shop', style: 'colorblock', p: 2, f: 2,
+    T.push({ id: 'farm-box', name: 'Greenfield Farm Shop', category: 'Food, shops and stays', niche: 'Farm shop', style: 'colorblock', p: 2, f: 2,
       description: 'A farm selling direct: what is ready this week, how ordering and Saturday pickup work, and the farm story.', tags: ['farm', 'vegetables', 'eggs', 'local food', 'shop'], goals: ['sell'],
       prompt: 'Primary outcome: get people to order this week’s box by Thursday.',
       sections: [
-        nav('Greenfield Farm', L, 'Order now'),
+        nav('Greenfield Farm Shop', L, 'Order now'),
         { block: 'hero-bigtype', c: { title: 'Farm-fresh food, straight to your table.', lead: 'Order direct from our farm and pick up your seasonal box every Saturday morning.', cta: { label: 'Order this week’s box' }, cta2: { label: 'See what is growing', href: '#services' } } },
         { block: 'marquee', c: { words: ['Picked the day before', 'Saturday pickup', 'No subscription', 'Cash or card at the gate'] } },
         { block: 'svc-menu', c: { id: 'services', kicker: 'This week', title: 'What is ready in the fields', intro: 'Picked yesterday or on the morning of pickup.', groups: [
@@ -262,11 +262,11 @@
   }
   {
     const L = [{ id: 'services', label: 'Start a tank' }, { id: 'packages', label: 'Services' }, { id: 'about', label: 'Our way' }, { id: 'contact', label: 'Visit' }];
-    T.push({ id: 'aquarium-shop', name: 'Blue Current', category: 'Food, shops and stays', niche: 'Aquarium shop', style: 'product', p: 2, f: 2,
+    T.push({ id: 'aquarium-shop', name: 'Blue Current Aquarium Shop', category: 'Food, shops and stays', niche: 'Aquarium shop', style: 'product', p: 2, f: 2,
       description: 'A neighbourhood aquarium shop: first tanks, aquascaping and tank care, example packages and opening hours.', tags: ['aquarium', 'fish', 'pet shop', 'aquascaping', 'shop'], goals: ['sell'],
       prompt: 'Primary outcome: get people to visit the shop with a question or a water sample.',
       sections: [
-        nav('Blue Current', L, 'Plan a visit'),
+        nav('Blue Current Aquarium Shop', L, 'Plan a visit'),
         { block: 'hero-centered', c: { kicker: 'Healthy fish · thoughtful aquascapes · honest advice', title: 'Bring a little underwater calm home.', lead: 'A neighbourhood aquarium shop for first tanks, planted worlds and the small details that keep everything thriving.', cta: { label: 'Find your first tank', href: '#services' }, cta2: { label: 'Plan a visit' }, photo: 'aquarium-store--1', alt: 'Planted aquarium with driftwood' } },
         { block: 'trust-strip', c: { items: ['Responsibly sourced fish', 'Free water testing', 'Local setup and care'] } },
         { block: 'svc-checklist', c: { id: 'services', kicker: 'Start where you are', title: 'The right aquarium should fit your life.', intro: 'Tell us your space, time and experience. We help you build a tank that stays healthy.', cta: { label: 'Build a starter plan' }, items: [
@@ -281,14 +281,14 @@
           { name: 'Tank care visit', price: 'from $45', desc: 'Local service.', points: ['Water change', 'Glass, filter and plant trim', 'Testing and care note'], cta: 'Book a visit' },
         ] } },
         { block: 'contact-hours', c: { kicker: 'Visit Blue Current', title: 'Come in curious. Leave with a plan.', intro: 'Bring a water sample or a photo of your tank. Questions are welcome, even if you are not buying today.', address: '24 River Lane, your town', phone: '555 0146', email: 'hello@bluecurrent.shop', cta: { label: 'Ask about your tank' }, hours: [['Tuesday to Friday', '10:00 – 18:30'], ['Saturday', '9:00 – 17:00'], ['Sunday', '11:00 – 15:00']] } },
-        { block: 'footer-columns', c: { brand: 'Blue Current', text: 'Independent aquarium shop.', links: L, cols: [{ title: 'Find us', lines: ['24 River Lane', 'Your town'] }, { title: 'Open', lines: ['Tue–Fri 10 – 18:30', 'Sat 9 – 17 · Sun 11 – 15'] }], small: '© Blue Current Aquarium' } },
+        { block: 'footer-columns', c: { brand: 'Blue Current Aquarium Shop', text: 'Independent aquarium shop.', links: L, cols: [{ title: 'Find us', lines: ['24 River Lane', 'Your town'] }, { title: 'Open', lines: ['Tue–Fri 10 – 18:30', 'Sat 9 – 17 · Sun 11 – 15'] }], small: '© Blue Current Aquarium' } },
       ] });
   }
 
   // ── Portfolio and personal ──
   {
     const L = [{ id: 'experience', label: 'Experience' }, { id: 'skills', label: 'Skills' }, { id: 'work', label: 'Work' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'resume', name: 'Sam Novak', category: 'Portfolio and personal', niche: 'Resume / CV', style: 'swiss', p: 1, f: 1,
+    T.push({ id: 'resume', name: 'Sam Novak, Operations Manager', category: 'Portfolio and personal', niche: 'Resume / CV', style: 'swiss', p: 1, f: 1,
       description: 'A clean one-page CV: role and location, experience timeline, skills, selected work and a contact call.', tags: ['resume', 'cv', 'portfolio', 'job', 'personal'], goals: ['showcase'],
       prompt: 'Primary outcome: get recruiters and hiring managers to get in touch.',
       sections: [
@@ -318,11 +318,11 @@
   // ── Education and community ──
   {
     const L = [{ id: 'services', label: 'What you’ll learn' }, { id: 'modules', label: 'Modules' }, { id: 'about', label: 'Your teacher' }, { id: 'contact', label: 'Enrol' }];
-    T.push({ id: 'cooking-course', name: 'Plant Based Kitchen', category: 'Education and community', niche: 'Online course', style: 'softpastel', p: 2, f: 2,
+    T.push({ id: 'cooking-course', name: 'Plant Based Cooking Course', category: 'Education and community', niche: 'Online course', style: 'softpastel', p: 2, f: 2,
       description: 'An online course page: what you will learn, six modules, the teacher, the price and questions.', tags: ['online course', 'cooking', 'class', 'learning', 'workshop'], goals: ['sell'],
       prompt: 'Primary outcome: get people to enrol in the next group.',
       sections: [
-        nav('Plant Based Kitchen', L, 'Enrol now'),
+        nav('Plant Based Cooking Course', L, 'Enrol now'),
         { block: 'hero-centered', c: { kicker: '6-week online course', title: 'Cook plant-based meals you actually crave.', lead: 'Short video lessons, weekly recipes and a friendly group. Learn the techniques once and cook without a recipe.', cta: { label: 'Enrol now' }, cta2: { label: 'See the modules', href: '#modules' } } },
         { block: 'trust-strip', c: { items: ['Starts Monday 1 February', '6 weeks, 2–3 hours a week', 'Video lessons and live Q&A', 'Lifetime access'] } },
         { block: 'about-values', c: { id: 'services', kicker: 'What you’ll learn', title: 'By week six you will be able to…', items: [
@@ -347,16 +347,16 @@
           { q: 'What do I need?', a: 'A normal kitchen. Shopping lists come with each week.' },
         ] } },
         { block: 'cta-boxed', c: { title: 'Join the February group · $149', lead: 'Video lessons, recipes and shopping lists, weekly live Q&A, lifetime access.', cta: { label: 'Enrol now' }, cta2: { label: 'Ask a question' }, info: '30-day money-back guarantee · hello@plantbasedkitchen.com' } },
-        { block: 'footer-columns', c: { brand: 'Plant Based Kitchen', text: 'A six-week online cooking course.', links: L, cols: [{ title: 'Next group', lines: ['Starts 1 February', '6 weeks'] }, { title: 'Contact', lines: ['hello@plantbasedkitchen.com'] }], small: '© Plant Based Kitchen' } },
+        { block: 'footer-columns', c: { brand: 'Plant Based Cooking Course', text: 'A six-week online cooking course.', links: L, cols: [{ title: 'Next group', lines: ['Starts 1 February', '6 weeks'] }, { title: 'Contact', lines: ['hello@plantbasedkitchen.com'] }], small: '© Plant Based Kitchen' } },
       ] });
   }
   {
     const L = [{ id: 'services', label: 'This week' }, { id: 'process', label: 'Dates' }, { id: 'faq', label: 'For families' }, { id: 'resources', label: 'Resources' }];
-    T.push({ id: 'class-page', name: 'Bluebird Class', category: 'Education and community', niche: 'Primary school class page', style: 'craft', p: 0, f: 0,
+    T.push({ id: 'class-page', name: 'Bluebird Primary Class', category: 'Education and community', niche: 'Primary school class page', style: 'craft', p: 0, f: 0,
       description: 'A primary class page for families: this week’s learning, dates, routines, resources and how to ask a question.', tags: ['school', 'class', 'teacher', 'primary', 'parents'], goals: ['showcase'],
       prompt: 'Primary outcome: give families one calm place for this week’s class information.',
       sections: [
-        nav('Bluebird Class', L, 'Family form'),
+        nav('Bluebird Primary Class', L, 'Family form'),
         { block: 'hero-split', c: { kicker: 'Ms. Carter · Room 4B', title: 'Know what we’re learning now.', lead: 'One calm place for this week’s learning, important dates, classroom routines and the resources families ask for most.', cta: { label: 'See this week', href: '#services' }, cta2: { label: 'Check dates', href: '#process' }, note: 'Week of 14 September: stories, habitats and making tens.', photo: 'primary-classroom-hq--1', alt: 'Bright primary classroom' } },
         { block: 'marquee', c: { words: ['Library books due Thursday', 'Family reading morning Friday', 'PE kit on Tuesday', 'New maths help in Resources'] } },
         { block: 'svc-bento', c: { id: 'services', kicker: 'This week, at a glance', title: 'How does a living thing find what it needs?', items: [
@@ -382,12 +382,12 @@
           { name: 'Where classwork lives', desc: 'A family guide to the school learning platform.', price: 'Open' },
         ] } },
         { block: 'contact-band', c: { title: 'Tell me what your family needs.', lead: 'This page shares general class information only. Private learning details stay in the school’s own systems.', cta: { label: 'Open the family form' }, cta2: { label: 'Call the school office' }, address: 'School name, town', phone: '+00 000 000 000', hours: 'Office in school hours' } },
-        { block: 'footer-strip', c: { brand: 'Bluebird Class', links: L, small: 'Room 4B · Ms. Carter' } },
+        { block: 'footer-strip', c: { brand: 'Bluebird Primary Class', links: L, small: 'Room 4B · Ms. Carter' } },
       ] });
   }
   {
     const L = [{ id: 'about', label: 'Approach' }, { id: 'work', label: 'Selected work' }, { id: 'experience', label: 'Experience' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'teacher-portfolio', name: 'Elena Maren', category: 'Education and community', niche: 'Teaching portfolio', style: 'magazine', p: 1, f: 1,
+    T.push({ id: 'teacher-portfolio', name: 'Elena Maren, Humanities Teacher', category: 'Education and community', niche: 'Teaching portfolio', style: 'magazine', p: 1, f: 1,
       description: 'A teacher’s portfolio: teaching approach, three units of work, experience and a contact call.', tags: ['teacher', 'portfolio', 'education', 'cv', 'school'], goals: ['showcase'],
       prompt: 'Primary outcome: get schools to contact Elena about a teaching role or workshop.',
       sections: [
