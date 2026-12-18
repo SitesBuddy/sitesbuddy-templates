@@ -1,0 +1,72 @@
+[
+  {
+    "id": "studio-calm",
+    "name": "Calm Studio",
+    "category": "Starter Templates",
+    "starter": true,
+    "style": "calmnature",
+    "description": "A calm studio page with a class price list, a first-visit guide and opening hours.",
+    "version": "209a0f8a54",
+    "tags": [
+      "yoga",
+      "pilates",
+      "studio",
+      "wellness",
+      "classes",
+      "starter"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/studio-calm/preview.webp",
+    "html": "starter/studio-calm/index.html",
+    "prompt": "starter/studio-calm/prompt.md"
+  },
+  {
+    "id": "outdoor-gym",
+    "name": "Open Yard",
+    "category": "Starter Templates",
+    "starter": true,
+    "style": "energy",
+    "description": "A bold training page with membership plans, a photo strip and a first-week timeline.",
+    "version": "046b38b14c",
+    "tags": [
+      "gym",
+      "fitness",
+      "training",
+      "bootcamp",
+      "sport",
+      "starter"
+    ],
+    "goals": [
+      "bookings",
+      "sell"
+    ],
+    "thumbnail": "starter/outdoor-gym/preview.webp",
+    "html": "starter/outdoor-gym/index.html",
+    "prompt": "starter/outdoor-gym/prompt.md"
+  },
+  {
+    "id": "golf-club",
+    "name": "Hillside Club",
+    "category": "Starter Templates",
+    "starter": true,
+    "style": "luxeserif",
+    "description": "A quiet, premium club page with green fees, lessons, visitor questions and contact.",
+    "version": "a4b1b308ad",
+    "tags": [
+      "golf",
+      "club",
+      "sport",
+      "course",
+      "hospitality",
+      "starter"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/golf-club/preview.webp",
+    "html": "starter/golf-club/index.html",
+    "prompt": "starter/golf-club/prompt.md"
+  }
+]

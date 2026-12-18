@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fail if any template or widget would break, or be hosted by us, once a user adds it.
 
-Checks every entry in templates.json and widgets.json:
+Checks every entry in templates.json, widgets.json and starter.json:
   - its HTML and thumbnail exist
   - no reference to sitesbuddy.github.io (published pages must not load from our account)
   - no relative image paths (they break once the HTML is pasted into Google Sites)
@@ -25,7 +25,9 @@ MAGIC = (b'\x89PNG', b'\xff\xd8\xff', b'GIF8', b'<svg', b'<?xml')
 
 def entries():
     out = []
-    for f in ('templates.json', 'widgets.json'):
+    for f in ('templates.json', 'widgets.json', 'starter.json'):
+        if not os.path.exists(f):
+            continue
         d = json.load(open(f))
         d = d if isinstance(d, list) else next(v for v in d.values() if isinstance(v, list))
         out += [(f, e) for e in d]
