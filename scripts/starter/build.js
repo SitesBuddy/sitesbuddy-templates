@@ -41,7 +41,9 @@ for (const f of fs.readdirSync(path.join(here, 'photos'))) {
 const index = [];
 for (const t of T) {
   const style = SBAI_STYLE_DECK.find((s) => s.id === t.style);
-  const html = SBST.renderDocument(t, { style, palette: style.palettes[t.p || 0], fonts: style.fonts[t.f || 0] }, t.kind === 'style' ? W.PHOTOS : photos);
+  // Let long emails in text break before the @ on phones instead of mid-word.
+  const html = SBST.renderDocument(t, { style, palette: style.palettes[t.p || 0], fonts: style.fonts[t.f || 0] }, t.kind === 'style' ? W.PHOTOS : photos)
+    .replace(/(>[^<]*?[\w.+-])@([\w-]+\.[\w.]+)(?=[^<]*<)/g, '$1<wbr>@$2');
   const dir = path.join('starter', t.id);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), html);

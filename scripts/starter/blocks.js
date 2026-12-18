@@ -13,7 +13,7 @@
   // Small round sticker with circle text (hero corner). CSS-only spin, stops for reduced motion.
   const badge = (b) => b ? `<div class="sb-badge" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="sbBadgeRing" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#sbBadgeRing">${esc(b.ring)}</textPath></text></svg><span>${esc(b.mid || '✦')}</span></div>` : '';
   // Giant outline word behind a section.
-  const ghost = (w) => w ? `<span class="sb-ghost-word" aria-hidden="true">${esc(w)}</span>` : '';
+  const ghost = (w) => w ? `<span class="sb-ghost-word" aria-hidden="true" style="--n:${Math.max(5, String(w).length)}">${esc(w)}</span>` : '';
   const sec = (id, cls, inner, extra = '') => `<section id="${id}" class="sb-section ${cls}"${extra}><div class="sb-wrap">${inner}</div></section>`;
 
   const BLOCKS = {
@@ -361,10 +361,11 @@
 .sb-hero-bento .sb-badge{top:auto;bottom:-22px;right:22px}
 .sb-hero-collage .sb-wrap{position:relative}
 .sb-hero-collage .sb-badge{top:auto;right:auto;left:clamp(0px,1cqi,16px);bottom:-14px}
-@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;bottom:auto;top:-30px}}
+@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;top:auto;bottom:-24px}}
 
 .sb-has-ghost{position:relative;overflow:hidden;isolation:isolate}
-.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(7rem,4rem + 18cqi,19rem);line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
+@container (max-width:600px){.sb-page .sb-has-ghost{padding-bottom:calc(var(--pad) + 22cqi)}}
+.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:min(clamp(7rem,4rem + 18cqi,19rem),calc(150cqi / var(--n,6)));line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
 
 .sb-btn{gap:0}
 .sb-btn:not(.sb-ghost)::after{content:"→";display:inline-block;max-width:0;overflow:hidden;opacity:0;transition:max-width .2s,margin .2s,opacity .2s}

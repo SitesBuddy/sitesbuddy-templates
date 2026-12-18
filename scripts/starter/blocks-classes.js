@@ -199,7 +199,7 @@
 .sb-khf-note{position:absolute;right:2%;top:2%;max-width:15ch;margin:0;font-family:var(--fh),serif;font-size:1.15rem;line-height:1.2;transform:rotate(4deg);text-align:right}
 .sb-khf .sb-kd-ar{width:90px;right:16%;top:13%;transform:scaleX(-1) rotate(-20deg)}
 .sb-khf-ic{position:absolute;left:52%;top:-2%;width:64px!important;height:64px!important;transform:rotate(12deg)}
-@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}}
+@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}.sb-khf-ic{left:34%;top:-4%;width:48px!important;height:48px!important}}
 
 /* Two crossing ribbons */
 .sb-kribbons{position:relative;height:150px;overflow:hidden;margin:-10px 0}

@@ -278,10 +278,11 @@
 .sb-hero-bento .sb-badge{top:auto;bottom:-22px;right:22px}
 .sb-hero-collage .sb-wrap{position:relative}
 .sb-hero-collage .sb-badge{top:auto;right:auto;left:clamp(0px,1cqi,16px);bottom:-14px}
-@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;bottom:auto;top:-30px}}
+@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;top:auto;bottom:-24px}}
 
 .sb-has-ghost{position:relative;overflow:hidden;isolation:isolate}
-.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(7rem,4rem + 18cqi,19rem);line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
+@container (max-width:600px){.sb-page .sb-has-ghost{padding-bottom:calc(var(--pad) + 22cqi)}}
+.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:min(clamp(7rem,4rem + 18cqi,19rem),calc(150cqi / var(--n,6)));line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
 
 .sb-btn{gap:0}
 .sb-btn:not(.sb-ghost)::after{content:"→";display:inline-block;max-width:0;overflow:hidden;opacity:0;transition:max-width .2s,margin .2s,opacity .2s}
@@ -343,6 +344,8 @@
 .sb-sb-2{grid-column:span 2;background:var(--accent);color:var(--accent-ink)}
 .sb-sb-2 .sb-sb-body p{color:color-mix(in srgb,var(--accent-ink) 82%,transparent)}
 .sb-sb-5{grid-column:span 2}
+.sb-sb-5:last-child{grid-column:1/-1}
+.sb-sb-6:last-child{grid-column:span 2}
 .sb-sb-ph{color:#fff}
 .sb-sb-ph>img{position:absolute;inset:0;z-index:-1;transition:transform .5s}
 .sb-sb-ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,0) 62%)}
@@ -453,6 +456,7 @@
 a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-cc-k{margin:0 0 30px;font-weight:600;color:var(--accent-text,var(--accent))}
 .sb-cc-v{margin:0;font-family:var(--fh);font-weight:var(--hw);font-size:1.3rem;line-height:1.3;overflow-wrap:anywhere}
+.sb-cc-mail{overflow-wrap:break-word;font-size:clamp(1.05rem,.9rem + .5cqi,1.3rem)}
 .sb-cc-s{margin:8px 0 0;color:var(--muted);font-size:.95rem}
 .sb-cc-main{background:var(--accent);color:var(--accent-ink)}
 .sb-cc-main .sb-cc-k,.sb-cc-main .sb-cc-s{color:color-mix(in srgb,var(--accent-ink) 80%,transparent)}
@@ -470,6 +474,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-fc-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
 .sb-fc-t{margin:0 0 12px;font-weight:600;font-size:.9rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 .sb-fcols .sb-ft-text{margin:0 0 6px}
+.sb-footer .sb-ft-text,.sb-footer .sb-ft-small,.sb-page a[href^="mailto:"]{overflow-wrap:break-word}
 .sb-fc-small{margin:48px 0 0;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--inv-ink) 16%,transparent);font-size:.88rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 @container (max-width:760px){.sb-fc-grid{grid-template-columns:1fr 1fr}.sb-fc-grid>div:first-child{grid-column:1 / -1}}
 
@@ -701,7 +706,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-khf-note{position:absolute;right:2%;top:2%;max-width:15ch;margin:0;font-family:var(--fh),serif;font-size:1.15rem;line-height:1.2;transform:rotate(4deg);text-align:right}
 .sb-khf .sb-kd-ar{width:90px;right:16%;top:13%;transform:scaleX(-1) rotate(-20deg)}
 .sb-khf-ic{position:absolute;left:52%;top:-2%;width:64px!important;height:64px!important;transform:rotate(12deg)}
-@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}}
+@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}.sb-khf-ic{left:34%;top:-4%;width:48px!important;height:48px!important}}
 
 /* Two crossing ribbons */
 .sb-kribbons{position:relative;height:150px;overflow:hidden;margin:-10px 0}
@@ -885,7 +890,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 <section id="about" class="sb-section sb-wide"><div class="sb-wrap"><div class="sb-wd"><img class="sb-wd-photo" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-opacity%3D%22.22%22%20stroke-width%3D%225%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%3E%3Crect%20x%3D%22170%22%20y%3D%22125%22%20width%3D%2260%22%20height%3D%2250%22%20rx%3D%226%22%2F%3E%3Cpath%20d%3D%22M174%20168l17-18%2012%2011%209-8%2014%2015%22%2F%3E%3Ccircle%20cx%3D%22214%22%20cy%3D%22139%22%20r%3D%225%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" alt="Photo of your place or team" loading="lazy"><div class="sb-wd-card"><p class="sb-kicker">About</p><h2 class="sb-h2">Who is behind it</h2><p>Tell your story in a few sentences: why you started and what you care about.</p><p>Say what a first visit is like.</p><p class="sb-sign">Your name, owner</p></div></div></div></section>
 <section id="process" class="sb-section sb-steps"><div class="sb-wrap"><div class="sb-head"><p class="sb-kicker">How it works</p><h2 class="sb-h2">Three easy steps</h2></div><ol class="sb-st-row"><li><span class="sb-dot" aria-hidden="true"></span><h3 class="sb-h3">Get in touch</h3><p>Say how people reach you: a form, a call or a booking link.</p></li><li><span class="sb-dot" aria-hidden="true"></span><h3 class="sb-h3">We plan it together</h3><p>Explain what happens next and how long it takes.</p></li><li><span class="sb-dot" aria-hidden="true"></span><h3 class="sb-h3">The result</h3><p>Describe what the customer gets at the end.</p></li></ol></div></section>
 <section id="faq" class="sb-section sb-faq"><div class="sb-wrap"><div class="sb-head"><p class="sb-kicker">Questions</p><h2 class="sb-h2">Good to know</h2></div><div class="sb-acc"><details open><summary>A question people ask before they book?</summary><p>Answer it in one or two sentences. Real questions from your customers work best.</p></details><details><summary>What does it cost?</summary><p>Give a price range or say how you quote, so nobody has to call just to ask.</p></details><details><summary>Where are you and when are you open?</summary><p>Say where to find you, where to park and your opening hours.</p></details><details><summary>How do I cancel or change a booking?</summary><p>Explain your rules in plain words.</p></details></div></div></section>
-<section id="contact" class="sb-section sb-contact sb-ch"><div class="sb-wrap"><div><p class="sb-kicker">Contact</p><h2 class="sb-h2">Come and see us</h2><p class="sb-intro">One line about where you are and how to get there.</p><p class="sb-ch-line"><strong>Street and number, town</strong></p><p class="sb-ch-line"><a href="tel:+00000000000">+00 000 000 000</a> · <a href="mailto:hello@yourbusiness.com">hello@yourbusiness.com</a></p><div class="sb-row"><a class="sb-btn" href="#contact">Book now</a></div></div><div class="sb-hours"><h3 class="sb-h3">Opening hours</h3><div class="sb-hr"><span>Monday to Friday</span><span>9:00 – 18:00</span></div><div class="sb-hr"><span>Saturday</span><span>9:00 – 13:00</span></div><div class="sb-hr"><span>Sunday</span><span>Closed</span></div></div></div></section>
+<section id="contact" class="sb-section sb-contact sb-ch"><div class="sb-wrap"><div><p class="sb-kicker">Contact</p><h2 class="sb-h2">Come and see us</h2><p class="sb-intro">One line about where you are and how to get there.</p><p class="sb-ch-line"><strong>Street and number, town</strong></p><p class="sb-ch-line"><a href="tel:+00000000000">+00 000 000 000</a> · <a href="mailto:hello@yourbusiness.com">hello<wbr>@yourbusiness.com</a></p><div class="sb-row"><a class="sb-btn" href="#contact">Book now</a></div></div><div class="sb-hours"><h3 class="sb-h3">Opening hours</h3><div class="sb-hr"><span>Monday to Friday</span><span>9:00 – 18:00</span></div><div class="sb-hr"><span>Saturday</span><span>9:00 – 13:00</span></div><div class="sb-hr"><span>Sunday</span><span>Closed</span></div></div></div></section>
 <footer class="sb-fcenter"><div class="sb-wrap"><p class="sb-brand">Brand</p><p class="sb-fce-text">One line about what you do and where.</p><nav class="sb-fce-links"><a href="#services">Services</a><a href="#about">About</a><a href="#faq">FAQ</a></nav><p class="sb-fce-small">Street and number, town · +00 000 000 000</p></div></footer>
 </main>
 <script>(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a,.sb-kn-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();</script>

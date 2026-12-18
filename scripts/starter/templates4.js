@@ -19,7 +19,7 @@
       prompt: 'Primary outcome: get people to drop in or order a cake.',
       sections: [
         nav('Crumb & Co Bakery & Café', L, 'Order a cake'),
-        { block: 'hero-collage', c: { title: 'Bread from the oven, coffee from the bar.', lead: 'A neighbourhood café and bakery. Sourdough, pastries and good coffee from early morning.', cta: { label: 'See the menu', href: '#services' }, cta2: { label: 'Order a cake' }, photos: ['cafe--1', 'cafe--2', 'cafe--3'], alt: 'Inside the Crumb & Co café and bakery', badge: { ring: 'baked this morning · baked this morning · ', mid: '☕' } } },
+        { block: 'hero-collage', c: { title: 'Bread from the oven, coffee from the bar.', lead: 'A neighbourhood café and bakery. Sourdough, pastries and good coffee from early morning.', cta: { label: 'See the menu', href: '#services' }, cta2: { label: 'Order a cake' }, photos: ['cafe--4', 'cafe--6', 'cafe--5'], alt: 'Fresh bread and coffee at the Crumb & Co café and bakery', badge: { ring: 'baked this morning · baked this morning · ', mid: '☕' } } },
         { block: 'marquee', c: { words: ['Sourdough', 'Croissants', 'Flat whites', 'Cakes to order', 'Open from 7'] } },
         { block: 'svc-menu', c: { id: 'services', kicker: 'Menu', title: 'Today at the counter', groups: [
           { name: 'Coffee', items: [{ name: 'Espresso', price: '$2.80' }, { name: 'Flat white', price: '$4.20' }, { name: 'Oat latte', desc: 'Any coffee with oat milk, no extra charge.', price: '$4.50' }] },
@@ -77,7 +77,7 @@
           { name: 'Emergency call-out', desc: 'Nights, weekends and holidays.', price: '$120' },
         ] } },
         { block: 'about-twocol', c: { id: 'about', kicker: 'About', title: 'One plumber, one van, no call centre.', paras: ['I have fixed pipes and boilers for years, first for a big company and now on my own.', 'You always get the price before I start, and I clean up before I leave.'], sign: 'Dan, plumber and handyman', ghost: 'Fix' } },
-        { block: 'gal-duo', c: { id: 'gallery', kicker: 'On the job', title: 'Right tools, done properly', photos: [{ photo: 'plumber--2', alt: 'Boiler being serviced', cap: 'Boiler service' }, { photo: 'plumber--3', alt: 'Tools hanging on a workshop wall', cap: 'Ready for any job' }] } },
+        { block: 'gal-duo', c: { id: 'gallery', kicker: 'On the job', title: 'Right tools, done properly', photos: [{ photo: 'plumber--4', alt: 'Plumber fitting a radiator pipe', cap: 'Heating work' }, { photo: 'plumber--3', alt: 'Tools hanging on a workshop wall', cap: 'Ready for any job' }] } },
         { block: 'faq-split', c: { id: 'faq', kicker: 'Questions', title: 'Before you call', cta: { label: 'Call 555 0160', href: 'tel:5550160' }, items: [{ q: 'How fast can you come?', a: 'Emergencies the same day. Other jobs usually within a few days.' }, { q: 'Can I send a photo first?', a: 'Yes. Send a photo and I can often give you a price straight away.' }, { q: 'Do you charge for a quote?', a: 'No, quotes are free.' }, { q: 'How can I pay?', a: 'Card, cash or bank transfer, with a proper invoice.' }] } },
         { block: 'cta-giant', c: { title: 'Water where it shouldn’t be? Call now.', cta: { label: 'Call 555 0160', href: 'tel:5550160' }, cta2: { label: 'Send a photo' }, info: 'City and 20 km around · every day 7:00 – 22:00' } },
         { block: 'footer-strip', c: { brand: 'Pipe & Fix Plumbing', links: L, small: '555 0160 · hello@pipeandfix.com' } },
@@ -133,14 +133,14 @@
       prompt: 'Primary outcome: get pet owners to book a check-up or a grooming appointment.',
       sections: [
         nav('Paws & Whiskers Vet & Grooming', L, 'Book a visit'),
-        { block: 'hero-collage', c: { title: 'Happy pets, calm visits.', lead: 'Vet check-ups, vaccinations and gentle grooming under one roof, with time for every pet.', cta: { label: 'Book a visit' }, cta2: { label: 'See prices', href: '#services' }, photos: ['vet--1', 'vet--2', 'vet--3'], alt: 'Vets and groomers caring for dogs', badge: { ring: 'treats included · treats included · ', mid: '🐾' } } },
+        { block: 'hero-collage', c: { title: 'Happy pets, calm visits.', lead: 'Vet check-ups, vaccinations and gentle grooming under one roof, with time for every pet.', cta: { label: 'Book a visit' }, cta2: { label: 'See prices', href: '#services' }, photos: ['vet--6', 'vet--4', 'vet--5'], alt: 'Vets and groomers caring for dogs', badge: { ring: 'treats included · treats included · ', mid: '🐾' } } },
         { block: 'svc-cards', c: { id: 'services', kicker: 'Care', title: 'Vet care and grooming', items: [
           { name: 'Check-up and vaccines', desc: 'Yearly health check, vaccines and advice on food and weight.', price: 'from $55', photo: 'vet--1', alt: 'Vet examining a dog' },
           { name: 'Full groom', desc: 'Bath, cut, nails and ears. Small dogs about 90 minutes.', price: 'from $45', photo: 'vet--2', alt: 'Groomer styling a small dog' },
           { name: 'Puppy and kitten start', desc: 'First visit, vaccines plan and a goodie bag.', price: '$40', photo: 'vet--3', alt: 'Vet talking with a pet owner' },
         ] } },
-        { block: 'about-wide', c: { id: 'about', kicker: 'About us', title: 'A small clinic that knows your pet by name', paras: ['We are two vets and one groomer who believe a visit should not be scary, for pets or for people.', 'We take our time, use treats generously and explain every step.'], sign: 'Dr. Kim and the team', photo: 'vet--3', alt: 'Vet and owner with a small dog in the clinic' } },
-        { block: 'gal-duo', c: { id: 'gallery', kicker: 'The clinic', title: 'Calm rooms, gentle hands', photos: [{ photo: 'vet--1', alt: 'Dog on an examination table', cap: 'Examination room' }, { photo: 'vet--2', alt: 'Grooming table with a small dog', cap: 'Grooming corner' }] } },
+        { block: 'about-wide', c: { id: 'about', kicker: 'About us', title: 'A small clinic that knows your pet by name', paras: ['We are two vets and one groomer who believe a visit should not be scary, for pets or for people.', 'We take our time, use treats generously and explain every step.'], sign: 'Dr. Kim and the team', photo: 'vet--8', alt: 'Vet and owner with a small dog in the clinic' } },
+        { block: 'gal-duo', c: { id: 'gallery', kicker: 'The clinic', title: 'Calm rooms, gentle hands', photos: [{ photo: 'vet--7', alt: 'Dog on an examination table', cap: 'Examination room' }, { photo: 'vet--9', alt: 'Groomer trimming a terrier', cap: 'Grooming corner' }] } },
         { block: 'rev-center', c: { id: 'reviews', kicker: 'Kind words', text: realReview('pet owner'), by: 'Name · and their pet', note: TIP } },
         { block: 'faq-accordion', c: { id: 'faq', kicker: 'Questions', title: 'Before your visit', items: [{ q: 'Do you see cats too?', a: 'Yes, cats, dogs and small pets like rabbits.' }, { q: 'What if it is an emergency?', a: 'Call us right away. We keep emergency slots every day.' }, { q: 'My dog is nervous. Can you help?', a: 'Tell us when you book. We plan a quiet time and go slowly.' }] } },
         { block: 'contact-cards', c: { kicker: 'Book', title: 'Book a visit', intro: 'Parking right outside the door.', phone: '555 0190', phoneNote: 'Every day 8:00 – 19:00', email: 'hello@pawsandwhiskers.com', emailNote: 'Reply the same day', address: '22 Park Lane', hours: 'Monday to Saturday', cta: { label: 'Book a visit' } } },
@@ -221,7 +221,7 @@
         { block: 'hero-bigtype', c: { title: 'Open Day. Come and play!', lead: 'Saturday 14 June, 10:00 – 15:00. Try football, tennis and golf for free with our coaches. All ages 6 to 14.', cta: { label: 'Sign up free' }, cta2: { label: 'See the programme', href: '#process' }, photo: 'club--2', alt: 'Children at football training with a coach' } },
         { block: 'marquee', c: { words: ['Free entry', 'Ages 6 to 14', 'Football', 'Tennis', 'Golf', 'Snacks and prizes'] } },
         { block: 'svc-cards', c: { id: 'services', kicker: 'Activities', title: 'Try three sports in one day', items: [
-          { name: 'Football', desc: 'Fun drills and a short match on the big pitch.', photo: 'club--2', alt: 'Children practising football' },
+          { name: 'Football', desc: 'Fun drills and a short match on the big pitch.', photo: 'club--4', alt: 'Coach talking young players through a football drill' },
           { name: 'Tennis', desc: 'Rackets provided. Learn your first serve.', photo: 'club--3', alt: 'Children holding tennis rackets' },
           { name: 'Golf', desc: 'Putting and short swings on the practice green.', photo: 'club--1', alt: 'Children on a golf course' },
         ] } },

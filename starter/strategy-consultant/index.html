@@ -278,10 +278,11 @@
 .sb-hero-bento .sb-badge{top:auto;bottom:-22px;right:22px}
 .sb-hero-collage .sb-wrap{position:relative}
 .sb-hero-collage .sb-badge{top:auto;right:auto;left:clamp(0px,1cqi,16px);bottom:-14px}
-@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;bottom:auto;top:-30px}}
+@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;top:auto;bottom:-24px}}
 
 .sb-has-ghost{position:relative;overflow:hidden;isolation:isolate}
-.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(7rem,4rem + 18cqi,19rem);line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
+@container (max-width:600px){.sb-page .sb-has-ghost{padding-bottom:calc(var(--pad) + 22cqi)}}
+.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:min(clamp(7rem,4rem + 18cqi,19rem),calc(150cqi / var(--n,6)));line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
 
 .sb-btn{gap:0}
 .sb-btn:not(.sb-ghost)::after{content:"→";display:inline-block;max-width:0;overflow:hidden;opacity:0;transition:max-width .2s,margin .2s,opacity .2s}
@@ -343,6 +344,8 @@
 .sb-sb-2{grid-column:span 2;background:var(--accent);color:var(--accent-ink)}
 .sb-sb-2 .sb-sb-body p{color:color-mix(in srgb,var(--accent-ink) 82%,transparent)}
 .sb-sb-5{grid-column:span 2}
+.sb-sb-5:last-child{grid-column:1/-1}
+.sb-sb-6:last-child{grid-column:span 2}
 .sb-sb-ph{color:#fff}
 .sb-sb-ph>img{position:absolute;inset:0;z-index:-1;transition:transform .5s}
 .sb-sb-ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,0) 62%)}
@@ -453,6 +456,7 @@
 a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-cc-k{margin:0 0 30px;font-weight:600;color:var(--accent-text,var(--accent))}
 .sb-cc-v{margin:0;font-family:var(--fh);font-weight:var(--hw);font-size:1.3rem;line-height:1.3;overflow-wrap:anywhere}
+.sb-cc-mail{overflow-wrap:break-word;font-size:clamp(1.05rem,.9rem + .5cqi,1.3rem)}
 .sb-cc-s{margin:8px 0 0;color:var(--muted);font-size:.95rem}
 .sb-cc-main{background:var(--accent);color:var(--accent-ink)}
 .sb-cc-main .sb-cc-k,.sb-cc-main .sb-cc-s{color:color-mix(in srgb,var(--accent-ink) 80%,transparent)}
@@ -470,6 +474,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-fc-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
 .sb-fc-t{margin:0 0 12px;font-weight:600;font-size:.9rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 .sb-fcols .sb-ft-text{margin:0 0 6px}
+.sb-footer .sb-ft-text,.sb-footer .sb-ft-small,.sb-page a[href^="mailto:"]{overflow-wrap:break-word}
 .sb-fc-small{margin:48px 0 0;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--inv-ink) 16%,transparent);font-size:.88rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 @container (max-width:760px){.sb-fc-grid{grid-template-columns:1fr 1fr}.sb-fc-grid>div:first-child{grid-column:1 / -1}}
 
@@ -701,7 +706,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-khf-note{position:absolute;right:2%;top:2%;max-width:15ch;margin:0;font-family:var(--fh),serif;font-size:1.15rem;line-height:1.2;transform:rotate(4deg);text-align:right}
 .sb-khf .sb-kd-ar{width:90px;right:16%;top:13%;transform:scaleX(-1) rotate(-20deg)}
 .sb-khf-ic{position:absolute;left:52%;top:-2%;width:64px!important;height:64px!important;transform:rotate(12deg)}
-@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}}
+@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}.sb-khf-ic{left:34%;top:-4%;width:48px!important;height:48px!important}}
 
 /* Two crossing ribbons */
 .sb-kribbons{position:relative;height:150px;overflow:hidden;margin:-10px 0}
@@ -886,7 +891,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 <section id="process" class="sb-section sb-pcards"><div class="sb-wrap"><div class="sb-head"><p class="sb-kicker">How we work</p><h2 class="sb-h2">Start with the real problem.</h2></div><ol class="sb-pc"><li><span class="sb-pc-n">1</span><h3 class="sb-h3">Listen</h3><p>We look at the context, the pressure points and the stakes before choosing a direction.</p></li><li><span class="sb-pc-n">2</span><h3 class="sb-h3">Decide</h3><p>We sort the useful signal from the noise and put the important choice on the table.</p></li><li><span class="sb-pc-n">3</span><h3 class="sb-h3">Act</h3><p>You get a direction, words your team can use, and next steps with owners.</p></li></ol></div></section>
 <section id="reviews" class="sb-section sb-rcenter"><div class="sb-wrap"><p class="sb-rcn-mark" aria-hidden="true">“</p><p class="sb-kicker">A client perspective</p><blockquote class="sb-rcn-text">Add a short review from a real client here. One or two honest sentences work best.</blockquote><p class="sb-qby">Name · role, company</p><p class="sb-note">Tip: copy a review from your Google profile, with permission.</p></div></section>
 <section id="faq" class="sb-section sb-faqsplit"><div class="sb-wrap"><div class="sb-fs-side"><p class="sb-kicker">Questions</p><h2 class="sb-h2">Before we talk</h2><a class="sb-btn" href="#contact">Book an intro call</a></div><div class="sb-fs-list"><div class="sb-fs-item"><h3 class="sb-h3">What kind of companies do you work with?</h3><p>Mostly founder-led companies with 10 to 150 people, at a point where the old way of deciding no longer works: a new offer, a fast-growing team, or a choice that keeps getting pushed to the next meeting. I work with the founder and the leadership team, not with the whole company at once.</p></div><div class="sb-fs-item"><h3 class="sb-h3">What happens in the intro call?</h3><p>It is 30 minutes, free, and there is no pitch. You tell me what is changing and what feels stuck. I ask questions and tell you honestly whether I think I can help, and if not, who might. If it is a fit, I send a short proposal within two working days.</p></div><div class="sb-fs-item"><h3 class="sb-h3">How is a strategy intensive run?</h3><p>It is one full day with you and up to five people from your team. Before the day, I talk to each person for 30 minutes and read what you send me. On the day we name the real problem, test the options and agree priorities. You leave with a written 90-day plan, and we have a follow-up call a month later.</p></div><div class="sb-fs-item"><h3 class="sb-h3">How do you charge?</h3><p>Every engagement has a fixed fee agreed up front, so nobody watches the clock. Intensives and positioning projects are priced per project. Leadership advisory is a monthly fee for a set number of sessions, and you can stop with one month’s notice.</p></div><div class="sb-fs-item"><h3 class="sb-h3">Do you work in person?</h3><p>Most work happens online, and it works well. For intensives I often travel to you, because a full day in one room changes the conversation. Travel costs are agreed in the proposal before anything is booked.</p></div></div></div></section>
-<section id="contact" class="sb-section sb-cboxed"><div class="sb-wrap"><div class="sb-cbx"><div><h2 class="sb-h2">Talk it through.</h2><p class="sb-lead">Tell me what is stuck, shifting or coming up. I reply within two working days.</p></div><div class="sb-row"><a class="sb-btn" href="#contact">Email Mara</a><a class="sb-btn sb-ghost" href="#contact">Book an intro call</a></div><p class="sb-cbx-info">hello@maraellis.com · online worldwide · selected in-person work in Europe</p></div></div></section>
+<section id="contact" class="sb-section sb-cboxed"><div class="sb-wrap"><div class="sb-cbx"><div><h2 class="sb-h2">Talk it through.</h2><p class="sb-lead">Tell me what is stuck, shifting or coming up. I reply within two working days.</p></div><div class="sb-row"><a class="sb-btn" href="#contact">Email Mara</a><a class="sb-btn sb-ghost" href="#contact">Book an intro call</a></div><p class="sb-cbx-info">hello<wbr>@maraellis.com · online worldwide · selected in-person work in Europe</p></div></div></section>
 <footer class="sb-fstrip"><div class="sb-wrap"><p class="sb-brand">Mara Ellis Strategy Consulting</p><nav class="sb-fs-links"><a href="#about">About</a><a href="#services">Services</a><a href="#process">Approach</a><a href="#contact">Contact</a></nav><p class="sb-fst-small">Independent strategy consultant · Amsterdam</p></div></footer>
 </main>
 <script>(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a,.sb-kn-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();</script>

@@ -83,9 +83,9 @@
         { block: 'k-wall', c: { id: 'gallery', kicker: 'Social nights', title: 'Friday is for *dancing*', photos: [
           { photo: 'salsa--2', alt: 'Couple dancing to a live band', cap: 'Live band night' },
           { photo: 'salsa--3', alt: 'Joyful couple dancing in colourful clothes', cap: 'Summer social' },
-          { photo: 'salsa--1', alt: 'Dance couple on stage', cap: 'Teacher showcase' },
+          { photo: 'salsa--5', alt: 'Dance couple in the spotlight', cap: 'Teacher showcase' },
         ] } },
-        { block: 'k-teacher', c: { id: 'about', kicker: 'Your teachers', title: 'Two teachers, one *rhythm*.', paras: ['We are Rosa and Luis. We met on a salsa floor and have taught together ever since.', 'We teach lead and follow side by side, so everyone learns both what to do and why it feels good.'], photo: 'salsa--3', alt: 'Rosa and Luis dancing together', tag: 'Rosa & Luis', facts: [{ k: 'Teach', v: 'Salsa and bachata' }, { k: 'Rotate partners', v: 'Yes, always optional' }], sign: 'Rosa & Luis' } },
+        { block: 'k-teacher', c: { id: 'about', kicker: 'Your teachers', title: 'Two teachers, one *rhythm*.', paras: ['We are Rosa and Luis. We met on a salsa floor and have taught together ever since.', 'We teach lead and follow side by side, so everyone learns both what to do and why it feels good.'], photo: 'salsa--4', alt: 'Rosa and Luis dancing to a live band', tag: 'Rosa & Luis', facts: [{ k: 'Teach', v: 'Salsa and bachata' }, { k: 'Rotate partners', v: 'Yes, always optional' }], sign: 'Rosa & Luis' } },
         { block: 'k-passes', c: { id: 'prices', kicker: 'Prices', title: 'Choose your *rhythm*', items: [
           { name: '8-week course', price: '$120', per: 'one class a week', lines: ['One level, one night a week', 'Free entry to Friday socials'], cta: { label: 'Join a course' }, featured: 'Start here' },
           { name: 'Two courses', price: '$210', per: '8 weeks', lines: ['Salsa and bachata', 'Free Friday socials'], cta: { label: 'Book two' } },
@@ -126,9 +126,9 @@
           { icon: 'bottle', name: 'Water bottle', text: 'Labelled with their name, please.' },
         ] } },
         { block: 'k-wall', c: { id: 'gallery', kicker: 'In the studio', title: 'Saturday *mornings*', photos: [
-          { photo: 'ballet--1', alt: 'Children at the barre', cap: 'At the barre' },
+          { photo: 'ballet--5', alt: 'Children at the barre', cap: 'At the barre' },
           { photo: 'ballet--3', alt: 'Dancer tying pink ballet shoes', cap: 'New shoes day' },
-          { photo: 'ballet--2', alt: 'Teacher helping young dancers', cap: 'Ready for the show' },
+          { photo: 'ballet--4', alt: 'Young dancers practising in the studio', cap: 'Ready for the show' },
         ] } },
         voices('parent', 'Parent name · child’s class', 'What parents say'),
         { block: 'k-faq', c: { id: 'faq', kicker: 'For parents', title: 'Questions from *parents*', icon: 'star', aside: 'Write to us any time. We usually answer the same day.', cta: { label: 'Email Miss Ella', href: 'mailto:hello@littleplies.com' }, items: [
@@ -166,9 +166,9 @@
         { block: 'k-wall', c: { id: 'gallery', kicker: 'The crew', title: 'This is *Block Beat*', photos: [
           { photo: 'hiphop--2', alt: 'Dancer in neon light', cap: 'Neon night' },
           { photo: 'hiphop--3', alt: 'Three dancers in a vintage room', cap: 'Choreo video day' },
-          { photo: 'hiphop--1', alt: 'Dancers on stage', cap: 'Showcase' },
+          { photo: 'hiphop--4', alt: 'Two dancers practising in the studio', cap: 'Showcase' },
         ] } },
-        { block: 'k-teacher', c: { id: 'about', kicker: 'Head coach', title: 'Coach Dre has your *back*.', paras: ['I started dancing in car parks and school corridors. Now I run the studio I wish I had at fifteen.', 'Everybody starts somewhere. In my class we cheer for the first try, not just the best one.'], photo: 'hiphop--3', alt: 'Coach dancing with students', tag: 'Coach Dre', facts: [{ k: 'Teaches', v: 'Hip-hop and choreo' }, { k: 'Rule #1', v: 'Respect the cypher' }] } },
+        { block: 'k-teacher', c: { id: 'about', kicker: 'Head coach', title: 'Coach Dre has your *back*.', paras: ['I started dancing in car parks and school corridors. Now I run the studio I wish I had at fifteen.', 'Everybody starts somewhere. In my class we cheer for the first try, not just the best one.'], photo: 'hiphop--5', alt: 'Coach leading a class in the studio', tag: 'Coach Dre', facts: [{ k: 'Teaches', v: 'Hip-hop and choreo' }, { k: 'Rule #1', v: 'Respect the cypher' }] } },
         { block: 'k-passes', c: { id: 'prices', kicker: 'Passes', title: 'Get your *pass*', items: [
           { name: 'Drop-in', price: '$14', per: 'per class', lines: ['Any open class', 'Pay at the door'], cta: { label: 'Book a class' } },
           { name: 'Monthly', price: '$65', per: 'per month', lines: ['Unlimited classes', 'Free battle nights', 'Crew hoodie discount'], cta: { label: 'Go monthly' }, featured: 'Best value' },
@@ -235,8 +235,8 @@
         ] } },
         { block: 'k-wall', c: { id: 'gallery', kicker: 'Swing parties', title: 'Once a month, the band *plays*', photos: [
           { photo: 'swing--3', alt: 'Friends singing and dancing with a vintage microphone', cap: 'Live band party' },
-          { photo: 'swing--1', alt: 'Couple swinging in a ballroom', cap: 'Ballroom night' },
-          { photo: 'swing--2', alt: 'Couple dancing by a brick wall', cap: 'Summer outdoor jam' },
+          { photo: 'swing--4', alt: 'Couple swinging outdoors in the sun', cap: 'Ballroom night' },
+          { photo: 'swing--5', alt: 'Couple practising in a bright hall', cap: 'Summer outdoor jam' },
         ] } },
         { block: 'k-bring', c: { id: 'bring', kicker: 'First night', title: 'What to *bring*', items: [
           { icon: 'sneaker', name: 'Smooth shoes', text: 'Soles that slide a little. Leather or suede is great.' },
@@ -271,9 +271,9 @@
         ] } },
         { block: 'k-teacher', c: { id: 'about', kicker: 'The studio', title: 'A quiet place to make *something*.', paras: ['I’m Nora. I opened Clay Hours so people could slow down for a few hours and make something real.', 'No skill needed. Wobbly pots are welcome here, they are usually the ones people love most.'], photo: 'pottery--3', alt: 'Potter arranging bowls on studio shelves', tag: 'Nora, potter', facts: [{ k: 'Group size', v: 'Small, one wheel each' }, { k: 'Included', v: 'Clay, glazes, firing, apron' }] } },
         { block: 'k-wall', c: { id: 'gallery', kicker: 'From the studio', title: 'Made by *beginners*', photos: [
-          { photo: 'pottery--2', alt: 'Two people at the wheel', cap: 'Saturday taster' },
-          { photo: 'pottery--3', alt: 'Shelves of finished bowls', cap: 'Waiting for the kiln' },
-          { photo: 'pottery--1', alt: 'Clay on a spinning wheel', cap: 'Centering, finally' },
+          { photo: 'pottery--4', alt: 'A class learning at the wheels', cap: 'Saturday taster' },
+          { photo: 'pottery--6', alt: 'Students shaping clay in the studio', cap: 'Waiting for the kiln' },
+          { photo: 'pottery--5', alt: 'Teacher helping a young potter', cap: 'Centering, finally' },
         ] } },
         { block: 'k-passes', c: { id: 'prices', kicker: 'Prices', title: 'Pick your *session*', items: [
           { name: 'Taster', price: '$55', per: 'one session', lines: ['Two hours on the wheel', 'One glazed piece'], cta: { label: 'Book a taster' } },
@@ -347,9 +347,9 @@
         { block: 'k-wall', c: { id: 'gallery', kicker: 'On the walks', title: 'Out in the *field*', photos: [
           { photo: 'photowalk--1', alt: 'Teacher showing camera settings in a park', cap: 'Settings, sorted' },
           { photo: 'photowalk--3', alt: 'Hands holding a vintage camera', cap: 'Film day' },
-          { photo: 'photowalk--2', alt: 'Group shooting in an old street', cap: 'Old town walk' },
+          { photo: 'photowalk--5', alt: 'Group shooting together outdoors', cap: 'Old town walk' },
         ] } },
-        { block: 'k-teacher', c: { id: 'about', kicker: 'Your teacher', title: 'I’ll help you get off *auto*.', paras: ['I’m Sam, a working photographer who loves teaching more than editing. I keep the tech simple and the walks fun.', 'You will learn the settings, sure, but mostly you will learn to notice: light, shapes and moments.'], photo: 'photowalk--1', alt: 'Photography teacher explaining camera settings', tag: 'Sam', facts: [{ k: 'Bring', v: 'Any camera or phone' }, { k: 'Groups', v: 'Small, everyone gets help' }] } },
+        { block: 'k-teacher', c: { id: 'about', kicker: 'Your teacher', title: 'I’ll help you get off *auto*.', paras: ['I’m Sam, a working photographer who loves teaching more than editing. I keep the tech simple and the walks fun.', 'You will learn the settings, sure, but mostly you will learn to notice: light, shapes and moments.'], photo: 'photowalk--4', alt: 'Students taking photos in a park', tag: 'Sam', facts: [{ k: 'Bring', v: 'Any camera or phone' }, { k: 'Groups', v: 'Small, everyone gets help' }] } },
         { block: 'k-passes', c: { id: 'prices', kicker: 'Prices', title: 'Pick your *frame*', items: [
           { name: 'Photo walk', price: '$40', per: '3 hours', lines: ['Weekend mornings', 'Coffee included'], cta: { label: 'Book a walk' } },
           { name: 'Off auto course', price: '$160', per: '4 evenings', lines: ['Small group', 'Homework with feedback', 'One free photo walk'], cta: { label: 'Join the course' }, featured: 'Most complete' },
@@ -452,9 +452,9 @@
           { icon: 'leaf', name: 'Seasonal wreath', text: 'Greenery, dried flowers and ribbon on a natural base.', time: '2.5 hours', take: 'Take home: your wreath', price: '$80' },
         ] } },
         { block: 'k-wall', c: { id: 'gallery', kicker: 'From the workshops', title: 'Petals *everywhere*', photos: [
-          { photo: 'floristry--2', alt: 'Group arranging flowers in a cosy studio', cap: 'Saturday workshop' },
-          { photo: 'floristry--3', alt: 'Tulips and twine', cap: 'Spring tulips' },
-          { photo: 'floristry--1', alt: 'Roses being tied into a bouquet', cap: 'Spiral technique' },
+          { photo: 'floristry--6', alt: 'Group arranging flowers in a cosy studio', cap: 'Saturday workshop' },
+          { photo: 'floristry--5', alt: 'Bouquets of pink roses taking shape', cap: 'Spring tulips' },
+          { photo: 'floristry--4', alt: 'Florist wrapping a finished bouquet', cap: 'Spiral technique' },
         ] } },
         { block: 'k-teacher', c: { id: 'about', kicker: 'The florist', title: 'Hello, I’m *Iris*.', paras: ['I have arranged flowers for weddings, shops and kitchen tables. Teaching is my favourite part.', 'In my workshops you learn real florist techniques, but there are no rules about colour. Pick what makes you happy.'], photo: 'floristry--2', alt: 'Florist with students in a flower studio', tag: 'Iris', facts: [{ k: 'Flowers', v: 'Seasonal and local when possible' }, { k: 'Included', v: 'Flowers, tools and a drink' }] } },
         { block: 'k-timetable', c: { id: 'timetable', kicker: 'Dates', title: 'Upcoming *workshops*', legend: ['Bouquet', 'Centrepiece', 'Wreath'], days: [

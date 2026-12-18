@@ -278,10 +278,11 @@
 .sb-hero-bento .sb-badge{top:auto;bottom:-22px;right:22px}
 .sb-hero-collage .sb-wrap{position:relative}
 .sb-hero-collage .sb-badge{top:auto;right:auto;left:clamp(0px,1cqi,16px);bottom:-14px}
-@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;bottom:auto;top:-30px}}
+@container (max-width:760px){.sb-badge{width:92px;top:-12px;right:-6px}.sb-hero-collage .sb-badge{left:auto;right:8px;top:auto;bottom:-24px}}
 
 .sb-has-ghost{position:relative;overflow:hidden;isolation:isolate}
-.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(7rem,4rem + 18cqi,19rem);line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
+@container (max-width:600px){.sb-page .sb-has-ghost{padding-bottom:calc(var(--pad) + 22cqi)}}
+.sb-ghost-word{position:absolute;z-index:-1;right:-.04em;bottom:-.14em;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:min(clamp(7rem,4rem + 18cqi,19rem),calc(150cqi / var(--n,6)));line-height:.8;white-space:nowrap;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px currentColor;opacity:.2;pointer-events:none;user-select:none}
 
 .sb-btn{gap:0}
 .sb-btn:not(.sb-ghost)::after{content:"→";display:inline-block;max-width:0;overflow:hidden;opacity:0;transition:max-width .2s,margin .2s,opacity .2s}
@@ -343,6 +344,8 @@
 .sb-sb-2{grid-column:span 2;background:var(--accent);color:var(--accent-ink)}
 .sb-sb-2 .sb-sb-body p{color:color-mix(in srgb,var(--accent-ink) 82%,transparent)}
 .sb-sb-5{grid-column:span 2}
+.sb-sb-5:last-child{grid-column:1/-1}
+.sb-sb-6:last-child{grid-column:span 2}
 .sb-sb-ph{color:#fff}
 .sb-sb-ph>img{position:absolute;inset:0;z-index:-1;transition:transform .5s}
 .sb-sb-ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,0) 62%)}
@@ -453,6 +456,7 @@
 a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-cc-k{margin:0 0 30px;font-weight:600;color:var(--accent-text,var(--accent))}
 .sb-cc-v{margin:0;font-family:var(--fh);font-weight:var(--hw);font-size:1.3rem;line-height:1.3;overflow-wrap:anywhere}
+.sb-cc-mail{overflow-wrap:break-word;font-size:clamp(1.05rem,.9rem + .5cqi,1.3rem)}
 .sb-cc-s{margin:8px 0 0;color:var(--muted);font-size:.95rem}
 .sb-cc-main{background:var(--accent);color:var(--accent-ink)}
 .sb-cc-main .sb-cc-k,.sb-cc-main .sb-cc-s{color:color-mix(in srgb,var(--accent-ink) 80%,transparent)}
@@ -470,6 +474,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-fc-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
 .sb-fc-t{margin:0 0 12px;font-weight:600;font-size:.9rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 .sb-fcols .sb-ft-text{margin:0 0 6px}
+.sb-footer .sb-ft-text,.sb-footer .sb-ft-small,.sb-page a[href^="mailto:"]{overflow-wrap:break-word}
 .sb-fc-small{margin:48px 0 0;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--inv-ink) 16%,transparent);font-size:.88rem;color:color-mix(in srgb,var(--inv-ink) 60%,transparent)}
 @container (max-width:760px){.sb-fc-grid{grid-template-columns:1fr 1fr}.sb-fc-grid>div:first-child{grid-column:1 / -1}}
 
@@ -701,7 +706,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-khf-note{position:absolute;right:2%;top:2%;max-width:15ch;margin:0;font-family:var(--fh),serif;font-size:1.15rem;line-height:1.2;transform:rotate(4deg);text-align:right}
 .sb-khf .sb-kd-ar{width:90px;right:16%;top:13%;transform:scaleX(-1) rotate(-20deg)}
 .sb-khf-ic{position:absolute;left:52%;top:-2%;width:64px!important;height:64px!important;transform:rotate(12deg)}
-@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}}
+@container (max-width:800px){.sb-khf .sb-wrap{grid-template-columns:1fr}.sb-khf-art{min-height:clamp(320px,90cqi,440px)}.sb-khf-ic{left:34%;top:-4%;width:48px!important;height:48px!important}}
 
 /* Two crossing ribbons */
 .sb-kribbons{position:relative;height:150px;overflow:hidden;margin:-10px 0}
@@ -887,7 +892,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 <section id="first-visit" class="sb-section sb-steps"><div class="sb-wrap"><div class="sb-head"><p class="sb-kicker">Your first visit</p><h2 class="sb-h2">What happens when you come in</h2></div><ol class="sb-st-row"><li><span class="sb-dot" aria-hidden="true"></span><h3 class="sb-h3">Book online</h3><p>Pick any class marked &quot;good first class&quot;. You get a reminder the day before.</p></li><li><span class="sb-dot" aria-hidden="true"></span><h3 class="sb-h3">Arrive 10 minutes early</h3><p>We show you around, find you a mat and ask about any injuries.</p></li><li><span class="sb-dot" aria-hidden="true"></span><h3 class="sb-h3">Take it easy</h3><p>Rest whenever you like. Nobody is watching how deep you stretch.</p></li><li><span class="sb-dot" aria-hidden="true"></span><h3 class="sb-h3">Stay for tea</h3><p>Herbal tea after every class, and time to ask questions.</p></li></ol></div></section>
 <section id="reviews" class="sb-section sb-rcenter"><div class="sb-wrap"><p class="sb-rcn-mark" aria-hidden="true">“</p><p class="sb-kicker">What students say</p><blockquote class="sb-rcn-text">Add a short review from a real student here. One or two honest sentences work best.</blockquote><p class="sb-qby">Student name · how long they have been coming</p><p class="sb-note">Tip: copy a review from your Google profile, with permission.</p></div></section>
 <section id="faq" class="sb-section sb-faq"><div class="sb-wrap"><div class="sb-head"><p class="sb-kicker">Questions</p><h2 class="sb-h2">Before you book</h2></div><div class="sb-acc"><details open><summary>I have never done yoga or pilates. Is that OK?</summary><p>Yes, and you will not be the only one. Most of our students started with Gentle flow and no experience at all. Every class has easier options for each pose, and the teacher will come over and show you how to adjust it so it feels right for your body today.</p></details><details><summary>What should I bring?</summary><p>Comfortable clothes you can move in and a bottle of water. Mats, blocks, straps, bolsters and blankets are all here and cleaned after every class. For reformer classes we ask you to wear grip socks; you can buy a pair at the desk for $8 if you do not have them.</p></details><details><summary>Can I come if I am pregnant or have an injury?</summary><p>Often yes. Please tell us when you book, or have a word with the teacher before class. Depending on how you feel and what your doctor or physio says, we will suggest the right class or a private session where we can plan everything around you.</p></details><details><summary>How does the 10-class card work?</summary><p>You pay for nine classes and get ten. The card is valid for four months and works for every group class on the timetable, yoga or reformer. You can book with it in the app, and your balance shows after every booking.</p></details><details><summary>How do I cancel a class?</summary><p>Cancel in the booking app up to 12 hours before the class starts and the class goes straight back on your card. Later than that we count it as used, because small groups mean someone else could have taken your place.</p></details></div></div></section>
-<section id="contact" class="sb-section sb-contact sb-ch"><div class="sb-wrap"><div><p class="sb-kicker">Visit us</p><h2 class="sb-h2">Come and try a class</h2><p class="sb-intro">Two minutes from the main square, with bike parking at the door.</p><p class="sb-ch-line"><strong>12 Linden Street, 2nd floor</strong></p><p class="sb-ch-line"><a href="tel:5550100">555 0100</a> · <a href="mailto:hello@sageyoga.studio">hello@sageyoga.studio</a></p><div class="sb-row"><a class="sb-btn" href="#contact">Book a class</a></div></div><div class="sb-hours"><h3 class="sb-h3">Opening hours</h3><div class="sb-hr"><span>Monday to Friday</span><span>7:00 – 21:00</span></div><div class="sb-hr"><span>Saturday</span><span>8:00 – 14:00</span></div><div class="sb-hr"><span>Sunday</span><span>9:00 – 12:00</span></div></div></div></section>
+<section id="contact" class="sb-section sb-contact sb-ch"><div class="sb-wrap"><div><p class="sb-kicker">Visit us</p><h2 class="sb-h2">Come and try a class</h2><p class="sb-intro">Two minutes from the main square, with bike parking at the door.</p><p class="sb-ch-line"><strong>12 Linden Street, 2nd floor</strong></p><p class="sb-ch-line"><a href="tel:5550100">555 0100</a> · <a href="mailto:hello@sageyoga.studio">hello<wbr>@sageyoga.studio</a></p><div class="sb-row"><a class="sb-btn" href="#contact">Book a class</a></div></div><div class="sb-hours"><h3 class="sb-h3">Opening hours</h3><div class="sb-hr"><span>Monday to Friday</span><span>7:00 – 21:00</span></div><div class="sb-hr"><span>Saturday</span><span>8:00 – 14:00</span></div><div class="sb-hr"><span>Sunday</span><span>9:00 – 12:00</span></div></div></div></section>
 <footer class="sb-fcenter"><div class="sb-wrap"><p class="sb-brand">Sage Yoga &amp; Pilates</p><p class="sb-fce-text">Small yoga and pilates classes in the city centre.</p><nav class="sb-fce-links"><a href="#classes">Classes</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><p class="sb-fce-small">12 Linden Street · 555 0100</p></div></footer>
 </main>
 <script>(function(){document.querySelectorAll('.sb-strip').forEach(function(s){var r=s.querySelector('.sb-strip-row');if(!r)return;var b=s.querySelectorAll('[data-sb-dir]');function u(){s.classList.toggle('sb-strip-fits',r.scrollWidth<=r.clientWidth+4);b.forEach(function(x){var d=+x.getAttribute('data-sb-dir');x.disabled=d<0?r.scrollLeft<4:r.scrollLeft+r.clientWidth>=r.scrollWidth-4;});}b.forEach(function(x){x.addEventListener('click',function(){var f=r.querySelector('figure');r.scrollBy({left:+x.getAttribute('data-sb-dir')*((f?f.offsetWidth:300)+16),behavior:'smooth'});});});r.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);window.addEventListener('load',u);u();});document.querySelectorAll('.sb-navmenu-panel a,.sb-kn-panel a').forEach(function(a){a.addEventListener('click',function(){var d=a.closest('details');if(d)d.open=false;});});})();</script>
