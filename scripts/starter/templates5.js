@@ -14,11 +14,11 @@
   // ── Dance ──
   {
     const L = [{ id: 'classes', label: 'Classes' }, { id: 'timetable', label: 'Timetable' }, { id: 'about', label: 'Your instructor' }, { id: 'prices', label: 'Prices' }, { id: 'contact', label: 'Join' }];
-    T.push({ id: 'zumba-party', name: 'Fiesta Fit', category: 'Fitness and sport', niche: 'Zumba and dance fitness', style: 'bigtype', p: 1, f: 1, width: 'wide',
+    T.push({ id: 'zumba-party', name: 'Fiesta Zumba Classes', category: 'Fitness and sport', niche: 'Zumba and dance fitness', style: 'bigtype', p: 1, f: 1, width: 'wide',
       description: 'A bright, joyful Zumba page: class types, a weekly timetable, the instructor, what to bring and ticket-style prices.', tags: ['zumba', 'dance fitness', 'aerobics', 'cardio', 'dance class', 'fitness'], goals: ['signups'],
       prompt: 'Primary outcome: get people to book their first Zumba class.',
       sections: [
-        nav('Fiesta Fit', 'note', L, 'Try a class free'),
+        nav('Fiesta Zumba Classes', 'note', L, 'Try a class free'),
         { block: 'k-hero-arch', c: { kicker: 'Zumba and dance fitness', title: 'Sweat, smile and *dance* it off.', lead: 'An hour of Latin beats and easy-to-follow moves. No dance experience needed, just bring your energy.', cta: { label: 'Try a class free' }, cta2: { label: 'See the timetable', href: '#timetable' }, chips: ['All fitness levels', 'Drop-in welcome', 'Feel-good playlist'], photo: 'zumba--1', alt: 'Women dancing in a bright Zumba class', seal: { big: 'Free', small: 'first class' }, float: { icon: 'clock', k: 'Next class', v: 'Tuesday 18:30' } } },
         { block: 'k-ribbons', c: { words: ['Merengue', 'Salsa', 'Reggaeton', 'Cumbia', 'Party vibes'], words2: ['Burn energy', 'Make friends', 'No mirrors needed', 'Just move'] } },
         { block: 'k-styles', c: { id: 'classes', kicker: 'Classes', title: 'Pick your *party*', intro: 'Every class is a full workout disguised as a dance party.', items: [
@@ -56,16 +56,16 @@
           { q: 'Can I bring a friend?', a: 'Please do. Their first class is free too.' },
         ] } },
         { block: 'k-join', c: { kicker: 'Join the party', title: 'Your first class is on *us*.', lead: 'Pick a class, turn up in comfy clothes and leave smiling.', stub: { big: 'Admit one', small: 'Free first class' }, icon: 'ticket', info: [{ k: 'Studio', v: '48 Market Street, 1st floor' }, { k: 'Email', v: 'hola@fiestafit.com', href: 'mailto:hola@fiestafit.com' }, { k: 'Classes', v: 'Every day except Sunday' }], cta: { label: 'Book my free class' }, phone: '555 0301' } },
-        foot('Fiesta Fit', 'Zumba and dance fitness for every body.', L, '48 Market Street · 555 0301', 'Fiesta'),
+        foot('Fiesta Zumba Classes', 'Zumba and dance fitness for every body.', L, '48 Market Street · 555 0301', 'Fiesta'),
       ] });
   }
   {
     const L = [{ id: 'path', label: 'Levels' }, { id: 'timetable', label: 'Week' }, { id: 'gallery', label: 'Socials' }, { id: 'about', label: 'Teachers' }, { id: 'prices', label: 'Prices' }];
-    T.push({ id: 'salsa-nights', name: 'Noche Salsa', category: 'Fitness and sport', niche: 'Salsa dance school', style: 'darkphoto', p: 2, f: 2, width: 'full',
+    T.push({ id: 'salsa-nights', name: 'Noche Salsa School', category: 'Fitness and sport', niche: 'Salsa dance school', style: 'darkphoto', p: 2, f: 2, width: 'full',
       description: 'A dark, glamorous salsa school page: the next class as a ticket, levels as a path, the week, social nights and prices.', tags: ['salsa', 'bachata', 'latin dance', 'dance school', 'couples', 'social dance'], goals: ['signups'],
       prompt: 'Primary outcome: get beginners to join the next salsa course.',
       sections: [
-        nav('Noche Salsa', 'note', L, 'Join a course'),
+        nav('Noche Salsa School', 'note', L, 'Join a course'),
         { block: 'k-hero-stage', c: { kicker: 'Salsa and bachata school', title: 'Learn to dance *salsa*. Stay for the nights.', lead: 'Friendly courses from your very first step to spinning on a full dance floor. Come alone or bring a partner.', cta: { label: 'Join a beginners course' }, cta2: { label: 'See levels', href: '#path' }, photo: 'salsa--1', alt: 'A salsa couple in a dramatic dance pose on a dark stage', next: { label: 'Next beginners course', day: 'Wed 15 Jan', time: '19:30 · 8 weeks', place: 'Studio 2, 7 Mill Road' } } },
         { block: 'k-path', c: { id: 'path', kicker: 'Levels', title: 'From first step to *social*', steps: [
           { icon: 'sneaker', when: 'Level 1', name: 'Basics', text: 'Timing, the basic step and your first turns.' },
@@ -97,16 +97,16 @@
           { q: 'I missed a class. Can I catch up?', a: 'Yes, join the same level on another night that week.' },
         ] } },
         { block: 'k-join', c: { kicker: 'Next course', title: 'Your first *salsa* night is closer than you think.', stub: { big: 'Wed 15 Jan', small: 'Beginners, 19:30' }, icon: 'note', info: [{ k: 'Studio', v: '7 Mill Road, Studio 2' }, { k: 'Email', v: 'hola@nochesalsa.com', href: 'mailto:hola@nochesalsa.com' }, { k: 'Socials', v: 'Fridays from 21:00' }], cta: { label: 'Join the course' }, phone: '555 0302' } },
-        foot('Noche Salsa', 'Salsa and bachata school with weekly social nights.', L, '7 Mill Road · 555 0302', 'Noche'),
+        foot('Noche Salsa School', 'Salsa and bachata school with weekly social nights.', L, '7 Mill Road · 555 0302', 'Noche'),
       ] });
   }
   {
     const L = [{ id: 'classes', label: 'Classes' }, { id: 'path', label: 'First term' }, { id: 'about', label: 'Miss Ella' }, { id: 'faq', label: 'Parents' }, { id: 'contact', label: 'Trial class' }];
-    T.push({ id: 'little-ballet', name: 'Little Pliés', category: 'Education and community', niche: 'Children’s ballet school', style: 'softpastel', p: 1, f: 0,
+    T.push({ id: 'little-ballet', name: 'Little Pliés Ballet School', category: 'Education and community', niche: 'Children’s ballet school', style: 'softpastel', p: 1, f: 0,
       description: 'A soft, playful ballet school page for parents: age groups, the first term, the teacher, what to bring and a free trial class.', tags: ['ballet', 'kids dance', 'children', 'dance school', 'toddler', 'preschool'], goals: ['signups'],
       prompt: 'Primary outcome: get parents to book a free trial ballet class.',
       sections: [
-        nav('Little Pliés', 'slipper', L, 'Book a trial'),
+        nav('Little Pliés Ballet School', 'slipper', L, 'Book a trial'),
         { block: 'k-hero-arch', c: { kicker: 'Ballet for ages 3 to 10', title: 'Tiny dancers, *big* smiles.', lead: 'Gentle, playful ballet classes where children learn music, balance and confidence, one twirl at a time.', cta: { label: 'Book a free trial' }, cta2: { label: 'See classes', href: '#classes' }, chips: ['Small groups', 'Parents watch the last 5 minutes', 'Saturday mornings'], photo: 'ballet--1', alt: 'Little girls in pink tutus at the ballet barre', seal: { big: 'Free', small: 'trial class' }, float: { icon: 'slipper', k: 'New term', v: 'Starts in January' } } },
         { block: 'k-styles', c: { id: 'classes', kicker: 'Classes', title: 'A class for every *age*', items: [
           { icon: 'star', name: 'Tiny Toes · 3–4', text: 'Stories, music and first ballet steps. 30 minutes of pure joy.', level: 1, meta: 'Saturday 9:00' },
@@ -138,16 +138,16 @@
           { q: 'How much is a term?', a: 'A 10-week term is $110. The trial class is free.' },
         ] } },
         { block: 'k-join', c: { kicker: 'Free trial class', title: 'Come and try a *class*.', lead: 'Book a free trial for your child. If they love it, join for the term.', stub: { big: 'Trial', small: 'Free, no obligation' }, icon: 'slipper', info: [{ k: 'Studio', v: '22 Park Lane' }, { k: 'Email', v: 'hello@littleplies.com', href: 'mailto:hello@littleplies.com' }, { k: 'Classes', v: 'Saturday mornings' }], cta: { label: 'Book a free trial' }, phone: '555 0303' } },
-        foot('Little Pliés', 'Ballet for children aged 3 to 10.', L, '22 Park Lane · 555 0303', 'Plié'),
+        foot('Little Pliés Ballet School', 'Ballet for children aged 3 to 10.', L, '22 Park Lane · 555 0303', 'Plié'),
       ] });
   }
   {
     const L = [{ id: 'timetable', label: 'Classes' }, { id: 'classes', label: 'Styles' }, { id: 'gallery', label: 'Crew' }, { id: 'about', label: 'Coach' }, { id: 'prices', label: 'Prices' }];
-    T.push({ id: 'hiphop-crew', name: 'Block Beat', category: 'Fitness and sport', niche: 'Hip-hop dance studio', style: 'energy', p: 0, f: 0, width: 'full',
+    T.push({ id: 'hiphop-crew', name: 'Block Beat Hip-Hop Studio', category: 'Fitness and sport', niche: 'Hip-hop dance studio', style: 'energy', p: 0, f: 0, width: 'full',
       description: 'A loud, high-energy hip-hop studio page: stage hero with the next class, weekly classes, styles, crew photos and passes.', tags: ['hip hop', 'street dance', 'breaking', 'dance studio', 'teens', 'choreography'], goals: ['signups'],
       prompt: 'Primary outcome: get teens and adults to book a first hip-hop class.',
       sections: [
-        nav('Block Beat', 'vinyl', L, 'Book a class'),
+        nav('Block Beat Hip-Hop Studio', 'vinyl', L, 'Book a class'),
         { block: 'k-hero-stage', c: { kicker: 'Hip-hop and street dance', title: 'Find your *groove*.', lead: 'Hip-hop, breaking and choreography classes for teens and adults. Beginners welcome, no attitude.', cta: { label: 'Book your first class' }, cta2: { label: 'See classes', href: '#timetable' }, photo: 'hiphop--1', alt: 'Three dancers performing hip-hop on a purple stage', next: { label: 'Beginners class', day: 'Monday', time: '18:00 · 60 min', place: 'Block Beat Studio' } } },
         { block: 'k-ribbons', c: { words: ['Hip-hop', 'Breaking', 'Popping', 'Choreo', 'Freestyle'], words2: ['Beginners welcome', 'Teens and adults', 'Battle nights', 'Crew vibes'] } },
         { block: 'k-timetable', c: { id: 'timetable', kicker: 'Weekly classes', title: 'Pick your *slot*', legend: ['Beginners', 'Open level', 'Crew training'], days: [
@@ -175,16 +175,16 @@
           { name: 'Teens term', price: '$140', per: '12 weeks', lines: ['Two teen classes a week', 'End-of-term showcase'], cta: { label: 'Sign up a teen' } },
         ] } },
         { block: 'k-join', c: { kicker: 'First class', title: 'Pull up and *dance*.', lead: 'Wear trainers, bring water, leave the nerves at the door.', stub: { big: 'Step in', small: 'Beginners welcome' }, icon: 'vinyl', info: [{ k: 'Studio', v: '7 Mill Road, back entrance' }, { k: 'Email', v: 'crew@blockbeat.com', href: 'mailto:crew@blockbeat.com' }, { k: 'Open', v: 'Mon to Sat' }], cta: { label: 'Book my first class' }, phone: '555 0304' } },
-        foot('Block Beat', 'Hip-hop and street dance studio.', L, '7 Mill Road · 555 0304', 'Block Beat'),
+        foot('Block Beat Hip-Hop Studio', 'Hip-hop and street dance studio.', L, '7 Mill Road · 555 0304', 'Block Beat'),
       ] });
   }
   {
     const L = [{ id: 'about', label: 'Teachers' }, { id: 'path', label: 'Course' }, { id: 'timetable', label: 'Milongas' }, { id: 'prices', label: 'Prices' }, { id: 'contact', label: 'Join' }];
-    T.push({ id: 'tango-school', name: 'Abrazo Tango', category: 'Fitness and sport', niche: 'Argentine tango school', style: 'magazine', p: 0, f: 2,
+    T.push({ id: 'tango-school', name: 'Abrazo Tango School', category: 'Fitness and sport', niche: 'Argentine tango school', style: 'magazine', p: 0, f: 2,
       description: 'An elegant, editorial tango page: a stage hero, the teaching couple, the beginners course, milonga nights and prices.', tags: ['tango', 'argentine tango', 'milonga', 'couples dance', 'ballroom', 'dance school'], goals: ['signups'],
       prompt: 'Primary outcome: get beginners to book the next tango course.',
       sections: [
-        nav('Abrazo Tango', 'heart', L, 'Book a course'),
+        nav('Abrazo Tango School', 'heart', L, 'Book a course'),
         { block: 'k-hero-stage', c: { kicker: 'Argentine tango', title: 'One embrace. *Endless* conversation.', lead: 'Learn Argentine tango from the first walk to your first milonga. Calm classes, warm people, beautiful music.', cta: { label: 'Book the beginners course' }, cta2: { label: 'Meet the teachers', href: '#about' }, photo: 'tango--1', alt: 'Tango couple dancing under red light', next: { label: 'Beginners course', day: 'Thursday', time: '19:00 · 6 weeks', place: '12 Elm Avenue, ballroom' } } },
         { block: 'k-teacher', c: { id: 'about', kicker: 'Your teachers', title: 'Elena and Marco, *partners* on and off the floor.', paras: ['We fell for tango in a small hall full of strangers who became friends. We teach to share exactly that.', 'Our classes focus on connection and musicality first. Fancy steps come later, and they come easier.'], photo: 'tango--2', alt: 'Tango teachers in a warm, dim café', tag: 'Elena & Marco', facts: [{ k: 'We teach', v: 'Lead and follow' }, { k: 'Language', v: 'Patient and plain' }], sign: 'Elena & Marco' } },
         { block: 'k-path', c: { id: 'path', kicker: 'Beginners course', title: 'Six weeks to your first *milonga*', steps: [
@@ -210,16 +210,16 @@
           { q: 'Is tango only for couples?', a: 'Not at all. Many of our dancers come alone and find their community here.' },
         ] } },
         { block: 'k-join', c: { kicker: 'Next course', title: 'Come and *walk* with us.', stub: { big: 'Thursday', small: 'Beginners at 19:00' }, icon: 'heart', info: [{ k: 'Where', v: '12 Elm Avenue, ballroom' }, { k: 'Email', v: 'hola@abrazotango.com', href: 'mailto:hola@abrazotango.com' }, { k: 'Milongas', v: 'Saturday and Sunday' }], cta: { label: 'Book the course' }, phone: '555 0305' } },
-        foot('Abrazo Tango', 'Argentine tango classes and milongas.', L, '12 Elm Avenue · 555 0305', 'Abrazo'),
+        foot('Abrazo Tango School', 'Argentine tango classes and milongas.', L, '12 Elm Avenue · 555 0305', 'Abrazo'),
       ] });
   }
   {
     const L = [{ id: 'path', label: 'Courses' }, { id: 'timetable', label: 'Week' }, { id: 'gallery', label: 'Parties' }, { id: 'bring', label: 'First night' }, { id: 'contact', label: 'Join' }];
-    T.push({ id: 'swing-club', name: 'Hop & Swing', category: 'Fitness and sport', niche: 'Swing and lindy hop club', style: 'retro70', p: 2, f: 2,
+    T.push({ id: 'swing-club', name: 'Hop & Swing Dance Club', category: 'Fitness and sport', niche: 'Swing and lindy hop club', style: 'retro70', p: 2, f: 2,
       description: 'A retro, playful lindy hop page: taped photo hero, crossing ribbons, a course path, the week and party photos.', tags: ['swing', 'lindy hop', 'jazz dance', 'retro', 'dance club', 'social dance'], goals: ['signups'],
       prompt: 'Primary outcome: get people to sign up for a beginners swing course.',
       sections: [
-        nav('Hop & Swing', 'vinyl', L, 'Join a course'),
+        nav('Hop & Swing Dance Club', 'vinyl', L, 'Join a course'),
         { block: 'k-hero-frame', c: { kicker: 'Lindy hop and swing', title: 'Happy feet, *big band* beats.', lead: 'Learn lindy hop, the joyful partner dance from the swing era. Bouncy, social and impossible to do without smiling.', cta: { label: 'Join a beginners course' }, cta2: { label: 'See the week', href: '#timetable' }, photos: ['swing--1', 'swing--2'], alt: 'Couple swing dancing in a ballroom', alt2: 'Couple dancing against a red brick wall', note: 'Wednesday nights, no partner needed', icon: 'note' } },
         { block: 'k-ribbons', c: { words: ['Lindy hop', 'Charleston', 'Balboa', 'Big band', 'Swing outs'], words2: ['No partner needed', 'Live music nights', 'Vintage optional'] } },
         { block: 'k-path', c: { id: 'path', kicker: 'Courses', title: 'Your swing *journey*', steps: [
@@ -245,18 +245,18 @@
         ] } },
         voices('dancer', 'Name · since the first course'),
         { block: 'k-join', c: { kicker: 'Join the club', title: 'Grab a *partner*. Or don’t, we rotate.', lead: 'Beginners course: 6 Wednesdays, $85.', stub: { big: 'Swing out', small: 'Beginners welcome' }, icon: 'vinyl', info: [{ k: 'Hall', v: '3 Church Lane, upstairs' }, { k: 'Email', v: 'hello@hopandswing.com', href: 'mailto:hello@hopandswing.com' }, { k: 'Party', v: 'Monthly, live band' }], cta: { label: 'Join a course' }, phone: '555 0306' } },
-        foot('Hop & Swing', 'Lindy hop and swing dance club.', L, '3 Church Lane · 555 0306', 'Swing'),
+        foot('Hop & Swing Dance Club', 'Lindy hop and swing dance club.', L, '3 Church Lane · 555 0306', 'Swing'),
       ] });
   }
 
   // ── Creative classes ──
   {
     const L = [{ id: 'make', label: 'Classes' }, { id: 'timetable', label: 'Dates' }, { id: 'about', label: 'The studio' }, { id: 'prices', label: 'Prices' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'pottery-studio', name: 'Clay Hours', category: 'Education and community', niche: 'Pottery classes', style: 'calmnature', p: 1, f: 2,
+    T.push({ id: 'pottery-studio', name: 'Clay Hours Pottery Studio', category: 'Education and community', niche: 'Pottery classes', style: 'calmnature', p: 1, f: 2,
       description: 'A warm, earthy pottery studio page: taped photo hero, what you will make, workshop dates, the potter, a photo wall and prices.', tags: ['pottery', 'ceramics', 'clay', 'wheel', 'workshop', 'crafts', 'date night'], goals: ['bookings'],
       prompt: 'Primary outcome: get people to book a pottery workshop or course.',
       sections: [
-        nav('Clay Hours', 'vase', L, 'Book a workshop'),
+        nav('Clay Hours Pottery Studio', 'vase', L, 'Book a workshop'),
         { block: 'k-hero-frame', c: { kicker: 'Pottery classes and workshops', title: 'Get your hands in *clay*.', lead: 'Wheel and hand-building classes in a calm little studio. Make something with your hands and take it home.', cta: { label: 'Book a workshop' }, cta2: { label: 'What you’ll make', href: '#make' }, photos: ['pottery--1', 'pottery--2'], alt: 'Hands shaping clay on a pottery wheel', alt2: 'Two people throwing a pot together', note: 'Your first mug starts here', icon: 'vase' } },
         { block: 'k-make', c: { id: 'make', kicker: 'Classes', title: 'What you’ll *make*', intro: 'All clay, glazes and firing are included. Pieces are ready to collect about three weeks later.', items: [
           { icon: 'cup', name: 'Taster on the wheel', text: 'Two hours, two tries, one favourite cup or bowl.', time: '2 hours', take: 'Take home: 1 glazed piece', price: '$55' },
@@ -286,16 +286,16 @@
           { q: 'Can children join?', a: 'Children from 10 can join a taster with a parent.' },
         ] } },
         { block: 'k-join', c: { kicker: 'Book', title: 'Your first *pot* is waiting.', stub: { big: 'Clay day', small: 'From $55' }, icon: 'vase', info: [{ k: 'Studio', v: '5 Garden Row' }, { k: 'Email', v: 'hello@clayhours.com', href: 'mailto:hello@clayhours.com' }, { k: 'Workshops', v: 'Thursday to Sunday' }], cta: { label: 'Book a workshop' }, phone: '555 0307' } },
-        foot('Clay Hours', 'Pottery classes and workshops for beginners.', L, '5 Garden Row · 555 0307', 'Clay'),
+        foot('Clay Hours Pottery Studio', 'Pottery classes and workshops for beginners.', L, '5 Garden Row · 555 0307', 'Clay'),
       ] });
   }
   {
     const L = [{ id: 'make', label: 'Workshops' }, { id: 'path', label: 'How it works' }, { id: 'about', label: 'About' }, { id: 'prices', label: 'Prices' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'paint-studio', name: 'Wet Paint', category: 'Education and community', niche: 'Painting and watercolour classes', style: 'craft', p: 1, f: 1, width: 'wide',
+    T.push({ id: 'paint-studio', name: 'Wet Paint Art Classes', category: 'Education and community', niche: 'Painting and watercolour classes', style: 'craft', p: 1, f: 1, width: 'wide',
       description: 'A colourful painting class page: arch hero, workshops you can book, how an evening works, the teacher and prices.', tags: ['painting', 'watercolour', 'art class', 'drawing', 'paint and sip', 'workshop'], goals: ['bookings'],
       prompt: 'Primary outcome: get adults to book a painting workshop.',
       sections: [
-        nav('Wet Paint', 'palette', L, 'Book a seat'),
+        nav('Wet Paint Art Classes', 'palette', L, 'Book a seat'),
         { block: 'k-hero-arch', c: { kicker: 'Painting classes for adults', title: 'You *can* paint. Let’s prove it.', lead: 'Relaxed watercolour and acrylic workshops for complete beginners. Everything is provided, you just show up.', cta: { label: 'Book a seat' }, cta2: { label: 'See workshops', href: '#make' }, chips: ['All materials included', 'Tea, coffee and snacks', 'Small groups'], photo: 'painting--1', alt: 'Art teacher guiding students in a painting workshop', seal: { big: 'All', small: 'materials included' }, float: { icon: 'brush', k: 'This week', v: 'Botanical watercolour' } } },
         { block: 'k-make', c: { id: 'make', kicker: 'Workshops', title: 'Pick your *canvas*', items: [
           { icon: 'flower', name: 'Botanical watercolour', text: 'Loose leaves and flowers with soft, layered colour.', time: '2.5 hours', take: 'Take home: your painting', price: '$45' },
@@ -321,16 +321,16 @@
         ] } },
         voices('painter', 'Name · workshop they joined'),
         { block: 'k-join', c: { kicker: 'Book', title: 'Save your *easel*.', lead: 'Seats are limited, so book a few days ahead.', stub: { big: 'Paint night', small: 'From $45' }, icon: 'palette', info: [{ k: 'Studio', v: '48 Market Street, rear courtyard' }, { k: 'Email', v: 'hello@wetpaint.com', href: 'mailto:hello@wetpaint.com' }, { k: 'Workshops', v: 'Wednesday to Saturday' }], cta: { label: 'Book a seat' }, phone: '555 0308' } },
-        foot('Wet Paint', 'Painting workshops for beginners.', L, '48 Market Street · 555 0308', 'Wet Paint'),
+        foot('Wet Paint Art Classes', 'Painting workshops for beginners.', L, '48 Market Street · 555 0308', 'Wet Paint'),
       ] });
   }
   {
     const L = [{ id: 'classes', label: 'Courses' }, { id: 'path', label: 'A photo walk' }, { id: 'gallery', label: 'Student shots' }, { id: 'about', label: 'Teacher' }, { id: 'prices', label: 'Prices' }];
-    T.push({ id: 'photo-walks', name: 'Field Notes Photo', category: 'Education and community', niche: 'Photography classes and walks', style: 'swiss', p: 0, f: 2,
+    T.push({ id: 'photo-walks', name: 'Field Notes Photography', category: 'Education and community', niche: 'Photography classes and walks', style: 'swiss', p: 0, f: 2,
       description: 'A crisp photography course page: stage hero with the next walk, courses, how a photo walk works, student photos and prices.', tags: ['photography', 'camera', 'photo walk', 'course', 'smartphone photography', 'workshop'], goals: ['bookings'],
       prompt: 'Primary outcome: get people to book a photography course or photo walk.',
       sections: [
-        nav('Field Notes', 'camera', L, 'Book a walk'),
+        nav('Field Notes Photography', 'camera', L, 'Book a walk'),
         { block: 'k-hero-stage', c: { kicker: 'Photography courses and photo walks', title: 'Take photos you’re *proud* of.', lead: 'Small outdoor classes that get you off auto mode and seeing light like a photographer. Any camera, even your phone.', cta: { label: 'Book a photo walk' }, cta2: { label: 'See courses', href: '#classes' }, photo: 'photowalk--2', alt: 'Group of photographers shooting in an old street', next: { label: 'Next photo walk', day: 'Sat 18 Jan', time: '9:00 · 3 hours', place: 'Old town, meet at the fountain' } } },
         { block: 'k-styles', c: { id: 'classes', kicker: 'Courses', title: 'Learn to *see*', items: [
           { icon: 'camera', name: 'Off auto', text: 'Aperture, shutter and ISO explained with your own camera.', level: 1, meta: '4 evenings' },
@@ -361,16 +361,16 @@
           { q: 'Can I come with a friend?', a: 'Yes, book two seats. Friends sharing one camera can join for half price.' },
         ] } },
         { block: 'k-join', c: { kicker: 'Book', title: 'See you at the *fountain*.', stub: { big: 'Sat 9:00', small: 'Next photo walk' }, icon: 'camera', info: [{ k: 'Meeting point', v: 'Old town fountain' }, { k: 'Email', v: 'hello@fieldnotesphoto.com', href: 'mailto:hello@fieldnotesphoto.com' }, { k: 'Walks', v: 'Most weekends' }], cta: { label: 'Book a photo walk' }, phone: '555 0309' } },
-        foot('Field Notes Photo', 'Photography courses and photo walks.', L, 'hello@fieldnotesphoto.com · 555 0309', 'Field Notes'),
+        foot('Field Notes Photography', 'Photography courses and photo walks.', L, 'hello@fieldnotesphoto.com · 555 0309', 'Field Notes'),
       ] });
   }
   {
     const L = [{ id: 'path', label: 'Your path' }, { id: 'classes', label: 'Lessons' }, { id: 'about', label: 'Teacher' }, { id: 'prices', label: 'Prices' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'guitar-lessons', name: 'First Chord', category: 'Education and community', niche: 'Guitar lessons', style: 'scandi', p: 1, f: 0, width: 'narrow',
+    T.push({ id: 'guitar-lessons', name: 'First Chord Guitar Lessons', category: 'Education and community', niche: 'Guitar lessons', style: 'scandi', p: 1, f: 0, width: 'narrow',
       description: 'A warm guitar lessons page: arch hero, a path from first chord to first song, lesson types, the teacher and simple prices.', tags: ['guitar', 'music lessons', 'guitar teacher', 'kids music', 'ukulele', 'music school'], goals: ['bookings'],
       prompt: 'Primary outcome: get students or parents to book a first guitar lesson.',
       sections: [
-        nav('First Chord', 'guitar', L, 'Book a lesson'),
+        nav('First Chord Guitar Lessons', 'guitar', L, 'Book a lesson'),
         { block: 'k-hero-arch', c: { kicker: 'Guitar lessons for kids and adults', title: 'Play your first *song* this month.', lead: 'Patient one-to-one guitar lessons at your pace. We start with songs you love, not boring exercises.', cta: { label: 'Book a first lesson' }, cta2: { label: 'How it works', href: '#path' }, chips: ['Ages 8 and up', 'Acoustic and electric', 'Online or in person'], photo: 'guitar--1', alt: 'Teacher giving a guitar lesson to a young boy', seal: { big: 'Half price', small: 'first lesson' }, float: { icon: 'note', k: 'Lesson length', v: '30 or 45 minutes' } } },
         { block: 'k-path', c: { id: 'path', kicker: 'Your path', title: 'From first chord to first *song*', steps: [
           { icon: 'guitar', when: 'Lesson 1', name: 'Hold it right', text: 'Tuning, posture and your first two chords.' },
@@ -395,16 +395,16 @@
           { q: 'Do I have to read music?', a: 'No. We use chord charts and tabs, and add reading later if you want.' },
         ] } },
         { block: 'k-join', c: { kicker: 'Book', title: 'Ready to *play*?', stub: { big: 'Lesson 1', small: 'Half price' }, icon: 'guitar', info: [{ k: 'Studio', v: '22 Park Lane' }, { k: 'Email', v: 'theo@firstchord.com', href: 'mailto:theo@firstchord.com' }, { k: 'Lessons', v: 'Weekdays after school, Saturdays' }], cta: { label: 'Book a first lesson' }, phone: '555 0310' } },
-        foot('First Chord', 'Guitar lessons for kids and adults.', L, '22 Park Lane · 555 0310', 'First Chord'),
+        foot('First Chord Guitar Lessons', 'Guitar lessons for kids and adults.', L, '22 Park Lane · 555 0310', 'First Chord'),
       ] });
   }
   {
     const L = [{ id: 'make', label: 'Classes' }, { id: 'timetable', label: 'Dates' }, { id: 'about', label: 'About' }, { id: 'prices', label: 'Prices' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'sewing-school', name: 'Loose Thread', category: 'Education and community', niche: 'Sewing classes', style: 'bento', p: 2, f: 2,
+    T.push({ id: 'sewing-school', name: 'Loose Thread Sewing School', category: 'Education and community', niche: 'Sewing classes', style: 'bento', p: 2, f: 2,
       description: 'A friendly sewing school page: taped photo hero, projects you will make, class dates, what to bring, the teacher and prices.', tags: ['sewing', 'dressmaking', 'textiles', 'crafts', 'workshop', 'alterations', 'quilting'], goals: ['bookings'],
       prompt: 'Primary outcome: get beginners to book a sewing class.',
       sections: [
-        nav('Loose Thread', 'needle', L, 'Book a class'),
+        nav('Loose Thread Sewing School', 'needle', L, 'Book a class'),
         { block: 'k-hero-frame', c: { kicker: 'Sewing classes for beginners', title: 'Make it, mend it, *wear* it.', lead: 'Learn to sew on a machine in a bright, friendly studio. Start with a tote bag, finish with your own clothes.', cta: { label: 'Book a beginners class' }, cta2: { label: 'See projects', href: '#make' }, photos: ['sewing--1', 'sewing--2'], alt: 'Two women working on a sewing project', alt2: 'Fabric moving under a sewing machine needle', note: 'Machines and fabric provided', icon: 'scissors' } },
         { block: 'k-make', c: { id: 'make', kicker: 'Classes', title: 'What you’ll *make*', items: [
           { icon: 'apron', name: 'Sewing basics', text: 'Thread the machine, sew straight and make a tote bag.', time: '3 hours', take: 'Take home: a lined tote bag', price: '$60' },
@@ -434,16 +434,16 @@
           { q: 'Do you do alterations?', a: 'We teach you to do your own in the mending club.' },
         ] } },
         { block: 'k-join', c: { kicker: 'Book', title: 'Thread the *needle* with us.', stub: { big: 'Sew-in', small: 'Beginners welcome' }, icon: 'needle', info: [{ k: 'Studio', v: '12 Elm Avenue, ground floor' }, { k: 'Email', v: 'hello@loosethread.com', href: 'mailto:hello@loosethread.com' }, { k: 'Classes', v: 'Tuesday to Saturday' }], cta: { label: 'Book a class' }, phone: '555 0311' } },
-        foot('Loose Thread', 'Sewing classes for beginners.', L, '12 Elm Avenue · 555 0311', 'Loose Thread'),
+        foot('Loose Thread Sewing School', 'Sewing classes for beginners.', L, '12 Elm Avenue · 555 0311', 'Loose Thread'),
       ] });
   }
   {
     const L = [{ id: 'make', label: 'Workshops' }, { id: 'gallery', label: 'Gallery' }, { id: 'about', label: 'The florist' }, { id: 'timetable', label: 'Dates' }, { id: 'prices', label: 'Prices' }];
-    T.push({ id: 'floristry-workshops', name: 'Stem & Petal', category: 'Education and community', niche: 'Floristry workshops', style: 'gallery', p: 2, f: 1, width: 'wide',
+    T.push({ id: 'floristry-workshops', name: 'Stem & Petal Flower Workshops', category: 'Education and community', niche: 'Floristry workshops', style: 'gallery', p: 2, f: 1, width: 'wide',
       description: 'An elegant flower-arranging workshop page: taped photo hero, workshops you can book, a photo wall, the florist, dates and prices.', tags: ['florist', 'floristry', 'flower arranging', 'workshop', 'wreath', 'bouquet', 'flowers'], goals: ['bookings'],
       prompt: 'Primary outcome: get people to book a flower-arranging workshop.',
       sections: [
-        nav('Stem & Petal', 'flower', L, 'Book a workshop'),
+        nav('Stem & Petal Flower Workshops', 'flower', L, 'Book a workshop'),
         { block: 'k-hero-frame', c: { kicker: 'Flower arranging workshops', title: 'Arrange flowers like a *florist*.', lead: 'Hands-on workshops with fresh seasonal flowers. Learn the tricks, make something beautiful and take it home.', cta: { label: 'Book a workshop' }, cta2: { label: 'See workshops', href: '#make' }, photos: ['floristry--1', 'floristry--3'], alt: 'Florists making a bouquet of roses', alt2: 'Tulips tied with twine on a table', note: 'Fresh flowers every season', icon: 'flower' } },
         { block: 'k-ribbons', c: { words: ['Hand-tied bouquets', 'Table centrepieces', 'Wreaths', 'Seasonal flowers'], words2: ['Prosecco included', 'Take it home', 'Gift cards'] } },
         { block: 'k-make', c: { id: 'make', kicker: 'Workshops', title: 'What you’ll *make*', items: [
@@ -469,7 +469,7 @@
         ] } },
         voices('guest', 'Name · workshop they joined'),
         { block: 'k-join', c: { kicker: 'Book', title: 'Bring home *something* beautiful.', stub: { big: 'In bloom', small: 'Workshops from $75' }, icon: 'flower', info: [{ k: 'Studio', v: '5 Garden Row, flower shop' }, { k: 'Email', v: 'hello@stemandpetal.com', href: 'mailto:hello@stemandpetal.com' }, { k: 'Workshops', v: 'Thursday to Saturday' }], cta: { label: 'Book a workshop' }, phone: '555 0312' } },
-        foot('Stem & Petal', 'Flower arranging workshops.', L, '5 Garden Row · 555 0312', 'Stem & Petal'),
+        foot('Stem & Petal Flower Workshops', 'Flower arranging workshops.', L, '5 Garden Row · 555 0312', 'Stem & Petal'),
       ] });
   }
 

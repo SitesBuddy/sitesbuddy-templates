@@ -7,7 +7,7 @@
     "kind": "style",
     "style": "bento",
     "description": "Modern product-site look: a grid of rounded tiles in mixed sizes, calm light ground, one punchy accent.",
-    "version": "6d48413591",
+    "version": "2ad60e41d6",
     "tags": [
       "tech",
       "agency",
@@ -33,7 +33,7 @@
     "kind": "style",
     "style": "bigtype",
     "description": "Confident and loud: giant headline type does the design, black on white with one bright accent.",
-    "version": "026fc1710b",
+    "version": "2a27c8cdd2",
     "tags": [
       "creative",
       "agency",
@@ -59,7 +59,7 @@
     "kind": "style",
     "style": "softpastel",
     "description": "Friendly and fresh: soft pastel colour blocks, chunky rounded type, pill buttons.",
-    "version": "45254d16c8",
+    "version": "358d5741e5",
     "tags": [
       "kids",
       "pets",
@@ -85,7 +85,7 @@
     "kind": "style",
     "style": "darkphoto",
     "description": "Moody and premium: near-black page, big full-bleed photos, light type, one warm accent.",
-    "version": "072340f9f4",
+    "version": "b1ee0ae5c1",
     "tags": [
       "restaurant",
       "bar",
@@ -112,7 +112,7 @@
     "kind": "style",
     "style": "swiss",
     "description": "Precise and trustworthy: white, strict grid, crisp grotesk type, one strong signal colour.",
-    "version": "39437ec296",
+    "version": "76281af6b6",
     "tags": [
       "architect",
       "clinic",
@@ -138,7 +138,7 @@
     "kind": "style",
     "style": "luxeserif",
     "description": "Quiet luxury: lots of space, fine serif display, thin lines, restrained colour.",
-    "version": "2c0f35f96b",
+    "version": "cb38ba5886",
     "tags": [
       "spa",
       "hotel",
@@ -165,7 +165,7 @@
     "kind": "style",
     "style": "colorblock",
     "description": "Energetic and graphic: full-width saturated colour bands, big sans type, flat shapes.",
-    "version": "68c0a5552b",
+    "version": "4ab97658f5",
     "tags": [
       "coffee",
       "events",
@@ -191,7 +191,7 @@
     "kind": "style",
     "style": "retro70",
     "description": "70s warmth done tastefully: mustard, rust and olive, soft serif display, arches and curves.",
-    "version": "27665fc241",
+    "version": "bc2adde12d",
     "tags": [
       "bakery",
       "cafe",
@@ -217,7 +217,7 @@
     "kind": "style",
     "style": "magazine",
     "description": "Editorial and thoughtful: serif headlines with a clean sans, multi-column text, hairline rules.",
-    "version": "1ff3e73132",
+    "version": "77f56f5e1a",
     "tags": [
       "writer",
       "consultant",
@@ -243,7 +243,7 @@
     "kind": "style",
     "style": "calmnature",
     "description": "Soft and grounding: sage and linen tones, gentle rounded sans, organic shapes.",
-    "version": "604ed4f68f",
+    "version": "5c109e2fcb",
     "tags": [
       "yoga",
       "therapy",
@@ -269,7 +269,7 @@
     "kind": "style",
     "style": "product",
     "description": "Crisp startup look: white with light grey sections, neat rounded frames, one bright accent.",
-    "version": "291a6e41ae",
+    "version": "eb462dc68a",
     "tags": [
       "app",
       "saas",
@@ -294,7 +294,7 @@
     "kind": "style",
     "style": "energy",
     "description": "Strong and sporty: dark charcoal, tall condensed headings, a bold yellow or orange accent, diagonal cuts.",
-    "version": "bc68bd6d82",
+    "version": "e916a83020",
     "tags": [
       "gym",
       "sports club",
@@ -319,7 +319,7 @@
     "kind": "style",
     "style": "craft",
     "description": "Handmade and cheerful: warm cream, 2px dark outlines, hard offset shadows, rounded friendly type.",
-    "version": "ac70c69824",
+    "version": "67ab816724",
     "tags": [
       "pets",
       "dog grooming",
@@ -344,7 +344,7 @@
     "kind": "style",
     "style": "gallery",
     "description": "Let the work speak: black and white, edge-to-edge images, tiny captions, wide white space.",
-    "version": "319177408a",
+    "version": "2c28c3655d",
     "tags": [
       "photographer",
       "artist",
@@ -369,7 +369,7 @@
     "kind": "style",
     "style": "scandi",
     "description": "Light, warm and tidy: oat and stone tones, soft blue-grey accent, balanced rounded shapes.",
-    "version": "eb2ebbb069",
+    "version": "7b88194936",
     "tags": [
       "furniture",
       "dentist",
@@ -394,7 +394,7 @@
     "kind": "style",
     "style": "trust",
     "description": "Straightforward local business: clean white, deep navy, a safety orange call button, phone number always visible.",
-    "version": "ba62a4476e",
+    "version": "a6b265c8ec",
     "tags": [
       "plumber",
       "electrician",
@@ -415,12 +415,12 @@
   },
   {
     "id": "studio-calm",
-    "name": "Calm Studio",
+    "name": "Sage Yoga & Pilates",
     "category": "Health and beauty",
     "starter": true,
     "style": "calmnature",
     "description": "A calm studio page with a class price list, a first-visit guide and opening hours.",
-    "version": "2c8694b794",
+    "version": "976652fb6a",
     "tags": [
       "yoga",
       "pilates",
@@ -438,12 +438,12 @@
   },
   {
     "id": "outdoor-gym",
-    "name": "Open Yard",
+    "name": "Open Yard Fitness",
     "category": "Fitness and sport",
     "starter": true,
     "style": "energy",
     "description": "A bold training page with membership plans, a photo strip and a first-week timeline.",
-    "version": "d720fc6389",
+    "version": "3396c474cd",
     "tags": [
       "gym",
       "fitness",
@@ -462,12 +462,12 @@
   },
   {
     "id": "golf-club",
-    "name": "Hillside Club",
+    "name": "Hillside Golf Club",
     "category": "Fitness and sport",
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium club page with green fees, lessons, visitor questions and contact.",
-    "version": "ce2269e6a9",
+    "version": "65f4e62e48",
     "tags": [
       "golf",
       "club",
@@ -485,12 +485,12 @@
   },
   {
     "id": "hair-studio",
-    "name": "Vale Hair Studio",
+    "name": "Vale Hair Salon",
     "category": "Health and beauty",
     "starter": true,
     "style": "bento",
     "description": "A friendly salon page with a clear price list, the stylist story and online booking.",
-    "version": "3a37655687",
+    "version": "f9ca3138c3",
     "tags": [
       "salon",
       "hair",
@@ -507,12 +507,12 @@
   },
   {
     "id": "family-dental",
-    "name": "Brightside Dental",
+    "name": "Brightside Dental Clinic",
     "category": "Health and beauty",
     "starter": true,
     "style": "scandi",
     "description": "A calm clinic page with treatments and prices, a first-visit timeline and clear contact details.",
-    "version": "e99631f3e8",
+    "version": "53c77a189f",
     "tags": [
       "dentist",
       "dental",
@@ -529,12 +529,12 @@
   },
   {
     "id": "local-electrician",
-    "name": "Spark & Wire",
+    "name": "Spark & Wire Electricians",
     "category": "Services",
     "starter": true,
     "style": "trust",
     "description": "A straight-talking trades page: common jobs with prices, how a call-out works and a big call button.",
-    "version": "08f03c5837",
+    "version": "a68e21faff",
     "tags": [
       "electrician",
       "plumber",
@@ -552,12 +552,12 @@
   },
   {
     "id": "bookkeeper",
-    "name": "Ledger & Co",
+    "name": "Ledger & Co Bookkeeping",
     "category": "Services",
     "starter": true,
     "style": "swiss",
     "description": "A precise, trustworthy page for an accountant: monthly plans, how switching works and a contact form.",
-    "version": "85aded1019",
+    "version": "0b75d995a5",
     "tags": [
       "accountant",
       "bookkeeping",
@@ -575,12 +575,12 @@
   },
   {
     "id": "dinner-restaurant",
-    "name": "Ember",
+    "name": "Ember Restaurant",
     "category": "Food, shops and stays",
     "starter": true,
     "style": "darkphoto",
     "description": "A moody restaurant page with a short menu, photos of the room and table booking.",
-    "version": "63acb46aff",
+    "version": "92ae71a7c4",
     "tags": [
       "restaurant",
       "bistro",
@@ -598,12 +598,12 @@
   },
   {
     "id": "seaside-villa",
-    "name": "Casa Lumen",
+    "name": "Casa Lumen Holiday Villa",
     "category": "Food, shops and stays",
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium holiday rental page with the house, the rooms, guest questions and direct booking.",
-    "version": "bb23c3e252",
+    "version": "2b455fdadb",
     "tags": [
       "villa",
       "holiday",
@@ -621,12 +621,12 @@
   },
   {
     "id": "wedding-photos",
-    "name": "Light & Vow",
+    "name": "Light & Vow Wedding Photography",
     "category": "Portfolio and personal",
     "starter": true,
     "style": "gallery",
     "description": "A quiet portfolio for a photographer: big images, simple packages and an enquiry form.",
-    "version": "f7034869ed",
+    "version": "674d7fc0ca",
     "tags": [
       "photographer",
       "wedding",
@@ -643,12 +643,12 @@
   },
   {
     "id": "interior-studio",
-    "name": "Studio Nord",
+    "name": "Studio Nord Interior Design",
     "category": "Portfolio and personal",
     "starter": true,
     "style": "magazine",
     "description": "An editorial page for a designer: big headline, a studio story, services and how a project runs.",
-    "version": "ba00e365cd",
+    "version": "d6e71ad320",
     "tags": [
       "interior",
       "designer",
@@ -666,12 +666,12 @@
   },
   {
     "id": "maths-tutor",
-    "name": "Maths with Mia",
+    "name": "Maths Tutoring with Mia",
     "category": "Education and community",
     "starter": true,
     "style": "product",
     "description": "A clear tutor page with lesson plans, how lessons work, parent questions and a booking button.",
-    "version": "4ee9605638",
+    "version": "c2c5a6858e",
     "tags": [
       "tutor",
       "teacher",
@@ -689,12 +689,12 @@
   },
   {
     "id": "food-bank",
-    "name": "Common Table",
+    "name": "Common Table Food Bank",
     "category": "Education and community",
     "starter": true,
     "style": "colorblock",
     "description": "A warm, bold page for a community group: what you do, how to help, and how to get food or give it.",
-    "version": "36b9b3a0de",
+    "version": "c0f1a723ce",
     "tags": [
       "nonprofit",
       "charity",
@@ -713,12 +713,12 @@
   },
   {
     "id": "workshop-day",
-    "name": "Make Day",
+    "name": "Small Business Workshop Day",
     "category": "Launches and events",
     "starter": true,
     "style": "bigtype",
     "description": "A loud event page with the programme, what to expect and a ticket button.",
-    "version": "09bf209dc2",
+    "version": "e9784e8bdb",
     "tags": [
       "event",
       "workshop",
@@ -736,12 +736,12 @@
   },
   {
     "id": "app-launch",
-    "name": "Planwell",
+    "name": "Planwell Planner App",
     "category": "Launches and events",
     "starter": true,
     "style": "bento",
     "description": "A modern launch page for an app or online product: what it does, pricing and a sign-up button.",
-    "version": "a96ac67dc8",
+    "version": "d9069baee8",
     "tags": [
       "app",
       "saas",
@@ -759,12 +759,12 @@
   },
   {
     "id": "home-renovation",
-    "name": "North & Beam",
+    "name": "North & Beam Renovations",
     "category": "Services",
     "starter": true,
     "style": "trust",
     "description": "A renovation company page: kitchens, bathrooms and whole homes, a four-step process and a site-visit request.",
-    "version": "c62023f0c8",
+    "version": "5b8d99df2c",
     "tags": [
       "renovation",
       "builder",
@@ -782,12 +782,12 @@
   },
   {
     "id": "strategy-consultant",
-    "name": "Mara Ellis",
+    "name": "Mara Ellis Strategy Consulting",
     "category": "Services",
     "starter": true,
     "style": "scandi",
     "description": "A one-person consultancy page: who it helps, three ways to work together and a calm way to get in touch.",
-    "version": "0de1e639ac",
+    "version": "faad6cf5b6",
     "tags": [
       "consultant",
       "coach",
@@ -804,12 +804,12 @@
   },
   {
     "id": "property-advisor",
-    "name": "Avery Cole",
+    "name": "Avery Cole Real Estate",
     "category": "Services",
     "starter": true,
     "style": "luxeserif",
     "description": "A property advisor page with homes for sale, buying and selling help and a private first conversation.",
-    "version": "7b83bda803",
+    "version": "3d75c7b560",
     "tags": [
       "realtor",
       "real estate",
@@ -826,12 +826,12 @@
   },
   {
     "id": "skincare-shop",
-    "name": "Wildwell",
+    "name": "Wildwell Natural Skincare",
     "category": "Health and beauty",
     "starter": true,
     "style": "softpastel",
     "description": "A small-batch skincare shop: routines by skin need, three products with prices, ingredients in plain words.",
-    "version": "5c231cf3a4",
+    "version": "06c11536ab",
     "tags": [
       "skincare",
       "shop",
@@ -848,12 +848,12 @@
   },
   {
     "id": "personal-coach",
-    "name": "Jordan Reed",
+    "name": "Jordan Reed Personal Training",
     "category": "Fitness and sport",
     "starter": true,
     "style": "energy",
     "description": "A personal trainer page: who it is for, three ways to train, a simple process and a free intro call.",
-    "version": "9549280178",
+    "version": "2c5065fbc9",
     "tags": [
       "personal trainer",
       "coach",
@@ -870,12 +870,12 @@
   },
   {
     "id": "group-fitness",
-    "name": "Pulse Room",
+    "name": "Pulse Room Fitness Studio",
     "category": "Fitness and sport",
     "starter": true,
     "style": "bigtype",
     "description": "A loud, friendly group fitness studio: this week’s classes, three kinds of class, first-visit help and a 7-day offer.",
-    "version": "c478404617",
+    "version": "8c56e6b573",
     "tags": [
       "fitness",
       "studio",
@@ -893,12 +893,12 @@
   },
   {
     "id": "dance-school",
-    "name": "Common Ground",
+    "name": "Common Ground Dance School",
     "category": "Fitness and sport",
     "starter": true,
     "style": "retro70",
     "description": "An independent dance school for children, teens and adults: classes by age, a readable schedule, fees and parent questions.",
-    "version": "060e677bd3",
+    "version": "a3a9475f32",
     "tags": [
       "dance",
       "ballet",
@@ -915,12 +915,12 @@
   },
   {
     "id": "event-venue",
-    "name": "Stillhouse Estate",
+    "name": "Stillhouse Wedding & Event Venue",
     "category": "Food, shops and stays",
     "starter": true,
     "style": "magazine",
     "description": "A private estate for weddings: the spaces, clear packages, how the day runs and a date check.",
-    "version": "9baf6bf237",
+    "version": "2ddba59f86",
     "tags": [
       "wedding",
       "venue",
@@ -937,12 +937,12 @@
   },
   {
     "id": "farm-box",
-    "name": "Greenfield Farm",
+    "name": "Greenfield Farm Shop",
     "category": "Food, shops and stays",
     "starter": true,
     "style": "colorblock",
     "description": "A farm selling direct: what is ready this week, how ordering and Saturday pickup work, and the farm story.",
-    "version": "f07ef2bd57",
+    "version": "f0a1306573",
     "tags": [
       "farm",
       "vegetables",
@@ -959,12 +959,12 @@
   },
   {
     "id": "aquarium-shop",
-    "name": "Blue Current",
+    "name": "Blue Current Aquarium Shop",
     "category": "Food, shops and stays",
     "starter": true,
     "style": "product",
     "description": "A neighbourhood aquarium shop: first tanks, aquascaping and tank care, example packages and opening hours.",
-    "version": "f553d6eb11",
+    "version": "d59cede626",
     "tags": [
       "aquarium",
       "fish",
@@ -981,12 +981,12 @@
   },
   {
     "id": "resume",
-    "name": "Sam Novak",
+    "name": "Sam Novak, Operations Manager",
     "category": "Portfolio and personal",
     "starter": true,
     "style": "swiss",
     "description": "A clean one-page CV: role and location, experience timeline, skills, selected work and a contact call.",
-    "version": "f215002d79",
+    "version": "f6c942eb51",
     "tags": [
       "resume",
       "cv",
@@ -1003,12 +1003,12 @@
   },
   {
     "id": "cooking-course",
-    "name": "Plant Based Kitchen",
+    "name": "Plant Based Cooking Course",
     "category": "Education and community",
     "starter": true,
     "style": "softpastel",
     "description": "An online course page: what you will learn, six modules, the teacher, the price and questions.",
-    "version": "ae8bdf36a7",
+    "version": "09dd048444",
     "tags": [
       "online course",
       "cooking",
@@ -1025,12 +1025,12 @@
   },
   {
     "id": "class-page",
-    "name": "Bluebird Class",
+    "name": "Bluebird Primary Class",
     "category": "Education and community",
     "starter": true,
     "style": "craft",
     "description": "A primary class page for families: this week’s learning, dates, routines, resources and how to ask a question.",
-    "version": "48816ff610",
+    "version": "5ed94f1c67",
     "tags": [
       "school",
       "class",
@@ -1047,12 +1047,12 @@
   },
   {
     "id": "teacher-portfolio",
-    "name": "Elena Maren",
+    "name": "Elena Maren, Humanities Teacher",
     "category": "Education and community",
     "starter": true,
     "style": "magazine",
     "description": "A teacher’s portfolio: teaching approach, three units of work, experience and a contact call.",
-    "version": "147a832673",
+    "version": "f2259402b2",
     "tags": [
       "teacher",
       "portfolio",
@@ -1069,12 +1069,12 @@
   },
   {
     "id": "corner-bakery",
-    "name": "Crumb & Co",
+    "name": "Crumb & Co Bakery & Café",
     "category": "Food, shops and stays",
     "starter": true,
     "style": "craft",
     "description": "A warm café and bakery page with a menu and prices, the baker’s story, photos and opening hours.",
-    "version": "ca94469ea5",
+    "version": "ddd36557a6",
     "tags": [
       "cafe",
       "bakery",
@@ -1097,7 +1097,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A tidy cleaning service page: what is included, clear prices, how booking works and a quote button.",
-    "version": "31fb0c7a6a",
+    "version": "9a922704f8",
     "tags": [
       "cleaning",
       "cleaner",
@@ -1115,12 +1115,12 @@
   },
   {
     "id": "plumber-handyman",
-    "name": "Pipe & Fix",
+    "name": "Pipe & Fix Plumbing",
     "category": "Services",
     "starter": true,
     "style": "colorblock",
     "description": "A bold trades page for a plumber or handyman: common jobs with prices, emergency call-outs and a big call button.",
-    "version": "af3eaa248a",
+    "version": "8e26c03054",
     "tags": [
       "plumber",
       "handyman",
@@ -1139,12 +1139,12 @@
   },
   {
     "id": "law-office",
-    "name": "Hart Legal",
+    "name": "Hart Law Office",
     "category": "Services",
     "starter": true,
     "style": "luxeserif",
     "description": "A calm, trustworthy page for a lawyer or notary: practice areas, how a first meeting works and clear fees.",
-    "version": "dd48428d36",
+    "version": "ceb484f03a",
     "tags": [
       "lawyer",
       "law",
@@ -1162,12 +1162,12 @@
   },
   {
     "id": "car-garage",
-    "name": "Northside Garage",
+    "name": "Northside Car Repair",
     "category": "Services",
     "starter": true,
     "style": "energy",
     "description": "A strong, practical garage page: services with prices, how booking a repair works and a big call button.",
-    "version": "5f7492406e",
+    "version": "38bc09ce23",
     "tags": [
       "garage",
       "mechanic",
@@ -1185,12 +1185,12 @@
   },
   {
     "id": "pet-clinic",
-    "name": "Paws & Whiskers",
+    "name": "Paws & Whiskers Vet & Grooming",
     "category": "Health and beauty",
     "starter": true,
     "style": "softpastel",
     "description": "A friendly vet and grooming page: check-ups and grooming prices, the team, and easy booking.",
-    "version": "529e5e851f",
+    "version": "93ef6c1907",
     "tags": [
       "vet",
       "veterinarian",
@@ -1209,12 +1209,12 @@
   },
   {
     "id": "physio-studio",
-    "name": "Move Well Physio",
+    "name": "Move Well Physiotherapy",
     "category": "Health and beauty",
     "starter": true,
     "style": "calmnature",
     "description": "A calm page for a physiotherapist or massage therapist: treatments and prices, the first visit and online booking.",
-    "version": "f9c0aa722b",
+    "version": "a81f43b182",
     "tags": [
       "physio",
       "physiotherapy",
@@ -1233,12 +1233,12 @@
   },
   {
     "id": "nail-salon",
-    "name": "Polish Room",
+    "name": "Polish Room Nail Salon",
     "category": "Health and beauty",
     "starter": true,
     "style": "bento",
     "description": "A pretty nail and beauty salon page: a clear price list, the salon story and online booking.",
-    "version": "b4735335b4",
+    "version": "662b43f5f7",
     "tags": [
       "nails",
       "manicure",
@@ -1257,12 +1257,12 @@
   },
   {
     "id": "community-church",
-    "name": "Hillside Community",
+    "name": "Hillside Community Church",
     "category": "Education and community",
     "starter": true,
     "style": "magazine",
     "description": "A welcoming page for a church or community group: weekly gatherings, ways to help, a newcomer FAQ and where to find you.",
-    "version": "8c7c0df6a5",
+    "version": "81fb529aba",
     "tags": [
       "church",
       "community",
@@ -1281,12 +1281,12 @@
   },
   {
     "id": "club-open-day",
-    "name": "Riverside Sports Club",
+    "name": "Riverside Sports Club Open Day",
     "category": "Launches and events",
     "starter": true,
     "style": "retro70",
     "description": "A cheerful event page for a school or club open day: what to try, the day’s programme, practical info and sign-up.",
-    "version": "4bb7ad3d8f",
+    "version": "c11854bcd8",
     "tags": [
       "school",
       "club",
@@ -1305,12 +1305,12 @@
   },
   {
     "id": "zumba-party",
-    "name": "Fiesta Fit",
+    "name": "Fiesta Zumba Classes",
     "category": "Fitness and sport",
     "starter": true,
     "style": "bigtype",
     "description": "A bright, joyful Zumba page: class types, a weekly timetable, the instructor, what to bring and ticket-style prices.",
-    "version": "997535fcd7",
+    "version": "4fab7a23b5",
     "tags": [
       "zumba",
       "dance fitness",
@@ -1328,12 +1328,12 @@
   },
   {
     "id": "salsa-nights",
-    "name": "Noche Salsa",
+    "name": "Noche Salsa School",
     "category": "Fitness and sport",
     "starter": true,
     "style": "darkphoto",
     "description": "A dark, glamorous salsa school page: the next class as a ticket, levels as a path, the week, social nights and prices.",
-    "version": "07d39d12cd",
+    "version": "1eae6eabea",
     "tags": [
       "salsa",
       "bachata",
@@ -1351,12 +1351,12 @@
   },
   {
     "id": "little-ballet",
-    "name": "Little Pliés",
+    "name": "Little Pliés Ballet School",
     "category": "Education and community",
     "starter": true,
     "style": "softpastel",
     "description": "A soft, playful ballet school page for parents: age groups, the first term, the teacher, what to bring and a free trial class.",
-    "version": "463807f3d3",
+    "version": "afb158bec8",
     "tags": [
       "ballet",
       "kids dance",
@@ -1374,12 +1374,12 @@
   },
   {
     "id": "hiphop-crew",
-    "name": "Block Beat",
+    "name": "Block Beat Hip-Hop Studio",
     "category": "Fitness and sport",
     "starter": true,
     "style": "energy",
     "description": "A loud, high-energy hip-hop studio page: stage hero with the next class, weekly classes, styles, crew photos and passes.",
-    "version": "7394cb67ab",
+    "version": "53cf2d6f30",
     "tags": [
       "hip hop",
       "street dance",
@@ -1397,12 +1397,12 @@
   },
   {
     "id": "tango-school",
-    "name": "Abrazo Tango",
+    "name": "Abrazo Tango School",
     "category": "Fitness and sport",
     "starter": true,
     "style": "magazine",
     "description": "An elegant, editorial tango page: a stage hero, the teaching couple, the beginners course, milonga nights and prices.",
-    "version": "2a8a18b142",
+    "version": "a97b0705a8",
     "tags": [
       "tango",
       "argentine tango",
@@ -1420,12 +1420,12 @@
   },
   {
     "id": "swing-club",
-    "name": "Hop & Swing",
+    "name": "Hop & Swing Dance Club",
     "category": "Fitness and sport",
     "starter": true,
     "style": "retro70",
     "description": "A retro, playful lindy hop page: taped photo hero, crossing ribbons, a course path, the week and party photos.",
-    "version": "eb979e7581",
+    "version": "e833515d52",
     "tags": [
       "swing",
       "lindy hop",
@@ -1443,12 +1443,12 @@
   },
   {
     "id": "pottery-studio",
-    "name": "Clay Hours",
+    "name": "Clay Hours Pottery Studio",
     "category": "Education and community",
     "starter": true,
     "style": "calmnature",
     "description": "A warm, earthy pottery studio page: taped photo hero, what you will make, workshop dates, the potter, a photo wall and prices.",
-    "version": "71d168eb2a",
+    "version": "62d87e24cd",
     "tags": [
       "pottery",
       "ceramics",
@@ -1467,12 +1467,12 @@
   },
   {
     "id": "paint-studio",
-    "name": "Wet Paint",
+    "name": "Wet Paint Art Classes",
     "category": "Education and community",
     "starter": true,
     "style": "craft",
     "description": "A colourful painting class page: arch hero, workshops you can book, how an evening works, the teacher and prices.",
-    "version": "48715c3ca6",
+    "version": "3b84936871",
     "tags": [
       "painting",
       "watercolour",
@@ -1490,12 +1490,12 @@
   },
   {
     "id": "photo-walks",
-    "name": "Field Notes Photo",
+    "name": "Field Notes Photography",
     "category": "Education and community",
     "starter": true,
     "style": "swiss",
     "description": "A crisp photography course page: stage hero with the next walk, courses, how a photo walk works, student photos and prices.",
-    "version": "4072a71898",
+    "version": "753fc6cf7e",
     "tags": [
       "photography",
       "camera",
@@ -1513,12 +1513,12 @@
   },
   {
     "id": "guitar-lessons",
-    "name": "First Chord",
+    "name": "First Chord Guitar Lessons",
     "category": "Education and community",
     "starter": true,
     "style": "scandi",
     "description": "A warm guitar lessons page: arch hero, a path from first chord to first song, lesson types, the teacher and simple prices.",
-    "version": "a920869b17",
+    "version": "65e9e87b01",
     "tags": [
       "guitar",
       "music lessons",
@@ -1536,12 +1536,12 @@
   },
   {
     "id": "sewing-school",
-    "name": "Loose Thread",
+    "name": "Loose Thread Sewing School",
     "category": "Education and community",
     "starter": true,
     "style": "bento",
     "description": "A friendly sewing school page: taped photo hero, projects you will make, class dates, what to bring, the teacher and prices.",
-    "version": "ec1179881f",
+    "version": "5f93afdaf1",
     "tags": [
       "sewing",
       "dressmaking",
@@ -1560,12 +1560,12 @@
   },
   {
     "id": "floristry-workshops",
-    "name": "Stem & Petal",
+    "name": "Stem & Petal Flower Workshops",
     "category": "Education and community",
     "starter": true,
     "style": "gallery",
     "description": "An elegant flower-arranging workshop page: taped photo hero, workshops you can book, a photo wall, the florist, dates and prices.",
-    "version": "f6f23873ee",
+    "version": "8053358e5c",
     "tags": [
       "florist",
       "floristry",

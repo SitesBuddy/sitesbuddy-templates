@@ -335,6 +335,10 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 /* Centred headings. */
 .sb-page:is([data-sb-style="luxeserif"],[data-sb-style="calmnature"],[data-sb-style="softpastel"],[data-sb-style="retro70"]) .sb-head:not(.sb-head-split):not(.sb-strip-head){text-align:center}
 .sb-page:is([data-sb-style="luxeserif"],[data-sb-style="calmnature"],[data-sb-style="softpastel"],[data-sb-style="retro70"]) .sb-head:not(.sb-head-split):not(.sb-strip-head) .sb-intro{margin-left:auto;margin-right:auto}
+/* Long business names on phones: smaller brand, tight lines. */
+@container (max-width:560px){.sb-page .sb-brand,.sb-page .sb-kn-brand{font-size:clamp(1rem,4.8cqi,1.3rem)!important;line-height:1.15!important;letter-spacing:0!important}}
+/* FAQ list sits centred under a centred heading. */
+.sb-page:is([data-sb-style="luxeserif"],[data-sb-style="calmnature"],[data-sb-style="softpastel"],[data-sb-style="retro70"]) .sb-acc{margin-left:auto;margin-right:auto}
 /* Colorblock tiles and bands use the strong surface colour: text in the page ground colour. */
 .sb-page[data-sb-style="colorblock"] .sb-rcards>.sb-wrap>:is(.sb-head,.sb-note),.sb-page[data-sb-style="colorblock"] .sb-rcards>.sb-wrap>.sb-head :is(.sb-kicker,.sb-intro),.sb-page[data-sb-style="colorblock"] .sb-menu :is(.sb-kicker,.sb-mn-row b){color:var(--bg)}
 @media (prefers-reduced-motion:reduce){.sb-nb li,.sb-sb-ph>img,.sb-mas img,.sb-cc-t{transition:none}}

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Elena Maren</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Elena Maren, Humanities Teacher</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="sb-fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:wght@300;400;500;600;700;800&family=Hanken+Grotesk:wght@300;400;500;600;700;800&display=swap"><style>html,body{margin:0}
 .sb-page{container-type:inline-size;background:var(--bg);color:var(--ink);font-family:var(--fb),system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
 .sb-page *{box-sizing:border-box;min-width:0}
@@ -584,6 +584,10 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 /* Centred headings. */
 .sb-page:is([data-sb-style="luxeserif"],[data-sb-style="calmnature"],[data-sb-style="softpastel"],[data-sb-style="retro70"]) .sb-head:not(.sb-head-split):not(.sb-strip-head){text-align:center}
 .sb-page:is([data-sb-style="luxeserif"],[data-sb-style="calmnature"],[data-sb-style="softpastel"],[data-sb-style="retro70"]) .sb-head:not(.sb-head-split):not(.sb-strip-head) .sb-intro{margin-left:auto;margin-right:auto}
+/* Long business names on phones: smaller brand, tight lines. */
+@container (max-width:560px){.sb-page .sb-brand,.sb-page .sb-kn-brand{font-size:clamp(1rem,4.8cqi,1.3rem)!important;line-height:1.15!important;letter-spacing:0!important}}
+/* FAQ list sits centred under a centred heading. */
+.sb-page:is([data-sb-style="luxeserif"],[data-sb-style="calmnature"],[data-sb-style="softpastel"],[data-sb-style="retro70"]) .sb-acc{margin-left:auto;margin-right:auto}
 /* Colorblock tiles and bands use the strong surface colour: text in the page ground colour. */
 .sb-page[data-sb-style="colorblock"] .sb-rcards>.sb-wrap>:is(.sb-head,.sb-note),.sb-page[data-sb-style="colorblock"] .sb-rcards>.sb-wrap>.sb-head :is(.sb-kicker,.sb-intro),.sb-page[data-sb-style="colorblock"] .sb-menu :is(.sb-kicker,.sb-mn-row b){color:var(--bg)}
 @media (prefers-reduced-motion:reduce){.sb-nb li,.sb-sb-ph>img,.sb-mas img,.sb-cc-t{transition:none}}
