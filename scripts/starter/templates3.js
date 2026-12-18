@@ -71,7 +71,7 @@
         { block: 'hero-fullbleed', c: { title: 'Move when the home feels right.', lead: 'Buying or selling a home changes a lot at once. Avery keeps the search, the negotiations and the details moving.', cta: { label: 'Talk through your move' }, cta2: { label: 'See current homes', href: '#gallery' }, photo: 'luxury-realtor--1', alt: 'Modern house by a pool at dusk' } },
         { block: 'about-quote', w: 'narrow', c: { id: 'about', kicker: 'A steady point of view', quote: 'A home should fit the life around it. I know the streets, the agents and the small details that never make it into a listing.', by: 'Avery Cole, property advisor' } },
         { block: 'svc-altrows', w: 'wide', c: { id: 'gallery', kicker: 'Selected homes', title: 'A few homes worth seeing.', items: [
-          { photo: 'luxury-realtor--2', alt: 'Bright living room with tall windows', name: 'Canal House, Jordaan', desc: '4 bedrooms · 286 m². A canal house with original ceilings, a garden room and space to work from home.', price: '€3,950,000', link: 'Ask for a viewing' },
+          { photo: 'luxury-realtor--2', alt: 'Bright living room with tall windows', name: 'Canal House, Jordaan', desc: '4 bedrooms · 286 m². A canal house with original ceilings, a garden room and space to work from home.', price: '$3,950,000', link: 'Ask for a viewing' },
           { photo: 'luxury-realtor--4', alt: 'Modern house in the dunes', name: 'Dune House, Bloemendaal', desc: '5 bedrooms · 318 m². Quiet, light and a short walk from the beach.', price: 'Price on request', link: 'Ask for details' },
         ] } },
         { block: 'about-values', c: { id: 'services', kicker: 'Support for the decision ahead', title: 'Help when the stakes are personal.', items: [
@@ -93,7 +93,7 @@
       prompt: 'Primary outcome: sell the 3-step routine or a single product.',
       sections: [
         nav('Wildwell', L, 'Shop the ritual'),
-        { block: 'hero-split', c: { kicker: 'Mixed by hand · made for everyday skin', title: 'Three good products. One calmer routine.', lead: 'Gentle skin care in small batches, with ingredients you can pronounce and a routine you can keep.', cta: { label: 'Shop the 3-step ritual', href: '#shop' }, cta2: { label: 'Help me choose', href: '#services' }, note: 'Free delivery over €45 · 30-day returns · made in Utrecht', photo: 'handmade-skincare-shop--1', alt: 'Face oil bottle and cream jar on stone' } },
+        { block: 'hero-split', c: { kicker: 'Mixed by hand · made for everyday skin', title: 'Three good products. One calmer routine.', lead: 'Gentle skin care in small batches, with ingredients you can pronounce and a routine you can keep.', cta: { label: 'Shop the 3-step ritual', href: '#shop' }, cta2: { label: 'Help me choose', href: '#services' }, note: 'Free delivery over $45 · 30-day returns · made in Utrecht', photo: 'handmade-skincare-shop--1', alt: 'Face oil bottle and cream jar on stone' } },
         { block: 'marquee', c: { words: ['Small batches', 'Fragrance free', 'Full ingredient lists', 'Made in Utrecht'] } },
         { block: 'svc-checklist', w: 'narrow', c: { id: 'services', kicker: 'Start with what your skin is asking for', title: 'Choose by need, not by a ten-step list.', items: [
           { name: 'Dry and tight', desc: 'Comfort skin after cleansing and hold on to moisture through the day.' },
@@ -101,10 +101,10 @@
           { name: 'Dull and uneven', desc: 'Bring back softness and glow without a bathroom full of bottles.' },
         ] } },
         { block: 'svc-bento', c: { id: 'shop', kicker: 'The everyday shelf', title: 'Buy the ritual or start with one bottle.', items: [
-          { name: 'The full ritual', desc: 'Balm, oil and cream, made in batches of 60.', price: '€76', photo: 'handmade-skincare-shop--2', alt: 'Three Wildwell products on linen' },
-          { name: 'Soft Start Cleansing Balm', desc: 'Oat oil and calendula · 80 ml', price: '€24' },
-          { name: 'Still Water Face Oil', desc: 'Jojoba, squalane and bisabolol · 30 ml', price: '€32' },
-          { name: 'Cloud Rest Cream', desc: 'Oat, ceramides and glycerin · 50 ml', price: '€29' },
+          { name: 'The full ritual', desc: 'Balm, oil and cream, made in batches of 60.', price: '$76', photo: 'handmade-skincare-shop--2', alt: 'Three Wildwell products on linen' },
+          { name: 'Soft Start Cleansing Balm', desc: 'Oat oil and calendula · 80 ml', price: '$24' },
+          { name: 'Still Water Face Oil', desc: 'Jojoba, squalane and bisabolol · 30 ml', price: '$32' },
+          { name: 'Cloud Rest Cream', desc: 'Oat, ceramides and glycerin · 50 ml', price: '$29' },
         ] } },
         { block: 'about-values', w: 'inset', c: { id: 'about', kicker: 'Inside each jar', title: 'Full formulas, plain language.', intro: 'We print every ingredient and explain why it is there. Fragrance stays out.', items: [
           { name: 'Colloidal oat', text: 'Helps ease the dry, itchy feeling.' }, { name: 'Jojoba', text: 'A light oil for softness without a heavy finish.' },
@@ -148,7 +148,7 @@
       prompt: 'Primary outcome: get newcomers to start the 7-day trial.',
       sections: [
         nav('Pulse Room', L, 'Book your first class'),
-        { block: 'hero-bigtype', c: { title: 'Move loud. Feel good.', lead: 'Dance, strength and conditioning classes for people who want more energy, not another intimidating gym.', cta: { label: 'Try 7 days for €19' }, cta2: { label: 'See this week', href: '#schedule' }, photo: 'group-fitness-studio--1', alt: 'Group dance class in a wooden studio' } },
+        { block: 'hero-bigtype', c: { title: 'Move loud. Feel good.', lead: 'Dance, strength and conditioning classes for people who want more energy, not another intimidating gym.', cta: { label: 'Try 7 days for $19' }, cta2: { label: 'See this week', href: '#schedule' }, photo: 'group-fitness-studio--1', alt: 'Group dance class in a wooden studio' } },
         { block: 'marquee', c: { words: ['First class friendly', 'Clear intensity levels', 'No long contracts', 'Five minutes from Central Station'] } },
         { block: 'svc-menu', w: 'inset', c: { id: 'schedule', kicker: 'This week', title: 'Pick a time that works.', intro: 'Every class shows the pace before you book. New here? Start with Feel-Good Dance or Strength Basics.', groups: [
           { name: 'Weekdays', items: [{ name: '07:15 Wake-Up Strength', desc: '45 min · Maya · medium', price: 'Book' }, { name: '12:10 Lunch Break HIIT', desc: '35 min · Leo · high', price: 'Book' }] },
@@ -165,11 +165,11 @@
         ] } },
         { block: 'faq-split', c: { id: 'faq', kicker: 'Good to know', title: 'First-class questions.', cta: { label: 'Ask us' }, items: [
           { q: 'Do I need to be fit to start?', a: 'No. Tell the instructor it is your first class and they will help you find a useful pace.' },
-          { q: 'What does it cost?', a: 'Drop-in €14, 5-class pack €59, monthly from €54.' },
+          { q: 'What does it cost?', a: 'Drop-in $14, 5-class pack $59, monthly from $54.' },
           { q: 'What if I need to cancel?', a: 'Cancel up to four hours before class and the credit returns.' },
           { q: 'Is the studio accessible?', a: 'The entrance, main studio and an accessible changing room are step-free.' },
         ] } },
-        { block: 'cta-giant', c: { title: 'Seven days to find your favourites.', cta: { label: 'Start my week · €19' }, info: 'As many classes as you like for one week. No automatic renewal.' } },
+        { block: 'cta-giant', c: { title: 'Seven days to find your favourites.', cta: { label: 'Start my week · $19' }, info: 'As many classes as you like for one week. No automatic renewal.' } },
         { block: 'footer-columns', c: { brand: 'Pulse Room', text: 'Group fitness without the pressure.', links: L, cols: [{ title: 'Find us', lines: ['Wibautstraat 84', 'Amsterdam'] }, { title: 'Open', lines: ['Weekdays 6:45 – 21:30', 'Weekends 8:30 – 15:00'] }], small: '© Pulse Room' } },
       ] });
   }
@@ -190,7 +190,7 @@
         { block: 'svc-menu', c: { id: 'schedule', kicker: 'Sample weekday', title: 'A schedule families can read.', intro: 'Every class shows the age, level, teacher and length.', groups: [
           { name: 'Afternoon', items: [{ name: '15:45 Creative Movement', desc: 'Ages 4–5 · Mara · 40 min', price: 'Trial' }, { name: '16:35 Ballet Foundations', desc: 'Ages 7–9 · Elise · 55 min', price: 'Trial' }] },
           { name: 'Evening', items: [{ name: '17:40 Teen Contemporary', desc: 'Ages 12–15 · Noor · 70 min', price: 'Trial' }, { name: '19:15 Adult Beginner Ballet', desc: '16+ · Elise · 75 min', price: 'Trial' }] },
-        ], foot: 'Monthly fees: 40-minute class €49, 55-minute €59, 70–75 minute €69. Registration €25. First trial class free.' } },
+        ], foot: 'Monthly fees: 40-minute class $49, 55-minute $59, 70–75 minute $69. Registration $25. First trial class free.' } },
         { block: 'about-twocol', w: 'wide', c: { id: 'about', kicker: 'Our school', title: 'Serious teaching. Human-sized rooms.', paras: ['Common Ground is an independent school where technique matters and every dancer is known.', 'Classes stay small enough for useful feedback, without turning childhood into a competition.'], sign: 'The Common Ground teachers' } },
         { block: 'proc-timeline', w: 'narrow', c: { id: 'season', kicker: 'The season', title: 'Know the year before you commit.', steps: [
           { when: '7 September', name: 'Autumn term begins', text: 'Trial classes run all week.' }, { when: '19 October', name: 'Half-term break', text: 'No classes for one week.' },
@@ -224,9 +224,9 @@
           { name: 'Lantern Court', desc: 'Drinks, late-night pizza, or a wet-weather ceremony.', price: '180 standing' },
         ] } },
         { block: 'svc-packages', w: 'inset', c: { id: 'packages', kicker: 'Clear starting points', title: 'Know what is included before the tour.', intro: 'Every package includes exclusive use, tables and chairs, a venue host, ceremony setup and the morning-after breakfast.', items: [
-          { name: 'Small wedding', price: 'from €6,400', desc: 'Up to 48 guests.', points: ['Garden and courtyard', 'Dinner in the library room', 'Six guest rooms'], cta: 'Ask about it' },
-          { name: 'Full weekend', price: 'from €14,800', desc: 'Friday welcome to Sunday breakfast.', points: ['All ceremony and reception spaces', '18 guest rooms for two nights', 'Three planning meetings'], cta: 'Check your date', main: true },
-          { name: 'One day', price: 'from €8,900', desc: 'Estate access 11:00 – 01:00.', points: ['One ceremony space', 'Reception furniture for 100', 'Planning call'], cta: 'Ask about it' },
+          { name: 'Small wedding', price: 'from $6,400', desc: 'Up to 48 guests.', points: ['Garden and courtyard', 'Dinner in the library room', 'Six guest rooms'], cta: 'Ask about it' },
+          { name: 'Full weekend', price: 'from $14,800', desc: 'Friday welcome to Sunday breakfast.', points: ['All ceremony and reception spaces', '18 guest rooms for two nights', 'Three planning meetings'], cta: 'Check your date', main: true },
+          { name: 'One day', price: 'from $8,900', desc: 'Estate access 11:00 – 01:00.', points: ['One ceremony space', 'Reception furniture for 100', 'Planning call'], cta: 'Ask about it' },
         ] } },
         { block: 'proc-timeline', c: { id: 'process', kicker: 'A day at Stillhouse', title: 'Room to stay in the moment.', steps: [
           { when: '15:30', name: 'Garden ceremony', text: 'Guests walk from their rooms and sit under the plane trees.' }, { when: '17:00', name: 'Courtyard drinks', text: 'Local wine, small plates and time for portraits.' },
@@ -246,8 +246,8 @@
         { block: 'hero-bigtype', c: { title: 'Farm-fresh food, straight to your table.', lead: 'Order direct from our farm and pick up your seasonal box every Saturday morning.', cta: { label: 'Order this week’s box' }, cta2: { label: 'See what is growing', href: '#services' } } },
         { block: 'marquee', c: { words: ['Picked the day before', 'Saturday pickup', 'No subscription', 'Cash or card at the gate'] } },
         { block: 'svc-menu', c: { id: 'services', kicker: 'This week', title: 'What is ready in the fields', intro: 'Picked yesterday or on the morning of pickup.', groups: [
-          { name: 'Vegetables', items: [{ name: 'Mixed salad greens', desc: 'Butterhead, rocket, red leaf · 200 g', price: '€3.50' }, { name: 'Baby carrots', desc: 'Young and sweet · 500 g bunch', price: '€2.80' }, { name: 'Spring onions', desc: 'Per bunch', price: '€1.80' }] },
-          { name: 'From the farm', items: [{ name: 'Free-range eggs', desc: 'Half-dozen, six per customer', price: '€4.20' }, { name: 'Fresh herbs bundle', desc: 'Basil, parsley and chives', price: '€2.50' }, { name: 'New season garlic', desc: '3 heads', price: '€3.00' }] },
+          { name: 'Vegetables', items: [{ name: 'Mixed salad greens', desc: 'Butterhead, rocket, red leaf · 200 g', price: '$3.50' }, { name: 'Baby carrots', desc: 'Young and sweet · 500 g bunch', price: '$2.80' }, { name: 'Spring onions', desc: 'Per bunch', price: '$1.80' }] },
+          { name: 'From the farm', items: [{ name: 'Free-range eggs', desc: 'Half-dozen, six per customer', price: '$4.20' }, { name: 'Fresh herbs bundle', desc: 'Basil, parsley and chives', price: '$2.50' }, { name: 'New season garlic', desc: '3 heads', price: '$3.00' }] },
         ] } },
         { block: 'proc-cards', w: 'wide', c: { id: 'process', kicker: 'Simple process', title: 'How to get your order', steps: [
           { name: 'Order by Thursday night', text: 'Send your order before midnight Thursday. Later orders go to the next week.' },
@@ -276,9 +276,9 @@
         ] } },
         { block: 'about-letter', w: 'wide', c: { id: 'about', kicker: 'A better way to begin', title: 'We do not just sell fish. We build healthy little worlds.', paras: ['Every tank is a living system. We help you slow down, cycle it properly, and choose species that can thrive together.', 'Bring your idea, leave with a clear plan, then add life slowly.'], sign: 'The Blue Current team', photo: 'aquarium-store--2', alt: 'Aquarium shop wall with planted tanks' } },
         { block: 'svc-packages', c: { id: 'packages', kicker: 'Popular ways to start', title: 'A simple path into the hobby.', items: [
-          { name: 'Planted starter', price: 'from €149', desc: 'Most popular.', points: ['Tank, quiet filter and light', 'Substrate and easy plants', 'One-to-one setup lesson'], cta: 'Ask in store', main: true },
+          { name: 'Planted starter', price: 'from $149', desc: 'Most popular.', points: ['Tank, quiet filter and light', 'Substrate and easy plants', 'One-to-one setup lesson'], cta: 'Ask in store', main: true },
           { name: 'Weekly fish list', price: 'Thursdays', desc: 'In store.', points: ['Community fish', 'Shrimp and snails', 'Locally grown plants'], cta: 'See this week' },
-          { name: 'Tank care visit', price: 'from €45', desc: 'Local service.', points: ['Water change', 'Glass, filter and plant trim', 'Testing and care note'], cta: 'Book a visit' },
+          { name: 'Tank care visit', price: 'from $45', desc: 'Local service.', points: ['Water change', 'Glass, filter and plant trim', 'Testing and care note'], cta: 'Book a visit' },
         ] } },
         { block: 'contact-hours', c: { kicker: 'Visit Blue Current', title: 'Come in curious. Leave with a plan.', intro: 'Bring a water sample or a photo of your tank. Questions are welcome, even if you are not buying today.', address: '24 River Lane, your town', phone: '555 0146', email: 'hello@bluecurrent.shop', cta: { label: 'Ask about your tank' }, hours: [['Tuesday to Friday', '10:00 – 18:30'], ['Saturday', '9:00 – 17:00'], ['Sunday', '11:00 – 15:00']] } },
         { block: 'footer-columns', c: { brand: 'Blue Current', text: 'Independent aquarium shop.', links: L, cols: [{ title: 'Find us', lines: ['24 River Lane', 'Your town'] }, { title: 'Open', lines: ['Tue–Fri 10 – 18:30', 'Sat 9 – 17 · Sun 11 – 15'] }], small: '© Blue Current Aquarium' } },
@@ -346,7 +346,7 @@
           { q: 'Can I get a refund?', a: 'Yes, email within 30 days for a full refund.' },
           { q: 'What do I need?', a: 'A normal kitchen. Shopping lists come with each week.' },
         ] } },
-        { block: 'cta-boxed', c: { title: 'Join the February group · €149', lead: 'Video lessons, recipes and shopping lists, weekly live Q&A, lifetime access.', cta: { label: 'Enrol now' }, cta2: { label: 'Ask a question' }, info: '30-day money-back guarantee · hello@plantbasedkitchen.com' } },
+        { block: 'cta-boxed', c: { title: 'Join the February group · $149', lead: 'Video lessons, recipes and shopping lists, weekly live Q&A, lifetime access.', cta: { label: 'Enrol now' }, cta2: { label: 'Ask a question' }, info: '30-day money-back guarantee · hello@plantbasedkitchen.com' } },
         { block: 'footer-columns', c: { brand: 'Plant Based Kitchen', text: 'A six-week online cooking course.', links: L, cols: [{ title: 'Next group', lines: ['Starts 1 February', '6 weeks'] }, { title: 'Contact', lines: ['hello@plantbasedkitchen.com'] }], small: '© Plant Based Kitchen' } },
       ] });
   }
