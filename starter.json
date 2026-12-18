@@ -482,5 +482,279 @@
     "thumbnail": "starter/golf-club/preview.webp",
     "html": "starter/golf-club/index.html",
     "prompt": "starter/golf-club/prompt.md"
+  },
+  {
+    "id": "hair-studio",
+    "name": "Vale Hair Studio",
+    "category": "Health and beauty",
+    "starter": true,
+    "style": "bento",
+    "description": "A friendly salon page with a clear price list, the stylist story and online booking.",
+    "version": "ba39c7cb36",
+    "tags": [
+      "salon",
+      "hair",
+      "barber",
+      "beauty",
+      "stylist"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/hair-studio/preview.webp",
+    "html": "starter/hair-studio/index.html",
+    "prompt": "starter/hair-studio/prompt.md"
+  },
+  {
+    "id": "family-dental",
+    "name": "Brightside Dental",
+    "category": "Health and beauty",
+    "starter": true,
+    "style": "scandi",
+    "description": "A calm clinic page with treatments and prices, a first-visit timeline and clear contact details.",
+    "version": "2a99bc86ea",
+    "tags": [
+      "dentist",
+      "dental",
+      "clinic",
+      "health",
+      "family"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/family-dental/preview.webp",
+    "html": "starter/family-dental/index.html",
+    "prompt": "starter/family-dental/prompt.md"
+  },
+  {
+    "id": "local-electrician",
+    "name": "Spark & Wire",
+    "category": "Services",
+    "starter": true,
+    "style": "trust",
+    "description": "A straight-talking trades page: common jobs with prices, how a call-out works and a big call button.",
+    "version": "75cf925ed2",
+    "tags": [
+      "electrician",
+      "plumber",
+      "repair",
+      "trades",
+      "emergency",
+      "local"
+    ],
+    "goals": [
+      "calls"
+    ],
+    "thumbnail": "starter/local-electrician/preview.webp",
+    "html": "starter/local-electrician/index.html",
+    "prompt": "starter/local-electrician/prompt.md"
+  },
+  {
+    "id": "bookkeeper",
+    "name": "Ledger & Co",
+    "category": "Services",
+    "starter": true,
+    "style": "swiss",
+    "description": "A precise, trustworthy page for an accountant: monthly plans, how switching works and a contact form.",
+    "version": "c0266ccb1f",
+    "tags": [
+      "accountant",
+      "bookkeeping",
+      "tax",
+      "finance",
+      "consulting",
+      "law"
+    ],
+    "goals": [
+      "leads"
+    ],
+    "thumbnail": "starter/bookkeeper/preview.webp",
+    "html": "starter/bookkeeper/index.html",
+    "prompt": "starter/bookkeeper/prompt.md"
+  },
+  {
+    "id": "dinner-restaurant",
+    "name": "Ember",
+    "category": "Food, shops and stays",
+    "starter": true,
+    "style": "darkphoto",
+    "description": "A moody restaurant page with a short menu, photos of the room and table booking.",
+    "version": "8ebc5a6a5c",
+    "tags": [
+      "restaurant",
+      "bistro",
+      "bar",
+      "food",
+      "wine",
+      "dinner"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/dinner-restaurant/preview.webp",
+    "html": "starter/dinner-restaurant/index.html",
+    "prompt": "starter/dinner-restaurant/prompt.md"
+  },
+  {
+    "id": "seaside-villa",
+    "name": "Casa Lumen",
+    "category": "Food, shops and stays",
+    "starter": true,
+    "style": "luxeserif",
+    "description": "A quiet, premium holiday rental page with the house, the rooms, guest questions and direct booking.",
+    "version": "5f6d140189",
+    "tags": [
+      "villa",
+      "holiday",
+      "rental",
+      "apartment",
+      "hotel",
+      "stay"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/seaside-villa/preview.webp",
+    "html": "starter/seaside-villa/index.html",
+    "prompt": "starter/seaside-villa/prompt.md"
+  },
+  {
+    "id": "wedding-photos",
+    "name": "Light & Vow",
+    "category": "Portfolio and personal",
+    "starter": true,
+    "style": "gallery",
+    "description": "A quiet portfolio for a photographer: big images, simple packages and an enquiry form.",
+    "version": "8a894fc9b4",
+    "tags": [
+      "photographer",
+      "wedding",
+      "portfolio",
+      "artist",
+      "creative"
+    ],
+    "goals": [
+      "leads"
+    ],
+    "thumbnail": "starter/wedding-photos/preview.webp",
+    "html": "starter/wedding-photos/index.html",
+    "prompt": "starter/wedding-photos/prompt.md"
+  },
+  {
+    "id": "interior-studio",
+    "name": "Studio Nord",
+    "category": "Portfolio and personal",
+    "starter": true,
+    "style": "magazine",
+    "description": "An editorial page for a designer: big headline, a studio story, services and how a project runs.",
+    "version": "2a86815be2",
+    "tags": [
+      "interior",
+      "designer",
+      "architect",
+      "portfolio",
+      "studio",
+      "home"
+    ],
+    "goals": [
+      "leads"
+    ],
+    "thumbnail": "starter/interior-studio/preview.webp",
+    "html": "starter/interior-studio/index.html",
+    "prompt": "starter/interior-studio/prompt.md"
+  },
+  {
+    "id": "maths-tutor",
+    "name": "Maths with Mia",
+    "category": "Education and community",
+    "starter": true,
+    "style": "product",
+    "description": "A clear tutor page with lesson plans, how lessons work, parent questions and a booking button.",
+    "version": "75635098d2",
+    "tags": [
+      "tutor",
+      "teacher",
+      "lessons",
+      "school",
+      "course",
+      "coaching"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/maths-tutor/preview.webp",
+    "html": "starter/maths-tutor/index.html",
+    "prompt": "starter/maths-tutor/prompt.md"
+  },
+  {
+    "id": "food-bank",
+    "name": "Common Table",
+    "category": "Education and community",
+    "starter": true,
+    "style": "colorblock",
+    "description": "A warm, bold page for a community group: what you do, how to help, and how to get food or give it.",
+    "version": "4bf8b29542",
+    "tags": [
+      "nonprofit",
+      "charity",
+      "community",
+      "volunteer",
+      "association",
+      "club"
+    ],
+    "goals": [
+      "donations",
+      "volunteers"
+    ],
+    "thumbnail": "starter/food-bank/preview.webp",
+    "html": "starter/food-bank/index.html",
+    "prompt": "starter/food-bank/prompt.md"
+  },
+  {
+    "id": "workshop-day",
+    "name": "Make Day",
+    "category": "Launches and events",
+    "starter": true,
+    "style": "bigtype",
+    "description": "A loud event page with the programme, what to expect and a ticket button.",
+    "version": "e5fdd6fe0e",
+    "tags": [
+      "event",
+      "workshop",
+      "conference",
+      "meetup",
+      "festival",
+      "class"
+    ],
+    "goals": [
+      "tickets"
+    ],
+    "thumbnail": "starter/workshop-day/preview.webp",
+    "html": "starter/workshop-day/index.html",
+    "prompt": "starter/workshop-day/prompt.md"
+  },
+  {
+    "id": "app-launch",
+    "name": "Planwell",
+    "category": "Launches and events",
+    "starter": true,
+    "style": "bento",
+    "description": "A modern launch page for an app or online product: what it does, pricing and a sign-up button.",
+    "version": "a46cddfe54",
+    "tags": [
+      "app",
+      "saas",
+      "startup",
+      "launch",
+      "product",
+      "software"
+    ],
+    "goals": [
+      "signups"
+    ],
+    "thumbnail": "starter/app-launch/preview.webp",
+    "html": "starter/app-launch/index.html",
+    "prompt": "starter/app-launch/prompt.md"
   }
 ]

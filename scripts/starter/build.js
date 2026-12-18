@@ -11,7 +11,7 @@ globalThis.SBAI_STYLE_DECK = SBAI_STYLE_DECK;
 require('./looks.js');
 const SBST = require('./blocks.js');
 const W = require('./wireframes.js');
-const T = [...W.build(SBAI_STYLE_DECK), ...require('./templates.js')];
+const T = [...W.build(SBAI_STYLE_DECK), ...require('./templates.js'), ...require('./templates2.js')];
 
 const photos = {};
 for (const f of fs.readdirSync(path.join(here, 'photos'))) {

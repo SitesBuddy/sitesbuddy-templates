@@ -8,7 +8,9 @@ AI Builder can switch the look (16 styles), colours (3 per style) and fonts
 - `blocks.js`: the HTML blocks and their CSS.
 - `looks.js`: copy of the extension's `js/starter-looks.js` (keep in sync).
 - `style-deck.js`: copy of the extension's `js/prompts/style-deck.js` (keep in sync).
-- `photos/`: Pexels photos as WebP (credits in PHOTO-CREDITS-pexels.txt).
+- `photos/`: Pexels photos as WebP (credits in PHOTO-CREDITS-pexels.txt). Files named
+  `<old-template>--N.webp` are the photos already baked into that existing template, reused.
+- `templates2.js`: the second batch of example pages (12, about two per Library category).
 
 Build: `node scripts/starter/build.js` (writes `starter/<id>/` and `starter.json`),
 make `preview.webp` (480x600, top of the page), then run
