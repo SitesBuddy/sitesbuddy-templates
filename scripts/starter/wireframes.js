@@ -30,9 +30,9 @@
   const CTA = { label: 'Book now' };
   const CTA2 = { label: 'See services', href: '#services' };
   const SVC3 = [
-    { name: 'Your first service', desc: 'Say what is included and who it suits, in one or two lines.', price: 'From €00' },
-    { name: 'Your second service', desc: 'Keep it plain. Visitors scan, so lead with what they get.', price: 'From €00' },
-    { name: 'Your third service', desc: 'Add a price or a "from" price, so people can decide faster.', price: 'From €00' },
+    { name: 'Your first service', desc: 'Say what is included and who it suits, in one or two lines.', price: 'From $00' },
+    { name: 'Your second service', desc: 'Keep it plain. Visitors scan, so lead with what they get.', price: 'From $00' },
+    { name: 'Your third service', desc: 'Add a price or a "from" price, so people can decide faster.', price: 'From $00' },
   ];
   const FAQ = [
     { q: 'A question people ask before they book?', a: 'Answer it in one or two sentences. Real questions from your customers work best.' },
@@ -51,17 +51,17 @@
     'marquee': () => ({ words: ['Your first service', 'Your second service', 'A third service', 'Book today'] }),
     'svc-cards': () => ({ id: 'services', kicker: 'Services', title: 'What you can book', intro: 'Three things you are best at. Each with a photo, a short line and a price.', items: SVC3.map((x) => ({ ...x, photo: PH, alt: 'Photo of this service' })) }),
     'svc-pricelist': () => ({ id: 'services', kicker: 'Services', title: 'What you can book', intro: 'A clear price list. Group it if you offer many things.', groups: [
-      { name: 'First group', items: SVC3.map((x) => ({ name: x.name, desc: x.desc, price: '€00' })) },
-      { name: 'Second group', items: [{ name: 'Another service', desc: 'One short line about it.', price: '€00' }, { name: 'One more service', desc: 'One short line about it.', price: '€00' }, { name: 'A bigger package', desc: 'Say what makes it worth more.', price: '€00' }] },
+      { name: 'First group', items: SVC3.map((x) => ({ name: x.name, desc: x.desc, price: '$00' })) },
+      { name: 'Second group', items: [{ name: 'Another service', desc: 'One short line about it.', price: '$00' }, { name: 'One more service', desc: 'One short line about it.', price: '$00' }, { name: 'A bigger package', desc: 'Say what makes it worth more.', price: '$00' }] },
     ], foot: 'Add a note about discounts, cards or what is included.' }),
     'svc-packages': () => ({ id: 'services', kicker: 'Plans', title: 'Pick what fits you', intro: 'Two or three clear choices. Mark the one most people pick.', items: [
-      { name: 'Basic', price: '€00', per: '/ month', desc: 'For people who want to try it.', points: ['What is included', 'Another thing included', 'One more thing'], cta: 'Choose Basic' },
-      { name: 'Popular', price: '€00', per: '/ month', desc: 'The one most people pick.', points: ['Everything in Basic', 'What makes it better', 'Another extra'], cta: 'Choose Popular', main: true },
-      { name: 'Full', price: '€00', per: '/ month', desc: 'For people who want it all.', points: ['Everything in Popular', 'The biggest extra', 'Personal help'], cta: 'Choose Full' },
+      { name: 'Basic', price: '$00', per: '/ month', desc: 'For people who want to try it.', points: ['What is included', 'Another thing included', 'One more thing'], cta: 'Choose Basic' },
+      { name: 'Popular', price: '$00', per: '/ month', desc: 'The one most people pick.', points: ['Everything in Basic', 'What makes it better', 'Another extra'], cta: 'Choose Popular', main: true },
+      { name: 'Full', price: '$00', per: '/ month', desc: 'For people who want it all.', points: ['Everything in Popular', 'The biggest extra', 'Personal help'], cta: 'Choose Full' },
     ], foot: 'Say if there is a trial, a joining fee or a way to cancel.' }),
     'svc-altrows': () => ({ id: 'services', kicker: 'Services', title: 'What you can book', items: [
-      { photo: PH, alt: 'Photo of the first service', name: 'Your main service', desc: 'Two or three sentences about it: what happens, how long it takes and who it is for.', price: 'From €00', link: 'Ask about it' },
-      { photo: PH, alt: 'Photo of the second service', name: 'Your second service', desc: 'Two or three sentences about it. Real details beat big words.', price: 'From €00', link: 'Ask about it' },
+      { photo: PH, alt: 'Photo of the first service', name: 'Your main service', desc: 'Two or three sentences about it: what happens, how long it takes and who it is for.', price: 'From $00', link: 'Ask about it' },
+      { photo: PH, alt: 'Photo of the second service', name: 'Your second service', desc: 'Two or three sentences about it. Real details beat big words.', price: 'From $00', link: 'Ask about it' },
     ] }),
     'about-letter': () => ({ id: 'about', kicker: 'About', title: 'Who is behind it', paras: ['Tell your story in a few sentences: why you started, what you care about and what makes you different.', 'Then say what a visitor can expect when they come to you for the first time.'], sign: 'Your name, owner', photo: PH, alt: 'Photo of the owner or the team' }),
     'about-quote': () => ({ id: 'about', kicker: 'About', quote: 'One sentence that says what you believe in, or why people choose you. Write it the way you would say it out loud.', by: 'Your name, owner' }),
@@ -77,10 +77,10 @@
     'contact-band': () => ({ title: 'Ready when you are.', lead: 'One sentence that invites people to book, call or visit.', cta: CTA, cta2: { label: 'Call us' }, address: 'Street and number, town', phone: '+00 000 000 000', hours: 'Mon–Fri 9–18' }),
     'contact-photo': () => ({ kicker: 'Contact', title: 'Come and see us', intro: 'One line about where you are and how to get there.', address: 'Street and number, town', phone: '+00 000 000 000', email: 'hello@yourbusiness.com', hours: [['Monday to Friday', '9:00 – 18:00'], ['Saturday', '9:00 – 13:00']], cta: CTA, photo: PH, alt: 'Photo of your place' }),
     'trust-strip': () => ({ items: ['A short promise', 'Another reason to trust you', 'How fast you reply', 'Where you work'] }),
-    'svc-numbered': () => ({ id: 'services', kicker: 'Services', title: 'What you can book', intro: 'A numbered list reads fast. Lead with what people ask for most.', items: [...SVC3, { name: 'Your fourth service', desc: 'Add or remove rows to match what you offer.', price: 'From €00' }] }),
+    'svc-numbered': () => ({ id: 'services', kicker: 'Services', title: 'What you can book', intro: 'A numbered list reads fast. Lead with what people ask for most.', items: [...SVC3, { name: 'Your fourth service', desc: 'Add or remove rows to match what you offer.', price: 'From $00' }] }),
     'svc-bento': () => ({ id: 'services', kicker: 'Services', title: 'What you can book', items: [
-      { name: 'Your main service', desc: 'The thing most people come for, with a photo behind it.', price: 'From €00', photo: PH, alt: 'Photo of the main service' },
-      { name: 'Your second service', desc: 'One or two lines about it.', price: 'From €00' },
+      { name: 'Your main service', desc: 'The thing most people come for, with a photo behind it.', price: 'From $00', photo: PH, alt: 'Photo of the main service' },
+      { name: 'Your second service', desc: 'One or two lines about it.', price: 'From $00' },
       { name: 'Third service', desc: 'Short and clear.' },
       { name: 'Fourth service', desc: 'Short and clear.' },
     ] }),
@@ -89,8 +89,8 @@
       { name: 'Your third service', desc: 'What it is and who it helps.' }, { name: 'Your fourth service', desc: 'What it is and who it helps.' },
     ] }),
     'svc-menu': () => ({ id: 'services', kicker: 'Menu', title: 'What we make', intro: 'Name, one short line, price. Group it the way people order.', groups: [
-      { name: 'First group', items: [{ name: 'Something you make', desc: 'One short line about it.', price: '€0' }, { name: 'Another favourite', desc: 'One short line about it.', price: '€0' }, { name: 'A third thing', price: '€0' }] },
-      { name: 'Second group', items: [{ name: 'Something you make', desc: 'One short line about it.', price: '€0' }, { name: 'Another favourite', price: '€0' }, { name: 'A bigger one to share', desc: 'Say how many it serves.', price: '€00' }] },
+      { name: 'First group', items: [{ name: 'Something you make', desc: 'One short line about it.', price: '$0' }, { name: 'Another favourite', desc: 'One short line about it.', price: '$0' }, { name: 'A third thing', price: '$0' }] },
+      { name: 'Second group', items: [{ name: 'Something you make', desc: 'One short line about it.', price: '$0' }, { name: 'Another favourite', price: '$0' }, { name: 'A bigger one to share', desc: 'Say how many it serves.', price: '$00' }] },
     ], foot: 'Add a note about allergies, seasons or ordering ahead.' }),
     'about-twocol': () => ({ id: 'about', kicker: 'About', title: 'One sentence that says who you are and why you do this.', paras: ['Tell your story in a few sentences: why you started, what you care about and what makes you different.', 'Then say what a visitor can expect when they come to you for the first time.'], sign: 'Your name, owner' }),
     'about-wide': () => ({ id: 'about', kicker: 'About', title: 'Who is behind it', paras: ['Tell your story in a few sentences: why you started and what you care about.', 'Say what a first visit is like.'], sign: 'Your name, owner', photo: PH, alt: 'Photo of your place or team' }),
