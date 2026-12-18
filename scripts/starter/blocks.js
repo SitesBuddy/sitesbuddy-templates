@@ -1,0 +1,248 @@
+/* SitesBuddy Starter Templates: block engine (build-time only, see build.js).
+   Every block is plain HTML driven by CSS variables, so one template can take
+   any style, palette and font pair. render(template, look) returns the page. */
+(function (root) {
+  'use strict';
+
+  const L = root.sbaiLookVars ? root : require('./looks.js');
+
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const img = (src, alt, cls = '') => `<img class="${cls}" src="${src}" alt="${esc(alt)}" loading="lazy">`;
+  const btn = (b, ghost) => b ? `<a class="sb-btn${ghost ? ' sb-ghost' : ''}" href="${esc(b.href || '#contact')}">${esc(b.label)}</a>` : '';
+  const head = (c) => `${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h2 class="sb-h2">${esc(c.title)}</h2>${c.intro ? `<p class="sb-intro">${esc(c.intro)}</p>` : ''}`;
+  const sec = (id, cls, inner, extra = '') => `<section id="${id}" class="sb-section ${cls}"${extra}><div class="sb-wrap">${inner}</div></section>`;
+
+  const BLOCKS = {
+    nav: (c) => `<header class="sb-nav"><div class="sb-wrap sb-nav-in"><a class="sb-brand" href="#top">${esc(c.brand)}</a><nav class="sb-links">${c.links.map((l) => `<a href="#${l.id}">${esc(l.label)}</a>`).join('')}</nav>${btn(c.cta)}</div></header>`,
+
+    'hero-circle': (c, P) => sec('top', 'sb-hero sb-hero-circle', `<div class="sb-hc-text"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div>${c.note ? `<p class="sb-note">${esc(c.note)}</p>` : ''}</div>
+<div class="sb-hc-art"><svg class="sb-hc-ring" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="sbRing" d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"/></defs><text><textPath href="#sbRing">${esc(c.ring)}</textPath></text></svg>${img(P[c.photo], c.alt, 'sb-hc-photo')}</div>`),
+
+    'hero-fullbleed': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-full"><div class="sb-hf-bg">${img(P[c.photo], c.alt)}</div><div class="sb-wrap sb-hf-in"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></section>`,
+
+    'hero-sideband': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-side"><div class="sb-hs-band"><div><p class="sb-kicker">${esc(c.kicker)}</p><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></div><div class="sb-hs-photo">${img(P[c.photo], c.alt)}</div></section>`,
+
+    'svc-pricelist': (c) => sec(c.id || 'services', 'sb-pricelist', `<div class="sb-head">${head(c)}</div><div class="sb-pl-groups">${c.groups.map((g) => `<div class="sb-pl-group"><h3 class="sb-h3">${esc(g.name)}</h3>${g.items.map((i) => `<div class="sb-pl-item"><div><p class="sb-pl-name">${esc(i.name)}</p><p class="sb-pl-desc">${esc(i.desc)}</p></div><p class="sb-pl-price">${esc(i.price)}</p></div>`).join('')}</div>`).join('')}</div>${c.foot ? `<p class="sb-note">${esc(c.foot)}</p>` : ''}`),
+
+    'svc-packages': (c) => sec(c.id || 'services', 'sb-packages', `<div class="sb-head">${head(c)}</div><div class="sb-pk-grid">${c.items.map((p) => `<div class="sb-pk${p.main ? ' sb-pk-main' : ''}"><h3 class="sb-h3">${esc(p.name)}</h3><p class="sb-pk-price">${esc(p.price)}<span>${esc(p.per || '')}</span></p><p class="sb-pk-desc">${esc(p.desc)}</p><ul>${p.points.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${btn({ label: p.cta || 'Start here' }, !p.main)}</div>`).join('')}</div>${c.foot ? `<p class="sb-note">${esc(c.foot)}</p>` : ''}`),
+
+    'svc-altrows': (c, P) => sec(c.id || 'services', 'sb-altrows', `<div class="sb-head">${head(c)}</div>${c.items.map((r) => `<div class="sb-ar">${img(P[r.photo], r.alt, 'sb-ar-photo')}<div class="sb-ar-text"><h3 class="sb-h3">${esc(r.name)}</h3><p>${esc(r.desc)}</p>${r.price ? `<p class="sb-ar-price">${esc(r.price)}</p>` : ''}${r.link ? `<a class="sb-link" href="#contact">${esc(r.link)}</a>` : ''}</div></div>`).join('')}`),
+
+    'about-letter': (c, P) => sec(c.id || 'about', 'sb-letter', `${img(P[c.photo], c.alt, 'sb-lt-photo')}<div class="sb-lt-text">${head(c)}${c.paras.map((p) => `<p>${esc(p)}</p>`).join('')}<p class="sb-sign">${esc(c.sign)}</p></div>`),
+
+    'about-quote': (c) => sec(c.id || 'about', 'sb-quote', `<p class="sb-kicker">${esc(c.kicker)}</p><blockquote class="sb-bigquote">${esc(c.quote)}</blockquote><p class="sb-qby">${esc(c.by)}</p>`),
+
+    'about-band': (c) => sec(c.id || 'about', 'sb-band', `<h2 class="sb-band-h">${esc(c.title)}</h2><div class="sb-facts">${c.facts.map((f) => `<div><p class="sb-fact-big">${esc(f.big)}</p><p>${esc(f.text)}</p></div>`).join('')}</div>`),
+
+    'proc-row': (c) => sec(c.id || 'process', 'sb-steps', `<div class="sb-head">${head(c)}</div><ol class="sb-st-row">${c.steps.map((s) => `<li><span class="sb-dot" aria-hidden="true"></span><h3 class="sb-h3">${esc(s.name)}</h3><p>${esc(s.text)}</p></li>`).join('')}</ol>`),
+
+    'proc-timeline': (c) => sec(c.id || 'process', 'sb-timeline', `<div class="sb-tl-side">${head(c)}</div><ol class="sb-tl">${c.steps.map((s) => `<li><p class="sb-tl-when">${esc(s.when)}</p><h3 class="sb-h3">${esc(s.name)}</h3><p>${esc(s.text)}</p></li>`).join('')}</ol>`),
+
+    'gal-strip': (c, P) => sec(c.id || 'gallery', 'sb-strip', `<div class="sb-head sb-head-row">${head(c)}</div><div class="sb-strip-row" tabindex="0" aria-label="${esc(c.title)}">${c.photos.map((p) => `<figure>${img(P[p.photo], p.alt)}<figcaption>${esc(p.cap)}</figcaption></figure>`).join('')}</div>`),
+
+    'rev-single': (c) => sec(c.id || 'reviews', 'sb-review', `<p class="sb-kicker">${esc(c.kicker)}</p><blockquote class="sb-rv-text">${esc(c.text)}</blockquote><p class="sb-qby">${esc(c.by)}</p>${c.note ? `<p class="sb-note">${esc(c.note)}</p>` : ''}`),
+
+    'faq-accordion': (c) => sec(c.id || 'faq', 'sb-faq', `<div class="sb-head">${head(c)}</div><div class="sb-acc">${c.items.map((q, i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(q.q)}</summary><p>${esc(q.a)}</p></details>`).join('')}</div>`),
+
+    'faq-split': (c) => sec(c.id || 'faq', 'sb-faqsplit', `<div class="sb-fs-side">${head(c)}${btn(c.cta)}</div><div class="sb-fs-list">${c.items.map((q) => `<div class="sb-fs-item"><h3 class="sb-h3">${esc(q.q)}</h3><p>${esc(q.a)}</p></div>`).join('')}</div>`),
+
+    'contact-hours': (c) => sec('contact', 'sb-contact sb-ch', `<div>${head(c)}<p class="sb-ch-line"><strong>${esc(c.address)}</strong></p><p class="sb-ch-line"><a href="tel:${esc(c.phone.replace(/\s/g, ''))}">${esc(c.phone)}</a> · <a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p><div class="sb-row">${btn(c.cta)}</div></div><div class="sb-hours"><h3 class="sb-h3">${esc(c.hoursTitle || 'Opening hours')}</h3>${c.hours.map((h) => `<div class="sb-hr"><span>${esc(h[0])}</span><span>${esc(h[1])}</span></div>`).join('')}</div>`),
+
+    'contact-band': (c) => sec('contact', 'sb-contact sb-cb', `<h2 class="sb-band-h">${esc(c.title)}</h2><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div><p class="sb-cb-info">${esc(c.address)} · ${esc(c.phone)} · ${esc(c.hours)}</p>`),
+
+    'contact-photo': (c, P) => `<section id="contact" class="sb-section sb-contact sb-cp"><div class="sb-cp-bg">${img(P[c.photo], c.alt)}</div><div class="sb-wrap"><div class="sb-cp-card">${head(c)}<p class="sb-ch-line"><strong>${esc(c.address)}</strong></p><p class="sb-ch-line">${esc(c.phone)} · ${esc(c.email)}</p>${c.hours.map((h) => `<div class="sb-hr"><span>${esc(h[0])}</span><span>${esc(h[1])}</span></div>`).join('')}<div class="sb-row">${btn(c.cta)}</div></div></div></section>`,
+
+    footer: (c) => `<footer class="sb-footer"><div class="sb-wrap sb-ft-in"><div><p class="sb-brand">${esc(c.brand)}</p><p class="sb-ft-text">${esc(c.text)}</p></div><nav class="sb-ft-links">${c.links.map((l) => `<a href="#${l.id}">${esc(l.label)}</a>`).join('')}</nav><p class="sb-ft-text">${esc(c.small)}</p></div></footer>`,
+  };
+
+  const CSS = `
+.sb-page{container-type:inline-size;background:var(--bg);color:var(--ink);font-family:var(--fb),system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.sb-page *{box-sizing:border-box;min-width:0}
+.sb-page img{display:block;width:100%;height:100%;object-fit:cover}
+.sb-page a{color:inherit}
+.sb-page [hidden]{display:none!important}
+.sb-wrap{max-width:1200px;margin:0 auto;padding:0 clamp(18px,4cqi,40px)}
+.sb-section{padding:var(--pad) 0}
+.sb-h1,.sb-h2,.sb-h3,.sb-band-h,.sb-bigquote,.sb-brand,.sb-pk-price,.sb-fact-big,.sb-rv-text{font-family:var(--fh),Georgia,serif;font-weight:var(--hw);letter-spacing:var(--ls);text-transform:var(--tt);margin:0}
+.sb-h1{font-size:clamp(2.6rem,1rem + 6.2cqi,var(--hs));line-height:var(--lh1)}
+.sb-h2{font-size:clamp(2rem,1rem + 3.6cqi,calc(var(--hs) * .66));line-height:1.08}
+.sb-h3{font-size:1.2rem;line-height:1.25;letter-spacing:0;font-weight:max(500,var(--hw))}
+.sb-kicker{margin:0 0 14px;font-size:.95rem;font-weight:600;color:var(--accent)}
+.sb-intro,.sb-lead{color:var(--muted);font-size:1.12rem;max-width:56ch;margin:16px 0 0}
+.sb-note{color:var(--muted);font-size:.9rem;margin:18px 0 0}
+.sb-head{margin-bottom:clamp(32px,5cqi,56px)}
+.sb-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.sb-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:var(--rb);background:var(--accent);color:var(--accent-ink)!important;text-decoration:none;font-weight:600;border:var(--bbd);box-shadow:var(--bsh);transition:transform .15s}
+.sb-btn:hover{transform:translateY(-2px)}
+.sb-ghost{background:transparent;color:var(--ink)!important;border:1.5px solid currentColor;box-shadow:none}
+.sb-link{color:var(--accent)!important;font-weight:600;text-underline-offset:4px}
+.sb-nav{background:var(--bg);border-bottom:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
+.sb-nav-in{display:flex;align-items:center;gap:24px;min-height:76px}
+.sb-brand{font-size:1.3rem;text-decoration:none;text-transform:none;letter-spacing:-0.01em}
+.sb-links{display:flex;gap:22px;margin-left:auto;font-size:.95rem}
+.sb-links a{text-decoration:none;color:var(--muted)}
+.sb-links a:hover{color:var(--ink)}
+.sb-nav .sb-btn{min-height:42px;padding:0 18px}
+@container (max-width:760px){.sb-links{display:none}.sb-nav .sb-btn{margin-left:auto}}
+
+.sb-hero-circle .sb-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6cqi,80px);align-items:center}
+.sb-hc-art{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.sb-hc-photo{position:absolute;inset:13%;width:74%!important;height:74%!important;border-radius:50%}
+.sb-hc-ring{position:absolute;inset:0;width:100%;height:100%;animation:sbspin 28s linear infinite;fill:var(--ink);font-family:var(--fb);font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+@keyframes sbspin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.sb-hc-ring{animation:none}.sb-btn{transition:none}}
+@container (max-width:760px){.sb-hero-circle .sb-wrap{grid-template-columns:1fr}.sb-hc-art{max-width:380px}}
+
+.sb-hero-full{position:relative;padding:0;min-height:clamp(520px,62cqi,760px);display:flex;align-items:flex-end;color:#fff;isolation:isolate}
+.sb-hf-bg{position:absolute;inset:0;z-index:-1}
+.sb-hf-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.35) 55%,rgba(0,0,0,.15) 100%)}
+.sb-hf-in{width:100%;padding-top:120px;padding-bottom:clamp(48px,7cqi,88px)}
+.sb-hero-full .sb-h1{max-width:14ch;color:#fff}
+.sb-hero-full .sb-lead{color:rgba(255,255,255,.86)}
+.sb-hero-full .sb-ghost{color:#fff!important}
+
+.sb-hero-side{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);padding:0;min-height:clamp(520px,56cqi,720px)}
+.sb-hs-band{background:var(--inv-bg);color:var(--inv-ink);display:flex;align-items:center;padding:clamp(40px,6cqi,88px) clamp(24px,5cqi,72px)}
+.sb-hs-band .sb-lead{color:color-mix(in srgb,var(--inv-ink) 78%,transparent)}
+.sb-hs-band .sb-ghost{color:var(--inv-ink)!important}
+.sb-hs-band .sb-btn:not(.sb-ghost){background:var(--accent);color:var(--accent-ink)!important}
+.sb-hs-band .sb-kicker{color:color-mix(in srgb,var(--inv-ink) 70%,transparent)}
+@container (max-width:760px){.sb-hero-side{grid-template-columns:1fr}.sb-hs-photo{height:320px;order:-1}}
+
+.sb-pl-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 64px}
+.sb-pl-group .sb-h3{padding-bottom:12px;border-bottom:2px solid var(--ink);margin-bottom:4px}
+.sb-pl-item{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}
+.sb-pl-name{margin:0;font-weight:600}
+.sb-pl-desc{margin:4px 0 0;color:var(--muted);font-size:.95rem}
+.sb-pl-price{margin:0;font-weight:600;white-space:nowrap;color:var(--accent)}
+
+.sb-pk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.sb-pk{background:var(--surface);border-radius:var(--rc);border:var(--bd);box-shadow:var(--sh);padding:32px;display:flex;flex-direction:column}
+.sb-pk-main{background:var(--accent);color:var(--accent-ink)}
+.sb-pk.sb-pk-main .sb-pk-desc,.sb-pk.sb-pk-main li{color:color-mix(in srgb,var(--accent-ink) 80%,transparent)}
+.sb-pk-main .sb-btn{background:var(--accent-ink);color:var(--accent)!important}
+.sb-pk-price{font-size:clamp(2.6rem,1rem + 4cqi,3.6rem);line-height:1;margin:18px 0 6px}
+.sb-pk-price span{font-family:var(--fb);font-size:1rem;letter-spacing:0;text-transform:none;opacity:.7;margin-left:6px}
+.sb-pk-desc{color:var(--muted);margin:0 0 16px}
+.sb-pk ul{margin:0 0 28px;padding:0;list-style:none;flex:1}
+.sb-pk li{padding:8px 0;border-top:1px solid color-mix(in srgb,currentColor 15%,transparent);color:var(--muted)}
+.sb-pk .sb-btn{align-self:flex-start}
+
+.sb-ar{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,6cqi,88px);align-items:center;margin-top:clamp(40px,6cqi,80px)}
+.sb-ar:nth-of-type(even) .sb-ar-photo{order:2}
+.sb-ar-photo{aspect-ratio:4/3;border-radius:var(--ri)}
+.sb-ar-text p{color:var(--muted)}
+.sb-ar-price{font-family:var(--fh);font-size:1.6rem;color:var(--ink)!important;margin:20px 0}
+@container (max-width:760px){.sb-ar{grid-template-columns:1fr}.sb-ar:nth-of-type(even) .sb-ar-photo{order:0}.sb-ar-photo{aspect-ratio:4/3}}
+
+.sb-letter{background:var(--surface)}
+.sb-letter .sb-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,7cqi,96px);align-items:center}
+.sb-lt-photo{aspect-ratio:4/5;border-radius:var(--ri)}
+.sb-lt-text p{max-width:58ch}
+.sb-sign{font-family:var(--fh);font-size:1.5rem;margin-top:24px!important}
+@container (max-width:760px){.sb-letter .sb-wrap{grid-template-columns:1fr}.sb-lt-photo{aspect-ratio:4/3}}
+
+.sb-quote .sb-wrap{max-width:1000px;text-align:center}
+.sb-bigquote{font-size:clamp(1.9rem,1rem + 3.4cqi,3.4rem);line-height:1.2;margin:0}
+.sb-qby{margin:28px 0 0;color:var(--muted)}
+
+.sb-band{background:var(--accent);color:var(--accent-ink)}
+.sb-band-h{font-size:clamp(2.2rem,1rem + 4.6cqi,calc(var(--hs) * .8));line-height:1}
+.sb-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;margin-top:48px}
+.sb-facts div{border-top:2px solid currentColor;padding-top:18px}
+.sb-facts p{margin:8px 0 0}
+.sb-fact-big{font-size:2.2rem;line-height:1}
+
+.sb-st-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px;list-style:none;margin:0;padding:0;position:relative}
+.sb-st-row li{position:relative;padding-top:36px}
+.sb-st-row li::before{content:"";position:absolute;top:8px;left:0;right:-32px;height:1px;background:color-mix(in srgb,var(--ink) 20%,transparent)}
+.sb-st-row li:last-child::before{right:0}
+.sb-dot{position:absolute;top:0;left:0;width:17px;height:17px;border-radius:50%;background:var(--accent)}
+.sb-st-row p{color:var(--muted);margin:8px 0 0}
+
+.sb-timeline{background:var(--surface)}
+.sb-timeline .sb-wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6cqi,88px)}
+.sb-tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--accent)}
+.sb-tl li{padding:0 0 36px 28px;position:relative}
+.sb-tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;background:var(--accent)}
+.sb-tl-when{margin:0 0 4px;color:var(--accent);font-weight:600;font-size:.9rem}
+.sb-tl p{color:var(--muted)}
+@container (max-width:760px){.sb-timeline .sb-wrap{grid-template-columns:1fr}}
+
+.sb-strip-row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.sb-strip-row figure{flex:0 0 min(78%,420px);margin:0;scroll-snap-align:start}
+.sb-strip-row img{aspect-ratio:3/4;height:auto;border-radius:var(--ri)}
+.sb-strip-row figcaption{margin-top:10px;color:var(--muted);font-size:.92rem}
+
+.sb-review .sb-wrap{max-width:900px}
+.sb-rv-text{font-size:clamp(1.6rem,1rem + 2.4cqi,2.6rem);line-height:1.25;margin:0;border-left:4px solid var(--accent);padding-left:clamp(18px,3cqi,32px)}
+
+.sb-acc{max-width:820px;border-top:1px solid color-mix(in srgb,var(--ink) 16%,transparent)}
+.sb-acc details{border-bottom:1px solid color-mix(in srgb,var(--ink) 16%,transparent)}
+.sb-acc summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font-weight:600;font-size:1.08rem;position:relative}
+.sb-acc summary::-webkit-details-marker{display:none}
+.sb-acc summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:1.6rem;color:var(--accent);transition:transform .2s}
+.sb-acc details[open] summary::after{transform:rotate(45deg)}
+.sb-acc p{margin:0 0 22px;color:var(--muted);max-width:64ch}
+
+.sb-faqsplit .sb-wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6cqi,88px)}
+.sb-fs-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:36px 40px}
+.sb-fs-item p{color:var(--muted);margin:10px 0 0}
+@container (max-width:760px){.sb-faqsplit .sb-wrap{grid-template-columns:1fr}}
+
+.sb-ch .sb-wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6cqi,88px);align-items:start}
+.sb-ch-line{margin:14px 0 0}
+.sb-hours{background:var(--surface);border-radius:var(--rc);border:var(--bd);padding:28px}
+.sb-hours .sb-h3{margin-bottom:10px}
+.sb-hr{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.sb-hr:last-child{border-bottom:0}
+@container (max-width:760px){.sb-ch .sb-wrap{grid-template-columns:1fr}}
+
+.sb-cb{background:var(--accent);color:var(--accent-ink)}
+.sb-cb .sb-lead{color:color-mix(in srgb,var(--accent-ink) 80%,transparent)}
+.sb-cb .sb-btn:not(.sb-ghost){background:var(--accent-ink);color:var(--accent)!important}
+.sb-cb .sb-ghost{color:var(--accent-ink)!important}
+.sb-cb-info{margin:36px 0 0;font-weight:600}
+
+.sb-cp{position:relative;isolation:isolate}
+.sb-cp-bg{position:absolute;inset:0;z-index:-1}
+.sb-cp-card{background:var(--bg);max-width:520px;padding:clamp(28px,4cqi,48px);border-radius:var(--rc);border:var(--bd)}
+
+.sb-footer{background:var(--inv-bg);color:var(--inv-ink);padding:56px 0}
+.sb-ft-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;align-items:start}
+.sb-ft-text{color:color-mix(in srgb,var(--inv-ink) 70%,transparent);margin:10px 0 0;font-size:.95rem}
+.sb-ft-links{display:flex;flex-direction:column;gap:8px}
+.sb-ft-links a{text-decoration:none;color:color-mix(in srgb,var(--inv-ink) 80%,transparent)}
+
+/* Style accents */
+.sb-page[data-sb-style="energy"] .sb-hero-full{clip-path:polygon(0 0,100% 0,100% 92%,0 100%)}
+.sb-page[data-sb-style="energy"] .sb-band,.sb-page[data-sb-style="energy"] .sb-cb{clip-path:polygon(0 4%,100% 0,100% 96%,0 100%);padding:calc(var(--pad) + 30px) 0}
+.sb-page[data-sb-style="energy"] .sb-h3{text-transform:uppercase;font-family:var(--fh);font-weight:var(--hw);font-size:1.5rem;letter-spacing:.01em}
+.sb-page[data-sb-style="luxeserif"] .sb-btn{background:transparent;color:var(--ink)!important;border:1px solid currentColor}
+.sb-page[data-sb-style="luxeserif"] .sb-hs-band .sb-btn{color:var(--inv-ink)!important;background:transparent}
+.sb-page[data-sb-style="luxeserif"] .sb-h3{font-family:var(--fh);font-weight:500;font-size:1.6rem}
+.sb-page[data-sb-style="calmnature"] .sb-hours,.sb-page[data-sb-style="calmnature"] .sb-pk{border-radius:28px}
+.sb-page[data-sb-style="retro70"] .sb-hc-photo{border-radius:50%}
+`;
+
+  // look = { style (deck entry), palette, fonts: [head, body] }; photos = { key: dataURI }
+  function render(template, look, photos) {
+    const body = template.sections.map((s) => {
+      const fn = BLOCKS[s.block];
+      if (!fn) throw new Error('Unknown block ' + s.block);
+      return fn(s.c, photos);
+    }).join('\n');
+    const p = Math.max(0, look.style.palettes.indexOf(look.palette));
+    const f = Math.max(0, look.style.fonts.indexOf(look.fonts));
+    return `<main class="sb-page" data-sb-template="${template.id}" data-sb-style="${look.style.id}" data-sb-palette="${p}" data-sb-fonts="${f}" style="${L.sbaiLookVars(look.style, look.palette, look.fonts)}">\n${body}\n</main>`;
+  }
+
+  // Full HTML document, ready for a Google Sites full-page embed.
+  function renderDocument(template, look, photos) {
+    return `<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(template.name)}</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link id="sb-fonts" rel="stylesheet" href="${L.sbaiLookFontsUrl(look.fonts)}"><style>html,body{margin:0}${CSS}</style></head><body>\n${render(template, look, photos)}\n</body></html>`;
+  }
+
+  root.SBST = { BLOCKS, CSS, render, renderDocument };
+  if (typeof module !== 'undefined') module.exports = root.SBST;
+})(typeof globalThis !== 'undefined' ? globalThis : this);
