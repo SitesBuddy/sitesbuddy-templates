@@ -501,6 +501,12 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-page[data-sb-style="colorblock"] :is(.sb-sb-t:not(.sb-sb-2):not(.sb-sb-ph),.sb-pc li,.sb-fc>div,.sb-cc-t:not(.sb-cc-main)) :is(p,figcaption){color:color-mix(in srgb,var(--bg) 84%,transparent)}
 .sb-page[data-sb-style="colorblock"] .sb-menu{color:var(--bg)}
 .sb-page[data-sb-style="colorblock"] .sb-menu :is(.sb-mn-d,.sb-intro){color:color-mix(in srgb,var(--bg) 80%,transparent)}
+.sb-page[data-sb-style="colorblock"] .sb-menu .sb-note{color:color-mix(in srgb,var(--bg) 80%,transparent)}
+.sb-page[data-sb-style="colorblock"] .sb-fcenter{color:var(--bg)}
+.sb-page[data-sb-style="colorblock"] .sb-fcenter :is(.sb-brand,a){color:var(--bg)}
+.sb-page[data-sb-style="colorblock"] .sb-fcenter :is(.sb-fce-text,.sb-fce-small){color:color-mix(in srgb,var(--bg) 80%,transparent)}
+.sb-page[data-sb-style="colorblock"] :is(.sb-cd,.sb-hours,.sb-pk:not(.sb-pk-main),.sb-letter,.sb-timeline,.sb-bt-main,.sb-bt-tile:not(.sb-bt-accent),.sb-menu,.sb-fcenter,.sb-cc-t:not(.sb-cc-main)) .sb-btn.sb-ghost{color:inherit!important;border-color:currentColor}
+.sb-page[data-sb-style="luxeserif"] .sb-cbx .sb-btn.sb-ghost,.sb-page[data-sb-style="luxeserif"] :is(.sb-kp-f,.sb-pk-main,.sb-cb) .sb-btn{color:inherit!important;border-color:currentColor}
 .sb-au{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .sb-au-track{display:flex;width:max-content;animation:sbmarquee 48s linear infinite}
 .sb-au-track>div{display:flex;gap:16px;padding-right:16px}
@@ -690,6 +696,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-kst .sb-ghost{color:#fff!important;border-color:rgba(255,255,255,.8)}
 .sb-kst .sb-khl path{stroke:var(--accent)}
 [data-sb-palette="0"] .sb-kst .sb-khl path{stroke:currentColor;opacity:.6}
+[data-sb-style="colorblock"][data-sb-palette="0"] :is(.sb-k,.sb-knav,.sb-kfoot){--surface:#EFEFEF}
 .sb-kticket{position:relative;flex:none;width:250px;padding:20px 22px 20px 30px;border-radius:var(--rc);background:var(--surface);color:var(--ink);box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(2deg)}
 .sb-kticket::before{content:"";position:absolute;left:12px;top:14px;bottom:14px;border-left:2px dashed color-mix(in srgb,var(--ink) 25%,transparent)}
 .sb-kticket p{margin:0}
