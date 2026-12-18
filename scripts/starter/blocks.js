@@ -6,6 +6,9 @@
 
   const L = root.sbaiLookVars ? root : require('./looks.js');
 
+  // Hero headline: *word* = the one key word, with a drawn underline in the
+  // accent colour (Robert 2026-12-18: wireframes all use this pattern).
+  const hl = (t) => esc(t).replace(/\*([^*]+)\*([.,!?]?)/g, '<span class="sb-hl">$1$2<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14C50 4 130 4 196 11"/></svg></span>');
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const img = (src, alt, cls = '') => `<img class="${cls}" src="${src}" alt="${esc(alt)}" loading="lazy">`;
   const btn = (b, ghost) => b ? `<a class="sb-btn${ghost ? ' sb-ghost' : ''}" href="${esc(b.href || '#contact')}">${esc(b.label)}</a>` : '';
@@ -20,12 +23,12 @@
     // Desktop links + a phone menu (<details>, works without scripts).
     nav: (c) => { const links = c.links.map((l) => `<a href="#${l.id}">${esc(l.label)}</a>`).join(''); return `<header class="sb-nav"><div class="sb-wrap"><div class="sb-nav-in"><a class="sb-brand" href="#top">${esc(c.brand)}</a><nav class="sb-links" aria-label="Main">${links}</nav>${btn(c.cta)}<details class="sb-navmenu"><summary aria-label="Menu"><span></span></summary><nav class="sb-navmenu-panel" aria-label="Menu">${links}${btn(c.cta)}</nav></details></div></div></header>`; },
 
-    'hero-circle': (c, P) => sec('top', 'sb-hero sb-hero-circle', `<div class="sb-hc-text"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div>${c.note ? `<p class="sb-note">${esc(c.note)}</p>` : ''}</div>
+    'hero-circle': (c, P) => sec('top', 'sb-hero sb-hero-circle', `<div class="sb-hc-text"><h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div>${c.note ? `<p class="sb-note">${esc(c.note)}</p>` : ''}</div>
 <div class="sb-hc-art"><svg class="sb-hc-ring" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="sbRing" d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"/></defs><text><textPath href="#sbRing">${esc(c.ring)}</textPath></text></svg>${img(P[c.photo], c.alt, 'sb-hc-photo')}</div>`),
 
-    'hero-fullbleed': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-full"><div class="sb-hf-bg">${img(P[c.photo], c.alt)}</div><div class="sb-wrap sb-hf-in"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></section>`,
+    'hero-fullbleed': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-full"><div class="sb-hf-bg">${img(P[c.photo], c.alt)}</div><div class="sb-wrap sb-hf-in"><h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></section>`,
 
-    'hero-sideband': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-side"><div class="sb-hs-band"><div><p class="sb-kicker">${esc(c.kicker)}</p><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></div><div class="sb-hs-photo">${img(P[c.photo], c.alt)}</div></section>`,
+    'hero-sideband': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-side"><div class="sb-hs-band"><div><p class="sb-kicker">${esc(c.kicker)}</p><h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></div><div class="sb-hs-photo">${img(P[c.photo], c.alt)}</div></section>`,
 
     'svc-pricelist': (c) => sec(c.id || 'services', 'sb-pricelist', `<div class="sb-head">${head(c)}</div><div class="sb-pl-groups">${c.groups.map((g) => `<div class="sb-pl-group"><h3 class="sb-h3">${esc(g.name)}</h3>${g.items.map((i) => `<div class="sb-pl-item"><div><p class="sb-pl-name">${esc(i.name)}</p><p class="sb-pl-desc">${esc(i.desc)}</p></div><p class="sb-pl-price">${esc(i.price)}</p></div>`).join('')}</div>`).join('')}</div>${c.foot ? `<p class="sb-note">${esc(c.foot)}</p>` : ''}`),
 
@@ -60,19 +63,19 @@
     'contact-photo': (c, P) => `<section id="contact" class="sb-section sb-contact sb-cp"><div class="sb-cp-bg">${img(P[c.photo], c.alt)}</div><div class="sb-wrap"><div class="sb-cp-card">${head(c)}<p class="sb-ch-line"><strong>${esc(c.address)}</strong></p><p class="sb-ch-line">${esc(c.phone)} · ${esc(c.email)}</p>${c.hours.map((h) => `<div class="sb-hr"><span>${esc(h[0])}</span><span>${esc(h[1])}</span></div>`).join('')}<div class="sb-row">${btn(c.cta)}</div></div></div></section>`,
 
     // ── Heroes added for the style Starter Templates ──
-    'hero-split': (c, P) => sec('top', 'sb-hero sb-hero-split', `<div class="sb-hsp-text">${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div>${c.note ? `<p class="sb-note">${esc(c.note)}</p>` : ''}</div>${img(P[c.photo], c.alt, 'sb-hsp-photo')}`),
+    'hero-split': (c, P) => sec('top', 'sb-hero sb-hero-split', `<div class="sb-hsp-text">${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div>${c.note ? `<p class="sb-note">${esc(c.note)}</p>` : ''}</div>${img(P[c.photo], c.alt, 'sb-hsp-photo')}`),
 
-    'hero-bigtype': (c, P) => sec('top', 'sb-hero sb-hero-big', `<h1 class="sb-h1 sb-big-h">${esc(c.title)}</h1><div class="sb-big-row"><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div>${c.photo ? img(P[c.photo], c.alt, 'sb-big-photo') : ''}`),
+    'hero-bigtype': (c, P) => sec('top', 'sb-hero sb-hero-big', `<h1 class="sb-h1 sb-big-h">${hl(c.title)}</h1><div class="sb-big-row"><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div>${c.photo ? img(P[c.photo], c.alt, 'sb-big-photo') : ''}`),
 
-    'hero-centered': (c, P) => sec('top', 'sb-hero sb-hero-center', `${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div>${c.photo ? `<div class="sb-hcn-frame">${img(P[c.photo], c.alt)}</div>` : ''}`),
+    'hero-centered': (c, P) => sec('top', 'sb-hero sb-hero-center', `${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div>${c.photo ? `<div class="sb-hcn-frame">${img(P[c.photo], c.alt)}</div>` : ''}`),
 
-    'hero-bento': (c, P) => sec('top', 'sb-hero sb-hero-bento', `<div class="sb-bt-main"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div><div class="sb-bt-photo">${img(P[c.photo], c.alt)}${badge(c.badge)}</div>${c.tiles.map((t, i) => `<div class="sb-bt-tile${i === 0 ? ' sb-bt-accent' : ''}"><p class="sb-h3">${esc(t.name)}</p><p>${esc(t.text)}</p></div>`).join('')}`),
+    'hero-bento': (c, P) => sec('top', 'sb-hero sb-hero-bento', `<div class="sb-bt-main"><h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div><div class="sb-bt-photo">${img(P[c.photo], c.alt)}${badge(c.badge)}</div>${c.tiles.map((t, i) => `<div class="sb-bt-tile${i === 0 ? ' sb-bt-accent' : ''}"><p class="sb-h3">${esc(t.name)}</p><p>${esc(t.text)}</p></div>`).join('')}`),
 
-    'hero-collage': (c, P) => sec('top', 'sb-hero sb-hero-collage', `<div class="sb-cl-a">${img(P[c.photos[0]], c.alt)}</div><div class="sb-cl-text"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div><div class="sb-cl-b">${img(P[c.photos[1]], c.alt)}</div>${badge(c.badge)}<div class="sb-cl-c">${img(P[c.photos[2]], c.alt)}</div>`),
+    'hero-collage': (c, P) => sec('top', 'sb-hero sb-hero-collage', `<div class="sb-cl-a">${img(P[c.photos[0]], c.alt)}</div><div class="sb-cl-text"><h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div><div class="sb-cl-b">${img(P[c.photos[1]], c.alt)}</div>${badge(c.badge)}<div class="sb-cl-c">${img(P[c.photos[2]], c.alt)}</div>`),
 
-    'hero-mosaic': (c, P) => sec('top', 'sb-hero sb-hero-mosaic', `<div class="sb-ms-text"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}</div></div>${c.photos.map((k, i) => `<div class="sb-ms-p sb-ms-p${i + 1}">${img(P[k], c.alt)}</div>`).join('')}`),
+    'hero-mosaic': (c, P) => sec('top', 'sb-hero sb-hero-mosaic', `<div class="sb-ms-text"><h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}</div></div>${c.photos.map((k, i) => `<div class="sb-ms-p sb-ms-p${i + 1}">${img(P[k], c.alt)}</div>`).join('')}`),
 
-    'hero-slides': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-full sb-hero-slides"><div class="sb-hf-bg">${c.photos.map((k) => `<div class="sb-sl">${img(P[k], c.alt)}</div>`).join('')}</div><div class="sb-wrap sb-hf-in"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></section>`,
+    'hero-slides': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-full sb-hero-slides"><div class="sb-hf-bg">${c.photos.map((k) => `<div class="sb-sl">${img(P[k], c.alt)}</div>`).join('')}</div><div class="sb-wrap sb-hf-in"><h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></section>`,
 
     // ── More sections ──
     'marquee': (c) => { const row = c.words.map((w) => `<span>${esc(w)}</span><i aria-hidden="true">✦</i>`).join(''); return `<div class="sb-marquee" role="marquee" aria-label="${esc(c.words.join(', '))}"><div class="sb-mq-track" aria-hidden="true"><div>${row.repeat(3)}</div><div>${row.repeat(3)}</div></div></div>`; },
@@ -93,6 +96,10 @@
 .sb-section{padding:var(--pad) 0}
 .sb-h1,.sb-h2,.sb-h3,.sb-band-h,.sb-bigquote,.sb-brand,.sb-pk-price,.sb-fact-big,.sb-rv-text{font-family:var(--fh),Georgia,serif;font-weight:var(--hw);letter-spacing:var(--ls);text-transform:var(--tt);margin:0}
 .sb-h1{font-size:clamp(2.6rem,1rem + 6.2cqi,var(--hs));line-height:var(--lh1)}
+.sb-hl{position:relative;display:inline-block;white-space:nowrap;z-index:0}
+.sb-hl svg{position:absolute;left:-2%;bottom:-.06em;width:104%;height:.3em;z-index:-1;overflow:visible}
+.sb-hl path{fill:none;stroke:var(--accent);stroke-width:9;stroke-linecap:round;opacity:.9}
+[data-sb-palette="0"] .sb-hero-full .sb-hl path,[data-sb-palette="0"] .sb-hs-band .sb-hl path{stroke:currentColor;opacity:.6}
 .sb-h2{font-size:clamp(2rem,1rem + 3.6cqi,calc(var(--hs) * .66));line-height:1.08}
 .sb-h3{font-size:1.2rem;line-height:1.25;letter-spacing:0;font-weight:max(500,var(--hw))}
 .sb-kicker{margin:0 0 14px;font-size:.95rem;font-weight:600;color:var(--accent-text,var(--accent))}
