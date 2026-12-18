@@ -6,7 +6,7 @@
 (function (root) {
   'use strict';
   const T = [];
-  const CAT = 'Coaching and selling';
+  const CAT = 'Selling and events';
   const nav = (brand, links, cta, href) => ({ block: 'x-nav', c: { brand, links, cta: { label: cta, ...(href ? { href } : {}) } } });
   const faq = (title, help, kicker) => ({ block: 'x-faq', c: { id: 'faq', kicker: kicker || 'Questions', title, items: [], help } });
   const foot = (c) => ({ block: 'x-footer', c });

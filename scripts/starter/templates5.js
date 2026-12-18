@@ -14,7 +14,7 @@
   // ── Dance ──
   {
     const L = [{ id: 'classes', label: 'Classes' }, { id: 'timetable', label: 'Timetable' }, { id: 'about', label: 'Your instructor' }, { id: 'prices', label: 'Prices' }, { id: 'contact', label: 'Join' }];
-    T.push({ id: 'zumba-party', name: 'Fiesta Zumba Classes', category: 'Fitness and sport', niche: 'Zumba and dance fitness', style: 'bigtype', p: 1, f: 1, width: 'wide',
+    T.push({ id: 'zumba-party', name: 'Fiesta Zumba Classes', category: 'Health, beauty and fitness', niche: 'Zumba and dance fitness', style: 'bigtype', p: 1, f: 1, width: 'wide',
       description: 'A bright, joyful Zumba page: class types, a weekly timetable, the instructor, what to bring and ticket-style prices.', tags: ['zumba', 'dance fitness', 'aerobics', 'cardio', 'dance class', 'fitness'], goals: ['signups'],
       prompt: 'Primary outcome: get people to book their first Zumba class.',
       sections: [
@@ -61,7 +61,7 @@
   }
   {
     const L = [{ id: 'path', label: 'Levels' }, { id: 'timetable', label: 'Week' }, { id: 'gallery', label: 'Socials' }, { id: 'about', label: 'Teachers' }, { id: 'prices', label: 'Prices' }];
-    T.push({ id: 'salsa-nights', name: 'Noche Salsa School', category: 'Fitness and sport', niche: 'Salsa dance school', style: 'darkphoto', p: 2, f: 2, width: 'full',
+    T.push({ id: 'salsa-nights', name: 'Noche Salsa School', category: 'Health, beauty and fitness', niche: 'Salsa dance school', style: 'darkphoto', p: 2, f: 2, width: 'full',
       description: 'A dark, glamorous salsa school page: the next class as a ticket, levels as a path, the week, social nights and prices.', tags: ['salsa', 'bachata', 'latin dance', 'dance school', 'couples', 'social dance'], goals: ['signups'],
       prompt: 'Primary outcome: get beginners to join the next salsa course.',
       sections: [
@@ -143,7 +143,7 @@
   }
   {
     const L = [{ id: 'timetable', label: 'Classes' }, { id: 'classes', label: 'Styles' }, { id: 'gallery', label: 'Crew' }, { id: 'about', label: 'Coach' }, { id: 'prices', label: 'Prices' }];
-    T.push({ id: 'hiphop-crew', name: 'Block Beat Hip-Hop Studio', category: 'Fitness and sport', niche: 'Hip-hop dance studio', style: 'energy', p: 0, f: 0, width: 'full',
+    T.push({ id: 'hiphop-crew', name: 'Block Beat Hip-Hop Studio', category: 'Health, beauty and fitness', niche: 'Hip-hop dance studio', style: 'energy', p: 0, f: 0, width: 'full',
       description: 'A loud, high-energy hip-hop studio page: stage hero with the next class, weekly classes, styles, crew photos and passes.', tags: ['hip hop', 'street dance', 'breaking', 'dance studio', 'teens', 'choreography'], goals: ['signups'],
       prompt: 'Primary outcome: get teens and adults to book a first hip-hop class.',
       sections: [
@@ -180,7 +180,7 @@
   }
   {
     const L = [{ id: 'about', label: 'Teachers' }, { id: 'path', label: 'Course' }, { id: 'timetable', label: 'Milongas' }, { id: 'prices', label: 'Prices' }, { id: 'contact', label: 'Join' }];
-    T.push({ id: 'tango-school', name: 'Abrazo Tango School', category: 'Fitness and sport', niche: 'Argentine tango school', style: 'magazine', p: 0, f: 2,
+    T.push({ id: 'tango-school', name: 'Abrazo Tango School', category: 'Health, beauty and fitness', niche: 'Argentine tango school', style: 'magazine', p: 0, f: 2,
       description: 'An elegant, editorial tango page: a stage hero, the teaching couple, the beginners course, milonga nights and prices.', tags: ['tango', 'argentine tango', 'milonga', 'couples dance', 'ballroom', 'dance school'], goals: ['signups'],
       prompt: 'Primary outcome: get beginners to book the next tango course.',
       sections: [
@@ -215,7 +215,7 @@
   }
   {
     const L = [{ id: 'path', label: 'Courses' }, { id: 'timetable', label: 'Week' }, { id: 'gallery', label: 'Parties' }, { id: 'bring', label: 'First night' }, { id: 'contact', label: 'Join' }];
-    T.push({ id: 'swing-club', name: 'Hop & Swing Dance Club', category: 'Fitness and sport', niche: 'Swing and lindy hop club', style: 'retro70', p: 2, f: 2,
+    T.push({ id: 'swing-club', name: 'Hop & Swing Dance Club', category: 'Health, beauty and fitness', niche: 'Swing and lindy hop club', style: 'retro70', p: 2, f: 2,
       description: 'A retro, playful lindy hop page: taped photo hero, crossing ribbons, a course path, the week and party photos.', tags: ['swing', 'lindy hop', 'jazz dance', 'retro', 'dance club', 'social dance'], goals: ['signups'],
       prompt: 'Primary outcome: get people to sign up for a beginners swing course.',
       sections: [

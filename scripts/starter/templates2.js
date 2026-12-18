@@ -12,7 +12,7 @@
   // ── Health and beauty ──
   {
     const L = [{ id: 'services', label: 'Prices' }, { id: 'about', label: 'The studio' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Visit' }];
-    T.push({ id: 'hair-studio', name: 'Vale Hair Salon', category: 'Health and beauty', niche: 'Hair salon', style: 'bento',
+    T.push({ id: 'hair-studio', name: 'Vale Hair Salon', category: 'Health, beauty and fitness', niche: 'Hair salon', style: 'bento',
       description: 'A friendly salon page with a clear price list, the stylist story and online booking.', tags: ['salon', 'hair', 'barber', 'beauty', 'stylist'], goals: ['bookings'],
       prompt: 'Primary outcome: get visitors to book a cut or colour.',
       sections: [
@@ -31,7 +31,7 @@
   }
   {
     const L = [{ id: 'services', label: 'Treatments' }, { id: 'process', label: 'First visit' }, { id: 'about', label: 'The team' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'family-dental', name: 'Brightside Dental Clinic', category: 'Health and beauty', niche: 'Dental clinic', style: 'scandi',
+    T.push({ id: 'family-dental', name: 'Brightside Dental Clinic', category: 'Health, beauty and fitness', niche: 'Dental clinic', style: 'scandi',
       description: 'A calm clinic page with treatments and prices, a first-visit timeline and clear contact details.', tags: ['dentist', 'dental', 'clinic', 'health', 'family'], goals: ['bookings'],
       prompt: 'Primary outcome: get new patients to book a first check-up.',
       sections: [
@@ -132,7 +132,7 @@
   // ── Portfolio and personal ──
   {
     const L = [{ id: 'services', label: 'Packages' }, { id: 'about', label: 'About' }, { id: 'reviews', label: 'Kind words' }, { id: 'contact', label: 'Enquire' }];
-    T.push({ id: 'wedding-photos', name: 'Light & Vow Wedding Photography', category: 'Portfolio and personal', niche: 'Wedding photographer', style: 'gallery',
+    T.push({ id: 'wedding-photos', name: 'Light & Vow Wedding Photography', category: 'Creators and portfolios', niche: 'Wedding photographer', style: 'gallery',
       description: 'A quiet portfolio for a photographer: big images, simple packages and an enquiry form.', tags: ['photographer', 'wedding', 'portfolio', 'artist', 'creative'], goals: ['leads'],
       prompt: 'Primary outcome: get couples to check if their date is free.',
       sections: [
@@ -151,7 +151,7 @@
   }
   {
     const L = [{ id: 'about', label: 'Studio' }, { id: 'services', label: 'Services' }, { id: 'process', label: 'Process' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'interior-studio', name: 'Studio Nord Interior Design', category: 'Portfolio and personal', niche: 'Interior designer', style: 'magazine',
+    T.push({ id: 'interior-studio', name: 'Studio Nord Interior Design', category: 'Creators and portfolios', niche: 'Interior designer', style: 'magazine',
       description: 'An editorial page for a designer: big headline, a studio story, services and how a project runs.', tags: ['interior', 'designer', 'architect', 'portfolio', 'studio', 'home'], goals: ['leads'],
       prompt: 'Primary outcome: get visitors to book a first consultation.',
       sections: [
@@ -210,7 +210,7 @@
   // ── Launches and events ──
   {
     const L = [{ id: 'process', label: 'Programme' }, { id: 'about', label: 'About' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Tickets' }];
-    T.push({ id: 'workshop-day', name: 'Small Business Workshop Day', category: 'Launches and events', niche: 'Workshop event', style: 'bigtype',
+    T.push({ id: 'workshop-day', name: 'Small Business Workshop Day', category: 'Selling and events', niche: 'Workshop event', style: 'bigtype',
       description: 'A loud event page with the programme, what to expect and a ticket button.', tags: ['event', 'workshop', 'conference', 'meetup', 'festival', 'class'], goals: ['tickets'],
       prompt: 'Primary outcome: get visitors to buy a ticket.',
       sections: [
@@ -226,7 +226,7 @@
   }
   {
     const L = [{ id: 'services', label: 'Pricing' }, { id: 'process', label: 'How it works' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Start' }];
-    T.push({ id: 'app-launch', name: 'Planwell Planner App', category: 'Launches and events', niche: 'App launch', style: 'bento',
+    T.push({ id: 'app-launch', name: 'Planwell Planner App', category: 'Selling and events', niche: 'App launch', style: 'bento',
       description: 'A modern launch page for an app or online product: what it does, pricing and a sign-up button.', tags: ['app', 'saas', 'startup', 'launch', 'product', 'software'], goals: ['signups'],
       prompt: 'Primary outcome: get visitors to start a free trial.',
       sections: [

@@ -14,7 +14,7 @@
   // ── Conference ──
   {
     const L = [{ id: 'agenda', label: 'Agenda' }, { id: 'speakers', label: 'Speakers' }, { id: 'tickets', label: 'Tickets' }, { id: 'info', label: 'Venue' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'web-conference', name: 'Small Web Days Conference', category: 'Launches and events', niche: 'Conference or event', style: 'bigtype', width: 'wide',
+    T.push({ id: 'web-conference', name: 'Small Web Days Conference', category: 'Selling and events', niche: 'Conference or event', style: 'bigtype', width: 'wide',
       description: 'A conference page: a hanging name badge in the hero, the agenda day by day, speakers with their talks, lanyard ticket passes, venue info and a closing call.', tags: ['conference', 'event', 'summit', 'meetup', 'festival', 'workshop', 'tickets', 'speakers', 'agenda'], goals: ['tickets'],
       prompt: 'Primary outcome: sell tickets. Dates, place and the ticket button stay easy to find.',
       sections: [
@@ -118,7 +118,7 @@
   // ── Makeup artist ──
   {
     const L = [{ id: 'prices', label: 'Prices' }, { id: 'gallery', label: 'Work' }, { id: 'how', label: 'Bridal trial' }, { id: 'about', label: 'About' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'makeup-artist', name: 'Iris Lane Makeup Artist', category: 'Health and beauty', niche: 'Makeup artist', style: 'softpastel', width: 'wide',
+    T.push({ id: 'makeup-artist', name: 'Iris Lane Makeup Artist', category: 'Health, beauty and fitness', niche: 'Makeup artist', style: 'softpastel', width: 'wide',
       description: 'A page for a makeup artist: a photo with a turning stamp, a price list with times, a work mosaic, the bridal trial step by step, about, FAQ and a booking card with hours.', tags: ['makeup artist', 'bridal makeup', 'beauty', 'hair and makeup', 'mua', 'salon', 'lashes', 'brows'], goals: ['bookings'],
       prompt: 'Primary outcome: brides and event clients ask for a date.',
       sections: [
@@ -145,7 +145,7 @@
   // ── Tattoo studio ──
   {
     const L = [{ id: 'gallery', label: 'Work' }, { id: 'prices', label: 'Prices' }, { id: 'how', label: 'Booking' }, { id: 'info', label: 'Aftercare' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'tattoo-studio', name: 'Black Lantern Tattoo Studio', category: 'Health and beauty', niche: 'Tattoo studio', style: 'darkphoto', width: 'wide',
+    T.push({ id: 'tattoo-studio', name: 'Black Lantern Tattoo Studio', category: 'Health, beauty and fitness', niche: 'Tattoo studio', style: 'darkphoto', width: 'wide',
       description: 'A tattoo studio page: a photo with a turning stamp, work in a mosaic, prices for flash and custom pieces, booking steps, aftercare notes, about the studio, FAQ and opening hours.', tags: ['tattoo', 'tattoo studio', 'tattoo artist', 'piercing', 'flash', 'body art', 'ink'], goals: ['bookings'],
       prompt: 'Primary outcome: people send a booking request with their idea.',
       sections: [
@@ -205,7 +205,7 @@
   // ── Online personal trainer ──
   {
     const L = [{ id: 'how', label: 'How it works' }, { id: 'plan', label: 'The plan' }, { id: 'tickets', label: 'Prices' }, { id: 'about', label: 'About' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'online-trainer', name: 'Fit at Home Online Personal Training', category: 'Fitness and sport', niche: 'Online personal trainer', style: 'energy', width: 'wide',
+    T.push({ id: 'online-trainer', name: 'Fit at Home Online Personal Training', category: 'Health, beauty and fitness', niche: 'Online personal trainer', style: 'energy', width: 'wide',
       description: 'A page for an online personal trainer: a phone with today\u2019s workout, how it works, a 12-week plan as a bar of phases, plans as passes, about the coach, FAQ and a closing call.', tags: ['personal trainer', 'online coach', 'fitness', 'online training', 'home workouts', 'nutrition coach', 'pt'], goals: ['signups'],
       prompt: 'Primary outcome: people book the free intro call.',
       sections: [

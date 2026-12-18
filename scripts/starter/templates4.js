@@ -128,7 +128,7 @@
   // ── Health and beauty ──
   {
     const L = [{ id: 'services', label: 'Care' }, { id: 'about', label: 'About us' }, { id: 'gallery', label: 'Clinic' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'pet-clinic', name: 'Paws & Whiskers Vet & Grooming', category: 'Health and beauty', niche: 'Vet and pet groomer', style: 'softpastel',
+    T.push({ id: 'pet-clinic', name: 'Paws & Whiskers Vet & Grooming', category: 'Health, beauty and fitness', niche: 'Vet and pet groomer', style: 'softpastel',
       description: 'A friendly vet and grooming page: check-ups and grooming prices, the team, and easy booking.', tags: ['vet', 'veterinarian', 'pet', 'dog', 'cat', 'grooming', 'groomer'], goals: ['bookings'],
       prompt: 'Primary outcome: get pet owners to book a check-up or a grooming appointment.',
       sections: [
@@ -149,7 +149,7 @@
   }
   {
     const L = [{ id: 'services', label: 'Treatments' }, { id: 'process', label: 'First visit' }, { id: 'about', label: 'About me' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'physio-studio', name: 'Move Well Physiotherapy', category: 'Health and beauty', niche: 'Physio and massage', style: 'calmnature', p: 1, width: 'narrow',
+    T.push({ id: 'physio-studio', name: 'Move Well Physiotherapy', category: 'Health, beauty and fitness', niche: 'Physio and massage', style: 'calmnature', p: 1, width: 'narrow',
       description: 'A calm page for a physiotherapist or massage therapist: treatments and prices, the first visit and online booking.', tags: ['physio', 'physiotherapy', 'massage', 'therapist', 'rehab', 'sports injury', 'back pain'], goals: ['bookings'],
       prompt: 'Primary outcome: get the visitor to book a first assessment.',
       sections: [
@@ -169,7 +169,7 @@
   }
   {
     const L = [{ id: 'services', label: 'Price list' }, { id: 'about', label: 'About' }, { id: 'gallery', label: 'Salon' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'nail-salon', name: 'Polish Room Nail Salon', category: 'Health and beauty', niche: 'Nail and beauty salon', style: 'bento', p: 2,
+    T.push({ id: 'nail-salon', name: 'Polish Room Nail Salon', category: 'Health, beauty and fitness', niche: 'Nail and beauty salon', style: 'bento', p: 2,
       description: 'A pretty nail and beauty salon page: a clear price list, the salon story and online booking.', tags: ['nails', 'manicure', 'pedicure', 'beauty', 'salon', 'facial', 'lashes'], goals: ['bookings'],
       prompt: 'Primary outcome: get visitors to book a manicure or treatment.',
       sections: [
@@ -213,7 +213,7 @@
   // ── Launches and events ──
   {
     const L = [{ id: 'services', label: 'Activities' }, { id: 'process', label: 'Programme' }, { id: 'about', label: 'About the club' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Sign up' }];
-    T.push({ id: 'club-open-day', name: 'Riverside Sports Club Open Day', category: 'Launches and events', niche: 'School or club event', style: 'retro70', width: 'full',
+    T.push({ id: 'club-open-day', name: 'Riverside Sports Club Open Day', category: 'Selling and events', niche: 'School or club event', style: 'retro70', width: 'full',
       description: 'A cheerful event page for a school or club open day: what to try, the day’s programme, practical info and sign-up.', tags: ['school', 'club', 'event', 'open day', 'sports day', 'kids', 'summer camp'], goals: ['signups'],
       prompt: 'Primary outcome: get families to sign up for the open day.',
       sections: [

@@ -824,7 +824,7 @@
   {
     "id": "studio-calm",
     "name": "Sage Yoga & Pilates",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "calmnature",
     "description": "A calm studio page with a class price list, a first-visit guide and opening hours.",
@@ -847,7 +847,7 @@
   {
     "id": "outdoor-gym",
     "name": "Open Yard Fitness",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "energy",
     "description": "A bold training page with membership plans, a photo strip and a first-week timeline.",
@@ -871,7 +871,7 @@
   {
     "id": "golf-club",
     "name": "Hillside Golf Club",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium club page with green fees, lessons, visitor questions and contact.",
@@ -894,7 +894,7 @@
   {
     "id": "hair-studio",
     "name": "Vale Hair Salon",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "bento",
     "description": "A friendly salon page with a clear price list, the stylist story and online booking.",
@@ -916,7 +916,7 @@
   {
     "id": "family-dental",
     "name": "Brightside Dental Clinic",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "scandi",
     "description": "A calm clinic page with treatments and prices, a first-visit timeline and clear contact details.",
@@ -1030,7 +1030,7 @@
   {
     "id": "wedding-photos",
     "name": "Light & Vow Wedding Photography",
-    "category": "Portfolio and personal",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "gallery",
     "description": "A quiet portfolio for a photographer: big images, simple packages and an enquiry form.",
@@ -1052,7 +1052,7 @@
   {
     "id": "interior-studio",
     "name": "Studio Nord Interior Design",
-    "category": "Portfolio and personal",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "magazine",
     "description": "An editorial page for a designer: big headline, a studio story, services and how a project runs.",
@@ -1122,7 +1122,7 @@
   {
     "id": "workshop-day",
     "name": "Small Business Workshop Day",
-    "category": "Launches and events",
+    "category": "Selling and events",
     "starter": true,
     "style": "bigtype",
     "description": "A loud event page with the programme, what to expect and a ticket button.",
@@ -1145,7 +1145,7 @@
   {
     "id": "app-launch",
     "name": "Planwell Planner App",
-    "category": "Launches and events",
+    "category": "Selling and events",
     "starter": true,
     "style": "bento",
     "description": "A modern launch page for an app or online product: what it does, pricing and a sign-up button.",
@@ -1235,7 +1235,7 @@
   {
     "id": "skincare-shop",
     "name": "Wildwell Natural Skincare",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "softpastel",
     "description": "A small-batch skincare shop: routines by skin need, three products with prices, ingredients in plain words.",
@@ -1257,7 +1257,7 @@
   {
     "id": "personal-coach",
     "name": "Jordan Reed Personal Training",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "energy",
     "description": "A personal trainer page: who it is for, three ways to train, a simple process and a free intro call.",
@@ -1279,7 +1279,7 @@
   {
     "id": "group-fitness",
     "name": "Pulse Room Fitness Studio",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "bigtype",
     "description": "A loud, friendly group fitness studio: this week’s classes, three kinds of class, first-visit help and a 7-day offer.",
@@ -1302,7 +1302,7 @@
   {
     "id": "dance-school",
     "name": "Common Ground Dance School",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "retro70",
     "description": "An independent dance school for children, teens and adults: classes by age, a readable schedule, fees and parent questions.",
@@ -1390,7 +1390,7 @@
   {
     "id": "resume",
     "name": "Sam Taylor, Operations Manager",
-    "category": "Portfolio and personal",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "swiss",
     "description": "A clean one-page CV: role and location, experience timeline, skills, selected work and a contact call.",
@@ -1594,7 +1594,7 @@
   {
     "id": "pet-clinic",
     "name": "Paws & Whiskers Vet & Grooming",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "softpastel",
     "description": "A friendly vet and grooming page: check-ups and grooming prices, the team, and easy booking.",
@@ -1618,7 +1618,7 @@
   {
     "id": "physio-studio",
     "name": "Move Well Physiotherapy",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "calmnature",
     "description": "A calm page for a physiotherapist or massage therapist: treatments and prices, the first visit and online booking.",
@@ -1642,7 +1642,7 @@
   {
     "id": "nail-salon",
     "name": "Polish Room Nail Salon",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "bento",
     "description": "A pretty nail and beauty salon page: a clear price list, the salon story and online booking.",
@@ -1690,7 +1690,7 @@
   {
     "id": "club-open-day",
     "name": "Riverside Sports Club Open Day",
-    "category": "Launches and events",
+    "category": "Selling and events",
     "starter": true,
     "style": "retro70",
     "description": "A cheerful event page for a school or club open day: what to try, the day’s programme, practical info and sign-up.",
@@ -1714,7 +1714,7 @@
   {
     "id": "zumba-party",
     "name": "Fiesta Zumba Classes",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "bigtype",
     "description": "A bright, joyful Zumba page: class types, a weekly timetable, the instructor, what to bring and ticket-style prices.",
@@ -1737,7 +1737,7 @@
   {
     "id": "salsa-nights",
     "name": "Noche Salsa School",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "darkphoto",
     "description": "A dark, glamorous salsa school page: the next class as a ticket, levels as a path, the week, social nights and prices.",
@@ -1783,7 +1783,7 @@
   {
     "id": "hiphop-crew",
     "name": "Block Beat Hip-Hop Studio",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "energy",
     "description": "A loud, high-energy hip-hop studio page: stage hero with the next class, weekly classes, styles, crew photos and passes.",
@@ -1806,7 +1806,7 @@
   {
     "id": "tango-school",
     "name": "Abrazo Tango School",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "magazine",
     "description": "An elegant, editorial tango page: a stage hero, the teaching couple, the beginners course, milonga nights and prices.",
@@ -1829,7 +1829,7 @@
   {
     "id": "swing-club",
     "name": "Hop & Swing Dance Club",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "retro70",
     "description": "A retro, playful lindy hop page: taped photo hero, crossing ribbons, a course path, the week and party photos.",
@@ -1993,7 +1993,7 @@
   {
     "id": "indie-band",
     "name": "Paper Lanterns Indie Band",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "darkphoto",
     "description": "A gig-poster page for a band: new music, tour dates with ticket links, a live video, the members, booking and a press kit.",
@@ -2018,7 +2018,7 @@
   {
     "id": "party-dj",
     "name": "Nova Sound Wedding & Party DJ",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "energy",
     "description": "A wedding and party DJ page: the night planned hour by hour, packages as cassette tapes, sample mixes, how the DJ reads a room and a date check.",
@@ -2042,7 +2042,7 @@
   {
     "id": "singer-songwriter",
     "name": "Ellie Rowan, Singer-Songwriter",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "luxeserif",
     "description": "A warm page for a solo singer: the new single with a record sleeve hero, music, upcoming shows, a live video and private gig bookings.",
@@ -2067,7 +2067,7 @@
   {
     "id": "music-school",
     "name": "Upbeat Music School",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "craft",
     "description": "A friendly music school page with a drawn keyboard hero: piano, voice, guitar and drum lessons, the first term step by step, prices and the teachers.",
@@ -2091,7 +2091,7 @@
   {
     "id": "shop-podcast",
     "name": "Small Shop Talk Podcast",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "bento",
     "description": "A podcast page with an on-air player card: where to listen, latest episodes, the hosts, a guest and sponsor panel and a newsletter.",
@@ -2115,7 +2115,7 @@
   {
     "id": "artist-link-page",
     "name": "Maya Brooks Painter Link Page",
-    "category": "Music and creators",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "softpastel",
     "description": "A link-in-bio page for an artist or creator: photo, short bio, social links, big link buttons, the newest work, a few prints for sale and commission questions.",
@@ -2140,7 +2140,7 @@
   {
     "id": "cookbook-sales",
     "name": "Weeknight Dinners Cookbook",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "magazine",
     "description": "A long sales page for one product, here a cookbook: price next to the button, before and after, what is inside, who it is for, a letter from the author, a ticket-style offer and a closing call.",
@@ -2165,7 +2165,7 @@
   {
     "id": "spanish-course",
     "name": "Hola Spanish Online Course",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "product",
     "description": "An online course page: a course player card in the hero, what you get, modules that open to show each lesson, how it works, the teacher, plans and a free first lesson.",
@@ -2190,7 +2190,7 @@
   {
     "id": "career-coach",
     "name": "Next Step Career Coaching",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "scandi",
     "description": "A calm page for a life or career coach: arched portrait, who it is for as sticky notes, the coaching path, packages as folders, a personal letter and a booking card for a free call.",
@@ -2213,7 +2213,7 @@
   {
     "id": "therapist-practice",
     "name": "Still Water Therapy Practice",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "calmnature",
     "description": "A quiet page for a therapist or counsellor: arched portrait, what you can help with as soft tags, what the first session is like, a personal letter, fees and a gentle booking card.",
@@ -2237,7 +2237,7 @@
   {
     "id": "freelance-designer",
     "name": "Mara Quinn Freelance Web Designer",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "swiss",
     "description": "A portfolio and sales page for a freelancer: a fan of project cards, case studies in browser windows, services with tools, the process, fixed-price packages and a call booking card.",
@@ -2262,7 +2262,7 @@
   {
     "id": "estate-listings",
     "name": "Harbor & Main Real Estate",
-    "category": "Coaching and selling",
+    "category": "Selling and events",
     "starter": true,
     "style": "trust",
     "description": "A listings page for an estate agent: a big photo with a property search bar, home cards with price and specs, the neighbourhoods on a drawn map, selling services, the agent and a valuation booking.",
@@ -2287,7 +2287,7 @@
   {
     "id": "web-conference",
     "name": "Small Web Days Conference",
-    "category": "Launches and events",
+    "category": "Selling and events",
     "starter": true,
     "style": "bigtype",
     "description": "A conference page: a hanging name badge in the hero, the agenda day by day, speakers with their talks, lanyard ticket passes, venue info and a closing call.",
@@ -2364,7 +2364,7 @@
   {
     "id": "makeup-artist",
     "name": "Iris Lane Makeup Artist",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "softpastel",
     "description": "A page for a makeup artist: a photo with a turning stamp, a price list with times, a work mosaic, the bridal trial step by step, about, FAQ and a booking card with hours.",
@@ -2389,7 +2389,7 @@
   {
     "id": "tattoo-studio",
     "name": "Black Lantern Tattoo Studio",
-    "category": "Health and beauty",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "darkphoto",
     "description": "A tattoo studio page: a photo with a turning stamp, work in a mosaic, prices for flash and custom pieces, booking steps, aftercare notes, about the studio, FAQ and opening hours.",
@@ -2438,7 +2438,7 @@
   {
     "id": "online-trainer",
     "name": "Fit at Home Online Personal Training",
-    "category": "Fitness and sport",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "energy",
     "description": "A page for an online personal trainer: a phone with today’s workout, how it works, a 12-week plan as a bar of phases, plans as passes, about the coach, FAQ and a closing call.",
