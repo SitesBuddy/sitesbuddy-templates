@@ -279,7 +279,7 @@
 .sb-ft-links{display:flex;flex-direction:column;gap:8px}
 .sb-ft-links a{text-decoration:none;color:color-mix(in srgb,var(--inv-ink) 80%,transparent)}
 
-/* Placeholder photo slots (Starter Templates): a soft tint in the page colours. A real photo covers it. */
+/* Placeholder photo slots (Starter Templates): a soft tint in the page colors. A real photo covers it. */
 .sb-page img[src^="data:image/svg+xml"]{background:linear-gradient(140deg,color-mix(in srgb,var(--accent) 26%,var(--surface)),color-mix(in srgb,var(--accent) 8%,var(--bg)))}
 
 .sb-hero-split .sb-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6cqi,80px);align-items:center}

@@ -524,7 +524,7 @@
 .sb-mfoot-soc a{display:inline-block;padding:6px 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--inv-ink) 35%,transparent)}
 .sb-mfoot-small{margin:26px 0 0;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--inv-ink) 18%,transparent);font-size:.85rem;opacity:.7}
 
-/* Luxe Minimal draws every button as an outline in the text colour: keep the
+/* Luxe Minimal draws every button as an outline in the text color: keep the
    buttons readable on the accent panel, the dark price card and the photo hero. */
 .sb-page[data-sb-style="luxeserif"] .sb-ms .sb-btn{background:var(--accent-ink);color:var(--accent)!important;border-color:var(--accent-ink)}
 .sb-page[data-sb-style="luxeserif"] .sb-mc-f .sb-btn{color:var(--bg)!important;border-color:currentColor}
