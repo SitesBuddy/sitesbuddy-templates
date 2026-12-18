@@ -559,7 +559,7 @@
     ],
     "style": "darkphoto",
     "description": "For bands and artists: a gig-poster hero with the next show, where to listen, releases as record sleeves, tour dates, a video, the members and booking with a press kit.",
-    "version": "5beb8ca0cf",
+    "version": "312d0c96ce",
     "tags": [
       "band",
       "musician",
@@ -593,7 +593,7 @@
     ],
     "style": "energy",
     "description": "For DJs, wedding singers and event performers: a record-sleeve hero, the night hour by hour, packages as cassette tapes, sample mixes or songs and a date check.",
-    "version": "ec9d30604a",
+    "version": "def207bf79",
     "tags": [
       "dj",
       "wedding singer",
@@ -627,7 +627,7 @@
     ],
     "style": "bento",
     "description": "For a podcast or show: an on-air hero with a player card, episodes, the hosts, a guest and sponsor panel and a newsletter.",
-    "version": "b2d9608bd4",
+    "version": "1e17a11943",
     "tags": [
       "podcast",
       "show",
@@ -661,7 +661,7 @@
     ],
     "style": "softpastel",
     "description": "One short page to link from social media: photo, name, short bio, social links and big link buttons, then the newest work, a few products and a newsletter.",
-    "version": "4f1f67027e",
+    "version": "b80af779e9",
     "tags": [
       "link in bio",
       "bio link",
@@ -1997,7 +1997,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "A gig-poster page for a band: new music, tour dates with ticket links, a live video, the members, booking and a press kit.",
-    "version": "9c692b6b72",
+    "version": "7c3d76db6a",
     "tags": [
       "band",
       "music",
@@ -2022,7 +2022,7 @@
     "starter": true,
     "style": "energy",
     "description": "A wedding and party DJ page: the night planned hour by hour, packages as cassette tapes, sample mixes, how the DJ reads a room and a date check.",
-    "version": "34e4de592f",
+    "version": "c4c2297332",
     "tags": [
       "dj",
       "wedding dj",
@@ -2046,7 +2046,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A warm page for a solo singer: the new single with a record sleeve hero, music, upcoming shows, a live video and private gig bookings.",
-    "version": "5bfea8acb8",
+    "version": "77141da1bf",
     "tags": [
       "singer",
       "songwriter",
@@ -2071,7 +2071,7 @@
     "starter": true,
     "style": "craft",
     "description": "A friendly music school page with a drawn keyboard hero: piano, voice, guitar and drum lessons, the first term step by step, prices and the teachers.",
-    "version": "365cae6c8f",
+    "version": "0f0e6c53e0",
     "tags": [
       "music school",
       "music lessons",
@@ -2095,7 +2095,7 @@
     "starter": true,
     "style": "bento",
     "description": "A podcast page with an on-air player card: where to listen, latest episodes, the hosts, a guest and sponsor panel and a newsletter.",
-    "version": "b280aaa8fd",
+    "version": "88d9366ae4",
     "tags": [
       "podcast",
       "show",
@@ -2119,7 +2119,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "A link-in-bio page for an artist or creator: photo, short bio, social links, big link buttons, the newest work, a few prints for sale and commission questions.",
-    "version": "5822049887",
+    "version": "749e3ab414",
     "tags": [
       "link in bio",
       "bio link",

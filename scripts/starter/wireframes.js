@@ -235,7 +235,7 @@
         { day: '00', month: 'Mon', wd: 'Day', city: 'Town', venue: 'Venue name' },
         { day: '00', month: 'Mon', wd: 'Day', city: 'Town', venue: 'Venue name', status: 'Sold out' },
       ], note: 'One line about more dates coming.' } },
-      { block: 'm-video', c: { id: 'video', kicker: 'Watch', title: 'Your best *video*', photo: PH, alt: 'Video still', caption: 'Watch on YouTube: video title', href: '#' } },
+      { block: 'm-video', c: { id: 'video', kicker: 'Watch', title: 'Your best *video*', photo: PH, alt: 'Video still', caption: 'Watch on YouTube: video title', href: 'https://www.youtube.com/' } },
       { block: 'm-about', c: { id: 'about', kicker: 'About', title: 'Who you *are*.', paras: ['Two or three sentences: how you started and what your music sounds like.', 'Then one line that makes people want to come to a show.'], photo: PH, alt: 'Band photo', sticker: 'Short note', credits: [{ k: 'Based in', v: 'Town' }, { k: 'Sounds like', v: 'Your genre' }, { k: 'Line-up', v: 'Who plays what' }] } },
       { block: 'm-booking', c: { id: 'booking', kicker: 'Booking', title: 'Book *us*', lead: 'Say what kind of shows you play and how fast you reply.', items: [
         { name: 'Shows', text: 'Clubs, festivals, support slots.' }, { name: 'Private events', text: 'Weddings, parties, launches.' },
@@ -258,7 +258,7 @@
         { name: 'Main package', price: '$00', per: 'how long', lines: ['What is included', 'Another thing', 'One more'], cta: { label: 'Check my date' }, featured: 'Most booked' },
         { name: 'Custom', price: 'from $00', per: 'for other events', lines: ['Who it is for', 'What changes'], cta: { label: 'Ask for a quote' } },
       ], note: 'One line about travel or extras.' } },
-      { block: 'm-tracks', c: { id: 'mixes', kicker: 'Listen', title: 'Hear how I *play*', intro: 'A few samples, so people know what to expect.', cta: { label: 'More on your platform', href: '#' }, items: [1, 2, 3, 4].map((n) => ({ name: 'Sample ' + n, sub: 'Style or mood', length: '00:00' })) } },
+      { block: 'm-tracks', c: { id: 'mixes', kicker: 'Listen', title: 'Hear how I *play*', intro: 'A few samples, so people know what to expect.', cta: { label: 'More on your platform', href: 'https://soundcloud.com/' }, items: [1, 2, 3, 4].map((n) => ({ name: 'Sample ' + n, sub: 'Style or mood', length: '00:00' })) } },
       { block: 'm-about', c: { id: 'about', kicker: 'About me', title: 'Hi, I am *your name*.', paras: ['Two or three sentences about you and the events you play.', 'Then what you bring and how you work on the night.'], photo: PH, alt: 'Photo of you performing', sticker: 'Your name', credits: [{ k: 'Plays', v: 'Styles or songs' }, { k: 'Brings', v: 'Equipment' }, { k: 'Travels', v: 'Area' }] } },
       { block: 'm-faq', c: { id: 'faq', kicker: 'Questions', title: 'Before you *book*', items: FAQ } },
       { block: 'm-contact', c: { kicker: 'Is your date free?', title: 'Your closing *line*.', lead: 'Ask for the date and the venue.', cta: { label: 'Check my date' }, phone: '+00 000 000 000', info: [{ k: 'Email', v: 'hello@yourbusiness.com' }, { k: 'Area', v: 'Where you travel' }] } },
@@ -268,7 +268,7 @@
     { id: 'wire-podcast', name: 'Podcast', style: 'bento', description: 'For a podcast or show: an on-air hero with a player card, episodes, the hosts, a guest and sponsor panel and a newsletter.', tags: ['podcast', 'show', 'episodes', 'audio', 'interviews', 'radio', 'creator'], sections: (L) => [
       { block: 'm-nav', c: { brand: 'Brand', links: L, cta: { label: 'Listen now', href: '#episodes' } } },
       { block: 'm-hero-onair', c: { lamp: 'When new episodes come out', title: 'Your headline with one *key* word.', lead: LEAD, cta: { label: 'Play the latest episode', href: '#episodes' }, cta2: { label: 'Be a guest', href: '#guest' }, platforms: [{ label: 'Platform one' }, { label: 'Platform two' }, { label: 'RSS' }], photo: PH, alt: 'Hosts recording', episode: { no: 'Ep. 0', title: 'Latest episode title', guest: 'With your guest', at: '0:00', length: '00:00' } } },
-      { block: 'm-episodes', c: { id: 'episodes', kicker: 'Episodes', title: 'Start *here*', intro: 'Say how often episodes come out and how long they are.', cta: { label: 'All episodes', href: '#' }, items: [
+      { block: 'm-episodes', c: { id: 'episodes', kicker: 'Episodes', title: 'Start *here*', intro: 'Say how often episodes come out and how long they are.', cta: { label: 'All episodes', href: 'https://open.spotify.com/' }, items: [
         { no: '03', meta: 'Latest · length', title: 'Episode title', text: 'Two lines about what listeners learn or hear.' },
         { no: '02', meta: 'Length', title: 'Episode title', text: 'One line about it.' },
         { no: '01', meta: 'Length', title: 'Episode title', text: 'One line about it.' },
