@@ -75,7 +75,7 @@
     'hero-slides': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-full sb-hero-slides"><div class="sb-hf-bg">${c.photos.map((k) => `<div class="sb-sl">${img(P[k], c.alt)}</div>`).join('')}</div><div class="sb-wrap sb-hf-in"><h1 class="sb-h1">${esc(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></section>`,
 
     // ── More sections ──
-    'marquee': (c) => { const row = c.words.map((w) => `<span>${esc(w)}</span><i aria-hidden="true">✦</i>`).join(''); return `<div class="sb-marquee" role="marquee" aria-label="${esc(c.words.join(', '))}"><div class="sb-mq-track" aria-hidden="true"><div>${row}</div><div>${row}</div></div></div>`; },
+    'marquee': (c) => { const row = c.words.map((w) => `<span>${esc(w)}</span><i aria-hidden="true">✦</i>`).join(''); return `<div class="sb-marquee" role="marquee" aria-label="${esc(c.words.join(', '))}"><div class="sb-mq-track" aria-hidden="true"><div>${row.repeat(3)}</div><div>${row.repeat(3)}</div></div></div>`; },
     'svc-cards': (c, P) => sec(c.id || 'services', 'sb-cards', `<div class="sb-head">${head(c)}</div><div class="sb-cd-grid">${c.items.map((i) => `<div class="sb-cd">${img(P[i.photo], i.alt, 'sb-cd-photo')}<div class="sb-cd-body"><h3 class="sb-h3">${esc(i.name)}</h3><p>${esc(i.desc)}</p>${i.price ? `<p class="sb-cd-price">${esc(i.price)}</p>` : ''}</div></div>`).join('')}</div>`),
 
     'gal-grid': (c, P) => sec(c.id || 'gallery', 'sb-galgrid', `<div class="sb-head">${head(c)}</div><div class="sb-gg">${c.photos.map((p, i) => `<figure class="sb-gg-${i + 1}">${img(P[p.photo], p.alt)}${p.cap ? `<figcaption>${esc(p.cap)}</figcaption>` : ''}</figure>`).join('')}</div>`),
@@ -345,7 +345,8 @@
 
 /* Modern details (Robert 2026-12-18): marquee band, spinning badge, outline word, hover polish. CSS only. */
 .sb-marquee{background:var(--accent);color:var(--accent-ink);overflow:hidden;padding:clamp(14px,2cqi,22px) 0;border-block:var(--bd)}
-.sb-mq-track{display:flex;width:max-content;animation:sbmarquee 32s linear infinite}
+/* Each half holds the words 3 times, so it is always wider than the screen and the loop never shows a gap. */
+.sb-mq-track{display:flex;width:max-content;animation:sbmarquee 96s linear infinite}
 .sb-mq-track>div{display:flex;align-items:center;gap:clamp(18px,2.4cqi,32px);padding-right:clamp(18px,2.4cqi,32px)}
 .sb-mq-track span{font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(1.4rem,1rem + 2.2cqi,2.6rem);line-height:1;white-space:nowrap}
 .sb-mq-track i{font-style:normal;font-size:clamp(1rem,.8rem + 1cqi,1.5rem);opacity:.8}

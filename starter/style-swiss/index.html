@@ -262,7 +262,8 @@
 
 /* Modern details (Robert 2026-12-18): marquee band, spinning badge, outline word, hover polish. CSS only. */
 .sb-marquee{background:var(--accent);color:var(--accent-ink);overflow:hidden;padding:clamp(14px,2cqi,22px) 0;border-block:var(--bd)}
-.sb-mq-track{display:flex;width:max-content;animation:sbmarquee 32s linear infinite}
+/* Each half holds the words 3 times, so it is always wider than the screen and the loop never shows a gap. */
+.sb-mq-track{display:flex;width:max-content;animation:sbmarquee 96s linear infinite}
 .sb-mq-track>div{display:flex;align-items:center;gap:clamp(18px,2.4cqi,32px);padding-right:clamp(18px,2.4cqi,32px)}
 .sb-mq-track span{font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:var(--ls);font-size:clamp(1.4rem,1rem + 2.2cqi,2.6rem);line-height:1;white-space:nowrap}
 .sb-mq-track i{font-style:normal;font-size:clamp(1rem,.8rem + 1cqi,1.5rem);opacity:.8}
@@ -705,7 +706,9 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 /* Two crossing ribbons */
 .sb-kribbons{position:relative;height:150px;overflow:hidden;margin:-10px 0}
 .sb-krb{position:absolute;left:-5%;right:-5%;top:50%;overflow:hidden;white-space:nowrap;padding:14px 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:clamp(1.1rem,2.4cqi,1.6rem)}
-.sb-krb>div{display:inline-flex;gap:24px;align-items:center;animation:sbKrb 34s linear infinite}
+/* Two equal halves (words x6 each, wider than any screen), each ending in one gap, so -50% lands exactly on the start of the second half. */
+.sb-krb>div{display:inline-flex;align-items:center;animation:sbKrb 204s linear infinite}
+.sb-krb>div>p{display:inline-flex;align-items:center;gap:24px;padding-right:24px;margin:0}
 .sb-krb span{white-space:nowrap}
 .sb-krb i{font-style:normal;opacity:.7}
 .sb-krb-a{background:var(--accent);color:var(--accent-ink);transform:translateY(-50%) rotate(-3deg);z-index:2}
