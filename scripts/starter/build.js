@@ -51,7 +51,7 @@ for (const t of T) {
   const version = require('crypto').createHash('sha1').update(html).digest('hex').slice(0, 10);
   index.push({
     id: t.id, name: t.name, category: t.kind === 'style' ? 'Wireframes' : t.category, starter: true, ...(t.kind ? { kind: t.kind } : {}), ...(t.layout ? { layout: true, fits: t.fits || [] } : {}), style: t.style,
-    description: t.description || `${t.niche}. Change the look, colours and fonts in one click.`,
+    description: t.description || `${t.niche}. Change the look, colors and fonts in one click.`,
     version,
     tags: t.tags || [], goals: t.goals || [],
     thumbnail: `starter/${t.id}/preview.webp`, html: `starter/${t.id}/index.html`, prompt: `starter/${t.id}/prompt.md`,

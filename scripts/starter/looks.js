@@ -34,10 +34,10 @@
   // colour set 0 of every style, so a Wireframe opens in greys first and the
   // style's own colour sets follow as 1, 2, 3. Only the look switch uses it;
   // the AI style deck keeps its own palettes.
-  const SBAI_GREYS = { name: 'Greys', bg: '#FFFFFF', surface: '#EFEFEF', ink: '#1C1C1C', muted: '#666666', accent: '#2A2A2A', accentInk: '#FFFFFF' };
+  const SBAI_GREYS = { name: 'Grays', bg: '#FFFFFF', surface: '#EFEFEF', ink: '#1C1C1C', muted: '#666666', accent: '#2A2A2A', accentInk: '#FFFFFF' };
   // Color Block paints its tiles in the surface colour with light text, so its
   // greys use a dark surface and a light grey accent.
-  const SBAI_GREYS_BLOCK = { name: 'Greys', bg: '#FFFFFF', surface: '#2B2B2B', ink: '#1C1C1C', muted: '#666666', accent: '#D6D6D6', accentInk: '#1C1C1C' };
+  const SBAI_GREYS_BLOCK = { name: 'Grays', bg: '#FFFFFF', surface: '#2B2B2B', ink: '#1C1C1C', muted: '#666666', accent: '#D6D6D6', accentInk: '#1C1C1C' };
   const sbaiPalettes = (style) => [style && style.id === 'colorblock' ? SBAI_GREYS_BLOCK : SBAI_GREYS, ...((style && style.palettes) || [])];
 
   const deck = () => (typeof SBAI_STYLE_DECK !== 'undefined' ? SBAI_STYLE_DECK : (root.SBAI_STYLE_DECK || []));
@@ -120,13 +120,13 @@
     };
   }
 
-  // The next look for a chat chip: 'look' moves to another style, 'colours'
+  // The next look for a chat chip: 'look' moves to another style, 'colors'
   // and 'fonts' step through the choices of the current style (colour set 0 =
   // greys). A new style keeps greys or colours, whichever the page had.
   function sbaiNextLook(cur, what, rand = Math.random) {
     const all = deck();
     const idx = Math.max(0, all.findIndex((s) => s.id === cur?.styleId));
-    if (what === 'colours') return { styleId: all[idx].id, p: ((cur?.p || 0) + 1) % sbaiPalettes(all[idx]).length, f: cur?.f || 0 };
+    if (what === 'colors') return { styleId: all[idx].id, p: ((cur?.p || 0) + 1) % sbaiPalettes(all[idx]).length, f: cur?.f || 0 };
     if (what === 'fonts') return { styleId: all[idx].id, p: cur?.p || 0, f: ((cur?.f || 0) + 1) % 3 };
     const others = all.filter((s) => s.id !== all[idx].id);
     const pick = others[Math.floor(rand() * others.length) % others.length];
