@@ -39,15 +39,36 @@
     return 0.2126 * r + 0.7152 * g + 0.0722 * b;
   }
 
+  const ratio = (x, y) => { const [a, b] = [lum(x), lum(y)]; return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05); };
+  const hex = (n) => n.toString(16).padStart(2, '0');
+  const rgb = (c) => { const h = String(c).replace('#', ''); const n = h.length === 3 ? h.split('').map((x) => x + x).join('') : h.slice(0, 6); return [0, 2, 4].map((i) => parseInt(n.slice(i, i + 2), 16) || 0); };
+  const mix = (a, b, t) => { const [x, y] = [rgb(a), rgb(b)]; return '#' + x.map((v, i) => hex(Math.round(v + (y[i] - v) * t))).join(''); };
+  // Small accent-coloured text (labels, numbers, prices): the accent itself
+  // when it reads well on the page ground and on tiles, else the accent mixed
+  // toward the text colour until it does (AA, 4.5:1). Never fully grey.
+  function readableAccent(p) {
+    for (let t = 0; t <= 1.0001; t += 0.05) {
+      const c = t ? mix(p.accent, p.ink, t) : p.accent;
+      if (ratio(c, p.bg) >= 4.5 && ratio(c, p.surface) >= 4.5) return c;
+    }
+    return p.ink;
+  }
+
+  // Text on an accent fill (buttons, bands): the palette's choice when it
+  // reads (3:1, bold UI text), else the best of the page colours.
+  function readableOn(fill, options) {
+    const ok = options.find((c) => c && ratio(c, fill) >= 3);
+    return ok || options.reduce((best, c) => (ratio(c, fill) > ratio(best, fill) ? c : best), options[0]);
+  }
+
   function sbaiLookVars(style, palette, fonts) {
     const s = SBAI_LOOK_SHAPES[style.id] || SBAI_LOOK_SHAPES.scandi;
     const p = palette;
     const dark = lum(p.bg) < 0.2; // dark page: inverted bands use the surface, not the light ink
-    const [la, lb] = [lum(p.accent), lum(p.bg)];
-    const accentReadable = (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05) >= 2.2; // small accent text on the page ground
+    const accentText = readableAccent(p);
     return [
       `--inv-bg:${dark ? p.surface : p.ink}`, `--inv-ink:${dark ? p.ink : p.bg}`,
-      `--bg:${p.bg}`, `--surface:${p.surface}`, `--ink:${p.ink}`, `--muted:${p.muted}`, `--accent:${p.accent}`, `--accent-ink:${p.accentInk}`, `--accent-text:${accentReadable ? p.accent : p.ink}`,
+      `--bg:${p.bg}`, `--surface:${p.surface}`, `--ink:${p.ink}`, `--muted:${p.muted}`, `--accent:${p.accent}`, `--accent-ink:${readableOn(p.accent, [p.accentInk, p.ink, p.bg, '#ffffff', '#111111'])}`, `--accent-text:${accentText}`,
       `--fh:'${fonts[0]}'`, `--fb:'${fonts[1]}'`, `--hw:${s.hw}`, `--ls:${s.ls}`, `--tt:${s.tt}`, `--hs:${s.hs}px`, `--lh1:${s.hs >= 90 ? 0.92 : 1.04}`,
       `--rc:${s.rc}`, `--rb:${s.rb}`, `--ri:${s.ri}`, `--bd:${s.bd}`, `--sh:${s.sh}`, `--pad:clamp(64px,8cqi,${s.pad}px)`,
       `--bbd:${style.id === 'craft' ? '2px solid var(--ink)' : '0'}`, `--bsh:${style.id === 'craft' ? '4px 4px 0 var(--ink)' : 'none'}`,
