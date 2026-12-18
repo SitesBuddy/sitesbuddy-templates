@@ -420,7 +420,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "A calm studio page with a class price list, a first-visit guide and opening hours.",
-    "version": "f32d546f5b",
+    "version": "c4380ab89c",
     "tags": [
       "yoga",
       "pilates",
@@ -443,7 +443,7 @@
     "starter": true,
     "style": "energy",
     "description": "A bold training page with membership plans, a photo strip and a first-week timeline.",
-    "version": "898d96d083",
+    "version": "d49f0ca558",
     "tags": [
       "gym",
       "fitness",
@@ -467,7 +467,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium club page with green fees, lessons, visitor questions and contact.",
-    "version": "c1deeba228",
+    "version": "16c16f7c36",
     "tags": [
       "golf",
       "club",
@@ -490,7 +490,7 @@
     "starter": true,
     "style": "bento",
     "description": "A friendly salon page with a clear price list, the stylist story and online booking.",
-    "version": "5b14a928da",
+    "version": "2c6ac600dd",
     "tags": [
       "salon",
       "hair",
@@ -512,7 +512,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A calm clinic page with treatments and prices, a first-visit timeline and clear contact details.",
-    "version": "5c08d44667",
+    "version": "3f9b988000",
     "tags": [
       "dentist",
       "dental",
@@ -534,7 +534,7 @@
     "starter": true,
     "style": "trust",
     "description": "A straight-talking trades page: common jobs with prices, how a call-out works and a big call button.",
-    "version": "4846a9ffe8",
+    "version": "4c5830f32d",
     "tags": [
       "electrician",
       "plumber",
@@ -557,7 +557,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A precise, trustworthy page for an accountant: monthly plans, how switching works and a contact form.",
-    "version": "2a8de8fe5e",
+    "version": "589f601079",
     "tags": [
       "accountant",
       "bookkeeping",
@@ -580,7 +580,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "A moody restaurant page with a short menu, photos of the room and table booking.",
-    "version": "9990500144",
+    "version": "4324b218ef",
     "tags": [
       "restaurant",
       "bistro",
@@ -603,7 +603,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium holiday rental page with the house, the rooms, guest questions and direct booking.",
-    "version": "5366018e30",
+    "version": "f7240b441f",
     "tags": [
       "villa",
       "holiday",
@@ -626,7 +626,7 @@
     "starter": true,
     "style": "gallery",
     "description": "A quiet portfolio for a photographer: big images, simple packages and an enquiry form.",
-    "version": "e62df8b984",
+    "version": "3496fb0433",
     "tags": [
       "photographer",
       "wedding",
@@ -648,7 +648,7 @@
     "starter": true,
     "style": "magazine",
     "description": "An editorial page for a designer: big headline, a studio story, services and how a project runs.",
-    "version": "f22bea6cf2",
+    "version": "38a58af7f7",
     "tags": [
       "interior",
       "designer",
@@ -671,7 +671,7 @@
     "starter": true,
     "style": "product",
     "description": "A clear tutor page with lesson plans, how lessons work, parent questions and a booking button.",
-    "version": "c4d1129c7c",
+    "version": "062a440758",
     "tags": [
       "tutor",
       "teacher",
@@ -694,7 +694,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A warm, bold page for a community group: what you do, how to help, and how to get food or give it.",
-    "version": "6e281d1fe2",
+    "version": "d27c5fd343",
     "tags": [
       "nonprofit",
       "charity",
@@ -718,7 +718,7 @@
     "starter": true,
     "style": "bigtype",
     "description": "A loud event page with the programme, what to expect and a ticket button.",
-    "version": "ba1308ae08",
+    "version": "7239077b30",
     "tags": [
       "event",
       "workshop",
@@ -741,7 +741,7 @@
     "starter": true,
     "style": "bento",
     "description": "A modern launch page for an app or online product: what it does, pricing and a sign-up button.",
-    "version": "05fc035466",
+    "version": "36f6312bb8",
     "tags": [
       "app",
       "saas",
@@ -964,7 +964,7 @@
     "starter": true,
     "style": "product",
     "description": "A neighbourhood aquarium shop: first tanks, aquascaping and tank care, example packages and opening hours.",
-    "version": "45484c6ec4",
+    "version": "5234577da9",
     "tags": [
       "aquarium",
       "fish",
@@ -986,7 +986,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A clean one-page CV: role and location, experience timeline, skills, selected work and a contact call.",
-    "version": "d44f8f3bb2",
+    "version": "b688e18d69",
     "tags": [
       "resume",
       "cv",

@@ -280,7 +280,7 @@
           { name: 'Weekly fish list', price: 'Thursdays', desc: 'In store.', points: ['Community fish', 'Shrimp and snails', 'Locally grown plants'], cta: 'See this week' },
           { name: 'Tank care visit', price: 'from €45', desc: 'Local service.', points: ['Water change', 'Glass, filter and plant trim', 'Testing and care note'], cta: 'Book a visit' },
         ] } },
-        { block: 'contact-hours', c: { kicker: 'Visit Blue Current', title: 'Come in curious. Leave with a plan.', intro: 'Bring a water sample or a photo of your tank. Questions are welcome, even if you are not buying today.', address: '24 River Lane, your town', phone: '+385 1 555 0146', email: 'hello@bluecurrent.shop', cta: { label: 'Ask about your tank' }, hours: [['Tuesday to Friday', '10:00 – 18:30'], ['Saturday', '9:00 – 17:00'], ['Sunday', '11:00 – 15:00']] } },
+        { block: 'contact-hours', c: { kicker: 'Visit Blue Current', title: 'Come in curious. Leave with a plan.', intro: 'Bring a water sample or a photo of your tank. Questions are welcome, even if you are not buying today.', address: '24 River Lane, your town', phone: '555 0146', email: 'hello@bluecurrent.shop', cta: { label: 'Ask about your tank' }, hours: [['Tuesday to Friday', '10:00 – 18:30'], ['Saturday', '9:00 – 17:00'], ['Sunday', '11:00 – 15:00']] } },
         { block: 'footer-columns', c: { brand: 'Blue Current', text: 'Independent aquarium shop.', links: L, cols: [{ title: 'Find us', lines: ['24 River Lane', 'Your town'] }, { title: 'Open', lines: ['Tue–Fri 10 – 18:30', 'Sat 9 – 17 · Sun 11 – 15'] }], small: '© Blue Current Aquarium' } },
       ] });
   }
@@ -294,12 +294,12 @@
       sections: [
         nav('Sam Novak', L, 'Get in touch'),
         { block: 'hero-bigtype', c: { title: 'Sam Novak', lead: 'Operations manager in logistics and supply chain. I make warehouses and delivery teams run calmly: clear processes, honest numbers, teams that go home on time.', cta: { label: 'Get in touch' }, cta2: { label: 'See experience', href: '#experience' } } },
-        { block: 'trust-strip', c: { items: ['Ljubljana, Slovenia', 'Open to new roles', 'Slovenian, English, German, Croatian'] } },
+        { block: 'trust-strip', c: { items: ['Open to new roles', 'Hybrid or on site', 'English, German, Spanish'] } },
         { block: 'proc-timeline', w: 'wide', c: { id: 'experience', kicker: 'Experience', title: 'Where I have worked', steps: [
           { when: '2022 – now', name: 'Operations Manager · Alpe Logistics', text: 'Run the warehouse team, shift planning and delivery performance. Introduced a new scheduling system.' },
           { when: '2019 – 2022', name: 'Shift Lead · Alpe Logistics', text: 'Led picking and packing. Wrote the onboarding guide for new starters.' },
-          { when: '2016 – 2019', name: 'Logistics Coordinator · Sava Freight', text: 'Planned van routes across Slovenia and Croatia. Built the team’s reporting sheet.' },
-          { when: '2012 – 2016', name: 'BSc Logistics and Transport', text: 'University of Ljubljana.' },
+          { when: '2016 – 2019', name: 'Logistics Coordinator · Riverline Freight', text: 'Planned van routes across three countries. Built the team’s reporting sheet.' },
+          { when: '2012 – 2016', name: 'BSc Logistics and Transport', text: 'State university.' },
         ] } },
         { block: 'svc-checklist', c: { id: 'skills', kicker: 'Skills', title: 'What I bring', items: [
           { name: 'Team leadership', desc: 'Hiring, training and calm shift planning.' }, { name: 'Warehouse operations', desc: 'Picking zones, layout and lean processes.' },
@@ -311,7 +311,7 @@
           { name: 'Training programme', desc: 'A two-week onboarding plan now used at other sites.', price: 'Ask me' },
         ] } },
         { block: 'cta-giant', c: { title: 'Let’s talk about your team.', cta: { label: 'Email me' }, cta2: { label: 'LinkedIn' }, info: 'sam@novak.si · I reply to every message within a day.' } },
-        { block: 'footer-strip', c: { brand: 'Sam Novak', links: L, small: 'Operations manager · Ljubljana' } },
+        { block: 'footer-strip', c: { brand: 'Sam Novak', links: L, small: 'Operations manager' } },
       ] });
   }
 
