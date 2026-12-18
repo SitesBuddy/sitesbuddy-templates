@@ -14,19 +14,19 @@
     const L = [{ id: 'services', label: 'Prices' }, { id: 'about', label: 'The studio' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Visit' }];
     T.push({ id: 'hair-studio', name: 'Vale Hair Salon', category: 'Health, beauty and fitness', niche: 'Hair salon', style: 'bento',
       description: 'A friendly salon page with a clear price list, the stylist story and online booking.', tags: ['salon', 'hair', 'barber', 'beauty', 'stylist'], goals: ['bookings'],
-      prompt: 'Primary outcome: get visitors to book a cut or colour.',
+      prompt: 'Primary outcome: get visitors to book a cut or color.',
       sections: [
         nav('Vale Hair Salon', L, 'Book online'),
-        { block: 'hero-bento', c: { title: 'Good hair, no rush.', lead: 'Cuts, colour and styling in a small studio with two chairs and good coffee.', cta: { label: 'Book online' }, cta2: { label: 'See prices', href: '#services' }, photo: 'boutique-salon--2', alt: 'Stylist shaping a dark bob haircut', badge: { ring: 'walk-ins welcome · walk-ins welcome · ', mid: '✂' }, tiles: [{ name: 'Open late Thursday', text: 'Last appointment at 20:00.' }, { name: 'New here?', text: 'Free 10-minute consultation before any colour.' }] } },
-        { block: 'svc-pricelist', c: { id: 'services', kicker: 'Prices', title: 'Cuts, colour and care', intro: 'Prices include a wash and a blow-dry.', groups: [
+        { block: 'hero-bento', c: { title: 'Good hair, no rush.', lead: 'Cuts, color and styling in a small studio with two chairs and good coffee.', cta: { label: 'Book online' }, cta2: { label: 'See prices', href: '#services' }, photo: 'boutique-salon--2', alt: 'Stylist shaping a dark bob haircut', badge: { ring: 'walk-ins welcome · walk-ins welcome · ', mid: '✂' }, tiles: [{ name: 'Open late Thursday', text: 'Last appointment at 20:00.' }, { name: 'New here?', text: 'Free 10-minute consultation before any color.' }] } },
+        { block: 'svc-pricelist', c: { id: 'services', kicker: 'Prices', title: 'Cuts, color and care', intro: 'Prices include a wash and a blow-dry.', groups: [
           { name: 'Cuts', items: [{ name: 'Short cut', desc: 'Above the shoulders.', price: '$35' }, { name: 'Long cut', desc: 'Below the shoulders.', price: '$45' }, { name: 'Fringe tidy', desc: 'Between cuts, 10 minutes.', price: '$8' }] },
-          { name: 'Colour', items: [{ name: 'Root colour', desc: 'Up to 3 cm of regrowth.', price: '$55' }, { name: 'Balayage', desc: 'Hand-painted, soft grow-out.', price: 'from $120' }, { name: 'Gloss', desc: 'Shine and tone refresh.', price: '$30' }] },
+          { name: 'Color', items: [{ name: 'Root color', desc: 'Up to 3 cm of regrowth.', price: '$55' }, { name: 'Balayage', desc: 'Hand-painted, soft grow-out.', price: 'from $120' }, { name: 'Gloss', desc: 'Shine and tone refresh.', price: '$30' }] },
         ], foot: 'Children under 12: half price for cuts.' } },
-        { block: 'about-letter', c: { id: 'about', kicker: 'The studio', title: 'Two chairs, one long conversation', paras: ['Vale is a small studio, so you are never one of ten clients in the room. We take time to talk about what you want before the scissors come out.', 'We use gentle, low-ammonia colour and we will always tell you honestly if a look will not suit your hair.'], sign: 'Chloe, owner and stylist', photo: 'boutique-salon--1', alt: 'Warm light in the Vale hair studio' } },
+        { block: 'about-letter', c: { id: 'about', kicker: 'The studio', title: 'Two chairs, one long conversation', paras: ['Vale is a small studio, so you are never one of ten clients in the room. We take time to talk about what you want before the scissors come out.', 'We use gentle, low-ammonia color and we will always tell you honestly if a look will not suit your hair.'], sign: 'Chloe, owner and stylist', photo: 'boutique-salon--1', alt: 'Warm light in the Vale hair studio' } },
         review('client'),
-        { block: 'faq-accordion', c: { id: 'faq', kicker: 'Questions', title: 'Before your visit', items: [{ q: 'Do I need to book?', a: 'Booking is best, but we keep a few walk-in slots every day.' }, { q: 'How long does colour take?', a: 'Root colour about 90 minutes, balayage two and a half to three hours.' }, { q: 'Can I cancel?', a: 'Yes, up to 24 hours before at no cost.' }] } },
+        { block: 'faq-accordion', c: { id: 'faq', kicker: 'Questions', title: 'Before your visit', items: [{ q: 'Do I need to book?', a: 'Booking is best, but we keep a few walk-in slots every day.' }, { q: 'How long does color take?', a: 'Root color about 90 minutes, balayage two and a half to three hours.' }, { q: 'Can I cancel?', a: 'Yes, up to 24 hours before at no cost.' }] } },
         { block: 'contact-hours', c: { kicker: 'Visit', title: 'Find the studio', intro: 'Ground floor, next to the bakery.', address: '48 Market Street', phone: '555 0110', email: 'hello@valehair.studio', cta: { label: 'Book online' }, hours: [['Tuesday to Friday', '9:00 – 19:00'], ['Thursday', '9:00 – 21:00'], ['Saturday', '8:00 – 14:00']] } },
-        foot('Vale Hair Salon', 'A small hair studio in the city centre.', L, '48 Market Street · 555 0110'),
+        foot('Vale Hair Salon', 'A small hair studio in the city center.', L, '48 Market Street · 555 0110'),
       ] });
   }
   {
@@ -39,11 +39,11 @@
         { block: 'hero-split', c: { kicker: 'Family dental clinic', title: 'Calm care for the whole family.', lead: 'Check-ups, cleaning and gentle treatment for children and adults, with clear prices before we start.', cta: { label: 'Book a check-up' }, cta2: { label: 'See treatments', href: '#services' }, photo: 'dental-clinic--2', alt: 'Dentist discussing a treatment plan with a patient' } },
         { block: 'svc-pricelist', c: { id: 'services', kicker: 'Treatments', title: 'What we do and what it costs', intro: 'You always get a written plan and price before any treatment.', groups: [
           { name: 'Everyday care', items: [{ name: 'Check-up', desc: 'Exam and advice, 30 minutes.', price: '$40' }, { name: 'Cleaning', desc: 'Scale and polish by our hygienist.', price: '$55' }, { name: 'Children’s check-up', desc: 'Under 14, with a sticker at the end.', price: '$25' }] },
-          { name: 'Treatment', items: [{ name: 'Filling', desc: 'Tooth-coloured, one surface.', price: 'from $70' }, { name: 'Whitening', desc: 'At-home kit with custom trays.', price: '$190' }, { name: 'Emergency visit', desc: 'Same day for pain or a broken tooth.', price: '$50' }] },
+          { name: 'Treatment', items: [{ name: 'Filling', desc: 'Tooth-colored, one surface.', price: 'from $70' }, { name: 'Whitening', desc: 'At-home kit with custom trays.', price: '$190' }, { name: 'Emergency visit', desc: 'Same day for pain or a broken tooth.', price: '$50' }] },
         ] } },
         { block: 'proc-timeline', c: { id: 'process', kicker: 'First visit', title: 'What happens when you come in', intro: 'Nervous? Tell us when you book and we will take it slowly.', steps: [{ when: 'Before', name: 'Book online or call', text: 'Pick a time that suits you. We send a short form to fill in at home.' }, { when: '30 minutes', name: 'Check-up and talk', text: 'We look, explain what we see and answer your questions.' }, { when: 'After', name: 'Your plan in writing', text: 'If you need treatment, you get the steps and prices to take home.' }] } },
         { block: 'about-letter', c: { id: 'about', kicker: 'The team', title: 'Small clinic, same faces', paras: ['Two dentists and one hygienist, so you see the same people every time.', 'We explain everything in plain words and never push treatment you do not need.'], sign: 'Dr. Hannah Lee', photo: 'dental-clinic--1', alt: 'Patient talking with a dentist in a bright clinic' } },
-        { block: 'faq-accordion', c: { id: 'faq', kicker: 'Questions', title: 'Good to know', items: [{ q: 'Do you see children?', a: 'Yes, from their first tooth. Children’s check-ups are short and playful.' }, { q: 'Can I pay in instalments?', a: 'For treatment over $300 you can split the price into three payments.' }, { q: 'What if I am in pain?', a: 'Call us in the morning. We keep emergency slots every day.' }] } },
+        { block: 'faq-accordion', c: { id: 'faq', kicker: 'Questions', title: 'Good to know', items: [{ q: 'Do you see children?', a: 'Yes, from their first tooth. Children’s check-ups are short and playful.' }, { q: 'Can I pay in installments?', a: 'For treatment over $300 you can split the price into three payments.' }, { q: 'What if I am in pain?', a: 'Call us in the morning. We keep emergency slots every day.' }] } },
         { block: 'contact-hours', c: { kicker: 'Contact', title: 'Book your check-up', intro: 'Free parking behind the building, step-free entrance.', address: '12 Elm Avenue', phone: '555 0120', email: 'smile@brightside.dental', cta: { label: 'Book a check-up' }, hours: [['Monday to Thursday', '8:00 – 20:00'], ['Friday', '8:00 – 15:00'], ['Saturday', 'Emergencies only']] } },
         foot('Brightside Dental Clinic', 'Family dental care for all ages.', L, '12 Elm Avenue · 555 0120'),
       ] });
@@ -63,7 +63,7 @@
           { name: 'Installations', items: [{ name: 'New light fitting', desc: 'Ceiling or wall, per fitting.', price: '$35' }, { name: 'EV charger', desc: 'Wallbox, up to 10 m of cable.', price: 'from $390' }, { name: 'Fuse board upgrade', desc: 'With safety test certificate.', price: 'from $450' }] },
         ] } },
         { block: 'proc-row', c: { id: 'process', kicker: 'How it works', title: 'From call to fixed', steps: [{ name: 'Call or message', text: 'Tell us what happened. We give you a time slot on the phone.' }, { name: 'We find the fault', text: 'You get the price before we start any repair.' }, { name: 'Fixed and tested', text: 'We test everything and leave the place clean.' }] } },
-        { block: 'about-letter', c: { id: 'about', kicker: 'Who we are', title: 'Two electricians, one van, no call centre', paras: ['When you call, you talk to the person who will come to your door.', 'We are licensed, insured and we tidy up after ourselves.'], sign: 'Mike and Sam', photo: 'emergency-electrician--2', alt: 'Two electricians installing wiring in a new home' } },
+        { block: 'about-letter', c: { id: 'about', kicker: 'Who we are', title: 'Two electricians, one van, no call center', paras: ['When you call, you talk to the person who will come to your door.', 'We are licensed, insured and we tidy up after ourselves.'], sign: 'Mike and Sam', photo: 'emergency-electrician--2', alt: 'Two electricians installing wiring in a new home' } },
         { block: 'faq-split', c: { id: 'faq', kicker: 'Questions', title: 'Good to know', cta: { label: 'Call us' }, items: [{ q: 'How fast can you come?', a: 'Usually the same day for faults, within a week for new work.' }, { q: 'Do you give quotes?', a: 'Yes, free quotes for installations, by photo or on site.' }, { q: 'Which areas do you cover?', a: 'The city and towns up to 30 km away.' }, { q: 'How can I pay?', a: 'Card, cash or bank transfer, with a proper invoice.' }] } },
         { block: 'contact-band', c: { title: 'Something not working? Call us.', lead: 'We answer from 7:00 to 22:00, every day.', cta: { label: 'Call 555 0130', href: 'tel:5550130' }, cta2: { label: 'Send a photo' }, address: 'City and 30 km around', phone: '555 0130', hours: 'Every day 7–22' } },
         foot('Spark & Wire Electricians', 'Licensed electricians, city and nearby towns.', L, '555 0130 · info@sparkwire.com'),
@@ -112,12 +112,12 @@
   }
   {
     const L = [{ id: 'about', label: 'The house' }, { id: 'services', label: 'Rooms' }, { id: 'faq', label: 'Good to know' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'seaside-villa', name: 'Casa Lumen Holiday Villa', category: 'Food, shops and stays', niche: 'Holiday rental', style: 'luxeserif',
-      description: 'A quiet, premium holiday rental page with the house, the rooms, guest questions and direct booking.', tags: ['villa', 'holiday', 'rental', 'apartment', 'hotel', 'stay'], goals: ['bookings'],
+    T.push({ id: 'seaside-villa', name: 'Casa Lumen Vacation Villa', category: 'Food, shops and stays', niche: 'Vacation rental', style: 'luxeserif',
+      description: 'A quiet, premium vacation rental page with the house, the rooms, guest questions and direct booking.', tags: ['villa', 'holiday', 'rental', 'apartment', 'hotel', 'stay'], goals: ['bookings'],
       prompt: 'Primary outcome: get guests to check dates and book directly.',
       sections: [
-        nav('Casa Lumen Holiday Villa', L, 'Check dates'),
-        { block: 'hero-sideband', c: { kicker: 'Holiday house · by the sea', title: 'Slow mornings, sea views.', lead: 'A stone house for up to six guests, a terrace above the bay and a ten-minute walk to the beach.', cta: { label: 'Check dates' }, cta2: { label: 'See the rooms', href: '#services' }, photo: 'holiday-rental--1', alt: 'Casa Lumen at dusk' } },
+        nav('Casa Lumen Vacation Villa', L, 'Check dates'),
+        { block: 'hero-sideband', c: { kicker: 'Vacation house · by the sea', title: 'Slow mornings, sea views.', lead: 'A stone house for up to six guests, a terrace above the bay and a ten-minute walk to the beach.', cta: { label: 'Check dates' }, cta2: { label: 'See the rooms', href: '#services' }, photo: 'holiday-rental--1', alt: 'Casa Lumen at dusk' } },
         { block: 'about-quote', c: { id: 'about', kicker: 'The house', quote: 'We restored my grandmother’s house so that guests could have what she had: shade at noon, the sea at sunset and nowhere to be.', by: 'Laura, your host' } },
         { block: 'svc-altrows', c: { id: 'services', kicker: 'Inside and out', title: 'Room to do nothing', items: [
           { photo: 'holiday-rental--2', alt: 'Terrace with sea view', name: 'The terrace', desc: 'A long table under the vines, a barbecue and loungers facing the bay.', price: 'Sunset at 20:10 in July', link: 'Check dates' },
@@ -125,28 +125,28 @@
         ] } },
         { block: 'faq-accordion', c: { id: 'faq', kicker: 'Good to know', title: 'Before you book', items: [{ q: 'How long is the minimum stay?', a: 'Three nights, seven in July and August.' }, { q: 'Is there parking?', a: 'Yes, one private space next to the house.' }, { q: 'Can we bring a dog?', a: 'Small dogs are welcome, $15 a night.' }, { q: 'How do we pay?', a: '30% to book, the rest two weeks before arrival.' }] } },
         { block: 'contact-photo', c: { kicker: 'Book', title: 'Check your dates', intro: 'Book directly with us for the best price.', address: '7 Cove Road, Seaview', phone: '555 0116', email: 'stay@casalumen.com', hours: [['Check-in', 'from 15:00'], ['Check-out', 'by 10:00']], cta: { label: 'Check dates' }, photo: 'holiday-rental--3', alt: 'Bright living room' } },
-        foot('Casa Lumen Holiday Villa', 'A stone holiday house by the sea.', L, 'Seaview · stay@casalumen.com'),
+        foot('Casa Lumen Vacation Villa', 'A stone vacation house by the sea.', L, 'Seaview · stay@casalumen.com'),
       ] });
   }
 
   // ── Portfolio and personal ──
   {
-    const L = [{ id: 'services', label: 'Packages' }, { id: 'about', label: 'About' }, { id: 'reviews', label: 'Kind words' }, { id: 'contact', label: 'Enquire' }];
+    const L = [{ id: 'services', label: 'Packages' }, { id: 'about', label: 'About' }, { id: 'reviews', label: 'Kind words' }, { id: 'contact', label: 'Inquire' }];
     T.push({ id: 'wedding-photos', name: 'Light & Vow Wedding Photography', category: 'Creators and portfolios', niche: 'Wedding photographer', style: 'gallery',
-      description: 'A quiet portfolio for a photographer: big images, simple packages and an enquiry form.', tags: ['photographer', 'wedding', 'portfolio', 'artist', 'creative'], goals: ['leads'],
+      description: 'A quiet portfolio for a photographer: big images, simple packages and an inquiry form.', tags: ['photographer', 'wedding', 'portfolio', 'artist', 'creative'], goals: ['leads'],
       prompt: 'Primary outcome: get couples to check if their date is free.',
       sections: [
         nav('Light & Vow Wedding Photography', L, 'Check your date'),
         { block: 'hero-fullbleed', c: { title: 'Your day, as it felt.', lead: 'Natural wedding photography, wherever you marry. No stiff poses, just your people and your light.', cta: { label: 'Check your date' }, cta2: { label: 'See packages', href: '#services' }, photo: 'wedding-photographer--1', alt: 'Newly married couple holding hands outside a ceremony' } },
         { block: 'svc-packages', c: { id: 'services', kicker: 'Packages', title: 'Simple choices', items: [
-          { name: 'Ceremony', price: '$900', desc: 'Up to 4 hours.', points: ['Ceremony and portraits', 'About 300 edited photos', 'Online gallery in 4 weeks'], cta: 'Enquire' },
-          { name: 'Full day', price: '$1,900', desc: 'Getting ready to first dance.', points: ['Up to 10 hours', 'About 700 edited photos', 'Second photographer'], cta: 'Enquire', main: true },
-          { name: 'Elopement', price: '$650', desc: 'Two people, one beautiful place.', points: ['Up to 2 hours', 'Location ideas', 'About 150 photos'], cta: 'Enquire' },
+          { name: 'Ceremony', price: '$900', desc: 'Up to 4 hours.', points: ['Ceremony and portraits', 'About 300 edited photos', 'Online gallery in 4 weeks'], cta: 'Inquire' },
+          { name: 'Full day', price: '$1,900', desc: 'Getting ready to first dance.', points: ['Up to 10 hours', 'About 700 edited photos', 'Second photographer'], cta: 'Inquire', main: true },
+          { name: 'Elopement', price: '$650', desc: 'Two people, one beautiful place.', points: ['Up to 2 hours', 'Location ideas', 'About 150 photos'], cta: 'Inquire' },
         ] } },
         { block: 'about-letter', c: { id: 'about', kicker: 'About', title: 'I stay in the background', paras: ['I photograph about twenty weddings a year, so every couple gets my full attention.', 'You will hardly notice me on the day, and you will see everything in the photos.'], sign: 'Kate, photographer', photo: 'wedding-photographer--2', alt: 'A joyful newly married couple leaving their ceremony' } },
         review('couple'),
-        { block: 'contact-band', c: { title: 'Is your date still free?', lead: 'Send me your date and place. I reply within two days.', cta: { label: 'Check your date' }, cta2: { label: 'Email me' }, address: 'Based by the coast, travelling everywhere', phone: '555 0117', hours: 'Replies within 2 days' } },
-        foot('Light & Vow Wedding Photography', 'Natural wedding photography.', L, 'Travelling everywhere · hello@lightandvow.com'),
+        { block: 'contact-band', c: { title: 'Is your date still free?', lead: 'Send me your date and place. I reply within two days.', cta: { label: 'Check your date' }, cta2: { label: 'Email me' }, address: 'Based by the coast, traveling everywhere', phone: '555 0117', hours: 'Replies within 2 days' } },
+        foot('Light & Vow Wedding Photography', 'Natural wedding photography.', L, 'Traveling everywhere · hello@lightandvow.com'),
       ] });
   }
   {
@@ -159,7 +159,7 @@
         { block: 'hero-bigtype', c: { title: 'Rooms that feel like you.', lead: 'Interior design for homes and small workplaces, from one room to a full renovation.', cta: { label: 'Book a consultation' }, cta2: { label: 'How it works', href: '#process' }, photo: 'interior-designer--1', alt: 'Warm contemporary living room with natural materials' } },
         { block: 'about-letter', c: { id: 'about', kicker: 'Studio', title: 'Natural materials, honest budgets', paras: ['We design with wood, stone, linen and good light, and we keep what you already love.', 'Every project starts with a budget we agree on together and stick to.'], sign: 'Olivia, designer', photo: 'interior-designer--2', alt: 'Interior designer arranging material samples over a floor plan' } },
         { block: 'svc-pricelist', c: { id: 'services', kicker: 'Services', title: 'Ways to work together', groups: [
-          { name: 'Advice', items: [{ name: 'Home consultation', desc: 'Two hours at your place, notes the next day.', price: '$150' }, { name: 'Colour and materials plan', desc: 'One room, samples included.', price: '$350' }] },
+          { name: 'Advice', items: [{ name: 'Home consultation', desc: 'Two hours at your place, notes the next day.', price: '$150' }, { name: 'Color and materials plan', desc: 'One room, samples included.', price: '$350' }] },
           { name: 'Design', items: [{ name: 'One room', desc: 'Layout, shopping list and 3D views.', price: 'from $900' }, { name: 'Full home', desc: 'Design and site visits during the works.', price: 'on request' }] },
         ] } },
         { block: 'proc-timeline', c: { id: 'process', kicker: 'Process', title: 'How a project runs', steps: [{ when: 'Week 1', name: 'Consultation', text: 'We visit, listen and measure.' }, { when: 'Weeks 2–4', name: 'Design', text: 'Two layout options, materials and a full price list.' }, { when: 'After', name: 'Making it real', text: 'We order, check deliveries and visit the site.' }] } },
@@ -172,22 +172,22 @@
   // ── Education and community ──
   {
     const L = [{ id: 'services', label: 'Lessons' }, { id: 'process', label: 'How it works' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'maths-tutor', name: 'Maths Tutoring with Emily', category: 'Education and community', niche: 'Private tutor', style: 'product',
+    T.push({ id: 'maths-tutor', name: 'Math Tutoring with Emily', category: 'Education and community', niche: 'Private tutor', style: 'product',
       description: 'A clear tutor page with lesson plans, how lessons work, parent questions and a booking button.', tags: ['tutor', 'teacher', 'lessons', 'school', 'course', 'coaching'], goals: ['bookings'],
       prompt: 'Primary outcome: get parents to book a free trial lesson.',
       sections: [
-        nav('Maths Tutoring with Emily', L, 'Book a trial'),
-        { block: 'hero-centered', c: { kicker: 'Maths tutoring for ages 10 to 18', title: 'Maths that finally makes sense.', lead: 'One-to-one lessons online or at home, planned around your child’s school and exams.', cta: { label: 'Book a free trial' }, cta2: { label: 'See lessons', href: '#services' }, photo: 'independent-tutor--1', alt: 'A tutor helping a teenager work through a maths problem' } },
+        nav('Math Tutoring with Emily', L, 'Book a trial'),
+        { block: 'hero-centered', c: { kicker: 'Math tutoring for ages 10 to 18', title: 'Math that finally makes sense.', lead: 'One-on-one lessons online or at home, planned around your child’s school and exams.', cta: { label: 'Book a free trial' }, cta2: { label: 'See lessons', href: '#services' }, photo: 'independent-tutor--1', alt: 'A tutor helping a teenager work through a math problem' } },
         { block: 'svc-packages', c: { id: 'services', kicker: 'Lessons', title: 'Pick a plan', items: [
           { name: 'Single lesson', price: '$25', per: '/ 60 min', desc: 'Before a test or for one topic.', points: ['Online or in person', 'Notes after each lesson'], cta: 'Book a lesson' },
           { name: 'Weekly', price: '$90', per: '/ month', desc: 'One lesson every week.', points: ['Same day and time', 'Homework help by message', 'Short report for parents'], cta: 'Start weekly', main: true },
           { name: 'Exam prep', price: '$160', per: '/ 8 lessons', desc: 'For the state graduation exam.', points: ['Past papers', 'Mock exam', 'Final review'], cta: 'Start exam prep' },
         ] } },
-        { block: 'proc-row', c: { id: 'process', kicker: 'How it works', title: 'Three steps to calmer maths', steps: [{ name: 'Free trial lesson', text: '30 minutes to see where your child is and what feels hard.' }, { name: 'A plan', text: 'Topics in the right order, linked to the school year.' }, { name: 'Steady progress', text: 'Short notes after each lesson so parents know what we covered.' }] } },
+        { block: 'proc-row', c: { id: 'process', kicker: 'How it works', title: 'Three steps to calmer math', steps: [{ name: 'Free trial lesson', text: '30 minutes to see where your child is and what feels hard.' }, { name: 'A plan', text: 'Topics in the right order, linked to the school year.' }, { name: 'Steady progress', text: 'Short notes after each lesson so parents know what we covered.' }] } },
         review('parent'),
         { block: 'faq-accordion', c: { id: 'faq', kicker: 'Questions', title: 'Parents often ask', items: [{ q: 'Do online lessons work?', a: 'Yes. We use a shared whiteboard, and most students like not having to travel.' }, { q: 'Can we pause in the summer?', a: 'Of course. Weekly plans pause any month you like.' }, { q: 'What if we miss a lesson?', a: 'Cancel 24 hours before and we move it to another day.' }] } },
         { block: 'contact-band', c: { title: 'Book a free trial lesson', lead: 'Pick a time that suits you. No payment until after the trial.', cta: { label: 'Book a free trial' }, cta2: { label: 'Message Emily' }, address: 'Online or in the city', phone: '555 0190', hours: 'Lessons Mon–Sat' } },
-        foot('Maths Tutoring with Emily', 'One-to-one maths tutoring.', L, 'Online and in person · emily@mathswithemily.com'),
+        foot('Math Tutoring with Emily', 'One-on-one math tutoring.', L, 'Online and in person · emily@mathswithemily.com'),
       ] });
   }
   {
@@ -197,30 +197,30 @@
       prompt: 'Primary outcome: get visitors to volunteer or donate.',
       sections: [
         nav('Common Table Food Bank', L, 'Volunteer'),
-        { block: 'hero-bigtype', c: { title: 'Good food should not go to waste.', lead: 'We collect fresh food from shops and markets and share it with families in our neighbourhood, every week.', cta: { label: 'Volunteer with us' }, cta2: { label: 'Get food', href: '#faq' }, photo: 'community-nonprofit--1', alt: 'Volunteers sorting fresh food at a community table' } },
+        { block: 'hero-bigtype', c: { title: 'Good food should not go to waste.', lead: 'We collect fresh food from shops and markets and share it with families in our neighborhood, every week.', cta: { label: 'Volunteer with us' }, cta2: { label: 'Get food', href: '#faq' }, photo: 'community-nonprofit--1', alt: 'Volunteers sorting fresh food at a community table' } },
         { block: 'marquee', c: { words: ['Collect', 'Sort', 'Share', 'Every Saturday', 'Everyone welcome'] } },
-        { block: 'about-letter', c: { id: 'about', kicker: 'About', title: 'Neighbours helping neighbours', paras: ['Common Table started with three friends and one car. Today local shops give us their extra food, and volunteers sort it into boxes every Saturday.', 'Anyone who needs food can come. No forms, no questions.'], sign: 'The Common Table team', photo: 'community-nonprofit--2', alt: 'Volunteers sharing a crate of fresh food' } },
+        { block: 'about-letter', c: { id: 'about', kicker: 'About', title: 'Neighbors helping neighbors', paras: ['Common Table started with three friends and one car. Today local shops give us their extra food, and volunteers sort it into boxes every Saturday.', 'Anyone who needs food can come. No forms, no questions.'], sign: 'The Common Table team', photo: 'community-nonprofit--2', alt: 'Volunteers sharing a crate of fresh food' } },
         { block: 'proc-row', c: { id: 'process', kicker: 'Help out', title: 'Three ways to help', steps: [{ name: 'Give two hours', text: 'Sort and pack food on a Saturday morning.' }, { name: 'Drive for us', text: 'Pick up from shops on weekday evenings.' }, { name: 'Donate', text: 'Every $10 pays for fuel and boxes for one week.' }] } },
         { block: 'faq-accordion', c: { id: 'faq', kicker: 'Questions', title: 'Getting food, giving food', items: [{ q: 'How do I get food?', a: 'Come on Saturday between 11:00 and 13:00. Bring a bag.' }, { q: 'My shop has extra food. Can you take it?', a: 'Yes, please call us. We pick up the same day.' }, { q: 'Can children volunteer?', a: 'From 14 with a parent, from 16 on their own.' }] } },
-        { block: 'contact-band', c: { title: 'Come by on Saturday.', lead: 'Volunteers, donors and hungry neighbours are all welcome.', cta: { label: 'Volunteer with us' }, cta2: { label: 'Donate' }, address: 'Community hall, 3 Church Square', phone: '555 0200', hours: 'Sat 9–13' } },
-        foot('Common Table Food Bank', 'Sharing good food in our neighbourhood.', L, '3 Church Square · 555 0200'),
+        { block: 'contact-band', c: { title: 'Come by on Saturday.', lead: 'Volunteers, donors and hungry neighbors are all welcome.', cta: { label: 'Volunteer with us' }, cta2: { label: 'Donate' }, address: 'Community hall, 3 Church Square', phone: '555 0200', hours: 'Sat 9–13' } },
+        foot('Common Table Food Bank', 'Sharing good food in our neighborhood.', L, '3 Church Square · 555 0200'),
       ] });
   }
 
   // ── Launches and events ──
   {
-    const L = [{ id: 'process', label: 'Programme' }, { id: 'about', label: 'About' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Tickets' }];
+    const L = [{ id: 'process', label: 'Program' }, { id: 'about', label: 'About' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Tickets' }];
     T.push({ id: 'workshop-day', name: 'Small Business Workshop Day', category: 'Selling and events', niche: 'Workshop event', style: 'bigtype',
-      description: 'A loud event page with the programme, what to expect and a ticket button.', tags: ['event', 'workshop', 'conference', 'meetup', 'festival', 'class'], goals: ['tickets'],
+      description: 'A loud event page with the program, what to expect and a ticket button.', tags: ['event', 'workshop', 'conference', 'meetup', 'festival', 'class'], goals: ['tickets'],
       prompt: 'Primary outcome: get visitors to buy a ticket.',
       sections: [
         nav('Small Business Workshop Day', L, 'Get a ticket'),
-        { block: 'hero-bigtype', c: { title: 'One day. Build something real.', lead: 'A hands-on workshop day for small business owners: website, photos and social posts, done by 5 pm.', cta: { label: 'Get a ticket · $49' }, cta2: { label: 'See the programme', href: '#process' }, photo: 'event-workshop--3', alt: 'Small business owners at a hands-on workshop' } },
-        { block: 'marquee', c: { words: ['Saturday 14 March', 'One day', 'Hands-on', 'Lunch included', '40 seats'] } },
-        { block: 'proc-timeline', c: { id: 'process', kicker: 'Programme', title: 'How the day runs', steps: [{ when: '9:30', name: 'Coffee and your goal', text: 'Pick one thing you want finished by the end of the day.' }, { when: '10:00', name: 'Build', text: 'Short demos, then you work with a coach at your table.' }, { when: '13:00', name: 'Lunch', text: 'Local food, and time to meet the others.' }, { when: '14:00', name: 'Finish and share', text: 'Polish your work and show it to the room.' }] } },
+        { block: 'hero-bigtype', c: { title: 'One day. Build something real.', lead: 'A hands-on workshop day for small business owners: website, photos and social posts, done by 5 pm.', cta: { label: 'Get a ticket · $49' }, cta2: { label: 'See the program', href: '#process' }, photo: 'event-workshop--3', alt: 'Small business owners at a hands-on workshop' } },
+        { block: 'marquee', c: { words: ['Saturday March 14', 'One day', 'Hands-on', 'Lunch included', '40 seats'] } },
+        { block: 'proc-timeline', c: { id: 'process', kicker: 'Program', title: 'How the day runs', steps: [{ when: '9:30', name: 'Coffee and your goal', text: 'Pick one thing you want finished by the end of the day.' }, { when: '10:00', name: 'Build', text: 'Short demos, then you work with a coach at your table.' }, { when: '13:00', name: 'Lunch', text: 'Local food, and time to meet the others.' }, { when: '14:00', name: 'Finish and share', text: 'Polish your work and show it to the room.' }] } },
         { block: 'about-letter', c: { id: 'about', kicker: 'About', title: 'Small groups, real help', paras: ['Forty seats, five coaches. You spend the day doing, not listening.', 'Bring your laptop and your logo. We bring the rest.'], sign: 'The workshop team', photo: 'event-workshop--1', alt: 'A small team reviewing work together' } },
         { block: 'faq-split', c: { id: 'faq', kicker: 'Questions', title: 'Good to know', cta: { label: 'Ask us' }, items: [{ q: 'Do I need experience?', a: 'No. The coaches help every level.' }, { q: 'What is included?', a: 'The workshop, coaching, lunch and coffee all day.' }, { q: 'Can I get a refund?', a: 'Yes, up to 7 days before the event.' }, { q: 'Is there an invoice?', a: 'Yes, every ticket comes with an invoice for your business.' }] } },
-        { block: 'contact-band', c: { title: 'Grab a seat before they go.', lead: 'Forty seats, first come first served.', cta: { label: 'Get a ticket · $49' }, cta2: { label: 'Email us' }, address: 'The Hub, 5 Mill Street', phone: '555 0210', hours: 'Sat 14 March, 9:30–17:00' } },
+        { block: 'contact-band', c: { title: 'Grab a seat before they go.', lead: 'Forty seats, first come first served.', cta: { label: 'Get a ticket · $49' }, cta2: { label: 'Email us' }, address: 'The Hub, 5 Mill Street', phone: '555 0210', hours: 'Sat March 14, 9:30–17:00' } },
         foot('Small Business Workshop Day', 'Hands-on workshop days for small businesses.', L, 'The Hub, 5 Mill Street · hello@workshopday.com'),
       ] });
   }

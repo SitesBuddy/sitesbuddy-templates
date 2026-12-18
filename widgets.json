@@ -137,7 +137,7 @@
     "widget_type": "faq",
     "category": "Info",
     "description": "Questions that open and close with a tap",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "tags": [
       "faq",
       "questions",

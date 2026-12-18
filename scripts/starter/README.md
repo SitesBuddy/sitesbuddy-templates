@@ -23,9 +23,11 @@ Widths: each style has its own page width (`--wrap`); a section can be `w: 'narr
 set of their style.
 
 Build: `node scripts/starter/build.js` (writes `starter/<id>/` and `starter.json`),
-make `preview.webp` (480x600, top of the page), then run
+make `preview.webp` (480x600, top of the page; after a text change `node scripts/starter/previews.js <id,...>` redraws it at its current size) and `preview-tall.webp`
+(`node scripts/starter/tall-previews.js <id>`, whole page 400px wide, for the Library hover preview), then run
 `python3 scripts/check_templates.py` and state the result in the PR.
 No invented reviews, awards or numbers in template text.
+US English only (Robert 2026-12-18): color, center, favorite, program, enroll, practice, gray; apartment not flat, vacation not holiday, sneakers not trainers, fall not autumn, math not maths; dates as "September 7".
 
 ## Style Starter Templates (wireframes.js)
 

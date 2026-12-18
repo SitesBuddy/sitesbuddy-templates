@@ -89,8 +89,8 @@
       { name: 'Your third service', desc: 'What it is and who it helps.' }, { name: 'Your fourth service', desc: 'What it is and who it helps.' },
     ] }),
     'svc-menu': () => ({ id: 'services', kicker: 'Menu', title: 'What we make', intro: 'Name, one short line, price. Group it the way people order.', groups: [
-      { name: 'First group', items: [{ name: 'Something you make', desc: 'One short line about it.', price: '$0' }, { name: 'Another favourite', desc: 'One short line about it.', price: '$0' }, { name: 'A third thing', price: '$0' }] },
-      { name: 'Second group', items: [{ name: 'Something you make', desc: 'One short line about it.', price: '$0' }, { name: 'Another favourite', price: '$0' }, { name: 'A bigger one to share', desc: 'Say how many it serves.', price: '$00' }] },
+      { name: 'First group', items: [{ name: 'Something you make', desc: 'One short line about it.', price: '$0' }, { name: 'Another favorite', desc: 'One short line about it.', price: '$0' }, { name: 'A third thing', price: '$0' }] },
+      { name: 'Second group', items: [{ name: 'Something you make', desc: 'One short line about it.', price: '$0' }, { name: 'Another favorite', price: '$0' }, { name: 'A bigger one to share', desc: 'Say how many it serves.', price: '$00' }] },
     ], foot: 'Add a note about allergies, seasons or ordering ahead.' }),
     'about-twocol': () => ({ id: 'about', kicker: 'About', title: 'One sentence that says who you are and why you do this.', paras: ['Tell your story in a few sentences: why you started, what you care about and what makes you different.', 'Then say what a visitor can expect when they come to you for the first time.'], sign: 'Your name, owner' }),
     'about-wide': () => ({ id: 'about', kicker: 'About', title: 'Who is behind it', paras: ['Tell your story in a few sentences: why you started and what you care about.', 'Say what a first visit is like.'], sign: 'Your name, owner', photo: PH, alt: 'Photo of your place or team' }),
@@ -195,7 +195,7 @@
         { icon: 'sneaker', when: 'Level 1', name: 'Basics', text: 'What beginners learn first.' },
         { icon: 'note', when: 'Level 2', name: 'Next step', text: 'What comes once the basics feel easy.' },
         { icon: 'spark', when: 'Level 3', name: 'Advanced', text: 'For people who want more.' },
-        { icon: 'moon', when: 'Anytime', name: 'Practice or social', text: 'Where people practise together.' },
+        { icon: 'moon', when: 'Anytime', name: 'Practice or social', text: 'Where people practice together.' },
       ] } },
       ktimetable('Pick your *slot*'),
       kwall,
@@ -204,11 +204,11 @@
       kvoices, kfaq('note'), kjoin('note', 'Step in'),
     ], links: [['path', 'Levels'], ['timetable', 'Timetable'], ['about', 'About'], ['prices', 'Prices'], ['contact', 'Join']] },
 
-    { id: 'wire-event', name: 'Event day', style: 'bigtype', description: 'For a one-day event, open day or workshop day: big date headline, the programme hour by hour, who runs it and a ticket button.', tags: ['event', 'open day', 'conference', 'meetup', 'festival', 'tickets'], sections: (L) => [
+    { id: 'wire-event', name: 'Event day', style: 'bigtype', description: 'For a one-day event, open day or workshop day: big date headline, the program hour by hour, who runs it and a ticket button.', tags: ['event', 'open day', 'conference', 'meetup', 'festival', 'tickets'], sections: (L) => [
       { block: 'nav', c: { brand: 'Brand', links: L, cta: { label: 'Get a ticket' } } },
-      { block: 'hero-bigtype', c: { title: 'One day. Your *big* promise.', lead: 'Say what happens, who it is for and when, in one or two sentences.', cta: { label: 'Get a ticket · $00' }, cta2: { label: 'See the programme', href: '#process' }, photo: PH, alt: 'Event photo' } },
+      { block: 'hero-bigtype', c: { title: 'One day. Your *big* promise.', lead: 'Say what happens, who it is for and when, in one or two sentences.', cta: { label: 'Get a ticket · $00' }, cta2: { label: 'See the program', href: '#process' }, photo: PH, alt: 'Event photo' } },
       { block: 'marquee', c: { words: ['Date of the event', 'One day', 'What is included', 'How many seats'] } },
-      { block: 'proc-timeline', c: { id: 'process', kicker: 'Programme', title: 'How the day runs', steps: [
+      { block: 'proc-timeline', c: { id: 'process', kicker: 'Program', title: 'How the day runs', steps: [
         { when: '9:30', name: 'Arrive and welcome', text: 'What happens first.' },
         { when: '10:00', name: 'Main part', text: 'The heart of the day.' },
         { when: '13:00', name: 'Lunch', text: 'Say if food is included.' },
@@ -218,7 +218,7 @@
       { block: 'faq-split', c: { id: 'faq', kicker: 'Questions', title: 'Good to know', cta: { label: 'Ask us' }, items: FAQ } },
       { block: 'contact-band', c: { title: 'Grab a seat before they go.', lead: 'One line about how many seats are left or when booking closes.', cta: { label: 'Get a ticket · $00' }, cta2: { label: 'Email us' }, address: 'Venue, street and town', phone: '+00 000 000 000', hours: 'Date, start and end time' } },
       { block: 'footer', c: { brand: 'Brand', text: 'One line about the event.', links: L, small: 'Venue, street and town · hello@yourbusiness.com' } },
-    ], links: [['process', 'Programme'], ['about', 'About'], ['faq', 'FAQ'], ['contact', 'Tickets']] },
+    ], links: [['process', 'Program'], ['about', 'About'], ['faq', 'FAQ'], ['contact', 'Tickets']] },
 
     // Music and creator wireframes (batch 6, blocks-stage.js).
     { id: 'wire-music', name: 'Band or music artist', style: 'darkphoto', description: 'For bands and artists: a gig-poster hero with the next show, where to listen, releases as record sleeves, tour dates, a video, the members and booking with a press kit.', tags: ['band', 'musician', 'artist', 'tour', 'concert', 'album', 'singer'], sections: (L) => [
@@ -293,7 +293,7 @@
         { icon: 'mail', label: 'Email me', sub: 'hello@yourname.com' },
       ] } },
       { block: 'm-feature', c: { id: 'latest', kicker: 'New', title: 'Your newest *thing*.', photo: PH, alt: 'Photo of your newest work', tag: 'New', paras: ['Two sentences about what is new.', 'Then why people should look now.'], cta: { label: 'See it', href: '#shop' } } },
-      { block: 'm-picks', c: { id: 'shop', kicker: 'Shop', title: 'A few *favourites*', items: [1, 2, 3].map((n) => ({ photo: PH, alt: 'Product photo ' + n, name: 'Product name', meta: 'Short detail', price: '$00' })), note: 'One line about shipping or how to order.' } },
+      { block: 'm-picks', c: { id: 'shop', kicker: 'Shop', title: 'A few *favorites*', items: [1, 2, 3].map((n) => ({ photo: PH, alt: 'Product photo ' + n, name: 'Product name', meta: 'Short detail', price: '$00' })), note: 'One line about shipping or how to order.' } },
       { block: 'm-subscribe', c: { id: 'list', title: 'Your newsletter *name*.', lead: 'One line about what people get and how often.', cta: { label: 'Sign up' }, note: 'A short promise about email.' } },
       { block: 'm-faq', c: { id: 'faq', kicker: 'Questions', title: 'Good to *know*', items: FAQ } },
       { block: 'm-footer', c: { brand: 'Brand', text: 'What you do, in one line.', links: L, small: '© Brand · hello@yourname.com', edge: 'plain' } },
@@ -333,7 +333,7 @@
       { block: 'x-footer', c: { brand: 'Brand', text: 'One line about what you do.', links: L, small: '© Brand · +00 000 000 000' } },
     ], links: [['help', 'How I help'], ['first', 'First session'], ['about', 'About'], ['prices', 'Prices'], ['faq', 'FAQ']] },
 
-    { id: 'wire-listings', name: 'Listings', style: 'trust', description: 'For estate agents, rentals and anything with listings: a big photo with a search bar, cards with price, place and specs, areas on a drawn map, services, the team and a booking card.', tags: ['real estate', 'realtor', 'property', 'rentals', 'listings', 'holiday homes', 'car dealer', 'directory'], sections: (L) => [
+    { id: 'wire-listings', name: 'Listings', style: 'trust', description: 'For real estate agents, rentals and anything with listings: a big photo with a search bar, cards with price, place and specs, areas on a drawn map, services, the team and a booking card.', tags: ['real estate', 'realtor', 'property', 'rentals', 'listings', 'vacation homes', 'car dealer', 'directory'], sections: (L) => [
       { block: 'x-nav', c: { brand: 'Brand', links: L, cta: { label: 'Book a visit' } } },
       { block: 'x-hero-search', c: { kicker: 'Where you work', title: 'Your headline with one *key* word.', lead: LEAD, photo: PH, alt: 'Main photo', tabs: ['Buy', 'Rent', 'Sell'], fields: [{ k: 'Area', v: 'All areas' }, { k: 'Type', v: 'Any type' }, { k: 'Price', v: 'Any price', options: [{ label: 'Up to $250,000', max: 250000, deal: 'buy' }, { label: 'Up to $500,000', max: 500000, deal: 'buy' }, { label: 'Up to $2,000 a month', max: 2000, deal: 'rent' }] }], cta: { label: 'Search' } } },
       { block: 'x-listings', c: { id: 'listings', kicker: 'Listings', title: 'New *listings*', filters: ['All', { label: 'Type one', type: 'Type one' }, { label: 'Type two', type: 'Type two' }, { label: 'To rent', deal: 'rent' }], items: [1, 2, 3, 4, 5, 6].map((n) => ({ photo: PH, alt: 'Listing photo ' + n, status: n === 6 ? 'To rent' : n === 1 ? 'New' : 'For sale', type: n % 2 ? 'Type one' : 'Type two', price: n === 6 ? '$0,000 / month' : '$000,000', name: 'Listing name', place: n < 4 ? 'Area one' : 'Area two', beds: '0 beds', baths: '0 baths', size: '000 sq ft' })), cta: { label: 'See all listings', href: '#contact' } } },
