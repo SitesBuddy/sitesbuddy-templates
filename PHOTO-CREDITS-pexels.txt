@@ -208,3 +208,17 @@ starter/offsite--hike.webp, https://www.pexels.com/photo/prokletije-hiking-17317
 starter/offsite--dinner.webp, https://www.pexels.com/photo/a-group-of-people-having-dinner-at-the-backyard-5638815/, Askar Abayev
 starter/ir--building.webp, https://www.pexels.com/photo/modern-glass-skyscraper-against-blue-sky-37320179/, wal_ 172619
 starter/ir--board.webp, https://www.pexels.com/photo/a-group-of-people-discussing-in-a-room-7433840/, Vlada Karpovich
+starter/kb--laptop.webp, https://www.pexels.com/photo/woman-sitting-in-front-of-silver-laptop-7279341/, Anastasia  Shuraeva
+starter/helpdesk--team.webp, https://www.pexels.com/photo/photo-of-a-man-and-a-woman-working-on-their-laptops-7709168/, MART  PRODUCTION
+starter/directory--office.webp, https://www.pexels.com/photo/people-talking-together-7658273/, Pavel Danilyuk
+starter/directory--team.webp, https://www.pexels.com/photo/men-and-woman-looking-at-the-screen-of-a-laptop-8068119/, Edmond Dantès
+starter/news--townhall.webp, https://www.pexels.com/photo/people-in-the-office-8761561/, Pavel Danilyuk
+starter/sales--call.webp, https://www.pexels.com/photo/woman-in-white-dress-shirt-using-laptop-computer-7681839/, Mikhail Nilov
+starter/brand--swatches.webp, https://www.pexels.com/photo/samples-on-a-desk-8367791/, Vlada Karpovich
+starter/training--class.webp, https://www.pexels.com/photo/woman-sitting-at-the-back-raising-her-hand-5756649/, RDNE Stock project
+starter/office--lobby.webp, https://www.pexels.com/photo/interior-design-in-modern-office-19893586/, achraf borkadi
+starter/office--meeting.webp, https://www.pexels.com/photo/business-women-talking-in-conference-room-15543212/, Walls.io
+starter/remote--desk.webp, https://www.pexels.com/photo/macbook-on-white-wooden-desk-8092315/, kaboompics
+starter/school--teacher.webp, https://www.pexels.com/photo/woman-presenting-at-work-7156144/, Gustavo Fring
+starter/school--classroom.webp, https://www.pexels.com/photo/empty-seats-in-a-classroom-12168815/, Ali Ahmad DANESH
+starter/client--meeting.webp, https://www.pexels.com/photo/a-man-doing-handshake-to-an-elderly-man-8439695/, Kampus Production

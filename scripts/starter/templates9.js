@@ -578,7 +578,7 @@
           { label: 'Customers', value: '—', note: 'Add your figure' },
           { label: 'Employees', value: '—', note: 'Add your figure' },
         ], note: 'All figures come from the audited annual report.' } },
-        { block: 'j-split', c: { id: 'letter', photo: 'ir--board', alt: 'A board meeting around a long table', kicker: 'Letter from the CEO', title: 'A year of *focus*.', paras: ['This year we chose to do fewer things and do them well. We simplified our product, invested in support and kept costs steady.', 'Next year we will keep that focus: better tools for the customers we already serve, and careful growth in new markets. Thank you for your trust.'], points: [{ title: 'Ella Nguyen', text: 'Chief Executive Officer' }] } },
+        { block: 'j-split', c: { id: 'letter', photo: 'ir--board', alt: 'A board meeting around a long table', kicker: 'Letter from the CEO', title: 'A year of *focus*.', paras: ['This year we chose to do fewer things and do them well. We simplified our product, invested in support and kept costs steady.', 'Next year we will keep that focus: better tools for the customers we already serve, and careful growth in new markets. Thank you for your trust.'], points: [{ title: 'Claire Morgan', text: 'Chief Executive Officer' }] } },
         { block: 'j-docs', c: { kicker: 'Reports', title: 'Reports and *filings*', action: 'Download', items: [
           { type: 'PDF', name: 'Annual report', date: 'Last fiscal year', href: '#' },
           { type: 'PDF', name: 'Q3 results', date: 'October 28', href: '#' },
@@ -593,7 +593,7 @@
           { day: '28', month: 'Jul', title: 'Half-year results', time: '8:00', place: 'Webcast' },
         ] } },
         { block: 'j-people', c: { kicker: 'Leadership', title: 'Board and *leadership*', items: [
-          { name: 'Ella Nguyen', role: 'Chief Executive Officer' },
+          { name: 'Claire Morgan', role: 'Chief Executive Officer' },
           { name: 'Martin Hale', role: 'Chief Financial Officer' },
           { name: 'Margaret Osei', role: 'Chair of the Board' },
           { name: 'David Lindqvist', role: 'Board member' },
