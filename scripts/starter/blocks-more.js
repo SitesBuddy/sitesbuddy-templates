@@ -170,7 +170,9 @@
 .sb-rcn-mark{font-family:var(--fh);font-size:clamp(6rem,4rem + 6cqi,9rem);line-height:.6;margin:0 0 6px;color:var(--accent-text,var(--accent))}
 .sb-rcn-text{margin:0;font-family:var(--fh),serif;font-weight:var(--hw);font-size:clamp(1.6rem,1rem + 2.6cqi,2.7rem);line-height:1.25;letter-spacing:var(--ls)}
 
-.sb-fc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.sb-fc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sb-fc>div:last-child:nth-child(odd){grid-column:1/-1}
+@container (max-width:700px){.sb-fc{grid-template-columns:1fr}}
 .sb-fc>div{background:var(--surface);border-radius:var(--rc);border:var(--bd);padding:26px 28px}
 .sb-fc p{color:var(--muted);margin:10px 0 0}
 

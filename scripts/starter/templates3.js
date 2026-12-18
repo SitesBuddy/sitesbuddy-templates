@@ -202,7 +202,7 @@
           { q: 'How do you choose the level?', a: 'Age is the starting point. The teacher suggests a placement after the trial.' },
           { q: 'Is performing compulsory?', a: 'No. The studio sharing is optional.' },
         ] } },
-        { block: 'contact-band', c: { title: 'A first class is enough to begin.', lead: 'Tell us the dancer’s age and what they want to try. We suggest one or two classes with space this week.', cta: { label: 'Find a trial class' }, cta2: { label: 'Call the school' }, address: 'Studio address, town', phone: '+00 000 000 000', hours: 'Office Mon–Fri 14:00–19:00' } },
+        { block: 'contact-band', c: { title: 'A first class is enough to begin.', lead: 'Tell us the dancer’s age and what they want to try. We suggest one or two classes with space this week.', cta: { label: 'Find a trial class' }, cta2: { label: 'Call the school' }, address: '18 Station Road', phone: '555 0175', hours: 'Office Mon–Fri 14:00–19:00' } },
         { block: 'footer-center', c: { brand: 'Common Ground Dance School', text: 'Independent dance school for all ages.', links: L, small: '© Common Ground Dance School' } },
       ] });
   }
@@ -280,7 +280,7 @@
           { name: 'Weekly fish list', price: 'Thursdays', desc: 'In store.', points: ['Community fish', 'Shrimp and snails', 'Locally grown plants'], cta: 'See this week' },
           { name: 'Tank care visit', price: 'from $45', desc: 'Local service.', points: ['Water change', 'Glass, filter and plant trim', 'Testing and care note'], cta: 'Book a visit' },
         ] } },
-        { block: 'contact-hours', c: { kicker: 'Visit Blue Current', title: 'Come in curious. Leave with a plan.', intro: 'Bring a water sample or a photo of your tank. Questions are welcome, even if you are not buying today.', address: '24 River Lane, your town', phone: '555 0146', email: 'hello@bluecurrent.shop', cta: { label: 'Ask about your tank' }, hours: [['Tuesday to Friday', '10:00 – 18:30'], ['Saturday', '9:00 – 17:00'], ['Sunday', '11:00 – 15:00']] } },
+        { block: 'contact-hours', c: { kicker: 'Visit Blue Current', title: 'Come in curious. Leave with a plan.', intro: 'Bring a water sample or a photo of your tank. Questions are welcome, even if you are not buying today.', address: '24 River Lane', phone: '555 0146', email: 'hello@bluecurrent.shop', cta: { label: 'Ask about your tank' }, hours: [['Tuesday to Friday', '10:00 – 18:30'], ['Saturday', '9:00 – 17:00'], ['Sunday', '11:00 – 15:00']] } },
         { block: 'footer-columns', c: { brand: 'Blue Current Aquarium Shop', text: 'Independent aquarium shop.', links: L, cols: [{ title: 'Find us', lines: ['24 River Lane', 'Your town'] }, { title: 'Open', lines: ['Tue–Fri 10 – 18:30', 'Sat 9 – 17 · Sun 11 – 15'] }], small: '© Blue Current Aquarium' } },
       ] });
   }
@@ -381,7 +381,7 @@
           { name: 'Current spelling words', desc: 'This week’s spelling patterns.', price: 'Open' },
           { name: 'Where classwork lives', desc: 'A family guide to the school learning platform.', price: 'Open' },
         ] } },
-        { block: 'contact-band', c: { title: 'Tell me what your family needs.', lead: 'This page shares general class information only. Private learning details stay in the school’s own systems.', cta: { label: 'Open the family form' }, cta2: { label: 'Call the school office' }, address: 'School name, town', phone: '+00 000 000 000', hours: 'Office in school hours' } },
+        { block: 'contact-band', c: { title: 'Tell me what your family needs.', lead: 'This page shares general class information only. Private learning details stay in the school’s own systems.', cta: { label: 'Open the family form' }, cta2: { label: 'Call the school office' }, address: 'Bluebird Primary, 9 School Lane', phone: '555 0177', hours: 'Office in school hours' } },
         { block: 'footer-strip', c: { brand: 'Bluebird Primary Class', links: L, small: 'Room 4B · Ms. Carter' } },
       ] });
   }
