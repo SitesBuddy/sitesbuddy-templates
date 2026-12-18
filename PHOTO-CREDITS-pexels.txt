@@ -152,3 +152,26 @@ starter/therapy--room.webp, https://www.pexels.com/photo/furniture-in-a-living-r
 starter/freelance--typing.webp, https://www.pexels.com/photo/woman-sitting-near-table-using-macbook-1181449/, Christina Morillo
 starter/freelance--desk.webp, https://www.pexels.com/photo/person-holding-a-cup-of-coffee-beside-macbook-461073/, Pixabay
 starter/freelance--cafe.webp, https://www.pexels.com/photo/silver-laptop-computer-beside-white-smartphone-on-brown-wooden-table-69432/, Tranmautritam
+starter/conference--panel.webp, https://www.pexels.com/photo/a-man-in-gray-sweater-talking-in-front-8348468/, Henri Mathieu-Saint-Laurent
+starter/barn--inside.webp, https://www.pexels.com/photo/photo-of-wedding-setup-2291462/, Joel Paim
+starter/trainer--coach.webp, https://www.pexels.com/photo/a-woman-in-black-tank-top-7901498/, Ron Lach
+starter/trainer--home.webp, https://www.pexels.com/photo/woman-doing-the-downward-facing-dog-pose-6453430/, Marta Wave
+starter/charity--volunteer.webp, https://www.pexels.com/photo/young-volunteers-cleaning-nature-by-a-lake-36713504/, Vitaly Gariev
+starter/makeup--lips.webp, https://www.pexels.com/photo/african-bride-s-makeup-application-close-up-33927084/, Chidi Young
+starter/coffee--cafe.webp, https://www.pexels.com/photo/coffee-table-beside-shelves-of-books-2079452/, Emre Can Acer
+starter/tattoo--artist.webp, https://www.pexels.com/photo/a-tattoo-artist-at-work-25491869/, Hirsh Philippe
+starter/barn--couple.webp, https://www.pexels.com/photo/bride-and-groom-standing-on-a-brown-grass-field-8063114/, Jay jay Redelinghuys
+starter/tattoo--fineline.webp, https://www.pexels.com/photo/grayscale-photo-of-tattoo-on-arm-8349203/, ROMAN ODINTSOV
+starter/charity--river.webp, https://www.pexels.com/photo/volunteers-cleaning-beach-shoreline-at-sunset-36713500/, Vitaly Gariev
+starter/tattoo--floral.webp, https://www.pexels.com/photo/person-with-dagger-tattoo-on-left-hand-8182322/, RDNE Stock project
+starter/makeup--eyes.webp, https://www.pexels.com/photo/beautiful-bride-getting-her-makeup-done-33951059/, Chidi Young
+starter/barn--ceremony.webp, https://www.pexels.com/photo/rustic-outdoor-wedding-venue-with-floral-decor-29051751/, Jonathan Borba
+starter/coffee--roaster.webp, https://www.pexels.com/photo/coffee-roasting-machine-16139709/, Raphael Loquellano
+starter/barn--tables.webp, https://www.pexels.com/photo/set-table-at-wedding-party-at-evening-9703892/, Jonathan Borba
+starter/makeup--brushes.webp, https://www.pexels.com/photo/makeup-brushes-with-eyeshadows-on-beige-surface-7446413/, Karen Laårk Boshoff
+starter/conference--stage.webp, https://www.pexels.com/photo/modern-conference-presentation-with-speaker-on-stage-29708258/, Matheus Bertelli
+starter/tattoo--studio.webp, https://www.pexels.com/photo/stylish-tattoo-parlor-with-artistic-wall-mural-28991524/, Cedé Joey
+starter/makeup--bride.webp, https://www.pexels.com/photo/bridal-makeup-session-in-mexico-city-35983950/, Vladimir Flores
+starter/barn--white.webp, https://www.pexels.com/photo/wedding-house-in-indiana-18032329/, Steven Van Elk
+starter/makeup--artist.webp, https://www.pexels.com/photo/bridal-makeup-session-in-mexico-city-35983900/, Vladimir Flores
+starter/tattoo--matching.webp, https://www.pexels.com/photo/hands-of-people-with-tattoos-24513975/, Jean Marc Bonnel

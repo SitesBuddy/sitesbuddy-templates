@@ -786,6 +786,42 @@
     "prompt": "starter/wire-listings/prompt.md"
   },
   {
+    "id": "wire-conference",
+    "name": "Conference",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "conference",
+      "event",
+      "summit",
+      "meetup",
+      "festival",
+      "workshop",
+      "tickets",
+      "agenda"
+    ],
+    "style": "bigtype",
+    "description": "For conferences, summits, meetups and festivals: a hanging name badge with the dates, the agenda day by day, speakers with their talks, ticket passes, venue and travel notes and a closing call.",
+    "version": "8e66ca4c3b",
+    "tags": [
+      "conference",
+      "event",
+      "summit",
+      "meetup",
+      "festival",
+      "workshop",
+      "tickets",
+      "agenda",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-conference/preview.webp",
+    "html": "starter/wire-conference/index.html",
+    "prompt": "starter/wire-conference/prompt.md"
+  },
+  {
     "id": "studio-calm",
     "name": "Sage Yoga & Pilates",
     "category": "Health and beauty",
@@ -2247,5 +2283,180 @@
     "thumbnail": "starter/estate-listings/preview.webp",
     "html": "starter/estate-listings/index.html",
     "prompt": "starter/estate-listings/prompt.md"
+  },
+  {
+    "id": "web-conference",
+    "name": "Small Web Days Conference",
+    "category": "Launches and events",
+    "starter": true,
+    "style": "bigtype",
+    "description": "A conference page: a hanging name badge in the hero, the agenda day by day, speakers with their talks, lanyard ticket passes, venue info and a closing call.",
+    "version": "58cb0ed21f",
+    "tags": [
+      "conference",
+      "event",
+      "summit",
+      "meetup",
+      "festival",
+      "workshop",
+      "tickets",
+      "speakers",
+      "agenda"
+    ],
+    "goals": [
+      "tickets"
+    ],
+    "thumbnail": "starter/web-conference/preview.webp",
+    "html": "starter/web-conference/index.html",
+    "prompt": "starter/web-conference/prompt.md"
+  },
+  {
+    "id": "river-charity",
+    "name": "Clear River Charity",
+    "category": "Education and community",
+    "starter": true,
+    "style": "colorblock",
+    "description": "A charity page: a photo hero with a donate card, what each gift pays for, how to volunteer step by step, ways to help, the story and the team, and a closing call.",
+    "version": "06eb01537c",
+    "tags": [
+      "charity",
+      "nonprofit",
+      "ngo",
+      "donate",
+      "volunteer",
+      "fundraising",
+      "church",
+      "community",
+      "foundation"
+    ],
+    "goals": [
+      "donations"
+    ],
+    "thumbnail": "starter/river-charity/preview.webp",
+    "html": "starter/river-charity/index.html",
+    "prompt": "starter/river-charity/prompt.md"
+  },
+  {
+    "id": "barn-venue",
+    "name": "Old Oak Barn Wedding Venue",
+    "category": "Food, shops and stays",
+    "starter": true,
+    "style": "luxeserif",
+    "description": "A rustic wedding venue page: a big photo with a turning stamp, the spaces with guest numbers, planning steps, packages as passes, the family story, FAQ and a visit card with opening times.",
+    "version": "d2e854e034",
+    "tags": [
+      "wedding venue",
+      "barn",
+      "events venue",
+      "party venue",
+      "estate",
+      "farm",
+      "weddings",
+      "celebrations"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/barn-venue/preview.webp",
+    "html": "starter/barn-venue/index.html",
+    "prompt": "starter/barn-venue/prompt.md"
+  },
+  {
+    "id": "makeup-artist",
+    "name": "Iris Lane Makeup Artist",
+    "category": "Health and beauty",
+    "starter": true,
+    "style": "softpastel",
+    "description": "A page for a makeup artist: a photo with a turning stamp, a price list with times, a work mosaic, the bridal trial step by step, about, FAQ and a booking card with hours.",
+    "version": "86197753c3",
+    "tags": [
+      "makeup artist",
+      "bridal makeup",
+      "beauty",
+      "hair and makeup",
+      "mua",
+      "salon",
+      "lashes",
+      "brows"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/makeup-artist/preview.webp",
+    "html": "starter/makeup-artist/index.html",
+    "prompt": "starter/makeup-artist/prompt.md"
+  },
+  {
+    "id": "tattoo-studio",
+    "name": "Black Lantern Tattoo Studio",
+    "category": "Health and beauty",
+    "starter": true,
+    "style": "darkphoto",
+    "description": "A tattoo studio page: a photo with a turning stamp, work in a mosaic, prices for flash and custom pieces, booking steps, aftercare notes, about the studio, FAQ and opening hours.",
+    "version": "f859fde4c9",
+    "tags": [
+      "tattoo",
+      "tattoo studio",
+      "tattoo artist",
+      "piercing",
+      "flash",
+      "body art",
+      "ink"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/tattoo-studio/preview.webp",
+    "html": "starter/tattoo-studio/index.html",
+    "prompt": "starter/tattoo-studio/prompt.md"
+  },
+  {
+    "id": "coffee-roastery",
+    "name": "Copper Kettle Coffee Roastery",
+    "category": "Food, shops and stays",
+    "starter": true,
+    "style": "retro70",
+    "description": "A roastery café page: a photo with a turning stamp, coffee bags with tasting notes and roast level, a chalkboard café menu, the roastery story, FAQ and a visit card with opening hours.",
+    "version": "60bb713aa0",
+    "tags": [
+      "coffee",
+      "cafe",
+      "roastery",
+      "coffee shop",
+      "bakery",
+      "tea room",
+      "espresso bar",
+      "beans"
+    ],
+    "goals": [
+      "visits"
+    ],
+    "thumbnail": "starter/coffee-roastery/preview.webp",
+    "html": "starter/coffee-roastery/index.html",
+    "prompt": "starter/coffee-roastery/prompt.md"
+  },
+  {
+    "id": "online-trainer",
+    "name": "Fit at Home Online Personal Training",
+    "category": "Fitness and sport",
+    "starter": true,
+    "style": "energy",
+    "description": "A page for an online personal trainer: a phone with today’s workout, how it works, a 12-week plan as a bar of phases, plans as passes, about the coach, FAQ and a closing call.",
+    "version": "a99772257b",
+    "tags": [
+      "personal trainer",
+      "online coach",
+      "fitness",
+      "online training",
+      "home workouts",
+      "nutrition coach",
+      "pt"
+    ],
+    "goals": [
+      "signups"
+    ],
+    "thumbnail": "starter/online-trainer/preview.webp",
+    "html": "starter/online-trainer/index.html",
+    "prompt": "starter/online-trainer/prompt.md"
   }
 ]

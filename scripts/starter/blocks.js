@@ -416,6 +416,9 @@
   // Selling and coaching designs (sales pages, courses, coaches, agents) live in blocks-sell.js.
   const SELL = root.SBST_SELL || require('./blocks-sell.js');
   Object.assign(BLOCKS, SELL.blocks({ esc, img, btn, head, sec, ghost }));
+  // Local and event designs (conferences, charities, venues, studios, cafés) live in blocks-local.js.
+  const LOCAL = root.SBST_LOCAL || require('./blocks-local.js');
+  Object.assign(BLOCKS, LOCAL.blocks({ esc, img, btn, head, sec, ghost }));
   const ALL_CSS = CSS + MORE.css + CLASSES.css;
   // Newer family CSS only goes into pages that use those sections, so older
   // pages stay exactly as they were (and keep their size). menu = the family's
@@ -423,6 +426,7 @@
   const FAMILIES = [
     { re: /^m-/, css: STAGE.css, menu: '.sb-mbar-panel a' },
     { re: /^x-/, css: SELL.css, menu: '.sb-xbar-panel a' },
+    { re: /^z-/, css: LOCAL.css, menu: '.sb-zbar-panel a' },
   ];
   const famsOf = (t) => FAMILIES.filter((f) => t.sections.some((s) => f.re.test(s.block)));
   const pageCss = (t) => ALL_CSS + famsOf(t).map((f) => f.css).join('');

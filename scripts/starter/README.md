@@ -70,6 +70,18 @@ A fourth family for sales pages, online courses, coaches, therapists, freelancer
 
 Pages: templates7.js (cookbook sales page, Spanish online course, career coach, therapist, freelance web designer, estate agent listings). Wireframes: `wire-sales`, `wire-coach`, `wire-listings`. Library category: "Coaching and selling".
 
+## Local and events family (blocks-local.js, 2026-12-18)
+
+A fifth family for events, charities, venues, beauty, studios, cafés and online trainers. Class names start with `sb-z`, block names with `z-`. Its CSS and phone menu selector only go into pages that use `z-` blocks (one line in `FAMILIES`).
+
+- `z-nav` (links left, brand centre, button right), `z-footer` (wavy top edge, centred brand, contact columns)
+- Heroes: `z-hero-event` (hanging lanyard badge + photo with a facts bar), `z-hero-cause` (photo + donate card with monthly/once and amounts), `z-hero-stamp` (split photo + turning round stamp, `flip` option), `z-hero-app` (photo + phone with a workout list)
+- `z-agenda` (days as columns, time + talk + tag), `z-speakers` (initials avatars + talk title), `z-passes` (lanyard ticket cards), `z-impact` (what each amount pays for), `z-spaces` (rooms with capacity chips), `z-mosaic` (3 or 4 photos with labels), `z-menu` (chalkboard menu with dotted leaders), `z-bags` (coffee bags with roast dots), `z-prices` (price groups with time pills), `z-steps` (stamped numbered steps), `z-program` (phase bar + cards), `z-about` (round photo + stamp + quote + facts), `z-notes` (dashed tip cards with icons), `z-faq` (two-column cards), `z-visit` (drawn map, address, hours table), `z-cta` (dark band with a stamp)
+- `*word*` in titles = italic accent word with a wavy underline (`.sb-zhl`). Stamp text is repeated and sized to fill its ring once, so short and long words both read well.
+- Links inside cards: `.sb-page a{color:inherit}` beats a one-class rule, so a card that is a link needs `.sb-page .card{color:...}`.
+
+Pages: templates8.js (web conference, river charity, barn wedding venue, makeup artist, tattoo studio, coffee roastery, online personal trainer). Wireframe: `wire-conference`. Categories: existing ones (Launches and events, Education and community, Food, shops and stays, Health and beauty, Fitness and sport).
+
 ## Rules for every new template (Robert 2026-12-18; follow these when building)
 
 Content

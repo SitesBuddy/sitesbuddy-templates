@@ -501,4 +501,61 @@ F['estate-listings'] = { items: [
   q('I am buying my first home. Where do I start?', 'Start by finding out how much you can borrow, then tell us what you need. We send you new homes before they go online and explain each step, from the offer to the keys.'),
 ] };
 
+// ── Batch 8: local and events ──
+F['web-conference'] = { items: [
+  q('What is included in a ticket?', 'Every pass includes the talks on your days, coffee all day, lunch and the evening drinks. The full pass also includes one afternoon workshop of your choice and the talk videos after the event.'),
+  q('Can I get a refund?', 'Yes, until 30 days before the conference you get a full refund. After that you cannot get your money back, but you can give your ticket to a colleague or friend for free. Just email us their name.'),
+  q('Is the conference good for beginners?', 'Yes. The talks are practical and explained in plain words, and the workshops start from the basics. Many people come to their first conference with us, and the long breaks make it easy to meet others.'),
+  q('Where should I stay?', 'There are several hotels within a ten-minute walk of Harbour Hall. After you book, we send a short list of places at different prices, and a few have a discount for our attendees.'),
+  q('Will the talks be recorded?', 'Yes, all talks are filmed and shared with full pass holders about two weeks after the event. Workshops are not recorded, so you can ask questions freely.'),
+] };
+
+F['river-charity'] = { items: [
+  q('Where does my money go?', 'Almost everything goes straight into the river work: gloves, bags, tools, young trees, skip hire and school river days. Our office is a small room lent by the town, and most of our team are volunteers.'),
+  q('Can I cancel a monthly gift?', 'Yes, any time and in one step. Send us an email or cancel through the link in your receipt. There is no minimum period and no questions asked.'),
+  q('Do I need experience to volunteer?', 'No. We give a short safety talk at the start of every clean-up and show you how to use the tools. You only need sturdy boots and clothes that can get dirty.'),
+  q('Can children come along?', 'Yes, children are very welcome with an adult. We have small gloves and litter pickers, and the youngest helpers usually find the most rubbish.'),
+  q('Can my company volunteer as a team?', 'Yes. We run company days for groups of eight to thirty people from spring to autumn. We plan the day and the tools, and ask companies for a donation to cover costs.'),
+] };
+
+F['barn-venue'] = { items: [
+  q('How many guests can the barn hold?', 'Up to 150 guests seated for dinner in the barn, and up to 200 standing for the evening party. For smaller weddings we can close off part of the barn so it still feels full and cosy.'),
+  q('What if it rains?', 'Every outdoor ceremony has a rain plan. We set up the barn for the ceremony at the same time as the meadow, and decide together on the morning. You never pay extra for the change.'),
+  q('Can we choose our own caterer?', 'You choose from our list of five trusted caterers, from hog roasts to plated dinners. They all know the barn, the kitchen and our timings, which makes the day run smoothly.'),
+  q('Until what time can we party?', 'Music can play until midnight on weekdays and until 1 am on weekends. The bar closes thirty minutes before the music stops, and taxis can come right up to the barn.'),
+  q('Is there somewhere to stay?', 'There are two cottages on the farm that sleep ten people in total, often booked by the couple and close family. We also share a list of nearby inns and guest houses.'),
+] };
+
+F['makeup-artist'] = { items: [
+  q('How early should I book?', 'For weddings, six to twelve months ahead is best, especially for summer Saturdays. For events and photo shoots, a few weeks is usually enough. Send me your date and I will tell you straight away if it is free.'),
+  q('Do I need a bridal trial?', 'I strongly recommend it. The trial lets us try your look, test how it lasts and make changes calmly. On the day there is no guessing, and you already know exactly how you will look.'),
+  q('What if I have sensitive skin?', 'Tell me when you book. I use gentle, fragrance-free products and can patch test before the trial. If you have a product you know works for you, I am happy to use it.'),
+  q('Will my makeup last all day?', 'Yes. I prepare your skin, use long-wear products and set the makeup so it lasts through tears, hugs and dancing. You also get a small touch-up kit with your lipstick to take with you.'),
+  q('How does payment work?', 'A $100 deposit holds your date and comes off the final price. The rest is paid by bank transfer a week before the wedding, or on the day for events.'),
+] };
+
+F['tattoo-studio'] = { items: [
+  q('How do I book a tattoo?', 'Send us your idea by email with the placement, rough size and a few reference pictures. We reply within a week with a price and dates. A $60 deposit holds your appointment.'),
+  q('Does it hurt?', 'A little, but most people find it easier than they expected. Fine line work on fleshy areas is gentle, while bony spots like ribs and ankles feel stronger. We take breaks whenever you need them.'),
+  q('Can you copy a tattoo I found online?', 'We do not copy another artist\u2019s work, but we are happy to draw something new inspired by what you like. Bring the pictures and we will make it yours.'),
+  q('How should I prepare for my appointment?', 'Sleep well, eat a proper meal and drink water before you come. Avoid alcohol the day before, wear clothes that give easy access to the area, and bring your photo ID.'),
+  q('What if I need to move my appointment?', 'Let us know at least 48 hours before and we move your deposit to a new date. With less notice, the deposit is kept, because we cannot fill the time.'),
+] };
+
+F['coffee-roastery'] = { items: [
+  q('Whole beans or ground?', 'Whole beans stay fresh for longer, so we recommend them if you have a grinder. If not, tell us how you brew, such as espresso, filter or French press, and we grind it for that.'),
+  q('How fresh is the coffee?', 'We roast every Tuesday, and every bag shows the roast date. Coffee tastes best from about a week to six weeks after roasting, so you always get it at a good time.'),
+  q('Do you deliver?', 'Yes. Local delivery is free on orders over $40, and we post anywhere in the country for a small fee. You can also order by email and pick up your bag in the café.'),
+  q('Can I get a coffee subscription?', 'Yes. Choose a bag every one, two or four weeks, and we post it fresh after roasting. You can pause, skip or cancel any time by email.'),
+  q('Do you supply cafés and offices?', 'We do. We supply a few local cafés and offices with beans, and can help with brewing equipment and staff training. Write to us for wholesale prices.'),
+] };
+
+F['online-trainer'] = { items: [
+  q('Do I need gym equipment?', 'No. All you need is a mat and a little space. If you have dumbbells or bands we use them, and if not we use your body weight, a chair and a backpack with books.'),
+  q('I am a total beginner. Is that okay?', 'Yes, most of my clients start as beginners. Your plan begins with the basics, every move has a short video, and we only make things harder when you are ready.'),
+  q('How do the weekly check-ins work?', 'Once a week we have a 15-minute video call. We look at how your workouts went, how you feel and what was hard, and I change your plan for the next week.'),
+  q('Can I train with an injury?', 'Often yes, but tell me about it on the intro call. I adapt your workouts around it, and for some injuries I will ask you to check with a doctor or physio first.'),
+  q('Is there a contract?', 'No. You pay monthly and can stop or pause any time with one message. Most people stay for the full twelve weeks because that is when the results show.'),
+] };
+
 module.exports = F;
