@@ -6,7 +6,7 @@
 (function (root) {
   'use strict';
   const T = [];
-  const CAT = 'Music and creators';
+  const CAT = 'Creators and portfolios';
   const nav = (brand, links, cta, href) => ({ block: 'm-nav', c: { brand, links, cta: { label: cta, ...(href ? { href } : {}) } } });
   const foot = (brand, text, links, small, socials, edge) => ({ block: 'm-footer', c: { brand, text, links, small, socials, edge } });
   const faq = (title, kicker) => ({ block: 'm-faq', c: { id: 'faq', kicker: kicker || 'Questions', title, items: [] } });
@@ -30,7 +30,7 @@
         ] } },
         { block: 'm-tour', c: { id: 'tour', kicker: 'Tour', title: 'Come see us *live*', items: [
           { day: '13', month: 'Mar', wd: 'Fri', city: 'Amsterdam', venue: 'The Lantern Room', status: 'Few left' },
-          { day: '14', month: 'Mar', wd: 'Sat', city: 'Rotterdam', venue: 'Harbour Hall' },
+          { day: '14', month: 'Mar', wd: 'Sat', city: 'Rotterdam', venue: 'Harbor Hall' },
           { day: '20', month: 'Mar', wd: 'Fri', city: 'Berlin', venue: 'Kanal Club' },
           { day: '21', month: 'Mar', wd: 'Sat', city: 'Hamburg', venue: 'Dock Seven' },
           { day: '27', month: 'Mar', wd: 'Fri', city: 'London', venue: 'The Basement', status: 'Sold out' },
@@ -115,7 +115,7 @@
           { day: '07', month: 'Mar', wd: 'Sat', city: 'Amsterdam', venue: 'Huiskamer Sessions' },
         ], note: 'Want me to play your town or living room? Write to me.' } },
         { block: 'm-about', c: { id: 'about', kicker: 'About', title: 'I write songs at the *kitchen* table.', paras: ['I started writing songs as a teenager to make sense of things, and never stopped. Most of them still start with a cup of tea and an open notebook.', 'On stage it is just me, a guitar and sometimes a piano. I like small rooms where people listen, and I always stay after the show to say hello.'], photo: 'singer--home', alt: 'Ellie playing guitar at home', sticker: 'Hello', credits: [{ k: 'Based in', v: 'London' }, { k: 'Plays', v: 'Guitar, piano, voice' }, { k: 'Sounds like', v: 'Quiet folk, warm voices' }], sign: 'Ellie' } },
-        { block: 'm-video', c: { id: 'video', kicker: 'Watch', title: 'Kitchen Light, *unplugged*', photo: 'singer--live', alt: 'Ellie playing to a small audience in a cosy bar', caption: 'Watch on YouTube: Kitchen Light, live at The Listening Room', href: '#' } },
+        { block: 'm-video', c: { id: 'video', kicker: 'Watch', title: 'Kitchen Light, *unplugged*', photo: 'singer--live', alt: 'Ellie playing to a small audience in a cozy bar', caption: 'Watch on YouTube: Kitchen Light, live at The Listening Room', href: '#' } },
         { block: 'm-booking', c: { id: 'booking', kicker: 'Private gigs', title: 'Songs for your *day*', lead: 'I sing at weddings, house concerts and small events. Gentle, live and always tuned to the room.', items: [
           { name: 'Wedding ceremony', text: 'Your walk-in song, signing music and a song to leave on.' },
           { name: 'Drinks reception', text: 'Up to two hours of acoustic covers and originals.' },
@@ -137,7 +137,7 @@
       prompt: 'Primary outcome: get parents and adults to book a free trial lesson.',
       sections: [
         nav('Upbeat Music School', L, 'Book a free trial'),
-        { block: 'm-hero-keys', c: { kicker: 'Piano, voice, guitar and drums', title: 'Music lessons they *love* to practise.', lead: 'Friendly one-to-one lessons for children from six and for grown-ups who always wanted to play. Your first lesson is free.', cta: { label: 'Book a free trial' }, cta2: { label: 'See lessons', href: '#lessons' }, photos: [
+        { block: 'm-hero-keys', c: { kicker: 'Piano, voice, guitar and drums', title: 'Music lessons they *love* to practice.', lead: 'Friendly one-on-one lessons for children from six and for grown-ups who always wanted to play. Your first lesson is free.', cta: { label: 'Book a free trial' }, cta2: { label: 'See lessons', href: '#lessons' }, photos: [
           { photo: 'music-school--piano', alt: 'Teacher helping a girl at the piano', cap: 'Piano', icon: 'keys' },
           { photo: 'music-school--drums', alt: 'Happy boy playing the drums', cap: 'Drums', icon: 'drums' },
           { photo: 'music-school--voice', alt: 'Teacher and girl singing together', cap: 'Voice', icon: 'mic' },
@@ -182,7 +182,7 @@
         nav('Small Shop Talk Podcast', L, 'Listen now', '#episodes'),
         { block: 'm-hero-onair', c: { lamp: 'New every Tuesday', title: 'Honest talk about running a *small* shop.', lead: 'Two shop owners talk with other small business owners about money, customers and the hard days nobody posts about.', cta: { label: 'Play the latest episode', href: '#episodes' }, cta2: { label: 'Be a guest', href: '#guest' }, platforms: [{ label: 'Spotify' }, { label: 'Apple Podcasts' }, { label: 'YouTube' }, { label: 'RSS' }], photo: 'podcast--hosts', alt: 'The two hosts recording an episode at their microphones', episode: { no: 'Ep. 12', label: 'Latest episode', title: 'Pricing without the panic', guest: 'With a bakery owner who raised her prices twice', at: '12:40', length: '46:15' } } },
         { block: 'm-episodes', c: { id: 'episodes', kicker: 'Episodes', title: 'Start *here*', intro: 'New episodes every Tuesday morning, about 40 minutes each.', cta: { label: 'All episodes', href: '#' }, items: [
-          { no: '12', meta: 'Latest · 46 min', title: 'Pricing without the panic', text: 'How a neighbourhood bakery raised its prices twice and kept its regulars, and the exact words they used to tell them.' },
+          { no: '12', meta: 'Latest · 46 min', title: 'Pricing without the panic', text: 'How a neighborhood bakery raised its prices twice and kept its regulars, and the exact words they used to tell them.' },
           { no: '11', meta: '38 min', title: 'Your first part-time hire', text: 'What to look for, what to pay and what to write down before day one.' },
           { no: '10', meta: '42 min', title: 'Slow months', text: 'Three shop owners on surviving January.' },
           { no: '09', meta: '35 min', title: 'Instagram without the stress', text: 'Posting less, selling more, and other small experiments.' },

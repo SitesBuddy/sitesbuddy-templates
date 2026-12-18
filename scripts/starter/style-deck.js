@@ -16,7 +16,7 @@ const SBAI_STYLE_DECK = [
     ],
     fonts: [['Inter Tight', 'Inter'], ['Geist', 'Geist'], ['Manrope', 'Manrope']],
     type: 'Headings 600 weight, tight letter-spacing (-0.03em), sentence case. Hero headline clamp(2.6rem, 5.5vw, 4.6rem).',
-    shape: 'Tiles with 24-28px radius, no borders, no shadows; tile colour = surface on bg, one tile in the accent. Pill buttons.',
+    shape: 'Tiles with 24-28px radius, no borders, no shadows; tile color = surface on bg, one tile in the accent. Pill buttons.',
     rhythm: 'Section padding 72-96px.',
     photos: 'Photos fill tiles edge to edge with the same radius.',
     fits: ['tech', 'agency', 'coach', 'cafe', 'salon', 'course', 'studio', 'general'],
@@ -38,7 +38,7 @@ const SBAI_STYLE_DECK = [
   },
   {
     id: 'softpastel', name: 'Soft Modern',
-    feel: 'Friendly and fresh: soft pastel colour blocks, chunky rounded type, pill buttons.',
+    feel: 'Friendly and fresh: soft pastel color blocks, chunky rounded type, pill buttons.',
     palettes: [
       { bg: '#FFF9F2', surface: '#E9E3FF', ink: '#1E1B2E', muted: '#5D5870', accent: '#6B4EFF', accentInk: '#FFFFFF', extra: '#CFF3E3' },
       { bg: '#FFFCF5', surface: '#FFE7A8', ink: '#2A2118', muted: '#6B5E4E', accent: '#FF7A59', accentInk: '#FFFFFF', extra: '#D8EEFF' },
@@ -46,7 +46,7 @@ const SBAI_STYLE_DECK = [
     ],
     fonts: [['Bricolage Grotesque', 'Figtree'], ['Outfit', 'Outfit'], ['Plus Jakarta Sans', 'Plus Jakarta Sans']],
     type: 'Headings 700, rounded friendly feel, sentence case, clamp(2.5rem, 5.5vw, 4.4rem).',
-    shape: 'Large radius 24-32px on blocks and photos, pill buttons, no shadows. Sections alternate bg / surface / extra colours.',
+    shape: 'Large radius 24-32px on blocks and photos, pill buttons, no shadows. Sections alternate bg / surface / extra colors.',
     rhythm: 'Section padding 80-104px.',
     photos: 'Rounded photos, some in circles or soft blob shapes.',
     fits: ['kids', 'pets', 'bakery', 'ice cream', 'wellness', 'school', 'party', 'cafe'],
@@ -68,7 +68,7 @@ const SBAI_STYLE_DECK = [
   },
   {
     id: 'swiss', name: 'Swiss Clean',
-    feel: 'Precise and trustworthy: white, strict grid, crisp grotesk type, one strong signal colour.',
+    feel: 'Precise and trustworthy: white, strict grid, crisp grotesk type, one strong signal color.',
     palettes: [
       { bg: '#FFFFFF', surface: '#F5F5F5', ink: '#111111', muted: '#5A5A5A', accent: '#E30613', accentInk: '#FFFFFF' },
       { bg: '#FFFFFF', surface: '#F3F5F8', ink: '#0D1B2A', muted: '#526070', accent: '#0057FF', accentInk: '#FFFFFF' },
@@ -83,7 +83,7 @@ const SBAI_STYLE_DECK = [
   },
   {
     id: 'luxeserif', name: 'Luxe Minimal',
-    feel: 'Quiet luxury: lots of space, fine serif display, thin lines, restrained colour.',
+    feel: 'Quiet luxury: lots of space, fine serif display, thin lines, restrained color.',
     palettes: [
       { bg: '#F8F5EF', surface: '#EFE9DF', ink: '#1F1C18', muted: '#6E665C', accent: '#8C6A43', accentInk: '#FFFFFF' },
       { bg: '#0F2420', surface: '#173530', ink: '#F2EDE3', muted: '#B5BDB4', accent: '#C9A86A', accentInk: '#0F2420' },
@@ -98,7 +98,7 @@ const SBAI_STYLE_DECK = [
   },
   {
     id: 'colorblock', name: 'Color Block',
-    feel: 'Energetic and graphic: full-width saturated colour bands, big sans type, flat shapes.',
+    feel: 'Energetic and graphic: full-width saturated color bands, big sans type, flat shapes.',
     palettes: [
       { bg: '#FFF7EC', surface: '#1F3FFF', ink: '#111111', muted: '#4F4F4F', accent: '#FF4B2B', accentInk: '#FFFFFF', extra: '#FFD23F' },
       { bg: '#F6F2E8', surface: '#0F5C4C', ink: '#151515', muted: '#55524B', accent: '#F26B3A', accentInk: '#FFFFFF', extra: '#F7C8D0' },
@@ -106,9 +106,9 @@ const SBAI_STYLE_DECK = [
     ],
     fonts: [['Familjen Grotesk', 'Familjen Grotesk'], ['Archivo', 'Archivo'], ['Epilogue', 'Inter']],
     type: 'Headings 700-800, clamp(2.8rem, 7vw, 5.8rem), tight line-height 0.98. White text on the dark bands.',
-    shape: 'Radius 0 or 999px only (square blocks, round buttons). No shadows, no borders; colour does the separation.',
-    rhythm: 'Every section is its own colour band (bg, surface, extra, accent in turn). Section padding 96-120px.',
-    photos: 'Photos as clean rectangles or circles sitting on the colour bands.',
+    shape: 'Radius 0 or 999px only (square blocks, round buttons). No shadows, no borders; color does the separation.',
+    rhythm: 'Every section is its own color band (bg, surface, extra, accent in turn). Section padding 96-120px.',
+    photos: 'Photos as clean rectangles or circles sitting on the color bands.',
     fits: ['coffee', 'events', 'nonprofit', 'school', 'fitness', 'festival', 'shop', 'food truck'],
   },
   {
@@ -158,7 +158,7 @@ const SBAI_STYLE_DECK = [
   },
   {
     id: 'product', name: 'Product Clean',
-    feel: 'Crisp startup look: white with light grey sections, neat rounded frames, one bright accent.',
+    feel: 'Crisp startup look: white with light gray sections, neat rounded frames, one bright accent.',
     palettes: [
       { bg: '#FFFFFF', surface: '#F6F7F9', ink: '#0B1220', muted: '#5B6475', accent: '#16A34A', accentInk: '#FFFFFF' },
       { bg: '#FFFFFF', surface: '#F5F5F7', ink: '#111114', muted: '#5D5D66', accent: '#FF6B00', accentInk: '#FFFFFF' },
@@ -218,7 +218,7 @@ const SBAI_STYLE_DECK = [
   },
   {
     id: 'scandi', name: 'Scandi Light',
-    feel: 'Light, warm and tidy: oat and stone tones, soft blue-grey accent, balanced rounded shapes.',
+    feel: 'Light, warm and tidy: oat and stone tones, soft blue-gray accent, balanced rounded shapes.',
     palettes: [
       { bg: '#F6F2EC', surface: '#FFFFFF', ink: '#22262B', muted: '#646B73', accent: '#4A6A8A', accentInk: '#FFFFFF' },
       { bg: '#F4F1EB', surface: '#FFFFFF', ink: '#262320', muted: '#6B655E', accent: '#B5764E', accentInk: '#FFFFFF' },
@@ -304,13 +304,13 @@ function sbaiFormatStyleBlock(pick) {
   const colours = Object.entries(palette).map(([k, v]) => `${k} ${v}`).join(', ');
   return `\n\n## Style direction for this build (chosen by SitesBuddy — follow it exactly)
 - Style: ${style.name} (data-sb-style="${style.id}" on <main>). ${style.feel}
-- Colours (put them in :root as CSS variables and use only these, plus tints of them): ${colours}
+- Colors (put them in :root as CSS variables and use only these, plus tints of them): ${colours}
 - Fonts (Google Fonts): headings "${fontPair[0]}", body "${fontPair[1]}".
 - Type: ${style.type}
 - Shapes and surfaces: ${style.shape}
 - Rhythm: ${style.rhythm}
 - Photos: ${style.photos}
-- This style overrides any other look, colour, font or spacing hint in these instructions (the user's own explicit wishes still win). Keep it modern and clean.`;
+- This style overrides any other look, color, font or spacing hint in these instructions (the user's own explicit wishes still win). Keep it modern and clean.`;
 }
 
 if (typeof module !== 'undefined') module.exports = { SBAI_STYLE_DECK, sbaiChooseStyle, sbaiFormatStyleBlock, sbaiStyleFitScore };

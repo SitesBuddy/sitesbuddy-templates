@@ -14,7 +14,7 @@
   // ── Dance ──
   {
     const L = [{ id: 'classes', label: 'Classes' }, { id: 'timetable', label: 'Timetable' }, { id: 'about', label: 'Your instructor' }, { id: 'prices', label: 'Prices' }, { id: 'contact', label: 'Join' }];
-    T.push({ id: 'zumba-party', name: 'Fiesta Zumba Classes', category: 'Fitness and sport', niche: 'Zumba and dance fitness', style: 'bigtype', p: 1, f: 1, width: 'wide',
+    T.push({ id: 'zumba-party', name: 'Fiesta Zumba Classes', category: 'Health, beauty and fitness', niche: 'Zumba and dance fitness', style: 'bigtype', p: 1, f: 1, width: 'wide',
       description: 'A bright, joyful Zumba page: class types, a weekly timetable, the instructor, what to bring and ticket-style prices.', tags: ['zumba', 'dance fitness', 'aerobics', 'cardio', 'dance class', 'fitness'], goals: ['signups'],
       prompt: 'Primary outcome: get people to book their first Zumba class.',
       sections: [
@@ -36,9 +36,9 @@
           { day: 'Sat', classes: [{ time: '10:00', name: 'Saturday Fiesta', level: 3 }] },
           { day: 'Sun', classes: [] },
         ] } },
-        { block: 'k-teacher', c: { id: 'about', kicker: 'Your instructor', title: 'Hi, I’m Carla. Let’s *move*.', paras: ['I fell in love with Zumba in a tiny community hall and never stopped. Now I teach the class I wish I had found back then: welcoming, loud and never judgy.', 'Lost the steps? Perfect. Keep moving and smile, you are doing it right.'], photo: 'zumba--3', alt: 'Instructor smiling in a sunny dance studio', tag: 'that’s me!', facts: [{ k: 'Teaches', v: 'Classic, Step and Gold' }, { k: 'Favourite track', v: 'Anything with trumpets' }, { k: 'Licensed', v: 'Zumba instructor' }], sign: 'Carla' } },
+        { block: 'k-teacher', c: { id: 'about', kicker: 'Your instructor', title: 'Hi, I’m Carla. Let’s *move*.', paras: ['I fell in love with Zumba in a tiny community hall and never stopped. Now I teach the class I wish I had found back then: welcoming, loud and never judgy.', 'Lost the steps? Perfect. Keep moving and smile, you are doing it right.'], photo: 'zumba--3', alt: 'Instructor smiling in a sunny dance studio', tag: 'that’s me!', facts: [{ k: 'Teaches', v: 'Classic, Step and Gold' }, { k: 'Favorite track', v: 'Anything with trumpets' }, { k: 'Licensed', v: 'Zumba instructor' }], sign: 'Carla' } },
         { block: 'k-bring', c: { id: 'bring', kicker: 'First class?', title: 'What to *bring*', items: [
-          { icon: 'sneaker', name: 'Trainers', text: 'Light shoes with smooth soles, so you can turn.' },
+          { icon: 'sneaker', name: 'Sneakers', text: 'Light shoes with smooth soles, so you can turn.' },
           { icon: 'bottle', name: 'Water', text: 'You will need it. Refills are free at the studio.' },
           { icon: 'towel', name: 'A small towel', text: 'It gets warm in here, in the best way.' },
           { icon: 'heart', name: 'Good mood', text: 'That is all the experience you need.' },
@@ -61,7 +61,7 @@
   }
   {
     const L = [{ id: 'path', label: 'Levels' }, { id: 'timetable', label: 'Week' }, { id: 'gallery', label: 'Socials' }, { id: 'about', label: 'Teachers' }, { id: 'prices', label: 'Prices' }];
-    T.push({ id: 'salsa-nights', name: 'Noche Salsa School', category: 'Fitness and sport', niche: 'Salsa dance school', style: 'darkphoto', p: 2, f: 2, width: 'full',
+    T.push({ id: 'salsa-nights', name: 'Noche Salsa School', category: 'Health, beauty and fitness', niche: 'Salsa dance school', style: 'darkphoto', p: 2, f: 2, width: 'full',
       description: 'A dark, glamorous salsa school page: the next class as a ticket, levels as a path, the week, social nights and prices.', tags: ['salsa', 'bachata', 'latin dance', 'dance school', 'couples', 'social dance'], goals: ['signups'],
       prompt: 'Primary outcome: get beginners to join the next salsa course.',
       sections: [
@@ -71,7 +71,7 @@
           { icon: 'sneaker', when: 'Level 1', name: 'Basics', text: 'Timing, the basic step and your first turns.' },
           { icon: 'note', when: 'Level 2', name: 'Flow', text: 'Combinations that flow and smooth lead and follow.' },
           { icon: 'spark', when: 'Level 3', name: 'Style', text: 'Shines, styling and musicality.' },
-          { icon: 'moon', when: 'Anytime', name: 'Social nights', text: 'Practise everything on a real dance floor.' },
+          { icon: 'moon', when: 'Anytime', name: 'Social nights', text: 'Practice everything on a real dance floor.' },
         ] } },
         { block: 'k-timetable', c: { id: 'timetable', kicker: 'Weekly classes', title: 'The *week* at Noche', legend: ['Beginners', 'Improvers', 'Social night'], days: [
           { day: 'Mon', classes: [{ time: '19:30', name: 'Salsa 1', level: 1 }, { time: '20:45', name: 'Salsa 2', level: 2 }] },
@@ -82,7 +82,7 @@
         ] } },
         { block: 'k-wall', c: { id: 'gallery', kicker: 'Social nights', title: 'Friday is for *dancing*', photos: [
           { photo: 'salsa--2', alt: 'Couple dancing to a live band', cap: 'Live band night' },
-          { photo: 'salsa--3', alt: 'Joyful couple dancing in colourful clothes', cap: 'Summer social' },
+          { photo: 'salsa--3', alt: 'Joyful couple dancing in colorful clothes', cap: 'Summer social' },
           { photo: 'salsa--5', alt: 'Dance couple in the spotlight', cap: 'Teacher showcase' },
         ] } },
         { block: 'k-teacher', c: { id: 'about', kicker: 'Your teachers', title: 'Two teachers, one *rhythm*.', paras: ['We are Rosa and Luis. We met on a salsa floor and have taught together ever since.', 'We teach lead and follow side by side, so everyone learns both what to do and why it feels good.'], photo: 'salsa--4', alt: 'Rosa and Luis dancing to a live band', tag: 'Rosa & Luis', facts: [{ k: 'Teach', v: 'Salsa and bachata' }, { k: 'Rotate partners', v: 'Yes, always optional' }], sign: 'Rosa & Luis' } },
@@ -93,7 +93,7 @@
         ] } },
         { block: 'k-faq', c: { id: 'faq', kicker: 'Questions', title: 'Good to *know*', icon: 'heart', aside: 'Not sure which level? Message us and we will help you choose.', items: [
           { q: 'Do I need a partner?', a: 'No. We rotate partners in class, so you will dance with everyone.' },
-          { q: 'What shoes should I wear?', a: 'Shoes with a smooth sole that let you turn. No trainers with grip.' },
+          { q: 'What shoes should I wear?', a: 'Shoes with a smooth sole that let you turn. No sneakers with grip.' },
           { q: 'I missed a class. Can I catch up?', a: 'Yes, join the same level on another night that week.' },
         ] } },
         { block: 'k-join', c: { kicker: 'Next course', title: 'Your first *salsa* night is closer than you think.', stub: { big: 'Wed 15 Jan', small: 'Beginners, 19:30' }, icon: 'note', info: [{ k: 'Studio', v: '7 Mill Road, Studio 2' }, { k: 'Email', v: 'hola@nochesalsa.com', href: 'mailto:hola@nochesalsa.com' }, { k: 'Socials', v: 'Fridays from 21:00' }], cta: { label: 'Join the course' }, phone: '555 0302' } },
@@ -119,7 +119,7 @@
           { icon: 'note', when: 'Weeks 6–10', name: 'A little dance', text: 'We learn a short dance together.' },
           { icon: 'star', when: 'Last week', name: 'Watch day', text: 'Parents come in to see the dance.' },
         ] } },
-        { block: 'k-teacher', c: { id: 'about', kicker: 'Your teacher', title: 'Hello, I’m Miss *Ella*.', paras: ['I trained in classical ballet and now teach the youngest dancers, which is my favourite job in the world.', 'My classes are calm and kind. Nobody has to be perfect, everyone gets a turn, and we always finish with a bow.'], photo: 'ballet--2', alt: 'Ballet teacher kneeling with young students', tag: 'Miss Ella', facts: [{ k: 'Teaches', v: 'Ages 3 to 10' }, { k: 'Group size', v: 'Small, so everyone is seen' }, { k: 'Checked', v: 'Safeguarding and first aid' }] } },
+        { block: 'k-teacher', c: { id: 'about', kicker: 'Your teacher', title: 'Hello, I’m Miss *Ella*.', paras: ['I trained in classical ballet and now teach the youngest dancers, which is my favorite job in the world.', 'My classes are calm and kind. Nobody has to be perfect, everyone gets a turn, and we always finish with a bow.'], photo: 'ballet--2', alt: 'Ballet teacher kneeling with young students', tag: 'Miss Ella', facts: [{ k: 'Teaches', v: 'Ages 3 to 10' }, { k: 'Group size', v: 'Small, so everyone is seen' }, { k: 'Checked', v: 'Safeguarding and first aid' }] } },
         { block: 'k-bring', c: { id: 'bring', kicker: 'For the first class', title: 'What to *bring*', items: [
           { icon: 'slipper', name: 'Ballet shoes', text: 'Soft shoes, or socks for the trial class.' },
           { icon: 'heart', name: 'Comfy clothes', text: 'Leotard or leggings and a T-shirt.' },
@@ -128,7 +128,7 @@
         { block: 'k-wall', c: { id: 'gallery', kicker: 'In the studio', title: 'Saturday *mornings*', photos: [
           { photo: 'ballet--5', alt: 'Children at the barre', cap: 'At the barre' },
           { photo: 'ballet--3', alt: 'Dancer tying pink ballet shoes', cap: 'New shoes day' },
-          { photo: 'ballet--4', alt: 'Young dancers practising in the studio', cap: 'Ready for the show' },
+          { photo: 'ballet--4', alt: 'Young dancers practicing in the studio', cap: 'Ready for the show' },
         ] } },
         voices('parent', 'Parent name · child’s class', 'What parents say'),
         { block: 'k-faq', c: { id: 'faq', kicker: 'For parents', title: 'Questions from *parents*', icon: 'star', aside: 'Write to us any time. We usually answer the same day.', cta: { label: 'Email Miss Ella', href: 'mailto:hello@littleplies.com' }, items: [
@@ -143,7 +143,7 @@
   }
   {
     const L = [{ id: 'timetable', label: 'Classes' }, { id: 'classes', label: 'Styles' }, { id: 'gallery', label: 'Crew' }, { id: 'about', label: 'Coach' }, { id: 'prices', label: 'Prices' }];
-    T.push({ id: 'hiphop-crew', name: 'Block Beat Hip-Hop Studio', category: 'Fitness and sport', niche: 'Hip-hop dance studio', style: 'energy', p: 0, f: 0, width: 'full',
+    T.push({ id: 'hiphop-crew', name: 'Block Beat Hip-Hop Studio', category: 'Health, beauty and fitness', niche: 'Hip-hop dance studio', style: 'energy', p: 0, f: 0, width: 'full',
       description: 'A loud, high-energy hip-hop studio page: stage hero with the next class, weekly classes, styles, crew photos and passes.', tags: ['hip hop', 'street dance', 'breaking', 'dance studio', 'teens', 'choreography'], goals: ['signups'],
       prompt: 'Primary outcome: get teens and adults to book a first hip-hop class.',
       sections: [
@@ -166,7 +166,7 @@
         { block: 'k-wall', c: { id: 'gallery', kicker: 'The crew', title: 'This is *Block Beat*', photos: [
           { photo: 'hiphop--2', alt: 'Dancer in neon light', cap: 'Neon night' },
           { photo: 'hiphop--3', alt: 'Three dancers in a vintage room', cap: 'Choreo video day' },
-          { photo: 'hiphop--4', alt: 'Two dancers practising in the studio', cap: 'Showcase' },
+          { photo: 'hiphop--4', alt: 'Two dancers practicing in the studio', cap: 'Showcase' },
         ] } },
         { block: 'k-teacher', c: { id: 'about', kicker: 'Head coach', title: 'Coach Dre has your *back*.', paras: ['I started dancing in car parks and school corridors. Now I run the studio I wish I had at fifteen.', 'Everybody starts somewhere. In my class we cheer for the first try, not just the best one.'], photo: 'hiphop--5', alt: 'Coach leading a class in the studio', tag: 'Coach Dre', facts: [{ k: 'Teaches', v: 'Hip-hop and choreo' }, { k: 'Rule #1', v: 'Respect the cypher' }] } },
         { block: 'k-passes', c: { id: 'prices', kicker: 'Passes', title: 'Get your *pass*', items: [
@@ -174,13 +174,13 @@
           { name: 'Monthly', price: '$65', per: 'per month', lines: ['Unlimited classes', 'Free battle nights', 'Crew hoodie discount'], cta: { label: 'Go monthly' }, featured: 'Best value' },
           { name: 'Teens term', price: '$140', per: '12 weeks', lines: ['Two teen classes a week', 'End-of-term showcase'], cta: { label: 'Sign up a teen' } },
         ] } },
-        { block: 'k-join', c: { kicker: 'First class', title: 'Pull up and *dance*.', lead: 'Wear trainers, bring water, leave the nerves at the door.', stub: { big: 'Step in', small: 'Beginners welcome' }, icon: 'vinyl', info: [{ k: 'Studio', v: '7 Mill Road, back entrance' }, { k: 'Email', v: 'crew@blockbeat.com', href: 'mailto:crew@blockbeat.com' }, { k: 'Open', v: 'Mon to Sat' }], cta: { label: 'Book my first class' }, phone: '555 0304' } },
+        { block: 'k-join', c: { kicker: 'First class', title: 'Pull up and *dance*.', lead: 'Wear sneakers, bring water, leave the nerves at the door.', stub: { big: 'Step in', small: 'Beginners welcome' }, icon: 'vinyl', info: [{ k: 'Studio', v: '7 Mill Road, back entrance' }, { k: 'Email', v: 'crew@blockbeat.com', href: 'mailto:crew@blockbeat.com' }, { k: 'Open', v: 'Mon to Sat' }], cta: { label: 'Book my first class' }, phone: '555 0304' } },
         foot('Block Beat Hip-Hop Studio', 'Hip-hop and street dance studio.', L, '7 Mill Road · 555 0304', 'Block Beat'),
       ] });
   }
   {
     const L = [{ id: 'about', label: 'Teachers' }, { id: 'path', label: 'Course' }, { id: 'timetable', label: 'Milongas' }, { id: 'prices', label: 'Prices' }, { id: 'contact', label: 'Join' }];
-    T.push({ id: 'tango-school', name: 'Abrazo Tango School', category: 'Fitness and sport', niche: 'Argentine tango school', style: 'magazine', p: 0, f: 2,
+    T.push({ id: 'tango-school', name: 'Abrazo Tango School', category: 'Health, beauty and fitness', niche: 'Argentine tango school', style: 'magazine', p: 0, f: 2,
       description: 'An elegant, editorial tango page: a stage hero, the teaching couple, the beginners course, milonga nights and prices.', tags: ['tango', 'argentine tango', 'milonga', 'couples dance', 'ballroom', 'dance school'], goals: ['signups'],
       prompt: 'Primary outcome: get beginners to book the next tango course.',
       sections: [
@@ -215,7 +215,7 @@
   }
   {
     const L = [{ id: 'path', label: 'Courses' }, { id: 'timetable', label: 'Week' }, { id: 'gallery', label: 'Parties' }, { id: 'bring', label: 'First night' }, { id: 'contact', label: 'Join' }];
-    T.push({ id: 'swing-club', name: 'Hop & Swing Dance Club', category: 'Fitness and sport', niche: 'Swing and lindy hop club', style: 'retro70', p: 2, f: 2,
+    T.push({ id: 'swing-club', name: 'Hop & Swing Dance Club', category: 'Health, beauty and fitness', niche: 'Swing and lindy hop club', style: 'retro70', p: 2, f: 2,
       description: 'A retro, playful lindy hop page: taped photo hero, crossing ribbons, a course path, the week and party photos.', tags: ['swing', 'lindy hop', 'jazz dance', 'retro', 'dance club', 'social dance'], goals: ['signups'],
       prompt: 'Primary outcome: get people to sign up for a beginners swing course.',
       sections: [
@@ -236,7 +236,7 @@
         { block: 'k-wall', c: { id: 'gallery', kicker: 'Swing parties', title: 'Once a month, the band *plays*', photos: [
           { photo: 'swing--3', alt: 'Friends singing and dancing with a vintage microphone', cap: 'Live band party' },
           { photo: 'swing--4', alt: 'Couple swinging outdoors in the sun', cap: 'Ballroom night' },
-          { photo: 'swing--5', alt: 'Couple practising in a bright hall', cap: 'Summer outdoor jam' },
+          { photo: 'swing--5', alt: 'Couple practicing in a bright hall', cap: 'Summer outdoor jam' },
         ] } },
         { block: 'k-bring', c: { id: 'bring', kicker: 'First night', title: 'What to *bring*', items: [
           { icon: 'sneaker', name: 'Smooth shoes', text: 'Soles that slide a little. Leather or suede is great.' },
@@ -259,7 +259,7 @@
         nav('Clay Hours Pottery Studio', 'vase', L, 'Book a workshop'),
         { block: 'k-hero-frame', c: { kicker: 'Pottery classes and workshops', title: 'Get your hands in *clay*.', lead: 'Wheel and hand-building classes in a calm little studio. Make something with your hands and take it home.', cta: { label: 'Book a workshop' }, cta2: { label: 'What you’ll make', href: '#make' }, photos: ['pottery--1', 'pottery--2'], alt: 'Hands shaping clay on a pottery wheel', alt2: 'Two people throwing a pot together', note: 'Your first mug starts here', icon: 'vase' } },
         { block: 'k-make', c: { id: 'make', kicker: 'Classes', title: 'What you’ll *make*', intro: 'All clay, glazes and firing are included. Pieces are ready to collect about three weeks later.', items: [
-          { icon: 'cup', name: 'Taster on the wheel', text: 'Two hours, two tries, one favourite cup or bowl.', time: '2 hours', take: 'Take home: 1 glazed piece', price: '$55' },
+          { icon: 'cup', name: 'Taster on the wheel', text: 'Two hours, two tries, one favorite cup or bowl.', time: '2 hours', take: 'Take home: 1 glazed piece', price: '$55' },
           { icon: 'vase', name: 'Hand-building', text: 'Pinch, coil and slab: make a small vase or planter.', time: '3 hours', take: 'Take home: 2 pieces', price: '$65' },
           { icon: 'heart', name: 'Date night', text: 'A relaxed evening for two at the wheel, with tea or wine.', time: '2.5 hours', take: 'Take home: 2 pieces', price: '$110 for two' },
         ] } },
@@ -291,14 +291,14 @@
   }
   {
     const L = [{ id: 'make', label: 'Workshops' }, { id: 'path', label: 'How it works' }, { id: 'about', label: 'About' }, { id: 'prices', label: 'Prices' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'paint-studio', name: 'Wet Paint Art Classes', category: 'Education and community', niche: 'Painting and watercolour classes', style: 'craft', p: 1, f: 1, width: 'wide',
-      description: 'A colourful painting class page: arch hero, workshops you can book, how an evening works, the teacher and prices.', tags: ['painting', 'watercolour', 'art class', 'drawing', 'paint and sip', 'workshop'], goals: ['bookings'],
+    T.push({ id: 'paint-studio', name: 'Wet Paint Art Classes', category: 'Education and community', niche: 'Painting and watercolor classes', style: 'craft', p: 1, f: 1, width: 'wide',
+      description: 'A colorful painting class page: arch hero, workshops you can book, how an evening works, the teacher and prices.', tags: ['painting', 'watercolor', 'art class', 'drawing', 'paint and sip', 'workshop'], goals: ['bookings'],
       prompt: 'Primary outcome: get adults to book a painting workshop.',
       sections: [
         nav('Wet Paint Art Classes', 'palette', L, 'Book a seat'),
-        { block: 'k-hero-arch', c: { kicker: 'Painting classes for adults', title: 'You *can* paint. Let’s prove it.', lead: 'Relaxed watercolour and acrylic workshops for complete beginners. Everything is provided, you just show up.', cta: { label: 'Book a seat' }, cta2: { label: 'See workshops', href: '#make' }, chips: ['All materials included', 'Tea, coffee and snacks', 'Small groups'], photo: 'painting--1', alt: 'Art teacher guiding students in a painting workshop', seal: { big: 'All', small: 'materials included' }, float: { icon: 'brush', k: 'This week', v: 'Botanical watercolour' } } },
+        { block: 'k-hero-arch', c: { kicker: 'Painting classes for adults', title: 'You *can* paint. Let’s prove it.', lead: 'Relaxed watercolor and acrylic workshops for complete beginners. Everything is provided, you just show up.', cta: { label: 'Book a seat' }, cta2: { label: 'See workshops', href: '#make' }, chips: ['All materials included', 'Tea, coffee and snacks', 'Small groups'], photo: 'painting--1', alt: 'Art teacher guiding students in a painting workshop', seal: { big: 'All', small: 'materials included' }, float: { icon: 'brush', k: 'This week', v: 'Botanical watercolor' } } },
         { block: 'k-make', c: { id: 'make', kicker: 'Workshops', title: 'Pick your *canvas*', items: [
-          { icon: 'flower', name: 'Botanical watercolour', text: 'Loose leaves and flowers with soft, layered colour.', time: '2.5 hours', take: 'Take home: your painting', price: '$45' },
+          { icon: 'flower', name: 'Botanical watercolor', text: 'Loose leaves and flowers with soft, layered color.', time: '2.5 hours', take: 'Take home: your painting', price: '$45' },
           { icon: 'palette', name: 'Acrylic landscapes', text: 'Bold skies and simple hills on a real canvas.', time: '3 hours', take: 'Take home: a canvas', price: '$55' },
           { icon: 'cup', name: 'Paint and sip', text: 'A guided painting with a glass of wine or juice.', time: '2.5 hours', take: 'Take home: canvas and memories', price: '$49' },
         ] } },
@@ -308,7 +308,7 @@
           { icon: 'palette', when: 'Paint', name: 'Your own piece', text: 'Step by step, with help whenever you want it.' },
           { icon: 'star', when: 'Leave', name: 'Proud', text: 'Take your painting home the same night.' },
         ] } },
-        { block: 'k-teacher', c: { id: 'about', kicker: 'About', title: 'Hi, I’m *Joss*.', paras: ['I am a painter who loves teaching people who “can’t draw a straight line”. Spoiler: you don’t need to.', 'My workshops are about play, not perfection. We laugh at the mistakes and keep the happy accidents.'], photo: 'painting--2', alt: 'Hands painting a botanical watercolour', tag: 'Joss, painter', facts: [{ k: 'Teaches', v: 'Watercolour and acrylic' }, { k: 'Good for', v: 'Total beginners' }] } },
+        { block: 'k-teacher', c: { id: 'about', kicker: 'About', title: 'Hi, I’m *Joss*.', paras: ['I am a painter who loves teaching people who “can’t draw a straight line”. Spoiler: you don’t need to.', 'My workshops are about play, not perfection. We laugh at the mistakes and keep the happy accidents.'], photo: 'painting--2', alt: 'Hands painting a botanical watercolor', tag: 'Joss, painter', facts: [{ k: 'Teaches', v: 'Watercolor and acrylic' }, { k: 'Good for', v: 'Total beginners' }] } },
         { block: 'k-bring', c: { id: 'bring', kicker: 'You bring', title: 'Just *yourself*', items: [
           { icon: 'apron', name: 'Nothing to buy', text: 'Paint, brushes, paper, canvas and aprons are ready.' },
           { icon: 'cup', name: 'Drinks included', text: 'Tea, coffee and something sweet.' },
@@ -334,15 +334,15 @@
         { block: 'k-hero-stage', c: { kicker: 'Photography courses and photo walks', title: 'Take photos you’re *proud* of.', lead: 'Small outdoor classes that get you off auto mode and seeing light like a photographer. Any camera, even your phone.', cta: { label: 'Book a photo walk' }, cta2: { label: 'See courses', href: '#classes' }, photo: 'photowalk--2', alt: 'Group of photographers shooting in an old street', next: { label: 'Next photo walk', day: 'Sat 18 Jan', time: '9:00 · 3 hours', place: 'Old town, meet at the fountain' } } },
         { block: 'k-styles', c: { id: 'classes', kicker: 'Courses', title: 'Learn to *see*', items: [
           { icon: 'camera', name: 'Off auto', text: 'Aperture, shutter and ISO explained with your own camera.', level: 1, meta: '4 evenings' },
-          { icon: 'sun', name: 'Light and colour', text: 'Golden hour, shade and window light.', level: 2, meta: '1 day' },
+          { icon: 'sun', name: 'Light and color', text: 'Golden hour, shade and window light.', level: 2, meta: '1 day' },
           { icon: 'pin', name: 'Street photo walk', text: 'Stories, people and moments in the old town.', level: 2, meta: '3 hours' },
           { icon: 'film', name: 'Phone photography', text: 'Great pictures with the camera in your pocket.', level: 1, meta: '2 hours' },
         ] } },
         { block: 'k-path', c: { id: 'path', kicker: 'A photo walk', title: 'Three hours, one *route*', steps: [
           { icon: 'cup', when: '9:00', name: 'Coffee and settings', text: 'A quick setup check and today’s theme.' },
           { icon: 'pin', when: '9:30', name: 'Walk and shoot', text: 'Short stops with one small task at each.' },
-          { icon: 'sun', when: '11:00', name: 'Find the light', text: 'Practise in shade, backlight and reflections.' },
-          { icon: 'star', when: '11:45', name: 'Favourites', text: 'Share your best three and get feedback.' },
+          { icon: 'sun', when: '11:00', name: 'Find the light', text: 'Practice in shade, backlight and reflections.' },
+          { icon: 'star', when: '11:45', name: 'Favorites', text: 'Share your best three and get feedback.' },
         ] } },
         { block: 'k-wall', c: { id: 'gallery', kicker: 'On the walks', title: 'Out in the *field*', photos: [
           { photo: 'photowalk--1', alt: 'Teacher showing camera settings in a park', cap: 'Settings, sorted' },
@@ -371,7 +371,7 @@
       prompt: 'Primary outcome: get students or parents to book a first guitar lesson.',
       sections: [
         nav('First Chord Guitar Lessons', 'guitar', L, 'Book a lesson'),
-        { block: 'k-hero-arch', c: { kicker: 'Guitar lessons for kids and adults', title: 'Play your first *song* this month.', lead: 'Patient one-to-one guitar lessons at your pace. We start with songs you love, not boring exercises.', cta: { label: 'Book a first lesson' }, cta2: { label: 'How it works', href: '#path' }, chips: ['Ages 8 and up', 'Acoustic and electric', 'Online or in person'], photo: 'guitar--1', alt: 'Teacher giving a guitar lesson to a young boy', seal: { big: 'Half price', small: 'first lesson' }, float: { icon: 'note', k: 'Lesson length', v: '30 or 45 minutes' } } },
+        { block: 'k-hero-arch', c: { kicker: 'Guitar lessons for kids and adults', title: 'Play your first *song* this month.', lead: 'Patient one-on-one guitar lessons at your pace. We start with songs you love, not boring exercises.', cta: { label: 'Book a first lesson' }, cta2: { label: 'How it works', href: '#path' }, chips: ['Ages 8 and up', 'Acoustic and electric', 'Online or in person'], photo: 'guitar--1', alt: 'Teacher giving a guitar lesson to a young boy', seal: { big: 'Half price', small: 'first lesson' }, float: { icon: 'note', k: 'Lesson length', v: '30 or 45 minutes' } } },
         { block: 'k-path', c: { id: 'path', kicker: 'Your path', title: 'From first chord to first *song*', steps: [
           { icon: 'guitar', when: 'Lesson 1', name: 'Hold it right', text: 'Tuning, posture and your first two chords.' },
           { icon: 'note', when: 'Weeks 2–4', name: 'Strum along', text: 'Rhythms and chord changes with real songs.' },
@@ -379,11 +379,11 @@
           { icon: 'mic', when: 'Later', name: 'Your style', text: 'Fingerpicking, riffs, or singing along.' },
         ] } },
         { block: 'k-styles', c: { id: 'classes', kicker: 'Lessons', title: 'Lessons that *fit*', items: [
-          { icon: 'guitar', name: 'Kids', text: 'Fun, short lessons with games and favourite songs.', level: 1, meta: '30 min' },
+          { icon: 'guitar', name: 'Kids', text: 'Fun, short lessons with games and favorite songs.', level: 1, meta: '30 min' },
           { icon: 'note', name: 'Adults', text: 'Never too late. Learn the songs you always wanted to play.', level: 1, meta: '45 min' },
           { icon: 'mic', name: 'Sing and play', text: 'Accompany your own voice with confidence.', level: 2, meta: '45 min' },
         ] } },
-        { block: 'k-teacher', c: { id: 'about', kicker: 'Your teacher', title: 'Hi, I’m *Theo*.', paras: ['I have played guitar in bands, cafés and living rooms, and I love seeing a student play their first full song.', 'Lessons are relaxed and practical. You leave every lesson with one small thing to practise and a song to enjoy.'], photo: 'guitar--3', alt: 'Close-up of a hand playing acoustic guitar', tag: 'Theo', facts: [{ k: 'Teaches', v: 'Acoustic and electric' }, { k: 'Styles', v: 'Pop, folk, rock, blues' }], sign: 'Theo' } },
+        { block: 'k-teacher', c: { id: 'about', kicker: 'Your teacher', title: 'Hi, I’m *Theo*.', paras: ['I have played guitar in bands, cafés and living rooms, and I love seeing a student play their first full song.', 'Lessons are relaxed and practical. You leave every lesson with one small thing to practice and a song to enjoy.'], photo: 'guitar--3', alt: 'Close-up of a hand playing acoustic guitar', tag: 'Theo', facts: [{ k: 'Teaches', v: 'Acoustic and electric' }, { k: 'Styles', v: 'Pop, folk, rock, blues' }], sign: 'Theo' } },
         { block: 'k-passes', c: { id: 'prices', kicker: 'Prices', title: 'Simple *prices*', items: [
           { name: 'Single lesson', price: '$35', per: '45 minutes', lines: ['Pay as you go', 'Online or in person'], cta: { label: 'Book a lesson' } },
           { name: 'Monthly', price: '$120', per: '4 lessons', lines: ['Same weekly time', 'Song sheets included', 'Practice videos'], cta: { label: 'Start monthly' }, featured: 'Most students' },
@@ -409,7 +409,7 @@
         { block: 'k-make', c: { id: 'make', kicker: 'Classes', title: 'What you’ll *make*', items: [
           { icon: 'apron', name: 'Sewing basics', text: 'Thread the machine, sew straight and make a tote bag.', time: '3 hours', take: 'Take home: a lined tote bag', price: '$60' },
           { icon: 'scissors', name: 'Simple skirt', text: 'Read a pattern, cut and sew an elastic-waist skirt.', time: '2 sessions', take: 'Take home: your skirt', price: '$120' },
-          { icon: 'needle', name: 'Mending club', text: 'Hems, buttons and patches. Bring your own clothes.', time: '2 hours', take: 'Take home: fixed favourites', price: '$30' },
+          { icon: 'needle', name: 'Mending club', text: 'Hems, buttons and patches. Bring your own clothes.', time: '2 hours', take: 'Take home: fixed favorites', price: '$30' },
         ] } },
         { block: 'k-timetable', c: { id: 'timetable', kicker: 'Dates', title: 'Classes this *month*', legend: ['Beginners', 'Projects', 'Mending club'], days: [
           { day: 'Tue', classes: [{ time: '18:30', name: 'Sewing basics', level: 1 }] },
@@ -422,13 +422,13 @@
           { icon: 'scissors', name: 'Your own fabric', text: 'Optional, if you have one you love.' },
           { icon: 'cup', name: 'A cuppa', text: 'Or just use ours, the kettle is always on.' },
         ] } },
-        { block: 'k-teacher', c: { id: 'about', kicker: 'About', title: 'Sewing is easier with a *friend*.', paras: ['I’m Rosa. I learned to sew from my grandmother and still use her pin cushion in every class.', 'I teach the way she taught me: slowly, with lots of encouragement, and always unpicking with a smile.'], photo: 'sewing--3', alt: 'Sewing machine in a cosy studio', tag: 'Rosa', facts: [{ k: 'Machines', v: 'One each, always' }, { k: 'Groups', v: 'Small and friendly' }] } },
+        { block: 'k-teacher', c: { id: 'about', kicker: 'About', title: 'Sewing is easier with a *friend*.', paras: ['I’m Rosa. I learned to sew from my grandmother and still use her pin cushion in every class.', 'I teach the way she taught me: slowly, with lots of encouragement, and always unpicking with a smile.'], photo: 'sewing--3', alt: 'Sewing machine in a cozy studio', tag: 'Rosa', facts: [{ k: 'Machines', v: 'One each, always' }, { k: 'Groups', v: 'Small and friendly' }] } },
         { block: 'k-passes', c: { id: 'prices', kicker: 'Prices', title: 'Choose your *project*', items: [
           { name: 'Single class', price: 'from $30', per: 'per class', lines: ['Any class or club', 'All materials included'], cta: { label: 'Book a class' } },
           { name: 'Beginners bundle', price: '$160', per: '3 classes', lines: ['Basics, skirt and mending', 'Fabric included'], cta: { label: 'Get the bundle' }, featured: 'Best start' },
           { name: 'Open studio', price: '$15', per: 'per 2 hours', lines: ['Use our machines', 'Help when you need it'], cta: { label: 'Book a machine' } },
         ] } },
-        { block: 'k-faq', c: { id: 'faq', kicker: 'Questions', title: 'Good to *know*', icon: 'needle', aside: 'Planning a hen party or group class? We love those.', cta: { label: 'Ask about groups', href: 'mailto:hello@loosethread.com' }, items: [
+        { block: 'k-faq', c: { id: 'faq', kicker: 'Questions', title: 'Good to *know*', icon: 'needle', aside: 'Planning a bachelorette party or group class? We love those.', cta: { label: 'Ask about groups', href: 'mailto:hello@loosethread.com' }, items: [
           { q: 'I have never used a machine. Is that OK?', a: 'Perfect. The basics class starts with how to switch it on.' },
           { q: 'Can I bring my own machine?', a: 'Yes, and we will help you get to know it.' },
           { q: 'Do you do alterations?', a: 'We teach you to do your own in the mending club.' },
@@ -445,26 +445,26 @@
       sections: [
         nav('Stem & Petal Flower Workshops', 'flower', L, 'Book a workshop'),
         { block: 'k-hero-frame', c: { kicker: 'Flower arranging workshops', title: 'Arrange flowers like a *florist*.', lead: 'Hands-on workshops with fresh seasonal flowers. Learn the tricks, make something beautiful and take it home.', cta: { label: 'Book a workshop' }, cta2: { label: 'See workshops', href: '#make' }, photos: ['floristry--1', 'floristry--3'], alt: 'Florists making a bouquet of roses', alt2: 'Tulips tied with twine on a table', note: 'Fresh flowers every season', icon: 'flower' } },
-        { block: 'k-ribbons', c: { words: ['Hand-tied bouquets', 'Table centrepieces', 'Wreaths', 'Seasonal flowers'], words2: ['Prosecco included', 'Take it home', 'Gift cards'] } },
+        { block: 'k-ribbons', c: { words: ['Hand-tied bouquets', 'Table centerpieces', 'Wreaths', 'Seasonal flowers'], words2: ['Prosecco included', 'Take it home', 'Gift cards'] } },
         { block: 'k-make', c: { id: 'make', kicker: 'Workshops', title: 'What you’ll *make*', items: [
           { icon: 'flower', name: 'Hand-tied bouquet', text: 'The spiral technique florists use, with seasonal stems.', time: '2 hours', take: 'Take home: your bouquet', price: '$75' },
-          { icon: 'vase', name: 'Table centrepiece', text: 'A low, lush arrangement without floral foam.', time: '2.5 hours', take: 'Take home: arrangement and vase', price: '$85' },
+          { icon: 'vase', name: 'Table centerpiece', text: 'A low, lush arrangement without floral foam.', time: '2.5 hours', take: 'Take home: arrangement and vase', price: '$85' },
           { icon: 'leaf', name: 'Seasonal wreath', text: 'Greenery, dried flowers and ribbon on a natural base.', time: '2.5 hours', take: 'Take home: your wreath', price: '$80' },
         ] } },
         { block: 'k-wall', c: { id: 'gallery', kicker: 'From the workshops', title: 'Petals *everywhere*', photos: [
-          { photo: 'floristry--6', alt: 'Group arranging flowers in a cosy studio', cap: 'Saturday workshop' },
+          { photo: 'floristry--6', alt: 'Group arranging flowers in a cozy studio', cap: 'Saturday workshop' },
           { photo: 'floristry--5', alt: 'Bouquets of pink roses taking shape', cap: 'Spring tulips' },
           { photo: 'floristry--4', alt: 'Florist wrapping a finished bouquet', cap: 'Spiral technique' },
         ] } },
-        { block: 'k-teacher', c: { id: 'about', kicker: 'The florist', title: 'Hello, I’m *Iris*.', paras: ['I have arranged flowers for weddings, shops and kitchen tables. Teaching is my favourite part.', 'In my workshops you learn real florist techniques, but there are no rules about colour. Pick what makes you happy.'], photo: 'floristry--2', alt: 'Florist with students in a flower studio', tag: 'Iris', facts: [{ k: 'Flowers', v: 'Seasonal and local when possible' }, { k: 'Included', v: 'Flowers, tools and a drink' }] } },
-        { block: 'k-timetable', c: { id: 'timetable', kicker: 'Dates', title: 'Upcoming *workshops*', legend: ['Bouquet', 'Centrepiece', 'Wreath'], days: [
+        { block: 'k-teacher', c: { id: 'about', kicker: 'The florist', title: 'Hello, I’m *Iris*.', paras: ['I have arranged flowers for weddings, shops and kitchen tables. Teaching is my favorite part.', 'In my workshops you learn real florist techniques, but there are no rules about color. Pick what makes you happy.'], photo: 'floristry--2', alt: 'Florist with students in a flower studio', tag: 'Iris', facts: [{ k: 'Flowers', v: 'Seasonal and local when possible' }, { k: 'Included', v: 'Flowers, tools and a drink' }] } },
+        { block: 'k-timetable', c: { id: 'timetable', kicker: 'Dates', title: 'Upcoming *workshops*', legend: ['Bouquet', 'Centerpiece', 'Wreath'], days: [
           { day: 'Thu', classes: [{ time: '18:30', name: 'Hand-tied bouquet', level: 1 }] },
-          { day: 'Fri', classes: [{ time: '18:30', name: 'Table centrepiece', level: 2 }] },
+          { day: 'Fri', classes: [{ time: '18:30', name: 'Table centerpiece', level: 2 }] },
           { day: 'Sat', classes: [{ time: '10:30', name: 'Hand-tied bouquet', level: 1 }, { time: '14:30', name: 'Seasonal wreath', level: 3 }] },
         ] } },
         { block: 'k-passes', c: { id: 'prices', kicker: 'Prices', title: 'Choose your *workshop*', items: [
           { name: 'Workshop seat', price: 'from $75', per: 'per person', lines: ['All flowers and tools', 'A drink and something sweet'], cta: { label: 'Book a seat' } },
-          { name: 'Private group', price: '$70', per: 'per person', lines: ['Birthdays, hen parties, teams', 'From 6 people', 'Your date, your colours'], cta: { label: 'Plan a group' }, featured: 'Perfect for parties' },
+          { name: 'Private group', price: '$70', per: 'per person', lines: ['Birthdays, bachelorette parties, teams', 'From 6 people', 'Your date, your colors'], cta: { label: 'Plan a group' }, featured: 'Perfect for parties' },
           { name: 'Gift card', price: 'from $75', per: 'any workshop', lines: ['Valid 12 months', 'Beautifully printed'], cta: { label: 'Buy a gift card' } },
         ] } },
         voices('guest', 'Name · workshop they joined'),

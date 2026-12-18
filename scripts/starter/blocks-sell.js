@@ -580,7 +580,7 @@
 .sb-xfoot-bottom p{margin:0;opacity:.75}
 .sb-xfoot-bottom ul{display:flex;flex-wrap:wrap;gap:16px;list-style:none;padding:0;margin:0}
 
-/* Luxe Minimal draws every button as an outline in the text colour: keep the
+/* Luxe Minimal draws every button as an outline in the text color: keep the
    buttons readable on the accent and dark panels. */
 .sb-page[data-sb-style="luxeserif"] .sb-xcl .sb-btn{background:var(--accent-ink);color:var(--accent)!important;border-color:var(--accent-ink)}
 .sb-page[data-sb-style="luxeserif"] .sb-xpl-f .sb-btn{color:var(--inv-ink)!important;border-color:currentColor}

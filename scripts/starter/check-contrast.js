@@ -52,5 +52,5 @@ const fg = parse(cs.color); const bg = bgOf(el); if (!fg || !bg) continue;
  fs.writeFileSync('/tmp/contrast-report.json',JSON.stringify(out,null,1)); await b.close();
  const n = Object.values(out).reduce((a, v) => a + Object.values(v).reduce((x, l) => x + l.length, 0), 0);
  for (const [pg, v] of Object.entries(out)) for (const [st, l] of Object.entries(v)) for (const i of l.slice(0, 3)) console.log(pg, st, i);
- console.log(n ? n + ' weak text spots (see /tmp/contrast-report.json)' : 'Contrast OK: ' + ids.length + ' templates x ' + DECK.length + ' styles x all colour sets');
+ console.log(n ? n + ' weak text spots (see /tmp/contrast-report.json)' : 'Contrast OK: ' + ids.length + ' templates x ' + DECK.length + ' styles x all color sets');
  process.exit(n ? 1 : 0); })();

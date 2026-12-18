@@ -475,7 +475,7 @@
 .sb-zfoot-bottom p{margin:0;opacity:.75}
 .sb-zfoot-bottom ul{display:flex;flex-wrap:wrap;gap:16px;list-style:none;padding:0;margin:0}
 
-/* Luxe Minimal draws every button as an outline in the text colour: keep the
+/* Luxe Minimal draws every button as an outline in the text color: keep the
    buttons readable on the dark, accent and photo panels. */
 .sb-page[data-sb-style="luxeserif"] :is(.sb-zc,.sb-zhd) .sb-btn{color:#fff!important;border-color:currentColor}
 .sb-page[data-sb-style="luxeserif"] .sb-zc .sb-btn{color:var(--inv-ink)!important}

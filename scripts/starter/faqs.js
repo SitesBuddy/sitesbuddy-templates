@@ -19,21 +19,21 @@ F['outdoor-gym'] = { title: 'Good to know', items: [
   q('What happens if it rains?', 'We train anyway. Half the yard is covered, and the coach moves the session under the roof when the weather turns. We only cancel for storms or lightning, and if we do, the session goes back on your plan and you get a message by 5 am.'),
   q('I am not fit at all. Can I still join?', 'Yes, that is exactly who the free trial is for. Every exercise has an easier version, and the coach shows it to you before the group starts. Groups are 14 people at most, so the coach has time to watch your form and tell you when to rest.'),
   q('Where do I change and leave my things?', 'There are changing rooms with showers and lockers next to the entrance. Bring a padlock or borrow one at the desk. Towels are not provided, so pack one if you want to shower after training.'),
-  q('Can I pause or cancel my plan?', 'Monthly plans run until the end of the month, so just tell us a week before and it stops. You can also pause any plan for up to a month a year, for holidays, injuries or a busy patch at work. There is no joining fee and no long contract.'),
+  q('Can I pause or cancel my plan?', 'Monthly plans run until the end of the month, so just tell us a week before and it stops. You can also pause any plan for up to a month a year, for vacations, injuries or a busy patch at work. There is no joining fee and no long contract.'),
   q('Do you have student or senior prices?', 'Yes. Students and people over 60 get a lower price on the Regular and Unlimited plans. Ask at the yard or call 555 0177 and bring a student card or ID when you sign up.'),
 ] };
 
 F['golf-club'] = { title: 'Before your first round', items: [
   q('Do I need a handicap or a membership?', 'No. Hillside is a public club, so anyone can book a tee time. Complete beginners usually start on the 9-hole loop, and we ask new players to take one short lesson first so you know the basics of safety and pace of play.'),
-  q('Is there a dress code?', 'Smart casual. A collared shirt or a neat top, golf trousers, chinos or tailored shorts. Please no jeans or sports vests on the course. Soft-spike golf shoes or clean trainers are both fine.'),
-  q('Can I rent clubs and a trolley?', 'Yes. The pro shop rents full sets and half sets for adults, junior sets for children, plus push trolleys. Book them together with your tee time so they are ready when you arrive, and pick them up at the shop from 8:00.'),
+  q('Is there a dress code?', 'Smart casual. A collared shirt or a neat top, golf pants, chinos or tailored shorts. Please no jeans or sports vests on the course. Soft-spike golf shoes or clean sneakers are both fine.'),
+  q('Can I rent clubs and a cart?', 'Yes. The pro shop rents full sets and half sets for adults, junior sets for children, plus push carts. Book them together with your tee time so they are ready when you arrive, and pick them up at the shop from 8:00.'),
   q('How do lessons work?', 'Group lessons run on Saturday mornings for $25, with no more than six people per coach. Private lessons are $60 and can be booked any day of the week. Clubs for lessons are included, so you do not need your own set to start.'),
   q('Can I come just for lunch on the terrace?', 'Of course. The terrace restaurant is open to everyone from 11:00, golfers or not. It is a lovely spot for a long lunch with a view over the course, and there is free parking at the clubhouse.'),
 ] };
 
 F['hair-studio'] = { title: 'Before your visit', items: [
   q('Do I need to book, or can I walk in?', 'Booking online is the surest way to get the time you want, but we keep a few walk-in slots every day for cuts and fringe tidies. If you are passing by, pop in and ask. Thursday evenings are the busiest, so book those ahead.'),
-  q('How long does colour take?', 'Root colour takes about 90 minutes including the blow-dry. Balayage takes two and a half to three hours because every section is painted by hand. If it is your first colour with us, we start with a free 10-minute consultation and a small strand test.'),
+  q('How long does color take?', 'Root color takes about 90 minutes including the blow-dry. Balayage takes two and a half to three hours because every section is painted by hand. If it is your first color with us, we start with a free 10-minute consultation and a small strand test.'),
   q('Is the price on the list the final price?', 'For cuts, yes: the prices include a wash and a blow-dry. Balayage is shown as "from" because the time depends on the length and thickness of your hair. We always tell you the exact price before we start, never after.'),
   q('Do you cut children’s hair?', 'Yes, and children under 12 pay half price for cuts. We keep a booster seat and a few cartoons on the tablet for the little ones. Morning appointments usually work best for younger children.'),
   q('What if I need to cancel or I am running late?', 'You can cancel or move your appointment for free up to 24 hours before. If you are running late, give us a call on 555 0110: we will do our best to fit you in, though we may need to shorten the service.'),
@@ -43,7 +43,7 @@ F['family-dental'] = { title: 'Good to know', items: [
   q('Do you see children?', 'Yes, from their very first tooth. Children’s check-ups are short and playful, and we let them sit in the chair, ride it up and down and meet the mirror before anything else happens. There is always a sticker at the end.'),
   q('I am nervous about the dentist. What can you do?', 'Tell us when you book, and we will plan a longer slot so nothing feels rushed. We explain each step before we do it, and you can raise your hand at any time to pause. Many of our patients started out nervous and now come in without a second thought.'),
   q('Will I know the price before treatment?', 'Always. After the check-up you get a written plan with every step and its price to take home. Nothing starts until you have agreed to it, and if anything changes during treatment we stop and tell you first.'),
-  q('Can I pay in instalments?', 'For treatment over $300 you can split the price into three monthly payments at no extra cost. Just ask at the desk when you get your plan. We accept cards, cash and bank transfer.'),
+  q('Can I pay in installments?', 'For treatment over $300 you can split the price into three monthly payments at no extra cost. Just ask at the desk when you get your plan. We accept cards, cash and bank transfer.'),
   q('What should I do if I am in pain?', 'Call us at 555 0120 as early in the morning as you can. We keep emergency slots every weekday for pain, swelling or a broken tooth, and an emergency visit costs $50. On Saturdays we are open for emergencies only.'),
 ] };
 
@@ -89,7 +89,7 @@ F['wedding-photos'] = { block: 'faq-split', kicker: 'Questions', title: 'Couples
 ] };
 
 F['interior-studio'] = { title: 'Good to know', items: [
-  q('Do we have to redo the whole house?', 'Not at all. Many projects are a single room, or even just a colour and materials plan. A two-hour home consultation for $150 is a good place to start: we walk through the space, talk about what bothers you, and you get notes and ideas the next day.'),
+  q('Do we have to redo the whole house?', 'Not at all. Many projects are a single room, or even just a color and materials plan. A two-hour home consultation for $150 is a good place to start: we walk through the space, talk about what bothers you, and you get notes and ideas the next day.'),
   q('How do you handle the budget?', 'We agree on a budget together before any design work starts, and every option we show you fits inside it. The design comes with a full price list, item by item, so you can see where the money goes and choose where to save or spend.'),
   q('Can we keep our own furniture?', 'Yes, and we usually encourage it. Good pieces you already love give a room its character. We plan around them, and suggest new things only where they make a real difference.'),
   q('Can we use our own builder?', 'Of course. We send your builder clear drawings, a materials list and specifications they can work from, and we are happy to answer their questions during the works. On full-home projects we also visit the site to check the details.'),
@@ -99,7 +99,7 @@ F['interior-studio'] = { title: 'Good to know', items: [
 F['maths-tutor'] = { title: 'Parents often ask', items: [
   q('What age and level do you teach?', 'I teach students from 10 to 18, from primary school arithmetic up to the state graduation exam. Before we start, the free trial lesson shows me where your child is, what feels hard and what they already know well, so we never waste time on the wrong topics.'),
   q('Do online lessons really work?', 'Yes. We use a shared online whiteboard where we both write and draw, and I save the notes after every lesson. Many students find it easier to focus at home, and nobody has to drive across town. If you prefer, I also teach in person in the city.'),
-  q('How will I know if my child is making progress?', 'After every lesson you get a short note about what we covered and what to practise. On the Weekly plan you also get a short monthly report. Most parents notice calmer homework evenings first, and better test results a few weeks later.'),
+  q('How will I know if my child is making progress?', 'After every lesson you get a short note about what we covered and what to practice. On the Weekly plan you also get a short monthly report. Most parents notice calmer homework evenings first, and better test results a few weeks later.'),
   q('What if we miss a lesson?', 'Cancel at least 24 hours before and we move the lesson to another day that week. Later cancellations count as a lesson, unless your child is ill: then just send me a message and we will find a new time.'),
   q('Can we pause in the summer or during exams?', 'Of course. The Weekly plan can be paused for any month you like. Many families pause in July and August and start again two weeks before school, with a short review lesson to warm up.'),
 ] };
@@ -162,7 +162,7 @@ F['skincare-shop'] = { block: 'faq-accordion', kicker: 'Questions', title: 'Good
 ] };
 
 F['personal-coach'] = { block: 'faq-split', kicker: 'Questions', title: 'Before your first session', cta: { label: 'Book your call' }, items: [
-  q('I have tried and quit before. Why would this be different?', 'Because the plan changes when your life does. Most people do not quit because they are lazy, but because the plan only worked in a perfect week. We build sessions you can do when you are tired, busy or travelling, so a missed week stays a missed week and does not turn into a missed year.'),
+  q('I have tried and quit before. Why would this be different?', 'Because the plan changes when your life does. Most people do not quit because they are lazy, but because the plan only worked in a perfect week. We build sessions you can do when you are tired, busy or traveling, so a missed week stays a missed week and does not turn into a missed year.'),
   q('Do I need to be fit to start?', 'No. Your first sessions are about learning the basic movements well, at a pace that suits you. We check old injuries, how you sleep and how much time you really have, and start from there.'),
   q('What happens in the 20-minute call?', 'We talk about what you want to feel stronger for, what made training hard to keep up before, and what your week looks like. There is no workout and no hard sell. If it is not the right fit, I will tell you and point you to something better.'),
   q('How does online coaching work?', 'You get a simple plan in an app, with short videos for each exercise. You film one or two sets when you want feedback on your form, and we have a weekly check-in by message. It works in any gym, or at home with a few dumbbells.'),
@@ -180,9 +180,9 @@ F['event-venue'] = { block: 'faq-cards', kicker: 'Questions', title: 'Couples of
 /* ---------- Shops, food, local services ---------- */
 F['farm-box'] = { block: 'faq-split', kicker: 'Questions', title: 'How the farm box works', cta: { label: 'Order this week’s box' }, items: [
   q('How do I order?', 'Email or message us your list before midnight on Thursday. Pick anything from this week’s list, in any amount, and tell us your name and phone number. You get a short reply to confirm, and if something sells out we tell you before Saturday.'),
-  q('When and where do I pick up?', 'Every Saturday between 8:00 and 12:00 at the farm gate on Farm Lane. Your order waits in a labelled bag with your name on it. If you cannot make it, a neighbour or friend can collect it for you: just tell us their name.'),
+  q('When and where do I pick up?', 'Every Saturday between 8:00 and 12:00 at the farm gate on Farm Lane. Your order waits in a labeled bag with your name on it. If you cannot make it, a neighbor or friend can collect it for you: just tell us their name.'),
   q('How do I pay?', 'You pay at the gate when you collect, by card or cash. There is no subscription and no minimum order, so you only buy what you want each week.'),
-  q('Why does the list change every week?', 'Because we only sell what is ready in our fields. Everything is picked on Friday morning or on the morning of pickup, so the list follows the seasons: salads and greens in spring, tomatoes and courgettes in summer, squash and roots in autumn.'),
+  q('Why does the list change every week?', 'Because we only sell what is ready in our fields. Everything is picked on Friday morning or on the morning of pickup, so the list follows the seasons: salads and greens in spring, tomatoes and courgettes in summer, squash and roots in fall.'),
   q('Do you use sprays or chemicals?', 'We grow without synthetic pesticides or fertilisers, using compost, crop rotation and a lot of hand weeding. We are a small farm and not certified organic, but you are welcome to walk around the fields on a Saturday and ask us anything.'),
 ] };
 
@@ -190,11 +190,11 @@ F['aquarium-shop'] = { block: 'faq-accordion', kicker: 'Questions', title: 'Firs
   q('I have never kept fish. Where do I start?', 'Start with a conversation, not a fish. Tell us where the tank will go, how much time you have each week and what you like the look of. We suggest a tank size and a simple plan, and you go home with clear care notes. The Planted starter at $149 is the most popular way to begin.'),
   q('Why can I not take fish home on the first day?', 'A new tank needs about four weeks to "cycle": good bacteria grow in the filter and make the water safe. Fish added too early often get sick. During that time we test your water for free, and we tell you when it is ready and which fish to add first.'),
   q('How much work is a tank each week?', 'About 20 minutes: a partial water change, a quick wipe of the glass and a look at the plants. Feeding takes a minute a day. If you prefer, our Tank care visit from $45 does all of it for you, with a short care note after every visit.'),
-  q('Can you look after my tank while I am on holiday?', 'Yes. We offer holiday feeding visits for local customers, or we can set up an automatic feeder and show you how to use it before you go. Book at least a week ahead in summer and around holidays.'),
+  q('Can you look after my tank while I am on vacation?', 'Yes. We offer holiday feeding visits for local customers, or we can set up an automatic feeder and show you how to use it before you go. Book at least a week ahead in summer and around holidays.'),
   q('Can you test my water?', 'Yes, for free. Bring a small sample in a clean bottle, taken from the tank rather than the tap. We test it while you wait and explain the results in plain words, with one or two things to change if needed.'),
 ] };
 
-F['cooking-course'] = { title: 'Before you enrol', items: [
+F['cooking-course'] = { title: 'Before you enroll', items: [
   q('Do I need to be vegan or vegetarian?', 'No. Most students simply want to eat more plants, cook more at home or have a few good meat-free dinners in their week. The course teaches techniques, not rules, so you can use them however you like.'),
   q('How much time does it take each week?', 'Plan for about two hours a week: around 40 minutes of short video lessons, plus cooking one or two recipes you would make for dinner anyway. The live Q&A is one hour, and it is recorded if you cannot make it.'),
   q('What if I miss a live session?', 'Every Q&A is recorded and added to the course the same day. You can post your question in the group beforehand, and Maya will answer it in the session. You keep lifetime access, so you can catch up whenever you want.'),
@@ -204,8 +204,8 @@ F['cooking-course'] = { title: 'Before you enrol', items: [
 
 F['class-page'] = { title: 'The questions worth answering once.', items: [
   q('Drop-off, pick-up and absence', 'Doors open at 08:35 and lessons start at 08:45. Please report any absence to the school office before 09:00. At the end of the day, children are handed over at the classroom door. If someone new is picking up your child, let the office know in the morning.'),
-  q('Homework and extra practice', 'Homework is short: daily reading and one small maths activity a week. Extra practice is always optional and can be found under Resources. If homework is causing stress at home, tell me, and we will find a way that works for your family.'),
-  q('What to bring every day', 'A named water bottle, a healthy snack for the morning break and a reading book. On Tuesdays children come in PE kit. Please label jumpers and coats: the lost property box fills up fast.'),
+  q('Homework and extra practice', 'Homework is short: daily reading and one small math activity a week. Extra practice is always optional and can be found under Resources. If homework is causing stress at home, tell me, and we will find a way that works for your family.'),
+  q('What to bring every day', 'A named water bottle, a healthy snack for the morning break and a reading book. On Tuesdays children come in gym clothes. Please label sweaters and coats: the lost property box fills up fast.'),
   q('Birthdays, treats and allergies', 'We have children with nut allergies in our class, so please do not send in food containing nuts. For birthdays, children are welcome to bring a book to donate to the class library instead of sweets, and we will read it together.'),
   q('When you need Ms. Carter', 'Use the family form for non-urgent questions, and I will answer within two school days. For anything urgent, like a change in pick-up or a worry about your child that day, call the school office and they will pass the message on straight away.'),
 ] };
@@ -219,8 +219,8 @@ F['corner-bakery'] = { block: 'faq-cards', kicker: 'Questions', title: 'Good to 
 ] };
 
 F['home-cleaning'] = { title: 'Good to know', items: [
-  q('Do I need to be home when you clean?', 'No. Many of our customers leave a key or a door code. Keys are labelled with a number, never your address, and stored in a locked box. We lock up when we leave and send you a message that the clean is done.'),
-  q('Will I get the same cleaner every time?', 'Yes, for regular cleans. Your cleaner learns how you like things done and where everything goes. If they are ill or on holiday, we send a colleague and tell you their name in advance.'),
+  q('Do I need to be home when you clean?', 'No. Many of our customers leave a key or a door code. Keys are labeled with a number, never your address, and stored in a locked box. We lock up when we leave and send you a message that the clean is done.'),
+  q('Will I get the same cleaner every time?', 'Yes, for regular cleans. Your cleaner learns how you like things done and where everything goes. If they are ill or on vacation, we send a colleague and tell you their name in advance.'),
   q('Do you bring the cleaning products?', 'Yes, all products and equipment are included, and we use eco-friendly products by default. If you prefer your own products, or someone at home has allergies, just tell us and we will use what you choose.'),
   q('What if I am not happy with something?', 'Tell us within 24 hours, with a photo if you can, and we come back to fix it for free. We would rather hear about a missed corner than lose a customer over it.'),
   q('Can I skip or cancel a clean?', 'Yes. You can skip a week or move a clean with 48 hours’ notice, at no cost. There is no contract for regular cleans: if you want to stop, just tell us before your next visit.'),
@@ -243,11 +243,11 @@ F['law-office'] = { title: 'Fees and practical questions', items: [
 ] };
 
 F['car-garage'] = { title: 'Good to know', items: [
-  q('Do you work on all makes and models?', 'Yes, petrol, diesel and hybrid cars of all makes, including newer cars still under the maker’s warranty. A service with us keeps your warranty valid, as long as it follows the maker’s schedule. We use parts of matching quality and note everything in your service book.'),
+  q('Do you work on all makes and models?', 'Yes, gas, diesel and hybrid cars of all makes, including newer cars still under the maker’s warranty. A service with us keeps your warranty valid, as long as it follows the maker’s schedule. We use parts of matching quality and note everything in your service book.'),
   q('Will you call before doing extra work?', 'Always. If we find something beyond what you booked, we call you, explain what we found and give you the price. Nothing extra is done without your OK. If a repair can safely wait, we tell you that too, so you can plan for it.'),
   q('How long will my car be in the garage?', 'Most services, brake jobs and diagnostics are ready the same day if you drop the car off in the morning. For bigger repairs that need parts ordered, we give you a time estimate on the phone and keep you updated.'),
-  q('Can I wait, or do you have a courtesy car?', 'For short jobs like a tyre change or a quick check, you are welcome to wait: we have coffee and Wi-Fi. For longer repairs we have one small courtesy car, free of charge. Book it together with your repair, as it goes quickly.'),
-  q('Can you store my winter or summer tyres?', 'Yes. We swap your tyres, check the tread and pressure, clean the wheels and store your second set until next season. Book your swap early in autumn and spring, when it gets busy.'),
+  q('Can I wait, or do you have a courtesy car?', 'For short jobs like a tire change or a quick check, you are welcome to wait: we have coffee and Wi-Fi. For longer repairs we have one small courtesy car, free of charge. Book it together with your repair, as it goes quickly.'),
+  q('Can you store my winter or summer tires?', 'Yes. We swap your tires, check the tread and pressure, clean the wheels and store your second set until next season. Book your swap early in fall and spring, when it gets busy.'),
 ] };
 
 F['pet-clinic'] = { title: 'Before your visit', items: [
@@ -270,7 +270,7 @@ F['nail-salon'] = { block: 'faq-accordion', kicker: 'Questions', title: 'Before 
   q('How long does a gel manicure last?', 'Up to three weeks, depending on how fast your nails grow and how much you use your hands. Wearing gloves for cleaning and washing up helps a lot. If a nail chips within five days, come back and we fix it for free.'),
   q('Can I walk in?', 'Often, yes. Ask at the desk: we usually have a free chair on weekday afternoons. Evenings and Saturdays fill up fast, so book online if you want a fixed time.'),
   q('How long do the treatments take?', 'A classic manicure takes about 40 minutes, a gel manicure about an hour, and a pedicure about 50 minutes. Nail art adds 10 to 30 minutes depending on the design. Bring a photo of the look you want, and we will tell you the time and price before we start.'),
-  q('How do you keep things clean?', 'Every client gets freshly cleaned and sterilised metal tools, and files and buffers are new for each person. Foot baths are cleaned and disinfected after every pedicure. Ask us anytime: we are happy to show you.'),
+  q('How do you keep things clean?', 'Every client gets freshly cleaned and sterilized metal tools, and files and buffers are new for each person. Foot baths are cleaned and disinfected after every pedicure. Ask us anytime: we are happy to show you.'),
   q('What if I need to cancel?', 'Please let us know at least 24 hours before, by phone or online, so we can offer your time to someone else. Gift cards are available at the desk and are valid for a year.'),
 ] };
 
@@ -284,7 +284,7 @@ F['community-church'] = { title: 'Your first visit', items: [
 
 F['club-open-day'] = { title: 'Practical info', items: [
   q('Who can come?', 'Every child aged 6 to 14 is welcome, whether they have played before or not. Brothers and sisters outside that age range can join the family games on the lawn. You do not need to be a member, and there is no sales pitch at the end.'),
-  q('What should kids bring?', 'Sports clothes, trainers, a water bottle and sun cream. If they have their own football boots or tennis racket they can bring them, but we provide all the equipment, so no kit is needed. A hat is a good idea if it is sunny.'),
+  q('What should kids bring?', 'Sports clothes, sneakers, a water bottle and sun cream. If they have their own football boots or tennis racket they can bring them, but we provide all the equipment, so no kit is needed. A hat is a good idea if it is sunny.'),
   q('Do parents need to stay?', 'Yes, for children under 10. Older children can be dropped off, as long as a parent is reachable by phone. Parents are welcome to watch every session from the sidelines, and coffee is on sale by the clubhouse.'),
   q('What if it rains?', 'The day goes ahead. If it rains, we move football and tennis into the sports hall and keep golf on the covered practice area. Check this page on the morning of the event for any changes.'),
   q('Is it really free, and why should we sign up?', 'Yes, it is completely free. Signing up just helps us plan the groups, so we have enough coaches and the right equipment for every age. You can still come on the day without signing up, but your child may have to wait for a free group.'),
@@ -296,13 +296,13 @@ F['zumba-party'] = { items: [
   q('How fit do I need to be?', 'Not fit at all. You go at your own pace: make the moves smaller, march on the spot or grab some water whenever you need a break. If you are new to exercise or coming back after a while, Zumba Gold is a gentle place to start.'),
   q('Which class should I pick first?', 'Zumba Classic is the best all-round start: 60 minutes of easy Latin steps. Zumba Gold is gentler and great for beginners and active older adults. Zumba Step adds a low step for stronger legs, so try it once you know the basics. The Wednesday Lunch Express is a quick 30-minute burst.'),
   q('Is there a changing room?', 'Yes, with lockers and a shower, so you can come straight from work or head back to the office after Lunch Express. Bring a small padlock for the locker, and a towel: it gets warm in here, in the best way.'),
-  q('How do the passes work?', 'Your first class is free, no card needed. After that, pay $12 per class, get a 10-class pass for $99 that lasts three months and can be shared with a friend, or go Unlimited for $59 a month and come to every class. Unlimited can be cancelled any time.'),
+  q('How do the passes work?', 'Your first class is free, no card needed. After that, pay $12 per class, get a 10-class pass for $99 that lasts three months and can be shared with a friend, or go Unlimited for $59 a month and come to every class. Unlimited can be canceled any time.'),
 ] };
 
 F['salsa-nights'] = { items: [
   q('Do I need a partner?', 'No. Most of our students come alone. We rotate partners every few minutes in class, so you dance with everyone and learn faster. If you do come as a couple, you can always choose to stay together. Rotating is always optional.'),
   q('I have two left feet. Is salsa for me?', 'Absolutely. Level 1 starts with how to hear the beat and walk the basic step, slowly and without music at first. By week three most people are doing their first turns. Rosa and Luis have taught hundreds of complete beginners, and they love it.'),
-  q('What shoes should I wear?', 'Shoes with a smooth sole that let you turn, like leather-soled shoes, smooth flats or dance sneakers. Avoid trainers with grip: they stick to the floor and are hard on your knees when you spin. No need for special dance shoes in your first course.'),
+  q('What shoes should I wear?', 'Shoes with a smooth sole that let you turn, like leather-soled shoes, smooth flats or dance sneakers. Avoid sneakers with grip: they stick to the floor and are hard on your knees when you spin. No need for special dance shoes in your first course.'),
   q('I missed a class. Can I catch up?', 'Yes. Join the same level on another night that week: Salsa 1 runs on both Monday and Wednesday. Let us know by message so we can balance leaders and followers. We also share a short video of each week’s steps in the course group.'),
   q('What is a social night like?', 'Every Friday from 21:00 the studio turns into a dance floor with dimmed lights and a DJ. There is a short lesson at the start, then you dance with anyone who asks, or ask them yourself. It is relaxed, friendly and free for students on a course. Everyone else pays $8 at the door.'),
 ] };
@@ -318,7 +318,7 @@ F['little-ballet'] = { items: [
 F['hiphop-crew'] = { block: 'k-faq', kicker: 'Questions', title: 'Before you *pull up*', icon: 'sneaker', aside: 'Still got questions? DM us or email the crew. Coach Dre answers himself.', cta: { label: 'Email the crew', href: 'mailto:crew@blockbeat.com' }, items: [
   q('I have never danced. Where do I start?', 'Start with Hip-hop basics on Monday at 18:00. It is made for first-timers: we break every move down slow, then put it to music. Nobody expects you to freestyle on day one. In this studio we cheer for the first try, not just the best one.'),
   q('Am I too old, or too young?', 'Neither. Teens from 12 to 16 have their own classes on Tuesday and Thursday at 17:00. Adult classes are open to anyone 16 and up, and we have people in their forties in Breaking. If you can stand up, you can start.'),
-  q('What should I wear?', 'Clean trainers with flat soles, comfortable trousers or joggers and a T-shirt you can sweat in. For Breaking, long sleeves and knee pads help with floor work. Bring water and a towel. Leave the jeans at home.'),
+  q('What should I wear?', 'Clean sneakers with flat soles, comfortable pants or joggers and a T-shirt you can sweat in. For Breaking, long sleeves and knee pads help with floor work. Bring water and a towel. Leave the jeans at home.'),
   q('What is a battle night?', 'A friendly competition where dancers take turns in the circle, called the cypher, and show what they have got. Beginners can just watch and soak up the vibe. Battle nights are free for monthly members and there is always music, snacks and a lot of noise.'),
   q('How do the teen term and showcase work?', 'The teens term runs for 12 weeks with two classes a week for $140. At the end, the group performs a routine at the showcase for friends and family, and we film it so they can share it. Parents get a short message every few weeks about what we are working on.'),
 ] };
@@ -335,39 +335,39 @@ F['swing-club'] = { block: 'k-faq', kicker: 'Questions', title: 'Before your fir
   q('Do I need a partner?', 'No. Most people come on their own. We rotate partners every few minutes, so you meet the whole class and learn to dance with anyone. At the end of a course, you will know half the room by name.'),
   q('What is lindy hop?', 'Lindy hop is the original swing dance, born in Harlem in the 1920s and 30s to big band jazz. It is bouncy, playful and full of improvisation. It is a partner dance, but there is lots of room for your own style, and nobody takes it too seriously.'),
   q('How does the beginners course work?', 'Six Wednesdays from 19:00, for $85. You learn the basic 6- and 8-count rhythms, your first swing out and how to lead or follow. Each class builds on the last, so try to come every week. If you miss one, there is a short recap at the start of the next class.'),
-  q('What should I wear?', 'Comfortable clothes you can move in and shoes with soles that slide a little, like leather or suede. Trainers with grip make turning hard. Vintage clothes are fun, and some people love dressing up for swing parties, but they are never required.'),
+  q('What should I wear?', 'Comfortable clothes you can move in and shoes with soles that slide a little, like leather or suede. Sneakers with grip make turning hard. Vintage clothes are fun, and some people love dressing up for swing parties, but they are never required.'),
   q('What is the swing party?', 'Once a month on Saturday we dance to a live big band, upstairs in the hall from 20:30. It is open to everyone, from first-week beginners to experienced dancers. There is a short taster lesson at the start, then social dancing all night.'),
 ] };
 
 F['pottery-studio'] = { items: [
-  q('I have never touched clay. Is that OK?', 'That is exactly who the Wheel taster is for. We start with how to centre the clay, which is the hardest part, and help you with it hands-on. Most people make two tries and leave with one cup or bowl they are proud of. Wonky is allowed, and often the most charming.'),
+  q('I have never touched clay. Is that OK?', 'That is exactly who the Wheel taster is for. We start with how to center the clay, which is the hardest part, and help you with it hands-on. Most people make two tries and leave with one cup or bowl they are proud of. Wonky is allowed, and often the most charming.'),
   q('Will I get messy?', 'Yes, a little, and that is part of the fun. We have aprons, but wear clothes you do not mind getting clay on, and short sleeves or sleeves you can roll up. Keep nails short if you can. Clay washes out of cotton easily.'),
   q('When can I collect my pieces?', 'Your piece needs to dry, go through a first firing, get glazed and go through a second firing. That takes about three weeks. We send you a message when it is ready, and we keep finished pieces for two months.'),
   q('Can children join?', 'Children from 10 can join a Wheel taster or Hand-building session with a parent, as long as you book a seat for each of you. For younger children, Hand-building is often easier than the wheel. Private family sessions are possible on Sundays.'),
-  q('Can I book for a group or a private event?', 'Yes. We host birthdays, hen parties and team events for up to ten people, on the wheel or hand-building. You choose the date and time, and we can add drinks and snacks. Gift cards from $55 are also available and are valid for 12 months.'),
+  q('Can I book for a group or a private event?', 'Yes. We host birthdays, bachelorette parties and team events for up to ten people, on the wheel or hand-building. You choose the date and time, and we can add drinks and snacks. Gift cards from $55 are also available and are valid for 12 months.'),
 ] };
 
 F['paint-studio'] = { block: 'k-faq', kicker: 'Questions', title: 'Before you pick up a *brush*', icon: 'palette', aside: 'Planning a birthday or a team night? Ask us for a date.', cta: { label: 'Email the studio', href: 'mailto:hello@wetpaint.com' }, items: [
   q('I cannot draw. Is this for me?', 'Yes, most of our guests say exactly that when they walk in. We start with short demos and let you try every technique on scrap paper first. Then we paint step by step, and the teacher comes round to help whenever you want. You will be surprised by what you take home.'),
   q('What is included in the price?', 'Everything: paper or canvas, paints, brushes, an apron and your easel, all set up when you arrive. At Paint and sip, your first glass of wine or juice is included too. You only need to bring yourself.'),
-  q('Which workshop should I choose first?', 'Paint and sip is the most relaxed: one guided painting with a drink, great for a night out. Botanical watercolour is calm and gentle, and Acrylic landscapes is bold and forgiving, since you can paint over mistakes. All three are made for beginners.'),
+  q('Which workshop should I choose first?', 'Paint and sip is the most relaxed: one guided painting with a drink, great for a night out. Botanical watercolor is calm and gentle, and Acrylic landscapes is bold and forgiving, since you can paint over mistakes. All three are made for beginners.'),
   q('How does the 4-workshop card work?', 'You pay $160 for four seats and can mix any workshops within six months. The card is shareable, so you can bring a friend and use two seats on the same night. Book each seat online with your card code.'),
-  q('Can I book a private party?', 'Yes, for birthdays, hen parties and team events from six people, at $35 per person. You choose the date and the painting, and we can add drinks and snacks. Ask us a couple of weeks ahead, especially for Friday and Saturday evenings.'),
+  q('Can I book a private party?', 'Yes, for birthdays, bachelorette parties and team events from six people, at $35 per person. You choose the date and the painting, and we can add drinks and snacks. Ask us a couple of weeks ahead, especially for Friday and Saturday evenings.'),
 ] };
 
 F['photo-walks'] = { items: [
   q('What camera do I need?', 'Any camera that lets you change settings yourself: a mirrorless camera, a DSLR or a compact with manual modes. For the Phone photography class, the phone in your pocket is perfect. Not sure about your camera? Send us the model and we will tell you.'),
-  q('I only shoot on auto. Is the course too advanced?', 'Not at all. Off auto is made for exactly that. Over four evenings we explain aperture, shutter speed and ISO in plain words and practise with your own camera. Each week you get a small photo task and feedback on your pictures.'),
+  q('I only shoot on auto. Is the course too advanced?', 'Not at all. Off auto is made for exactly that. Over four evenings we explain aperture, shutter speed and ISO in plain words and practice with your own camera. Each week you get a small photo task and feedback on your pictures.'),
   q('What if it rains on a photo walk?', 'Light rain is a gift: reflections, umbrellas and moody streets. We bring a few spare rain covers. If the weather is really bad, we move the walk to the next weekend and you keep your seat.'),
   q('Can I come with a friend?', 'Yes, book two seats. Friends sharing one camera can join for half price on photo walks. Groups stay small, up to eight people, so everyone gets time with the teacher.'),
-  q('Where do we meet and how long is it?', 'Photo walks start at 9:00 at the old town fountain, with coffee and a quick settings check. We walk for about three hours with short stops and finish around 12:00 with everyone sharing their three favourite photos.'),
+  q('Where do we meet and how long is it?', 'Photo walks start at 9:00 at the old town fountain, with coffee and a quick settings check. We walk for about three hours with short stops and finish around 12:00 with everyone sharing their three favorite photos.'),
 ] };
 
 F['guitar-lessons'] = { items: [
-  q('Do I need my own guitar?', 'You need one to practise between lessons, yes. If you do not have one yet, I can help you choose a good beginner guitar on any budget, new or second-hand. For the first lesson you can borrow one of mine.'),
+  q('Do I need my own guitar?', 'You need one to practice between lessons, yes. If you do not have one yet, I can help you choose a good beginner guitar on any budget, new or second-hand. For the first lesson you can borrow one of mine.'),
   q('What age can children start?', 'From about 8 on a regular guitar, or from 6 on a small guitar or ukulele. Kids’ lessons are 30 minutes, with games and songs they know, so they stay fun and focused. Parents are welcome to sit in.'),
   q('Do I have to read music?', 'No. We use chord charts and tabs, which you can learn in one lesson. Most students play their first full song within a month. If you want to learn to read music later, we add it step by step.'),
-  q('How much should I practise?', 'Ten to fifteen minutes a day is better than one long session at the weekend. With the Monthly plan you get song sheets and short practice videos, so you always know what to work on between lessons.'),
+  q('How much should I practice?', 'Ten to fifteen minutes a day is better than one long session at the weekend. With the Monthly plan you get song sheets and short practice videos, so you always know what to work on between lessons.'),
   q('Can I take lessons online?', 'Yes. Online lessons work well with a laptop or tablet and a good internet connection. I send song sheets before each lesson. Many students switch between the studio and online, depending on their week.'),
 ] };
 
@@ -375,16 +375,16 @@ F['sewing-school'] = { items: [
   q('I have never used a sewing machine. Is that OK?', 'Perfect, that is where Sewing basics begins: how to switch the machine on, thread it and sew a straight line. By the end of the three hours you go home with a lined tote bag you made yourself. Groups are small, so help is always close by.'),
   q('What do I need to bring?', 'Nothing for most classes. Machines, fabric, thread and tools are all included. For Mending club, bring the clothes you want to fix. For the Simple skirt class we send you a short note about measuring yourself before the first session.'),
   q('Can I bring my own machine?', 'Yes, and we will help you get to know it, from threading to the right stitch settings. Bring the manual if you still have it, and the power cable and foot pedal. It is a great way to finally use that machine from the cupboard.'),
-  q('Do you do alterations?', 'We do not do alterations for you, but we teach you to do your own. At Mending club you learn hems, buttons, patches and simple fixes on your own clothes, with our help. It is a lovely way to keep favourites going for years.'),
-  q('Can I book a group class or a hen party?', 'Yes, we love those. Groups of six to ten people can book a private class to make a tote bag, a cushion cover or another simple project. Ask us for a date and we will plan it with you, including drinks if you like.'),
+  q('Do you do alterations?', 'We do not do alterations for you, but we teach you to do your own. At Mending club you learn hems, buttons, patches and simple fixes on your own clothes, with our help. It is a lovely way to keep favorites going for years.'),
+  q('Can I book a group class or a bachelorette party?', 'Yes, we love those. Groups of six to ten people can book a private class to make a tote bag, a cushion cover or another simple project. Ask us for a date and we will plan it with you, including drinks if you like.'),
 ] };
 
-F['floristry-workshops'] = { block: 'k-faq', kicker: 'Questions', title: 'Before you *arrange*', icon: 'flower', aside: 'Planning a hen party or a team event? We will match the flowers to your colours.', cta: { label: 'Plan a group', href: 'mailto:hello@stemandpetal.com' }, items: [
+F['floristry-workshops'] = { block: 'k-faq', kicker: 'Questions', title: 'Before you *arrange*', icon: 'flower', aside: 'Planning a bachelorette party or a team event? We will match the flowers to your colors.', cta: { label: 'Plan a group', href: 'mailto:hello@stemandpetal.com' }, items: [
   q('Do I need any experience?', 'None at all. Every workshop starts with a short demo of the technique, like the spiral hold for a hand-tied bouquet. Then you build your own arrangement step by step, and our florist helps you with every stem.'),
-  q('What is included?', 'All flowers, greenery and tools, plus a drink and something sweet. For the Table centrepiece, the vase is included too. You go home with your arrangement wrapped and ready to carry.'),
+  q('What is included?', 'All flowers, greenery and tools, plus a drink and something sweet. For the Table centerpiece, the vase is included too. You go home with your arrangement wrapped and ready to carry.'),
   q('Which flowers will we use?', 'Seasonal flowers from local growers wherever we can: tulips and ranunculus in spring, garden roses and dahlias in summer, and dried flowers and evergreens for winter wreaths. We never use floral foam.'),
-  q('How long will my flowers last?', 'A bouquet or centrepiece lasts about a week with fresh water and a quick trim of the stems every two days. We give you a short care card to take home. Wreaths made with dried flowers and greenery last the whole season.'),
-  q('Can I book a private group?', 'Yes, for birthdays, hen parties and team events from six people, at $70 per person. You choose the date and the colours, and we take care of the rest. Gift cards from $75 are valid for 12 months.'),
+  q('How long will my flowers last?', 'A bouquet or centerpiece lasts about a week with fresh water and a quick trim of the stems every two days. We give you a short care card to take home. Wreaths made with dried flowers and greenery last the whole season.'),
+  q('Can I book a private group?', 'Yes, for birthdays, bachelorette parties and team events from six people, at $70 per person. You choose the date and the colors, and we take care of the rest. Gift cards from $75 are valid for 12 months.'),
 ] };
 
 F['group-fitness'] = { items: [
@@ -409,7 +409,7 @@ F['indie-band'] = { items: [
   q('Are the shows all ages?', 'It depends on the venue, not on us. Most club shows are 16+ and some are 18+, and the age rule is always written on the ticket page. If you are under 18 and unsure, check with the venue before you buy, because they will ask for ID at the door.'),
   q('Will there be merch and vinyl at the show?', 'Yes. We bring vinyl, CDs, T-shirts and tote bags to every show, and one of us is usually at the merch table after the set. We take cards and cash. If something sells out on tour, it is back in our Bandcamp shop a few weeks later.'),
   q('Can you play our festival, venue or private party?', 'Very likely. Write to booking@paperlanterns.com with the date, the place, the length of the set and your budget. We play full band sets of 45 to 90 minutes and travel with our own backline. You will get an answer within two days.'),
-  q('Can we use your music in our video or film?', 'Often yes, and we like hearing what people make. Write to us with a short description of the project and where it will be shown. For small personal and student projects we usually say yes for free; for ads and commercial work we agree a fair licence fee.'),
+  q('Can we use your music in our video or film?', 'Often yes, and we like hearing what people make. Write to us with a short description of the project and where it will be shown. For small personal and student projects we usually say yes for free; for ads and commercial work we agree a fair license fee.'),
 ] };
 
 F['party-dj'] = { items: [
@@ -421,7 +421,7 @@ F['party-dj'] = { items: [
 ] };
 
 F['singer-songwriter'] = { items: [
-  q('Can you sing at our wedding ceremony?', 'Yes, it is one of my favourite things to do. I can sing your walk-in song, a song or two while you sign, and something joyful as you leave. We will pick the songs together, and I can learn one new song for you if it is not already on my list.'),
+  q('Can you sing at our wedding ceremony?', 'Yes, it is one of my favorite things to do. I can sing your walk-in song, a song or two while you sign, and something joyful as you leave. We will pick the songs together, and I can learn one new song for you if it is not already on my list.'),
   q('Do you bring your own sound equipment?', 'Yes. I bring a small, quiet PA, a microphone and my guitar, and I only need a power socket and a little space. For outdoor ceremonies far from power, I have a battery speaker. Everything sets up in about 20 minutes and looks neat in photos.'),
   q('How much does a private gig cost?', 'Prices depend on the length, the day and how far I travel. As a guide, ceremony music starts at $350 and a two-hour drinks reception set at $600, travel within London included. Ask for the song list and I will send the full prices with it.'),
   q('Where can I buy your music?', 'You can stream everything on Spotify, Apple Music and YouTube. If you want to support me directly, buy the songs or the vinyl on Bandcamp, or come to a show, where I sell CDs and vinyl at the merch table. Every purchase helps me make the next record.'),
@@ -429,11 +429,11 @@ F['singer-songwriter'] = { items: [
 ] };
 
 F['music-school'] = { items: [
-  q('What age can my child start?', 'Our Little Musicians group class is for ages 4 to 6, with songs, rhythm games and percussion. One-to-one lessons start at 6 for piano, 7 for guitar and drums, and 8 for voice. If your child is a bit younger and very keen, book a free trial and the teacher will tell you honestly if they are ready.'),
+  q('What age can my child start?', 'Our Little Musicians group class is for ages 4 to 6, with songs, rhythm games and percussion. One-on-one lessons start at 6 for piano, 7 for guitar and drums, and 8 for voice. If your child is a bit younger and very keen, book a free trial and the teacher will tell you honestly if they are ready.'),
   q('Do we need our own instrument?', 'Not for the first term. We lend keyboards, guitars and practice pads so you can see if your child sticks with it before you buy. Your teacher will help you choose the right instrument when the time comes, and tell you what to avoid.'),
   q('How much practice is needed?', 'Little and often works best. For beginners, 10 to 15 minutes on most days is plenty. Every student gets a simple practice plan after each lesson, so they know exactly what to play at home, and parents know what to listen for.'),
-  q('Do you teach adults?', 'Yes, and many of our students are adults who always wanted to play, or played as a child and want to start again. Evening lessons run until 20:00 on weekdays. Lessons are one-to-one, so you go at your own pace with nobody watching.'),
-  q('What happens if we miss a lesson?', 'Let us know at least 24 hours before and we will move the lesson to another time in the same week, or add it to the end of the term. Lessons cancelled later than that, or missed without notice, are counted, because the teacher’s time was kept free for you.'),
+  q('Do you teach adults?', 'Yes, and many of our students are adults who always wanted to play, or played as a child and want to start again. Evening lessons run until 20:00 on weekdays. Lessons are one-on-one, so you go at your own pace with nobody watching.'),
+  q('What happens if we miss a lesson?', 'Let us know at least 24 hours before and we will move the lesson to another time in the same week, or add it to the end of the term. Lessons canceled later than that, or missed without notice, are counted, because the teacher’s time was kept free for you.'),
 ] };
 
 F['shop-podcast'] = { items: [
@@ -472,16 +472,16 @@ F['spanish-course'] = { items: [
 F['career-coach'] = { items: [
   q('What is the difference between coaching and therapy?', 'Coaching looks forward: what you want next and how to get there. Therapy looks at your wellbeing and the past. If something heavy comes up, I will say so honestly and help you find the right support.'),
   q('What happens on the free call?', 'Twenty relaxed minutes. You tell me where you are and what feels stuck, I ask a few questions and explain how I work. Then you decide, with no pressure and no sales pitch.'),
-  q('Do I need to know what I want before we start?', 'No. Most people come because they do not know yet. The first weeks of the programme are there exactly for that: finding out what you are good at, what drains you and what you want more of.'),
+  q('Do I need to know what I want before we start?', 'No. Most people come because they do not know yet. The first weeks of the program are there exactly for that: finding out what you are good at, what drains you and what you want more of.'),
   q('Can we meet online?', 'Yes. Most sessions are video calls, which makes it easy to fit them around work. If you prefer to meet in person, my studio is on 48 Market Street, close to the station.'),
-  q('Can I pay in instalments?', 'Yes. The three-month programme can be paid in three monthly payments of $400. Single sessions are paid before each session.'),
+  q('Can I pay in installments?', 'Yes. The three-month program can be paid in three monthly payments of $400. Single sessions are paid before each session.'),
 ] };
 
 F['therapist-practice'] = { items: [
   q('Is what I say confidential?', 'Yes. What you share stays between us. The only exceptions are the ones every therapist has: if there is a serious risk to you or someone else. I explain this clearly in the first session, so you know exactly where you stand.'),
   q('How many sessions will I need?', 'It depends on you and what you are working on. Some people come for six to eight weeks for one problem, others stay longer. We review together every few weeks, and you can stop whenever you want.'),
   q('Do you offer online sessions?', 'Yes, by secure video. Many people find online therapy just as helpful, and it saves travel. You only need a quiet room and headphones. You can also switch between online and in person.'),
-  q('What if I cancel a session?', 'Please let me know at least 48 hours before. Sessions cancelled later are charged in full, unless something truly unexpected happened. Just tell me, and we will find a fair solution.'),
+  q('What if I cancel a session?', 'Please let me know at least 48 hours before. Sessions canceled later are charged in full, unless something truly unexpected happened. Just tell me, and we will find a fair solution.'),
   q('What if I am in crisis?', 'This practice is not an emergency service and I may not see messages straight away. If you are in danger or thinking about harming yourself, call your local emergency number or go to the nearest emergency department now.'),
 ] };
 
@@ -506,7 +506,7 @@ F['web-conference'] = { items: [
   q('What is included in a ticket?', 'Every pass includes the talks on your days, coffee all day, lunch and the evening drinks. The full pass also includes one afternoon workshop of your choice and the talk videos after the event.'),
   q('Can I get a refund?', 'Yes, until 30 days before the conference you get a full refund. After that you cannot get your money back, but you can give your ticket to a colleague or friend for free. Just email us their name.'),
   q('Is the conference good for beginners?', 'Yes. The talks are practical and explained in plain words, and the workshops start from the basics. Many people come to their first conference with us, and the long breaks make it easy to meet others.'),
-  q('Where should I stay?', 'There are several hotels within a ten-minute walk of Harbour Hall. After you book, we send a short list of places at different prices, and a few have a discount for our attendees.'),
+  q('Where should I stay?', 'There are several hotels within a ten-minute walk of Harbor Hall. After you book, we send a short list of places at different prices, and a few have a discount for our attendees.'),
   q('Will the talks be recorded?', 'Yes, all talks are filmed and shared with full pass holders about two weeks after the event. Workshops are not recorded, so you can ask questions freely.'),
 ] };
 
@@ -514,12 +514,12 @@ F['river-charity'] = { items: [
   q('Where does my money go?', 'Almost everything goes straight into the river work: gloves, bags, tools, young trees, skip hire and school river days. Our office is a small room lent by the town, and most of our team are volunteers.'),
   q('Can I cancel a monthly gift?', 'Yes, any time and in one step. Send us an email or cancel through the link in your receipt. There is no minimum period and no questions asked.'),
   q('Do I need experience to volunteer?', 'No. We give a short safety talk at the start of every clean-up and show you how to use the tools. You only need sturdy boots and clothes that can get dirty.'),
-  q('Can children come along?', 'Yes, children are very welcome with an adult. We have small gloves and litter pickers, and the youngest helpers usually find the most rubbish.'),
-  q('Can my company volunteer as a team?', 'Yes. We run company days for groups of eight to thirty people from spring to autumn. We plan the day and the tools, and ask companies for a donation to cover costs.'),
+  q('Can children come along?', 'Yes, children are very welcome with an adult. We have small gloves and litter pickers, and the youngest helpers usually find the most trash.'),
+  q('Can my company volunteer as a team?', 'Yes. We run company days for groups of eight to thirty people from spring to fall. We plan the day and the tools, and ask companies for a donation to cover costs.'),
 ] };
 
 F['barn-venue'] = { items: [
-  q('How many guests can the barn hold?', 'Up to 150 guests seated for dinner in the barn, and up to 200 standing for the evening party. For smaller weddings we can close off part of the barn so it still feels full and cosy.'),
+  q('How many guests can the barn hold?', 'Up to 150 guests seated for dinner in the barn, and up to 200 standing for the evening party. For smaller weddings we can close off part of the barn so it still feels full and cozy.'),
   q('What if it rains?', 'Every outdoor ceremony has a rain plan. We set up the barn for the ceremony at the same time as the meadow, and decide together on the morning. You never pay extra for the change.'),
   q('Can we choose our own caterer?', 'You choose from our list of five trusted caterers, from hog roasts to plated dinners. They all know the barn, the kitchen and our timings, which makes the day run smoothly.'),
   q('Until what time can we party?', 'Music can play until midnight on weekdays and until 1 am on weekends. The bar closes thirty minutes before the music stops, and taxis can come right up to the barn.'),
@@ -556,6 +556,79 @@ F['online-trainer'] = { items: [
   q('How do the weekly check-ins work?', 'Once a week we have a 15-minute video call. We look at how your workouts went, how you feel and what was hard, and I change your plan for the next week.'),
   q('Can I train with an injury?', 'Often yes, but tell me about it on the intro call. I adapt your workouts around it, and for some injuries I will ask you to check with a doctor or physio first.'),
   q('Is there a contract?', 'No. You pay monthly and can stop or pause any time with one message. Most people stay for the full twelve weeks because that is when the results show.'),
+] };
+
+/* ---------- Companies (batch 9) ---------- */
+F['accounting-firm'] = { title: 'Questions about working with an accountant', items: [
+  q('Do I need to switch to new accounting software?', 'Not always. We work in the common cloud bookkeeping tools, and if you already use one we simply join it. If you are on spreadsheets or a shoebox of receipts, we suggest a tool that fits your business and set it up for you as part of onboarding.'),
+  q('My books are behind. Can you still help?', 'Yes, that is common. We look at what is missing first and send you a fixed quote for the catch-up work, separate from your monthly plan. Most catch-ups are finished within a few weeks, and from then on your books stay current every month.'),
+  q('What do I need to send you each month?', 'Very little. Bank and card feeds come in automatically. You snap photos of receipts in the app and forward any invoices you receive. If something is unclear, your accountant asks you a short question by email instead of sending a long list.'),
+  q('Can I change plans later?', 'Yes. When you hire staff or your business grows, you can move to a bigger plan from the next month. If things get quieter, you can move down too. There is no long contract, just one month\u2019s notice.'),
+  q('Who will I actually talk to?', 'One named accountant who knows your business, backed by a bookkeeper who does the monthly work. You get their direct email and phone number, and they join your quarterly review call on the Growing and Full finance plans.'),
+] };
+
+F['business-law-firm'] = { title: 'Before your first consultation', items: [
+  q('How much does a first consultation cost?', 'The first short call is free. We use it to understand your matter and tell you whether we are the right firm. If we are, you get a written fee estimate before any paid work starts, so you never get a bill you did not expect.'),
+  q('Do you work with individuals or only companies?', 'We work with businesses: founders, owner-run companies, their boards and their teams. For personal matters such as family law or a house purchase, we are happy to recommend a colleague who specializes in that area.'),
+  q('What should I prepare before the call?', 'A short summary of what happened or what you need, the key dates, and the names of the other people or companies involved. Please do not send confidential documents until we have confirmed that we can act for you.'),
+  q('How do fixed and capped fees work?', 'For routine work such as a contract review or setting up a company, we agree a fixed fee up front. For disputes, where the work depends on the other side, we agree a capped fee for each stage. If we expect to go over, we tell you first and ask before going on.'),
+  q('How quickly can you start?', 'Urgent matters such as a court deadline can usually start within a day or two. For other work we agree a timeline in the fee estimate and stick to it. Your lawyer keeps you updated by email at each step.'),
+] };
+
+F['managed-it'] = { title: 'Questions before you switch', items: [
+  q('Do you replace our current IT person?', 'Not necessarily. Many clients keep a person in house who knows the team, and we take care of the security, backups, updates and the problems they do not have time for. Others hand everything to us. We will suggest what fits after the IT check.'),
+  q('How fast do you respond?', 'Most help desk requests get a reply within the hour during business hours, and urgent problems such as a whole office being offline are picked up right away. On the Complete plan the help desk runs day and night.'),
+  q('Is there a minimum contract?', 'No. Plans run month to month with one month\u2019s notice. If you leave, we hand over every password and document we hold, so your next provider can pick up without a gap.'),
+  q('Do you work with Macs and Google Workspace?', 'Yes. We support Windows and Mac laptops, phones and tablets, and both Google Workspace and Microsoft 365. Mixed offices are common, and our engineers work with all of them every day.'),
+  q('What does the free IT check include?', 'An engineer looks at your devices, accounts, Wi-Fi and backups, either on site or remotely. You get a short report in plain English with what is fine, what needs attention and what it would cost to fix. There is no obligation to sign up.'),
+] };
+
+F['freight-logistics'] = { title: 'Shipping questions', items: [
+  q('What information do you need for a quote?', 'The pickup and delivery addresses, the number of pallets or packages, their size and weight, and when you need it moved. If the goods are fragile, chilled or hazardous, please mention it. With that we can usually send a price the same day.'),
+  q('Can I ship a single pallet?', 'Yes. Part loads are shared with other customers on our fixed weekly routes, so you only pay for the space you use. Single pallets within the region usually arrive the next working day.'),
+  q('How do I know where my shipment is?', 'Your contact person sends updates at pickup, on the way and on delivery, and you can call or email them at any time. You also get a signed delivery note by email, with photos if you ask for them.'),
+  q('Do you handle customs paperwork?', 'Yes. For sea freight and international road freight we prepare the customs documents with you and work with licensed customs agents at the border and the port. We tell you up front which papers and codes we need from you.'),
+  q('Are my goods insured?', 'Goods in transit are covered by standard carrier liability. For valuable shipments we recommend extra cargo insurance, which we can add to your booking. Ask for it on your quote and we will show the price.'),
+] };
+
+F['metal-manufacturing'] = { title: 'Before you send a drawing', items: [
+  q('What files should I send?', 'A PDF drawing with dimensions and tolerances, plus a 3D file such as STEP or IGES if you have one. For laser-cut parts a DXF is enough. Add the material, finish and quantity, and we can start the quote right away.'),
+  q('Do you make one-off parts and prototypes?', 'Yes. There is no minimum order for prototypes. For a new part we often make a single piece first, measure it and send you the report, so you can check it before a larger batch.'),
+  q('How long does a quote take?', 'Most quotes are ready within two working days. Complex assemblies can take a little longer, and an engineer will call you if anything on the drawing is unclear rather than guessing.'),
+  q('What lead times can I expect?', 'It depends on the material, the work and the quantity. Your quote always includes a lead time, and that is the date we plan production around. If anything changes, we tell you straight away, not on the delivery day.'),
+  q('Can you finish and assemble the parts too?', 'Yes. We weld and assemble in house, and work with tested partners for powder coating, painting and plating. You get one order, one delivery and one contact for the whole job.'),
+] };
+
+F['architecture-engineering'] = { title: 'Questions about starting a project', items: [
+  q('Why use one studio for architecture and engineering?', 'Because the people who design the building and the people who make it stand up sit at the same table. Structural ideas are checked from the first sketch, so there are fewer surprises later and fewer costly redesigns when the permit drawings are made.'),
+  q('How are your fees set?', 'After the first meeting we send a fee proposal for each stage, from brief to handover. You can start with the early stages only and decide on the rest later. Fees depend on the size and complexity of the project, not on the building cost alone.'),
+  q('Do you help with permits?', 'Yes. We prepare the permit drawings and the application, talk to the planning office when questions come up, and change the design if they ask for it. Timelines depend on the local office, and we give you a realistic estimate at the start.'),
+  q('Can you help us pick a builder?', 'Yes. We put together a tender package, send it to contractors you choose or ones we suggest, compare the prices and help you decide. During building we visit the site regularly to check the work matches the drawings.'),
+  q('Do you take on small projects?', 'Yes, including extensions and renovations. We take on a limited number of projects at a time, so the best way to find out is to tell us about yours. If it is not a good fit, we will say so and suggest someone who is.'),
+] };
+
+F['insurance-agency'] = { title: 'Insurance questions', items: [
+  q('Does it cost more to use an agent?', 'Usually not. Insurers pay us a commission, and the price of the policy is normally the same as buying it directly. What you get on top is a person who compares several insurers for you and helps when you make a claim.'),
+  q('What do I need for a quote?', 'For home cover, the address, the rough age and size of the building and the value of your belongings. For a car, the model, the drivers and their driving history. For a business, what you do and roughly how many people work there. Your current policies help too.'),
+  q('Can you review the policies I already have?', 'Yes, and that is free. Send us your current documents and we will tell you what you are covered for, where there might be gaps and whether another insurer could offer better cover or a better price.'),
+  q('What happens when I need to make a claim?', 'Call us first. We help you report it, tell you which photos and papers the insurer needs and follow up until it is settled. You do not have to sit on hold with a call center alone.'),
+  q('Can I bundle home and car cover?', 'Often yes, and many insurers give a discount for it. We will show you both options, bundled and separate, so you can see whether the bundle is really the better deal for you.'),
+] };
+
+F['recruiting-agency'] = { title: 'Questions from candidates and employers', items: [
+  q('Do candidates pay anything?', 'No, never. Our fees are paid by the employer. If anyone asks you for money to apply for a job, it is not us. Send your resume and we will call you to talk about what you are looking for.'),
+  q('How do employer fees work?', 'For permanent roles you pay a fee only when the person starts, based on their first-year salary. For temporary staff you pay an hourly rate that includes their pay and our costs. We send the terms in writing before we begin.'),
+  q('How quickly can you find someone?', 'Temporary staff can often start within a few days. For permanent roles, most shortlists are ready in two to three weeks, depending on the role. We tell you honestly how hard the search looks after the first call.'),
+  q('What if a new hire leaves early?', 'If a permanent hire leaves within the first three months, we search again at no extra fee. We also check in with both of you after the first weeks, so small problems get sorted before they grow.'),
+  q('Will I hear back after an interview?', 'Yes. Every candidate we put forward hears back, whatever the result, with the feedback the employer shared. If a job is not right, we keep your details and call you when something better comes up.'),
+] };
+
+F['b2b-saas'] = { title: 'Questions before you try it', items: [
+  q('Do I need a card for the free trial?', 'No. You get 14 days with every feature of the plan you pick, and no card is needed. At the end of the trial you choose a plan or your account simply pauses, with your data kept safe for 60 days.'),
+  q('Can I import my clients and invoices?', 'Yes. You can upload a spreadsheet of clients and open invoices, and our team can help you move from another invoicing tool. Most teams are sending their first invoice the same afternoon.'),
+  q('How do clients pay?', 'Each invoice has a pay button. Your clients can pay by card or bank transfer without creating an account, and the invoice is marked as paid automatically when the money arrives.'),
+  q('Can I change or cancel my plan?', 'Any time, from the settings page. Moving up takes effect right away, moving down at the end of your billing month. If you cancel, you can export all your invoices and clients first.'),
+  q('Where is my data stored, and is it safe?', 'Your data is encrypted, backed up every day and stored with a major cloud provider. Only you and the people you invite can see it, and you can export or delete it whenever you want.'),
 ] };
 
 module.exports = F;

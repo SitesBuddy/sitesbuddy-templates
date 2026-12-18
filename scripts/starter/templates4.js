@@ -19,7 +19,7 @@
       prompt: 'Primary outcome: get people to drop in or order a cake.',
       sections: [
         nav('Crumb & Co Bakery & Café', L, 'Order a cake'),
-        { block: 'hero-collage', c: { title: 'Bread from the oven, coffee from the bar.', lead: 'A neighbourhood café and bakery. Sourdough, pastries and good coffee from early morning.', cta: { label: 'See the menu', href: '#services' }, cta2: { label: 'Order a cake' }, photos: ['cafe--4', 'cafe--6', 'cafe--5'], alt: 'Fresh bread and coffee at the Crumb & Co café and bakery', badge: { ring: 'baked this morning · baked this morning · ', mid: '☕' } } },
+        { block: 'hero-collage', c: { title: 'Bread from the oven, coffee from the bar.', lead: 'A neighborhood café and bakery. Sourdough, pastries and good coffee from early morning.', cta: { label: 'See the menu', href: '#services' }, cta2: { label: 'Order a cake' }, photos: ['cafe--4', 'cafe--6', 'cafe--5'], alt: 'Fresh bread and coffee at the Crumb & Co café and bakery', badge: { ring: 'baked this morning · baked this morning · ', mid: '☕' } } },
         { block: 'marquee', c: { words: ['Sourdough', 'Croissants', 'Flat whites', 'Cakes to order', 'Open from 7'] } },
         { block: 'svc-menu', c: { id: 'services', kicker: 'Menu', title: 'Today at the counter', groups: [
           { name: 'Coffee', items: [{ name: 'Espresso', price: '$2.80' }, { name: 'Flat white', price: '$4.20' }, { name: 'Oat latte', desc: 'Any coffee with oat milk, no extra charge.', price: '$4.50' }] },
@@ -29,7 +29,7 @@
         { block: 'gal-duo', c: { id: 'gallery', kicker: 'Inside', title: 'Pull up a chair', photos: [{ photo: 'cafe--1', alt: 'Bright café counter with plants', cap: 'The front room' }, { photo: 'cafe--2', alt: 'Shelves of fresh bread and pastries', cap: 'The morning shelves' }] } },
         reviews3('guest', 'Name · regular'),
         { block: 'contact-hours', c: { kicker: 'Visit', title: 'Come by for breakfast', intro: 'Seats inside and a small bench outside.', address: '48 Market Street', phone: '555 0140', email: 'hello@crumbandco.com', cta: { label: 'Order a cake' }, hours: [['Monday to Friday', '7:00 – 17:00'], ['Saturday', '8:00 – 15:00'], ['Sunday', 'Closed']] } },
-        { block: 'footer-center', c: { brand: 'Crumb & Co Bakery & Café', text: 'Neighbourhood café and bakery.', links: L, small: '48 Market Street · 555 0140' } },
+        { block: 'footer-center', c: { brand: 'Crumb & Co Bakery & Café', text: 'Neighborhood café and bakery.', links: L, small: '48 Market Street · 555 0140' } },
       ] });
   }
 
@@ -76,7 +76,7 @@
           { name: 'Handyman hour', desc: 'Shelves, doors, flat-pack and small fixes.', price: '$55 per hour' },
           { name: 'Emergency call-out', desc: 'Nights, weekends and holidays.', price: '$120' },
         ] } },
-        { block: 'about-twocol', c: { id: 'about', kicker: 'About', title: 'One plumber, one van, no call centre.', paras: ['I have fixed pipes and boilers for years, first for a big company and now on my own.', 'You always get the price before I start, and I clean up before I leave.'], sign: 'Dan, plumber and handyman', ghost: 'Fix' } },
+        { block: 'about-twocol', c: { id: 'about', kicker: 'About', title: 'One plumber, one van, no call center.', paras: ['I have fixed pipes and boilers for years, first for a big company and now on my own.', 'You always get the price before I start, and I clean up before I leave.'], sign: 'Dan, plumber and handyman', ghost: 'Fix' } },
         { block: 'gal-duo', c: { id: 'gallery', kicker: 'On the job', title: 'Right tools, done properly', photos: [{ photo: 'plumber--4', alt: 'Plumber fitting a radiator pipe', cap: 'Heating work' }, { photo: 'plumber--3', alt: 'Tools hanging on a workshop wall', cap: 'Ready for any job' }] } },
         { block: 'faq-split', c: { id: 'faq', kicker: 'Questions', title: 'Before you call', cta: { label: 'Call 555 0160', href: 'tel:5550160' }, items: [{ q: 'How fast can you come?', a: 'Emergencies the same day. Other jobs usually within a few days.' }, { q: 'Can I send a photo first?', a: 'Yes. Send a photo and I can often give you a price straight away.' }, { q: 'Do you charge for a quote?', a: 'No, quotes are free.' }, { q: 'How can I pay?', a: 'Card, cash or bank transfer, with a proper invoice.' }] } },
         { block: 'cta-giant', c: { title: 'Water where it shouldn’t be? Call now.', cta: { label: 'Call 555 0160', href: 'tel:5550160' }, cta2: { label: 'Send a photo' }, info: 'City and 20 km around · every day 7:00 – 22:00' } },
@@ -105,21 +105,21 @@
   {
     const L = [{ id: 'services', label: 'Services' }, { id: 'about', label: 'About us' }, { id: 'process', label: 'Booking' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Find us' }];
     T.push({ id: 'car-garage', name: 'Northside Car Repair', category: 'Services', niche: 'Car repair shop', style: 'energy', width: 'wide',
-      description: 'A strong, practical garage page: services with prices, how booking a repair works and a big call button.', tags: ['garage', 'mechanic', 'car repair', 'auto', 'service', 'tyres'], goals: ['calls'],
+      description: 'A strong, practical garage page: services with prices, how booking a repair works and a big call button.', tags: ['garage', 'mechanic', 'car repair', 'auto', 'service', 'tires'], goals: ['calls'],
       prompt: 'Primary outcome: get drivers to book a service or call about a repair.',
       sections: [
         nav('Northside Car Repair', L, 'Book a service'),
         { block: 'hero-fullbleed', c: { title: 'Honest repairs. Fair prices.', lead: 'Service, repairs and inspections for all makes. We call you before any extra work.', cta: { label: 'Book a service' }, cta2: { label: 'See prices', href: '#services' }, photo: 'garage--1', alt: 'Car on a lift in a repair workshop' } },
-        { block: 'marquee', c: { words: ['All makes', 'Service and repairs', 'Tyres', 'Brakes', 'Inspections', 'Free estimates'] } },
-        { block: 'svc-numbered', c: { id: 'services', kicker: 'Services', title: 'What we do', intro: 'Prices include labour. Parts are extra and always agreed first.', items: [
+        { block: 'marquee', c: { words: ['All makes', 'Service and repairs', 'Tires', 'Brakes', 'Inspections', 'Free estimates'] } },
+        { block: 'svc-numbered', c: { id: 'services', kicker: 'Services', title: 'What we do', intro: 'Prices include labor. Parts are extra and always agreed first.', items: [
           { name: 'Yearly service', desc: 'Oil, filters, fluids and a full safety check.', price: 'from $140' },
           { name: 'Brakes', desc: 'Pads and discs checked, replaced and tested.', price: 'from $110' },
-          { name: 'Tyres', desc: 'Fitting, balancing and storage for your second set.', price: 'from $25 per tyre' },
+          { name: 'Tires', desc: 'Fitting, balancing and storage for your second set.', price: 'from $25 per tire' },
           { name: 'Diagnostics', desc: 'Warning light on? We find out why.', price: '$60' },
         ] } },
         { block: 'about-letter', c: { id: 'about', kicker: 'About us', title: 'A family garage that explains things', paras: ['We are a small, independent garage. You talk to the mechanic who works on your car, not to a front desk.', 'If a repair can wait, we tell you. If it can’t, we show you why.'], sign: 'Mike, owner and mechanic', photo: 'garage--2', alt: 'Smiling mechanic leaning over a car engine' } },
         { block: 'proc-timeline', c: { id: 'process', kicker: 'Booking', title: 'How a repair works', steps: [{ when: 'Step 1', name: 'Book or call', text: 'Pick a time online or call us. Drop your car off on the way to work.' }, { when: 'Step 2', name: 'We check and call', text: 'We find the problem and call you with the price before we start.' }, { when: 'Step 3', name: 'Pick it up', text: 'Ready the same day for most jobs. We show you the old parts.' }] } },
-        { block: 'faq-split', c: { id: 'faq', kicker: 'Questions', title: 'Good to know', cta: { label: 'Call 555 0180', href: 'tel:5550180' }, items: [{ q: 'Do you work on all makes?', a: 'Yes, petrol, diesel and hybrid cars of all makes.' }, { q: 'Can I wait while you work?', a: 'For short jobs, yes. We have coffee and Wi-Fi.' }, { q: 'Do you have a courtesy car?', a: 'One small car, booked in advance and free for longer repairs.' }] } },
+        { block: 'faq-split', c: { id: 'faq', kicker: 'Questions', title: 'Good to know', cta: { label: 'Call 555 0180', href: 'tel:5550180' }, items: [{ q: 'Do you work on all makes?', a: 'Yes, gas, diesel and hybrid cars of all makes.' }, { q: 'Can I wait while you work?', a: 'For short jobs, yes. We have coffee and Wi-Fi.' }, { q: 'Do you have a courtesy car?', a: 'One small car, booked in advance and free for longer repairs.' }] } },
         { block: 'cta-split', c: { kicker: 'Find us', title: 'Bring your car in this week.', lead: 'Free estimate before any repair.', cta: { label: 'Book a service' }, cta2: { label: 'Call 555 0180', href: 'tel:5550180' }, info: '7 Mill Road · 555 0180 · Monday to Friday 7:30 – 18:00, Saturday 8:00 – 13:00', photo: 'garage--3', alt: 'Mechanic working in a bright garage' } },
         { block: 'footer-big', c: { brand: 'Northside', text: 'Independent car repair for all makes.', links: L, small: '7 Mill Road · 555 0180' } },
       ] });
@@ -128,7 +128,7 @@
   // ── Health and beauty ──
   {
     const L = [{ id: 'services', label: 'Care' }, { id: 'about', label: 'About us' }, { id: 'gallery', label: 'Clinic' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'pet-clinic', name: 'Paws & Whiskers Vet & Grooming', category: 'Health and beauty', niche: 'Vet and pet groomer', style: 'softpastel',
+    T.push({ id: 'pet-clinic', name: 'Paws & Whiskers Vet & Grooming', category: 'Health, beauty and fitness', niche: 'Vet and pet groomer', style: 'softpastel',
       description: 'A friendly vet and grooming page: check-ups and grooming prices, the team, and easy booking.', tags: ['vet', 'veterinarian', 'pet', 'dog', 'cat', 'grooming', 'groomer'], goals: ['bookings'],
       prompt: 'Primary outcome: get pet owners to book a check-up or a grooming appointment.',
       sections: [
@@ -149,13 +149,13 @@
   }
   {
     const L = [{ id: 'services', label: 'Treatments' }, { id: 'process', label: 'First visit' }, { id: 'about', label: 'About me' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'physio-studio', name: 'Move Well Physiotherapy', category: 'Health and beauty', niche: 'Physio and massage', style: 'calmnature', p: 1, width: 'narrow',
+    T.push({ id: 'physio-studio', name: 'Move Well Physiotherapy', category: 'Health, beauty and fitness', niche: 'Physio and massage', style: 'calmnature', p: 1, width: 'narrow',
       description: 'A calm page for a physiotherapist or massage therapist: treatments and prices, the first visit and online booking.', tags: ['physio', 'physiotherapy', 'massage', 'therapist', 'rehab', 'sports injury', 'back pain'], goals: ['bookings'],
       prompt: 'Primary outcome: get the visitor to book a first assessment.',
       sections: [
         nav('Move Well Physiotherapy', L, 'Book a session'),
-        { block: 'hero-split', c: { kicker: 'Physiotherapy and massage', title: 'Move without pain again.', lead: 'Hands-on treatment and simple exercises for back pain, sports injuries and stiff necks. One-to-one, never rushed.', cta: { label: 'Book an assessment' }, cta2: { label: 'See treatments', href: '#services' }, photo: 'physio--1', alt: 'Physiotherapist helping a patient with a leg exercise' } },
-        { block: 'svc-pricelist', c: { id: 'services', kicker: 'Treatments', title: 'Treatments and prices', intro: 'All sessions are one-to-one in a private room.', groups: [
+        { block: 'hero-split', c: { kicker: 'Physiotherapy and massage', title: 'Move without pain again.', lead: 'Hands-on treatment and simple exercises for back pain, sports injuries and stiff necks. One-on-one, never rushed.', cta: { label: 'Book an assessment' }, cta2: { label: 'See treatments', href: '#services' }, photo: 'physio--1', alt: 'Physiotherapist helping a patient with a leg exercise' } },
+        { block: 'svc-pricelist', c: { id: 'services', kicker: 'Treatments', title: 'Treatments and prices', intro: 'All sessions are one-on-one in a private room.', groups: [
           { name: 'Physiotherapy', items: [{ name: 'First assessment', desc: '60 minutes, with a written plan.', price: '$80' }, { name: 'Follow-up', desc: '45 minutes.', price: '$60' }] },
           { name: 'Massage', items: [{ name: 'Sports massage', desc: '45 minutes, deep and focused.', price: '$55' }, { name: 'Relaxing massage', desc: '60 minutes, full body.', price: '$65' }] },
         ] } },
@@ -169,7 +169,7 @@
   }
   {
     const L = [{ id: 'services', label: 'Price list' }, { id: 'about', label: 'About' }, { id: 'gallery', label: 'Salon' }, { id: 'contact', label: 'Book' }];
-    T.push({ id: 'nail-salon', name: 'Polish Room Nail Salon', category: 'Health and beauty', niche: 'Nail and beauty salon', style: 'bento', p: 2,
+    T.push({ id: 'nail-salon', name: 'Polish Room Nail Salon', category: 'Health, beauty and fitness', niche: 'Nail and beauty salon', style: 'bento', p: 2,
       description: 'A pretty nail and beauty salon page: a clear price list, the salon story and online booking.', tags: ['nails', 'manicure', 'pedicure', 'beauty', 'salon', 'facial', 'lashes'], goals: ['bookings'],
       prompt: 'Primary outcome: get visitors to book a manicure or treatment.',
       sections: [
@@ -195,40 +195,40 @@
       prompt: 'Primary outcome: help newcomers feel welcome and come to a gathering or volunteer.',
       sections: [
         nav('Hillside Community Church', L, 'Plan a visit'),
-        { block: 'hero-bigtype', c: { title: 'Everyone is welcome here.', lead: 'A friendly community that meets every Sunday, shares meals and helps neighbours in need.', cta: { label: 'Plan your visit' }, cta2: { label: 'This week', href: '#services' }, photo: 'community--2', alt: 'Community gathered in a hall during a Sunday service' } },
-        { block: 'about-twocol', c: { id: 'about', kicker: 'About us', title: 'A place to belong, whoever you are.', paras: ['Hillside is a community of families, students and older neighbours. Some have come for decades, some arrived last week.', 'We meet to sing, listen and eat together, and we look after people in our part of town.'], sign: 'The Hillside team', ghost: 'Welcome' } },
+        { block: 'hero-bigtype', c: { title: 'Everyone is welcome here.', lead: 'A friendly community that meets every Sunday, shares meals and helps neighbors in need.', cta: { label: 'Plan your visit' }, cta2: { label: 'This week', href: '#services' }, photo: 'community--2', alt: 'Community gathered in a hall during a Sunday service' } },
+        { block: 'about-twocol', c: { id: 'about', kicker: 'About us', title: 'A place to belong, whoever you are.', paras: ['Hillside is a community of families, students and older neighbors. Some have come for decades, some arrived last week.', 'We meet to sing, listen and eat together, and we look after people in our part of town.'], sign: 'The Hillside team', ghost: 'Welcome' } },
         { block: 'svc-checklist', c: { id: 'services', kicker: 'Gatherings', title: 'This week at Hillside', intro: 'Everything is free and open to all.', cta: { label: 'Plan your visit' }, items: [
           { name: 'Sunday gathering · 10:30', desc: 'Music, a short talk and coffee after. Kids’ corner for under-tens.' },
           { name: 'Community meal · Wednesday 18:00', desc: 'A warm dinner for anyone who would like company.' },
           { name: 'Food pantry · Saturday 9:00', desc: 'Groceries for families who need a hand this week.' },
           { name: 'Choir practice · Thursday 19:00', desc: 'No audition, just come and sing.' },
         ] } },
-        { block: 'gal-duo', c: { id: 'gallery', kicker: 'Life together', title: 'More than Sundays', photos: [{ photo: 'community--1', alt: 'Volunteers sharing food at an outdoor table', cap: 'Saturday food pantry' }, { photo: 'community--3', alt: 'Volunteers helping a neighbour in a kitchen', cap: 'Helping neighbours' }] } },
+        { block: 'gal-duo', c: { id: 'gallery', kicker: 'Life together', title: 'More than Sundays', photos: [{ photo: 'community--1', alt: 'Volunteers sharing food at an outdoor table', cap: 'Saturday food pantry' }, { photo: 'community--3', alt: 'Volunteers helping a neighbor in a kitchen', cap: 'Helping neighbors' }] } },
         { block: 'faq-cards', c: { id: 'faq', kicker: 'New here?', title: 'Your first visit', items: [{ q: 'What should I wear?', a: 'Whatever you are comfortable in. Jeans are fine.' }, { q: 'What about my kids?', a: 'Children are welcome in the main hall or in the kids’ corner with our trained volunteers.' }, { q: 'Is there parking?', a: 'Yes, free parking behind the building and step-free entry.' }, { q: 'How can I help?', a: 'Join the meal team, the pantry or the choir. Ask anyone in a name badge.' }] } },
         { block: 'contact-hours', c: { kicker: 'Visit', title: 'Come and say hello', intro: 'Look for the green doors next to the park.', address: '3 Church Lane', phone: '555 0220', email: 'hello@hillsidecommunity.org', cta: { label: 'Plan your visit' }, hours: [['Sunday', '10:30 gathering'], ['Wednesday', '18:00 community meal'], ['Saturday', '9:00 food pantry']] } },
-        { block: 'footer-columns', c: { brand: 'Hillside Community Church', text: 'A friendly community for everyone in the neighbourhood.', links: L, cols: [{ title: 'Contact', lines: ['555 0220', 'hello@hillsidecommunity.org'] }, { title: 'Find us', lines: ['3 Church Lane', 'Free parking'] }], small: '© Hillside Community' } },
+        { block: 'footer-columns', c: { brand: 'Hillside Community Church', text: 'A friendly community for everyone in the neighborhood.', links: L, cols: [{ title: 'Contact', lines: ['555 0220', 'hello@hillsidecommunity.org'] }, { title: 'Find us', lines: ['3 Church Lane', 'Free parking'] }], small: '© Hillside Community' } },
       ] });
   }
 
   // ── Launches and events ──
   {
-    const L = [{ id: 'services', label: 'Activities' }, { id: 'process', label: 'Programme' }, { id: 'about', label: 'About the club' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Sign up' }];
-    T.push({ id: 'club-open-day', name: 'Riverside Sports Club Open Day', category: 'Launches and events', niche: 'School or club event', style: 'retro70', width: 'full',
-      description: 'A cheerful event page for a school or club open day: what to try, the day’s programme, practical info and sign-up.', tags: ['school', 'club', 'event', 'open day', 'sports day', 'kids', 'summer camp'], goals: ['signups'],
+    const L = [{ id: 'services', label: 'Activities' }, { id: 'process', label: 'Program' }, { id: 'about', label: 'About the club' }, { id: 'faq', label: 'FAQ' }, { id: 'contact', label: 'Sign up' }];
+    T.push({ id: 'club-open-day', name: 'Riverside Sports Club Open Day', category: 'Selling and events', niche: 'School or club event', style: 'retro70', width: 'full',
+      description: 'A cheerful event page for a school or club open day: what to try, the day’s program, practical info and sign-up.', tags: ['school', 'club', 'event', 'open day', 'sports day', 'kids', 'summer camp'], goals: ['signups'],
       prompt: 'Primary outcome: get families to sign up for the open day.',
       sections: [
         nav('Riverside Sports Club Open Day', L, 'Sign up free'),
-        { block: 'hero-bigtype', c: { title: 'Open Day. Come and play!', lead: 'Saturday 14 June, 10:00 – 15:00. Try football, tennis and golf for free with our coaches. All ages 6 to 14.', cta: { label: 'Sign up free' }, cta2: { label: 'See the programme', href: '#process' }, photo: 'club--2', alt: 'Children at football training with a coach' } },
+        { block: 'hero-bigtype', c: { title: 'Open Day. Come and play!', lead: 'Saturday June 14, 10:00 – 15:00. Try football, tennis and golf for free with our coaches. All ages 6 to 14.', cta: { label: 'Sign up free' }, cta2: { label: 'See the program', href: '#process' }, photo: 'club--2', alt: 'Children at football training with a coach' } },
         { block: 'marquee', c: { words: ['Free entry', 'Ages 6 to 14', 'Football', 'Tennis', 'Golf', 'Snacks and prizes'] } },
         { block: 'svc-cards', c: { id: 'services', kicker: 'Activities', title: 'Try three sports in one day', items: [
-          { name: 'Football', desc: 'Fun drills and a short match on the big pitch.', photo: 'club--4', alt: 'Coach talking young players through a football drill' },
+          { name: 'Football', desc: 'Fun drills and a short match on the big field.', photo: 'club--4', alt: 'Coach talking young players through a football drill' },
           { name: 'Tennis', desc: 'Rackets provided. Learn your first serve.', photo: 'club--3', alt: 'Children holding tennis rackets' },
           { name: 'Golf', desc: 'Putting and short swings on the practice green.', photo: 'club--1', alt: 'Children on a golf course' },
         ] } },
-        { block: 'proc-timeline', c: { id: 'process', kicker: 'Programme', title: 'The day at a glance', steps: [{ when: '10:00', name: 'Welcome', text: 'Pick up your name badge and a map at the gate.' }, { when: '10:30', name: 'Taster sessions', text: 'Rotate between football, tennis and golf in small groups.' }, { when: '13:00', name: 'Lunch and games', text: 'Snacks on sale, family games on the lawn.' }, { when: '14:30', name: 'Mini tournament', text: 'Short matches and a small prize for every player.' }] } },
+        { block: 'proc-timeline', c: { id: 'process', kicker: 'Program', title: 'The day at a glance', steps: [{ when: '10:00', name: 'Welcome', text: 'Pick up your name badge and a map at the gate.' }, { when: '10:30', name: 'Taster sessions', text: 'Rotate between football, tennis and golf in small groups.' }, { when: '13:00', name: 'Lunch and games', text: 'Snacks on sale, family games on the lawn.' }, { when: '14:30', name: 'Mini tournament', text: 'Short matches and a small prize for every player.' }] } },
         { block: 'about-band', c: { id: 'about', title: 'A club run by parents and coaches, for kids who love to move.', facts: [{ big: 'Volunteer-run', text: 'Open to every child in town.' }, { big: 'Year-round', text: 'Football, tennis and golf in every season.' }, { big: 'All levels', text: 'Beginners welcome, no kit needed to start.' }] } },
-        { block: 'faq-split', c: { id: 'faq', kicker: 'FAQ', title: 'Practical info', cta: { label: 'Sign up free' }, items: [{ q: 'What should kids bring?', a: 'Sports clothes, trainers, a water bottle and sun cream.' }, { q: 'Do parents need to stay?', a: 'Yes, for children under 10. Older children can be dropped off.' }, { q: 'What if it rains?', a: 'We move inside to the sports hall. Check this page in the morning.' }, { q: 'Is it really free?', a: 'Yes. Signing up just helps us plan groups.' }] } },
-        { block: 'cta-giant', c: { title: 'See you on the field!', cta: { label: 'Sign up free' }, cta2: { label: 'Email the club', href: 'mailto:hello@riversidesc.org' }, info: 'Riverside Park sports ground · Saturday 14 June · 10:00 – 15:00' } },
+        { block: 'faq-split', c: { id: 'faq', kicker: 'FAQ', title: 'Practical info', cta: { label: 'Sign up free' }, items: [{ q: 'What should kids bring?', a: 'Sports clothes, sneakers, a water bottle and sun cream.' }, { q: 'Do parents need to stay?', a: 'Yes, for children under 10. Older children can be dropped off.' }, { q: 'What if it rains?', a: 'We move inside to the sports hall. Check this page in the morning.' }, { q: 'Is it really free?', a: 'Yes. Signing up just helps us plan groups.' }] } },
+        { block: 'cta-giant', c: { title: 'See you on the field!', cta: { label: 'Sign up free' }, cta2: { label: 'Email the club', href: 'mailto:hello@riversidesc.org' }, info: 'Riverside Park sports ground · Saturday June 14 · 10:00 – 15:00' } },
         { block: 'footer-big', c: { brand: 'Riverside', text: 'Riverside Sports Club, for kids who love to move.', links: L, small: 'hello@riversidesc.org · 555 0230' } },
       ] });
   }

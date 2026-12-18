@@ -12,7 +12,7 @@ require('./looks.js');
 const SBST = require('./blocks.js');
 const W = require('./wireframes.js');
 const V = require('./variety.js');
-const T = [...W.build(SBAI_STYLE_DECK), ...[...require('./templates.js'), ...require('./templates2.js'), ...require('./templates3.js'), ...require('./templates4.js'), ...require('./templates5.js'), ...require('./templates6.js'), ...require('./templates7.js'), ...require('./templates8.js')].map(V.apply).map(addFaq)];
+const T = [...W.build(SBAI_STYLE_DECK), ...[...require('./templates.js'), ...require('./templates2.js'), ...require('./templates3.js'), ...require('./templates4.js'), ...require('./templates5.js'), ...require('./templates6.js'), ...require('./templates7.js'), ...require('./templates8.js'), ...require('./templates9.js'), ...require('./templates10.js')].map(V.apply).map(addFaq)];
 
 /* FAQ on every example page (faqs.js): an existing FAQ block keeps its layout and gets
    the new questions; a page without one gets the named block before its contact section. */
@@ -51,7 +51,7 @@ for (const t of T) {
   const version = require('crypto').createHash('sha1').update(html).digest('hex').slice(0, 10);
   index.push({
     id: t.id, name: t.name, category: t.kind === 'style' ? 'Wireframes' : t.category, starter: true, ...(t.kind ? { kind: t.kind } : {}), ...(t.layout ? { layout: true, fits: t.fits || [] } : {}), style: t.style,
-    description: t.description || `${t.niche}. Change the look, colours and fonts in one click.`,
+    description: t.description || `${t.niche}. Change the look, colors and fonts in one click.`,
     version,
     tags: t.tags || [], goals: t.goals || [],
     thumbnail: `starter/${t.id}/preview.webp`, html: `starter/${t.id}/index.html`, prompt: `starter/${t.id}/prompt.md`,

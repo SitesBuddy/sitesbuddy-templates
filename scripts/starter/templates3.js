@@ -88,7 +88,7 @@
   // ── Health and beauty ──
   {
     const L = [{ id: 'services', label: 'Find your routine' }, { id: 'shop', label: 'Shop' }, { id: 'about', label: 'Ingredients' }, { id: 'contact', label: 'Ask us' }];
-    T.push({ id: 'skincare-shop', name: 'Wildwell Natural Skincare', category: 'Health and beauty', niche: 'Handmade skincare shop', style: 'softpastel', p: 1, f: 0,
+    T.push({ id: 'skincare-shop', name: 'Wildwell Natural Skincare', category: 'Health, beauty and fitness', niche: 'Handmade skincare shop', style: 'softpastel', p: 1, f: 0,
       description: 'A small-batch skincare shop: routines by skin need, three products with prices, ingredients in plain words.', tags: ['skincare', 'shop', 'cosmetics', 'handmade', 'beauty'], goals: ['sell'],
       prompt: 'Primary outcome: sell the 3-step routine or a single product.',
       sections: [
@@ -119,7 +119,7 @@
   // ── Fitness and sport ──
   {
     const L = [{ id: 'services', label: 'Coaching' }, { id: 'process', label: 'Approach' }, { id: 'about', label: 'Who it is for' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'personal-coach', name: 'Jordan Reed Personal Training', category: 'Fitness and sport', niche: 'Personal trainer', style: 'energy', p: 2, f: 2,
+    T.push({ id: 'personal-coach', name: 'Jordan Reed Personal Training', category: 'Health, beauty and fitness', niche: 'Personal trainer', style: 'energy', p: 2, f: 2,
       description: 'A personal trainer page: who it is for, three ways to train, a simple process and a free intro call.', tags: ['personal trainer', 'coach', 'fitness', 'strength', 'gym'], goals: ['bookings'],
       prompt: 'Primary outcome: get people to book a free 20-minute call.',
       sections: [
@@ -143,7 +143,7 @@
   }
   {
     const L = [{ id: 'schedule', label: 'Schedule' }, { id: 'services', label: 'Classes' }, { id: 'first', label: 'First visit' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'group-fitness', name: 'Pulse Room Fitness Studio', category: 'Fitness and sport', niche: 'Group fitness studio', style: 'bigtype', p: 1, f: 1,
+    T.push({ id: 'group-fitness', name: 'Pulse Room Fitness Studio', category: 'Health, beauty and fitness', niche: 'Group fitness studio', style: 'bigtype', p: 1, f: 1,
       description: 'A loud, friendly group fitness studio: this week’s classes, three kinds of class, first-visit help and a 7-day offer.', tags: ['fitness', 'studio', 'classes', 'dance', 'hiit', 'gym'], goals: ['bookings'],
       prompt: 'Primary outcome: get newcomers to start the 7-day trial.',
       sections: [
@@ -169,18 +169,18 @@
           { q: 'What if I need to cancel?', a: 'Cancel up to four hours before class and the credit returns.' },
           { q: 'Is the studio accessible?', a: 'The entrance, main studio and an accessible changing room are step-free.' },
         ] } },
-        { block: 'cta-giant', c: { title: 'Seven days to find your favourites.', cta: { label: 'Start my week · $19' }, info: 'As many classes as you like for one week. No automatic renewal.' } },
+        { block: 'cta-giant', c: { title: 'Seven days to find your favorites.', cta: { label: 'Start my week · $19' }, info: 'As many classes as you like for one week. No automatic renewal.' } },
         { block: 'footer-columns', c: { brand: 'Pulse Room Fitness Studio', text: 'Group fitness without the pressure.', links: L, cols: [{ title: 'Find us', lines: ['Wibautstraat 84', 'Amsterdam'] }, { title: 'Open', lines: ['Weekdays 6:45 – 21:30', 'Weekends 8:30 – 15:00'] }], small: '© Pulse Room' } },
       ] });
   }
   {
     const L = [{ id: 'services', label: 'Classes' }, { id: 'schedule', label: 'Schedule' }, { id: 'about', label: 'Our school' }, { id: 'faq', label: 'Parent FAQ' }];
-    T.push({ id: 'dance-school', name: 'Common Ground Dance School', category: 'Fitness and sport', niche: 'Dance school', style: 'retro70', p: 1, f: 1,
+    T.push({ id: 'dance-school', name: 'Common Ground Dance School', category: 'Health, beauty and fitness', niche: 'Dance school', style: 'retro70', p: 1, f: 1,
       description: 'An independent dance school for children, teens and adults: classes by age, a readable schedule, fees and parent questions.', tags: ['dance', 'ballet', 'school', 'children', 'classes'], goals: ['bookings'],
       prompt: 'Primary outcome: get families to book a free trial class.',
       sections: [
         nav('Common Ground Dance School', L, 'Book a trial class'),
-        { block: 'hero-circle', c: { title: 'Dance grows here.', lead: 'Thoughtful training for children, teens and adults, from a first curious step to focused study.', cta: { label: 'Find the right class', href: '#services' }, cta2: { label: 'Book a trial' }, note: 'Trial before you enrol · autumn term begins 7 September', photo: 'independent-dance-school--3', alt: 'Young ballet pupils at the barre', ring: 'begin · belong · become · begin · belong · become · ' } },
+        { block: 'hero-circle', c: { title: 'Dance grows here.', lead: 'Thoughtful training for children, teens and adults, from a first curious step to focused study.', cta: { label: 'Find the right class', href: '#services' }, cta2: { label: 'Book a trial' }, note: 'Trial before you enroll · fall term begins September 7', photo: 'independent-dance-school--3', alt: 'Young ballet pupils at the barre', ring: 'begin · belong · become · begin · belong · become · ' } },
         { block: 'svc-bento', c: { id: 'services', kicker: 'Start with the dancer', title: 'Find a class that fits now.', items: [
           { name: 'Teen Pathways · 11–17', desc: 'Recreational and focused training with clear levels and performance options.', photo: 'independent-dance-school--1', alt: 'Teen dancers rehearsing' },
           { name: 'First Steps · 3–5', desc: 'Creative movement, rhythm and imagination.' },
@@ -193,8 +193,8 @@
         ], foot: 'Monthly fees: 40-minute class $49, 55-minute $59, 70–75 minute $69. Registration $25. First trial class free.' } },
         { block: 'about-twocol', w: 'wide', c: { id: 'about', kicker: 'Our school', title: 'Serious teaching. Human-sized rooms.', paras: ['Common Ground is an independent school where technique matters and every dancer is known.', 'Classes stay small enough for useful feedback, without turning childhood into a competition.'], sign: 'The Common Ground teachers' } },
         { block: 'proc-timeline', w: 'narrow', c: { id: 'season', kicker: 'The season', title: 'Know the year before you commit.', steps: [
-          { when: '7 September', name: 'Autumn term begins', text: 'Trial classes run all week.' }, { when: '19 October', name: 'Half-term break', text: 'No classes for one week.' },
-          { when: '5 December', name: 'Open studio sharing', text: 'Families watch a short class. Optional.' }, { when: '19 December', name: 'Autumn term ends', text: 'Spring placements are confirmed.' },
+          { when: 'September 7', name: 'Fall term begins', text: 'Trial classes run all week.' }, { when: 'October 19', name: 'Half-term break', text: 'No classes for one week.' },
+          { when: 'December 5', name: 'Open studio sharing', text: 'Families watch a short class. Optional.' }, { when: 'December 19', name: 'Fall term ends', text: 'Spring placements are confirmed.' },
         ] } },
         { block: 'faq-accordion', w: 'narrow', c: { id: 'faq', kicker: 'Before the first class', title: 'Parent questions, answered.', items: [
           { q: 'What should my child wear to the trial?', a: 'Comfortable clothes, tied-back hair, and bare feet or clean socks. Please wait before buying dancewear.' },
@@ -251,10 +251,10 @@
         ] } },
         { block: 'proc-cards', w: 'wide', c: { id: 'process', kicker: 'Simple process', title: 'How to get your order', steps: [
           { name: 'Order by Thursday night', text: 'Send your order before midnight Thursday. Later orders go to the next week.' },
-          { name: 'We harvest on Friday', text: 'Your order is picked on Friday morning and packed into labelled bags.' },
+          { name: 'We harvest on Friday', text: 'Your order is picked on Friday morning and packed into labeled bags.' },
           { name: 'Collect on Saturday', text: 'Farm gate, 8:00 to 12:00. Bring your own bags if you can.' },
         ] } },
-        { block: 'about-quote', w: 'narrow', c: { id: 'about', kicker: 'Our story', quote: 'We got tired of food that had been on a truck for three days. So we started growing our own, and then our neighbours wanted some too.', by: 'Tom and Aoife, Greenfield Farm' } },
+        { block: 'about-quote', w: 'narrow', c: { id: 'about', kicker: 'Our story', quote: 'We got tired of food that had been on a truck for three days. So we started growing our own, and then our neighbors wanted some too.', by: 'Tom and Aoife, Greenfield Farm' } },
         { block: 'rev-cards', c: { id: 'reviews', kicker: 'What customers say', title: 'From the farm gate', items: [1, 2, 3].map(() => ({ text: 'Add a short review from a real customer here.', by: 'Customer name · village' })), note: TIP } },
         { block: 'contact-cards', c: { kicker: 'Order', title: 'Order this week’s harvest.', intro: 'Orders close Thursday midnight. Pay at the gate.', phone: '+353 87 555 0182', phoneNote: 'Call or WhatsApp', email: 'farm@greenfield.ie', emailNote: 'Email your order', address: '123 Farm Lane, Millbrook', hours: 'Pickup Saturday 8:00 – 12:00', cta: { label: 'Email your order' } } },
         { block: 'footer-big', c: { brand: 'Greenfield', text: 'Vegetables and eggs from our farm, every Saturday.', links: L, small: '123 Farm Lane, Millbrook · farm@greenfield.ie' } },
@@ -263,11 +263,11 @@
   {
     const L = [{ id: 'services', label: 'Start a tank' }, { id: 'packages', label: 'Services' }, { id: 'about', label: 'Our way' }, { id: 'contact', label: 'Visit' }];
     T.push({ id: 'aquarium-shop', name: 'Blue Current Aquarium Shop', category: 'Food, shops and stays', niche: 'Aquarium shop', style: 'product', p: 2, f: 2,
-      description: 'A neighbourhood aquarium shop: first tanks, aquascaping and tank care, example packages and opening hours.', tags: ['aquarium', 'fish', 'pet shop', 'aquascaping', 'shop'], goals: ['sell'],
+      description: 'A neighborhood aquarium shop: first tanks, aquascaping and tank care, example packages and opening hours.', tags: ['aquarium', 'fish', 'pet shop', 'aquascaping', 'shop'], goals: ['sell'],
       prompt: 'Primary outcome: get people to visit the shop with a question or a water sample.',
       sections: [
         nav('Blue Current Aquarium Shop', L, 'Plan a visit'),
-        { block: 'hero-centered', c: { kicker: 'Healthy fish · thoughtful aquascapes · honest advice', title: 'Bring a little underwater calm home.', lead: 'A neighbourhood aquarium shop for first tanks, planted worlds and the small details that keep everything thriving.', cta: { label: 'Find your first tank', href: '#services' }, cta2: { label: 'Plan a visit' }, photo: 'aquarium-store--1', alt: 'Planted aquarium with driftwood' } },
+        { block: 'hero-centered', c: { kicker: 'Healthy fish · thoughtful aquascapes · honest advice', title: 'Bring a little underwater calm home.', lead: 'A neighborhood aquarium shop for first tanks, planted worlds and the small details that keep everything thriving.', cta: { label: 'Find your first tank', href: '#services' }, cta2: { label: 'Plan a visit' }, photo: 'aquarium-store--1', alt: 'Planted aquarium with driftwood' } },
         { block: 'trust-strip', c: { items: ['Responsibly sourced fish', 'Free water testing', 'Local setup and care'] } },
         { block: 'svc-checklist', c: { id: 'services', kicker: 'Start where you are', title: 'The right aquarium should fit your life.', intro: 'Tell us your space, time and experience. We help you build a tank that stays healthy.', cta: { label: 'Build a starter plan' }, items: [
           { name: 'Your first aquarium', desc: 'Tank size, hardy plants, fish that get along and clear care notes.' },
@@ -276,7 +276,7 @@
         ] } },
         { block: 'about-letter', w: 'wide', c: { id: 'about', kicker: 'A better way to begin', title: 'We do not just sell fish. We build healthy little worlds.', paras: ['Every tank is a living system. We help you slow down, cycle it properly, and choose species that can thrive together.', 'Bring your idea, leave with a clear plan, then add life slowly.'], sign: 'The Blue Current team', photo: 'aquarium-store--2', alt: 'Aquarium shop wall with planted tanks' } },
         { block: 'svc-packages', c: { id: 'packages', kicker: 'Popular ways to start', title: 'A simple path into the hobby.', items: [
-          { name: 'Planted starter', price: 'from $149', desc: 'Most popular.', points: ['Tank, quiet filter and light', 'Substrate and easy plants', 'One-to-one setup lesson'], cta: 'Ask in store', main: true },
+          { name: 'Planted starter', price: 'from $149', desc: 'Most popular.', points: ['Tank, quiet filter and light', 'Substrate and easy plants', 'One-on-one setup lesson'], cta: 'Ask in store', main: true },
           { name: 'Weekly fish list', price: 'Thursdays', desc: 'In store.', points: ['Community fish', 'Shrimp and snails', 'Locally grown plants'], cta: 'See this week' },
           { name: 'Tank care visit', price: 'from $45', desc: 'Local service.', points: ['Water change', 'Glass, filter and plant trim', 'Testing and care note'], cta: 'Book a visit' },
         ] } },
@@ -288,7 +288,7 @@
   // ── Portfolio and personal ──
   {
     const L = [{ id: 'experience', label: 'Experience' }, { id: 'skills', label: 'Skills' }, { id: 'work', label: 'Work' }, { id: 'contact', label: 'Contact' }];
-    T.push({ id: 'resume', name: 'Sam Taylor, Operations Manager', category: 'Portfolio and personal', niche: 'Resume / CV', style: 'swiss', p: 1, f: 1,
+    T.push({ id: 'resume', name: 'Sam Taylor, Operations Manager', category: 'Creators and portfolios', niche: 'Resume / CV', style: 'swiss', p: 1, f: 1,
       description: 'A clean one-page CV: role and location, experience timeline, skills, selected work and a contact call.', tags: ['resume', 'cv', 'portfolio', 'job', 'personal'], goals: ['showcase'],
       prompt: 'Primary outcome: get recruiters and hiring managers to get in touch.',
       sections: [
@@ -308,7 +308,7 @@
         { block: 'svc-numbered', w: 'narrow', c: { id: 'work', kicker: 'Selected work', title: 'Projects I can tell you about', items: [
           { name: 'Same-day delivery pilot', desc: 'Launched same-day delivery in two cities.', price: 'Ask me' },
           { name: 'Warehouse layout', desc: 'Redesigned picking zones to cut walking time.', price: 'Ask me' },
-          { name: 'Training programme', desc: 'A two-week onboarding plan now used at other sites.', price: 'Ask me' },
+          { name: 'Training program', desc: 'A two-week onboarding plan now used at other sites.', price: 'Ask me' },
         ] } },
         { block: 'cta-giant', c: { title: 'Let’s talk about your team.', cta: { label: 'Email me' }, cta2: { label: 'LinkedIn' }, info: 'hello@samtaylor.com · I reply to every message within a day.' } },
         { block: 'footer-strip', c: { brand: 'Sam Taylor', links: L, small: 'Operations manager' } },
@@ -317,37 +317,37 @@
 
   // ── Education and community ──
   {
-    const L = [{ id: 'services', label: 'What you’ll learn' }, { id: 'modules', label: 'Modules' }, { id: 'about', label: 'Your teacher' }, { id: 'contact', label: 'Enrol' }];
+    const L = [{ id: 'services', label: 'What you’ll learn' }, { id: 'modules', label: 'Modules' }, { id: 'about', label: 'Your teacher' }, { id: 'contact', label: 'Enroll' }];
     T.push({ id: 'cooking-course', name: 'Plant Based Cooking Course', category: 'Education and community', niche: 'Online course', style: 'softpastel', p: 2, f: 2,
       description: 'An online course page: what you will learn, six modules, the teacher, the price and questions.', tags: ['online course', 'cooking', 'class', 'learning', 'workshop'], goals: ['sell'],
-      prompt: 'Primary outcome: get people to enrol in the next group.',
+      prompt: 'Primary outcome: get people to enroll in the next group.',
       sections: [
-        nav('Plant Based Cooking Course', L, 'Enrol now'),
-        { block: 'hero-centered', c: { kicker: '6-week online course', title: 'Cook plant-based meals you actually crave.', lead: 'Short video lessons, weekly recipes and a friendly group. Learn the techniques once and cook without a recipe.', cta: { label: 'Enrol now' }, cta2: { label: 'See the modules', href: '#modules' } } },
-        { block: 'trust-strip', c: { items: ['Starts Monday 1 February', '6 weeks, 2–3 hours a week', 'Video lessons and live Q&A', 'Lifetime access'] } },
+        nav('Plant Based Cooking Course', L, 'Enroll now'),
+        { block: 'hero-centered', c: { kicker: '6-week online course', title: 'Cook plant-based meals you actually crave.', lead: 'Short video lessons, weekly recipes and a friendly group. Learn the techniques once and cook without a recipe.', cta: { label: 'Enroll now' }, cta2: { label: 'See the modules', href: '#modules' } } },
+        { block: 'trust-strip', c: { items: ['Starts Monday February 1', '6 weeks, 2–3 hours a week', 'Video lessons and live Q&A', 'Lifetime access'] } },
         { block: 'about-values', c: { id: 'services', kicker: 'What you’ll learn', title: 'By week six you will be able to…', items: [
           { name: 'Plan a week in 20 minutes', text: 'A simple system for shopping and batch cooking.' },
-          { name: 'Build flavour without meat', text: 'Umami, acid, crunch and heat: what every dish needs.' },
+          { name: 'Build flavor without meat', text: 'Umami, acid, crunch and heat: what every dish needs.' },
           { name: 'Cook without a recipe', text: 'Base formulas that turn the fridge into dinner.' },
         ] } },
         { block: 'svc-numbered', w: 'inset', c: { id: 'modules', kicker: 'Modules', title: 'Six weeks, step by step.', items: [
           { name: 'The plant-based pantry', desc: 'What to stock, what to skip, how to store it.', price: '5 lessons' },
           { name: 'Grains, beans and the base formula', desc: 'Big batches that turn into five meals.', price: '6 lessons' },
-          { name: 'Flavour building', desc: 'Sauces, dressings and spice blends.', price: '7 lessons' },
+          { name: 'Flavor building', desc: 'Sauces, dressings and spice blends.', price: '7 lessons' },
           { name: 'Protein that satisfies', desc: 'Tofu, tempeh, lentils and seitan, cooked properly.', price: '6 lessons' },
           { name: 'Quick weeknight dinners', desc: 'Meals in thirty minutes or less.', price: '8 lessons' },
-          { name: 'Cooking for others', desc: 'Hosting, swaps for family favourites, leftovers.', price: '5 lessons' },
+          { name: 'Cooking for others', desc: 'Hosting, swaps for family favorites, leftovers.', price: '5 lessons' },
         ] } },
         { block: 'about-twocol', c: { id: 'about', kicker: 'Your teacher', title: 'Hi, I’m Maya Lindqvist.', paras: ['I cooked in restaurant kitchens for years before switching to plants. I teach the techniques chefs use, without the fuss.', 'The biggest change for most students is not the recipes. It is the confidence to cook without one.'], sign: 'Maya' } },
         { block: 'rev-cards', c: { id: 'reviews', kicker: 'Students say', title: 'From the last group', items: [1, 2].map(() => ({ text: 'Add a short review from a real student here.', by: 'Student name · city' })), note: TIP } },
-        { block: 'faq-cards', w: 'narrow', c: { id: 'faq', kicker: 'Questions', title: 'Before you enrol', items: [
+        { block: 'faq-cards', w: 'narrow', c: { id: 'faq', kicker: 'Questions', title: 'Before you enroll', items: [
           { q: 'Do I need to be vegan?', a: 'No. Most students just want to eat more plants.' },
           { q: 'What if I miss a live session?', a: 'Every Q&A is recorded and added the same day.' },
           { q: 'Can I get a refund?', a: 'Yes, email within 30 days for a full refund.' },
           { q: 'What do I need?', a: 'A normal kitchen. Shopping lists come with each week.' },
         ] } },
-        { block: 'cta-boxed', c: { title: 'Join the February group · $149', lead: 'Video lessons, recipes and shopping lists, weekly live Q&A, lifetime access.', cta: { label: 'Enrol now' }, cta2: { label: 'Ask a question' }, info: '30-day money-back guarantee · hello@plantbasedkitchen.com' } },
-        { block: 'footer-columns', c: { brand: 'Plant Based Cooking Course', text: 'A six-week online cooking course.', links: L, cols: [{ title: 'Next group', lines: ['Starts 1 February', '6 weeks'] }, { title: 'Contact', lines: ['hello@plantbasedkitchen.com'] }], small: '© Plant Based Kitchen' } },
+        { block: 'cta-boxed', c: { title: 'Join the February group · $149', lead: 'Video lessons, recipes and shopping lists, weekly live Q&A, lifetime access.', cta: { label: 'Enroll now' }, cta2: { label: 'Ask a question' }, info: '30-day money-back guarantee · hello@plantbasedkitchen.com' } },
+        { block: 'footer-columns', c: { brand: 'Plant Based Cooking Course', text: 'A six-week online cooking course.', links: L, cols: [{ title: 'Next group', lines: ['Starts February 1', '6 weeks'] }, { title: 'Contact', lines: ['hello@plantbasedkitchen.com'] }], small: '© Plant Based Kitchen' } },
       ] });
   }
   {
@@ -357,22 +357,22 @@
       prompt: 'Primary outcome: give families one calm place for this week’s class information.',
       sections: [
         nav('Bluebird Primary Class', L, 'Family form'),
-        { block: 'hero-split', c: { kicker: 'Ms. Carter · Room 4B', title: 'Know what we’re learning now.', lead: 'One calm place for this week’s learning, important dates, classroom routines and the resources families ask for most.', cta: { label: 'See this week', href: '#services' }, cta2: { label: 'Check dates', href: '#process' }, note: 'Week of 14 September: stories, habitats and making tens.', photo: 'primary-classroom-hq--1', alt: 'Bright primary classroom' } },
-        { block: 'marquee', c: { words: ['Library books due Thursday', 'Family reading morning Friday', 'PE kit on Tuesday', 'New maths help in Resources'] } },
+        { block: 'hero-split', c: { kicker: 'Ms. Carter · Room 4B', title: 'Know what we’re learning now.', lead: 'One calm place for this week’s learning, important dates, classroom routines and the resources families ask for most.', cta: { label: 'See this week', href: '#services' }, cta2: { label: 'Check dates', href: '#process' }, note: 'Week of September 14: stories, habitats and making tens.', photo: 'primary-classroom-hq--1', alt: 'Bright primary classroom' } },
+        { block: 'marquee', c: { words: ['Library books due Thursday', 'Family reading morning Friday', 'Gym clothes on Tuesday', 'New math help in Resources'] } },
         { block: 'svc-bento', c: { id: 'services', kicker: 'This week, at a glance', title: 'How does a living thing find what it needs?', items: [
           { name: 'Our big question', desc: 'This week we explore how animals and plants find food, water and shelter.' },
           { name: 'Reading', desc: 'Find evidence in an information text.' },
-          { name: 'Maths', desc: 'Build and split numbers to 100.' },
+          { name: 'Math', desc: 'Build and split numbers to 100.' },
           { name: 'Science', desc: 'Compare three local habitats.' },
         ] } },
         { block: 'proc-timeline', w: 'narrow', c: { id: 'process', kicker: 'Dates', title: 'Dates without the digging.', steps: [
-          { when: 'Tue 15', name: 'PE day', text: 'Children arrive in PE kit and bring a water bottle.' },
+          { when: 'Tue 15', name: 'PE day', text: 'Children arrive in gym clothes and bring a water bottle.' },
           { when: 'Thu 17', name: 'Library return', text: 'Return last week’s book before choosing a new one.' },
           { when: 'Fri 18', name: 'Family reading morning', text: 'Families are welcome from 08:30 to 08:55.' },
         ] } },
         { block: 'faq-cards', c: { id: 'faq', kicker: 'For families', title: 'The questions worth answering once.', items: [
           { q: 'Drop-off and attendance', a: 'Doors open at 08:35. Report absence to the school office before 09:00.' },
-          { q: 'Homework and extra practice', a: 'Reading and maths habits are short. Extra practice is optional and in Resources.' },
+          { q: 'Homework and extra practice', a: 'Reading and math habits are short. Extra practice is optional and in Resources.' },
           { q: 'When you need Ms. Carter', a: 'Use the family form for non-urgent questions. Answers within two school days.' },
         ] } },
         { block: 'svc-numbered', w: 'inset', c: { id: 'resources', kicker: 'Resources', title: 'Useful, not endless.', items: [

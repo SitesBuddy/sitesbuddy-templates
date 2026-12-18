@@ -175,3 +175,50 @@ starter/makeup--bride.webp, https://www.pexels.com/photo/bridal-makeup-session-i
 starter/barn--white.webp, https://www.pexels.com/photo/wedding-house-in-indiana-18032329/, Steven Van Elk
 starter/makeup--artist.webp, https://www.pexels.com/photo/bridal-makeup-session-in-mexico-city-35983900/, Vladimir Flores
 starter/tattoo--matching.webp, https://www.pexels.com/photo/hands-of-people-with-tattoos-24513975/, Jean Marc Bonnel
+starter/acct--team.webp, https://www.pexels.com/photo/employees-doing-accounting-in-the-office-7654438/, Pavel Danilyuk
+starter/acct--desk.webp, https://www.pexels.com/photo/a-man-sitting-at-the-table-7821716/, RDNE Stock project
+starter/law--office.webp, https://www.pexels.com/photo/cozy-library-bookshelves-with-ladder-37726703/, SHOX ART
+starter/law--desk.webp, https://www.pexels.com/photo/female-lawyer-looking-at-documents-8111889/, Pavel Danilyuk
+starter/it--servers.webp, https://www.pexels.com/photo/close-up-of-computer-hardware-17489157/, panumas nikhomkhai
+starter/it--help.webp, https://www.pexels.com/photo/cheerful-woman-helping-colleague-with-laptop-6248729/, Gary  Barnes
+starter/freight--trucks.webp, https://www.pexels.com/photo/red-truck-on-the-road-11087837/, CARLOSCRUZ ARTEGRAFIA
+starter/freight--warehouse.webp, https://www.pexels.com/photo/forklift-loading-truck-18699604/, Berna
+starter/freight--port.webp, https://www.pexels.com/photo/container-ships-and-cranes-at-hamburg-port-34926604/, Wolfgang Weiser
+starter/mfg--line.webp, https://www.pexels.com/photo/bottles-of-water-in-factory-18631424/, Vladimir Srajber
+starter/mfg--engineer.webp, https://www.pexels.com/photo/industrial-engineers-operating-cnc-machinery-32845679/, Sergey Sergeev
+starter/mfg--weld.webp, https://www.pexels.com/photo/welder-working-at-workshop-16243157/, Diego Ortiz
+starter/arch--building.webp, https://www.pexels.com/photo/glass-modern-architecture-11861957/, Arthur  Swiffen
+starter/arch--plans.webp, https://www.pexels.com/photo/person-holding-a-floor-plan-9052461/, SHVETS production
+starter/arch--site.webp, https://www.pexels.com/photo/a-man-and-woman-wearing-safety-helmets-8961146/, Mikael Blomkvist
+starter/ins--meeting.webp, https://www.pexels.com/photo/a-man-and-woman-sitting-at-the-table-with-calculator-8292887/, RDNE Stock project
+starter/ins--home.webp, https://www.pexels.com/photo/blue-and-gray-concrete-house-with-attic-during-twilight-186077/, Binyamin Mellish
+starter/recruit--interview.webp, https://www.pexels.com/photo/man-reviewing-woman-s-resume-5439455/, Tima Miroshnichenko
+starter/recruit--team.webp, https://www.pexels.com/photo/photo-of-coworkers-having-a-conversation-7710046/, Alena Darmel
+starter/saas--team.webp, https://www.pexels.com/photo/focused-team-collaborating-on-laptops-in-office-setting-34774358/, Matheus Bertelli
+starter/intranet--office.webp, https://www.pexels.com/photo/people-working-together-at-the-office-6326260/, olia danilevich
+starter/intranet--kitchen.webp, https://www.pexels.com/photo/two-people-having-a-discussion-7964155/, Felicity Tai
+starter/onboard--welcome.webp, https://www.pexels.com/photo/man-holding-a-red-present-7581000/, RDNE Stock project
+starter/onboard--desk.webp, https://www.pexels.com/photo/a-desk-with-a-computer-and-a-keyboard-on-it-27436633/, Huy Phan
+starter/hr--talk.webp, https://www.pexels.com/photo/man-in-black-suit-talking-a-woman-in-gray-blazer-7964543/, Felicity Tai
+starter/team--whiteboard.webp, https://www.pexels.com/photo/colleagues-in-meeting-at-office-7869111/, Pavel Danilyuk
+starter/team--group.webp, https://www.pexels.com/photo/professional-team-portrait-in-modern-office-40150267/, Hexxen STL
+starter/project--board.webp, https://www.pexels.com/photo/thoughtful-woman-brainstorming-with-sticky-notes-39219904/, Vitaly Gariev
+starter/offsite--lodge.webp, https://www.pexels.com/photo/scenic-lake-cabin-in-italian-alpine-forest-33191386/, Alexandre  Moreira
+starter/offsite--hike.webp, https://www.pexels.com/photo/prokletije-hiking-17317399/, Luka Peric
+starter/offsite--dinner.webp, https://www.pexels.com/photo/a-group-of-people-having-dinner-at-the-backyard-5638815/, Askar Abayev
+starter/ir--building.webp, https://www.pexels.com/photo/modern-glass-skyscraper-against-blue-sky-37320179/, wal_ 172619
+starter/ir--board.webp, https://www.pexels.com/photo/a-group-of-people-discussing-in-a-room-7433840/, Vlada Karpovich
+starter/kb--laptop.webp, https://www.pexels.com/photo/woman-sitting-in-front-of-silver-laptop-7279341/, Anastasia  Shuraeva
+starter/helpdesk--team.webp, https://www.pexels.com/photo/photo-of-a-man-and-a-woman-working-on-their-laptops-7709168/, MART  PRODUCTION
+starter/directory--office.webp, https://www.pexels.com/photo/people-talking-together-7658273/, Pavel Danilyuk
+starter/directory--team.webp, https://www.pexels.com/photo/men-and-woman-looking-at-the-screen-of-a-laptop-8068119/, Edmond Dantès
+starter/news--townhall.webp, https://www.pexels.com/photo/people-in-the-office-8761561/, Pavel Danilyuk
+starter/sales--call.webp, https://www.pexels.com/photo/woman-in-white-dress-shirt-using-laptop-computer-7681839/, Mikhail Nilov
+starter/brand--swatches.webp, https://www.pexels.com/photo/samples-on-a-desk-8367791/, Vlada Karpovich
+starter/training--class.webp, https://www.pexels.com/photo/woman-sitting-at-the-back-raising-her-hand-5756649/, RDNE Stock project
+starter/office--lobby.webp, https://www.pexels.com/photo/interior-design-in-modern-office-19893586/, achraf borkadi
+starter/office--meeting.webp, https://www.pexels.com/photo/business-women-talking-in-conference-room-15543212/, Walls.io
+starter/remote--desk.webp, https://www.pexels.com/photo/macbook-on-white-wooden-desk-8092315/, kaboompics
+starter/school--teacher.webp, https://www.pexels.com/photo/woman-presenting-at-work-7156144/, Gustavo Fring
+starter/school--classroom.webp, https://www.pexels.com/photo/empty-seats-in-a-classroom-12168815/, Ali Ahmad DANESH
+starter/client--meeting.webp, https://www.pexels.com/photo/a-man-doing-handshake-to-an-elderly-man-8439695/, Kampus Production
