@@ -1,6 +1,6 @@
 /* ================================================
    SitesBuddyAI — js/starter-looks.js
-   Starter Templates: switch a template's look, colours and fonts without AI.
+   Wireframes (were Starter Templates): switch a template's look, colours and fonts without AI.
    A Starter Template is <main class="sb-page" data-sb-template="..."> whose
    whole design runs on CSS variables in its style attribute. Changing the
    look only rewrites those variables and the Google Fonts link.
@@ -29,6 +29,16 @@
     scandi:     { hw: 600, ls: '-0.02em', tt: 'none', hs: 58, rc: '12px', rb: '12px', ri: '12px', bd: '1px solid color-mix(in srgb, var(--ink) 9%, transparent)', sh: 'none', pad: 96 },
     trust:      { hw: 700, ls: '-0.02em', tt: 'none', hs: 60, rc: '10px', rb: '10px', ri: '10px', bd: '1px solid color-mix(in srgb, var(--ink) 11%, transparent)', sh: 'none', pad: 88 },
   };
+
+  // Black, white and grey (Robert 2026-12-18, like Elementor wireframe kits):
+  // colour set 0 of every style, so a Wireframe opens in greys first and the
+  // style's own colour sets follow as 1, 2, 3. Only the look switch uses it;
+  // the AI style deck keeps its own palettes.
+  const SBAI_GREYS = { name: 'Greys', bg: '#FFFFFF', surface: '#EFEFEF', ink: '#1C1C1C', muted: '#666666', accent: '#2A2A2A', accentInk: '#FFFFFF' };
+  // Color Block paints its tiles in the surface colour with light text, so its
+  // greys use a dark surface and a light grey accent.
+  const SBAI_GREYS_BLOCK = { name: 'Greys', bg: '#FFFFFF', surface: '#2B2B2B', ink: '#1C1C1C', muted: '#666666', accent: '#D6D6D6', accentInk: '#1C1C1C' };
+  const sbaiPalettes = (style) => [style && style.id === 'colorblock' ? SBAI_GREYS_BLOCK : SBAI_GREYS, ...((style && style.palettes) || [])];
 
   const deck = () => (typeof SBAI_STYLE_DECK !== 'undefined' ? SBAI_STYLE_DECK : (root.SBAI_STYLE_DECK || []));
 
@@ -100,15 +110,16 @@
   }
 
   // The next look for a chat chip: 'look' moves to another style, 'colours'
-  // and 'fonts' step through the 3 choices of the current style.
+  // and 'fonts' step through the choices of the current style (colour set 0 =
+  // greys). A new style keeps greys or colours, whichever the page had.
   function sbaiNextLook(cur, what, rand = Math.random) {
     const all = deck();
     const idx = Math.max(0, all.findIndex((s) => s.id === cur?.styleId));
-    if (what === 'colours') return { styleId: all[idx].id, p: ((cur?.p || 0) + 1) % 3, f: cur?.f || 0 };
+    if (what === 'colours') return { styleId: all[idx].id, p: ((cur?.p || 0) + 1) % sbaiPalettes(all[idx]).length, f: cur?.f || 0 };
     if (what === 'fonts') return { styleId: all[idx].id, p: cur?.p || 0, f: ((cur?.f || 0) + 1) % 3 };
     const others = all.filter((s) => s.id !== all[idx].id);
     const pick = others[Math.floor(rand() * others.length) % others.length];
-    return { styleId: pick.id, p: 0, f: 0 };
+    return { styleId: pick.id, p: Math.min(cur?.p || 0, sbaiPalettes(pick).length - 1), f: 0 };
   }
 
   // Apply a look to a document that holds a Starter Template. Returns the
@@ -117,10 +128,11 @@
     const main = starterMain(doc);
     const style = deck().find((s) => s.id === look?.styleId);
     if (!main || !style) return '';
-    const p = Math.min(style.palettes.length - 1, Math.max(0, look.p | 0));
+    const pals = sbaiPalettes(style);
+    const p = Math.min(pals.length - 1, Math.max(0, look.p | 0));
     const f = Math.min(style.fonts.length - 1, Math.max(0, look.f | 0));
     const fonts = style.fonts[f];
-    main.setAttribute('style', sbaiLookVars(style, style.palettes[p], fonts));
+    main.setAttribute('style', sbaiLookVars(style, pals[p], fonts));
     main.setAttribute('data-sb-style', style.id);
     main.setAttribute('data-sb-palette', String(p));
     main.setAttribute('data-sb-fonts', String(f));
@@ -139,10 +151,10 @@
     const style = deck().find((s) => s.id === look?.styleId);
     if (!style) return '';
     const fonts = style.fonts[look.f | 0] || style.fonts[0];
-    return `${style.name} · colours ${(look.p | 0) + 1} · ${fonts[0]}`;
+    return `${style.name} · ${(look.p | 0) ? 'colours ' + (look.p | 0) : 'greys'} · ${fonts[0]}`;
   }
 
-  const api = { SBAI_LOOK_SHAPES, sbaiLookVars, sbaiLookFontsUrl, sbaiIsStarterHtml, sbaiReadLook, sbaiNextLook, sbaiApplyLook, sbaiLookLabel };
+  const api = { SBAI_LOOK_SHAPES, SBAI_GREYS, sbaiPalettes, sbaiLookVars, sbaiLookFontsUrl, sbaiIsStarterHtml, sbaiReadLook, sbaiNextLook, sbaiApplyLook, sbaiLookLabel };
   Object.assign(root, api);
   if (typeof module !== 'undefined') module.exports = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

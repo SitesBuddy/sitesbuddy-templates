@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Builds the Starter Templates: starter/<id>/index.html + prompt.md and starter.json.
+/* Builds the Wireframes and example pages (were Starter Templates): starter/<id>/index.html + prompt.md and starter.json.
    Run from the repo root:  node scripts/starter/build.js
    Then make previews (see README in this folder) and run scripts/check_templates.py.
    looks.js is a copy of the extension's js/starter-looks.js: keep them in sync. */
@@ -42,15 +42,15 @@ const index = [];
 for (const t of T) {
   const style = SBAI_STYLE_DECK.find((s) => s.id === t.style);
   // Let long emails in text break before the @ on phones instead of mid-word.
-  const html = SBST.renderDocument(t, { style, palette: style.palettes[t.p || 0], fonts: style.fonts[t.f || 0] }, t.kind === 'style' ? W.PHOTOS : photos)
+  const html = SBST.renderDocument(t, { style, palette: sbaiPalettes(style)[t.wire ? 0 : (t.p || 0) + 1], fonts: style.fonts[t.f || 0] }, t.kind === 'style' ? W.PHOTOS : photos)
     .replace(/(>[^<]*?[\w.+-])@([\w-]+\.[\w.]+)(?=[^<]*<)/g, '$1<wbr>@$2');
   const dir = path.join('starter', t.id);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), html);
-  fs.writeFileSync(path.join(dir, 'prompt.md'), `# ${t.name}\n\n${t.kind === 'style' ? '' : `Starter Template for a ${t.niche.toLowerCase()}. `}${t.prompt || ''}\nThe page is a SitesBuddy Starter Template: its design runs on the CSS variables in the style attribute of <main class="sb-page">. Keep that element, its data-sb-* attributes and the variables as they are unless the user asks for a different look. Write plain, warm, specific copy. Never invent reviews, awards or numbers.\n`);
+  fs.writeFileSync(path.join(dir, 'prompt.md'), `# ${t.name}\n\n${t.kind === 'style' ? '' : `Example page for a ${t.niche.toLowerCase()}. `}${t.prompt || ''}\nThe page is a SitesBuddy template: its design runs on the CSS variables in the style attribute of <main class="sb-page">. Keep that element, its data-sb-* attributes and the variables as they are unless the user asks for a different look. Write plain, warm, specific copy. Never invent reviews, awards or numbers.\n`);
   const version = require('crypto').createHash('sha1').update(html).digest('hex').slice(0, 10);
   index.push({
-    id: t.id, name: t.name, category: t.kind === 'style' ? 'Starter Templates' : t.category, starter: true, ...(t.kind ? { kind: t.kind } : {}), style: t.style,
+    id: t.id, name: t.name, category: t.kind === 'style' ? 'Wireframes' : t.category, starter: true, ...(t.kind ? { kind: t.kind } : {}), ...(t.layout ? { layout: true, fits: t.fits || [] } : {}), style: t.style,
     description: t.description || `${t.niche}. Change the look, colours and fonts in one click.`,
     version,
     tags: t.tags || [], goals: t.goals || [],

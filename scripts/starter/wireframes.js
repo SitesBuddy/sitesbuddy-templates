@@ -1,4 +1,4 @@
-/* SitesBuddy Starter Templates, one per style (Robert 2026-12-18): a complete
+/* SitesBuddy Wireframes (were Starter Templates), one per style (Robert 2026-12-18): a complete
    page that is not tied to a business. Placeholder text says what goes where,
    photo slots are soft placeholders, and "Make it mine" fills in the rest.
    Never invented reviews, awards or numbers. */
@@ -15,12 +15,12 @@
     luxeserif:  { h: 'Slow mornings, sea views.',        hero: 'hero-sideband', order: ['about-quote', 'svc-altrows', 'gal-duo', 'faq-accordion', 'contact-photo'], foot: 'footer-center', w: { 'about-quote': 'narrow', 'gal-duo': 'wide', 'faq-accordion': 'narrow' } },
     colorblock: { h: 'Coffee that wakes the street.',    hero: 'hero-bigtype',  order: ['svc-bento', 'marquee', 'about-values', 'proc-row', 'rev-cards', 'cta-split'], foot: 'footer-big', w: { 'svc-bento': 'wide', 'rev-cards': 'inset' } },
     retro70:    { h: 'Warm bread since sunrise.',        hero: 'hero-circle',   order: ['svc-menu', 'about-letter', 'gal-strip', 'rev-center', 'faq-accordion', 'contact-cards'], foot: 'footer-center', w: { 'svc-menu': 'inset' } },
-    magazine:   { h: 'Stories worth slowing down for.',  hero: 'hero-mosaic',   ghost: 'About',   order: ['about-twocol', 'svc-altrows', 'gal-duo', 'rev-center', 'faq-split', 'contact-hours'], foot: 'footer-columns', w: { 'about-twocol': 'wide', 'gal-duo': 'full', 'rev-center': 'narrow' } },
+    magazine:   { h: 'Stories worth slowing down for.',  hero: 'hero-split',    ghost: 'About',   order: ['about-twocol', 'svc-altrows', 'rev-center', 'faq-split', 'contact-hours'], foot: 'footer-columns', w: { 'about-twocol': 'wide', 'faq-split': 'wide' } },
     calmnature: { h: 'Breathe, then begin.',             hero: 'hero-split',    order: ['svc-checklist', 'about-wide', 'proc-row', 'faq-accordion', 'contact-hours'], foot: 'footer-center', w: { 'svc-checklist': 'narrow', 'about-wide': 'full', 'faq-accordion': 'narrow' } },
     product:    { h: 'Plan your week in minutes.',       hero: 'hero-centered', order: ['trust-strip', 'svc-checklist', 'svc-packages', 'proc-cards', 'about-twocol', 'rev-cards', 'faq-cards', 'cta-boxed'], foot: 'footer-columns', w: { 'svc-packages': 'inset', 'rev-cards': 'wide', 'faq-cards': 'narrow' } },
     energy:     { h: 'Train hard. Feel it.',             hero: 'hero-slides',   ghost: 'Go', order: ['marquee', 'svc-packages', 'gal-auto', 'proc-timeline', 'about-band', 'faq-split', 'cta-giant'], foot: 'footer-big', w: { 'proc-timeline': 'inset' } },
     craft:      { h: 'Clean, fluffy, happy dogs.',       hero: 'hero-collage',  badge: true, order: ['marquee', 'svc-cards', 'gal-masonry', 'about-letter', 'rev-cards', 'contact-cards'], foot: 'footer-center', w: { 'gal-masonry': 'inset', 'about-letter': 'narrow' } },
-    gallery:    { h: 'Light, space and people.',         hero: 'hero-mosaic',   order: ['gal-masonry', 'about-quote', 'svc-numbered', 'gal-duo', 'cta-split'], foot: 'footer-strip', w: { 'gal-masonry': 'full', 'gal-duo': 'full', 'svc-numbered': 'narrow' } },
+    gallery:    { h: 'Light, space and people.',         hero: 'hero-fullbleed', order: ['about-quote', 'gal-duo', 'svc-numbered', 'rev-center', 'faq-split', 'cta-boxed'], foot: 'footer-strip', w: { 'gal-duo': 'full', 'svc-numbered': 'narrow' } },
     scandi:     { h: 'Calm care for the whole family.',  hero: 'hero-circle',   order: ['svc-checklist', 'about-values', 'proc-timeline', 'faq-accordion', 'contact-hours'], foot: 'footer-strip', w: { 'about-values': 'inset', 'proc-timeline': 'narrow' } },
     trust:      { h: 'Leaky pipe? We come today.',       hero: 'hero-sideband', order: ['trust-strip', 'svc-cards', 'proc-cards', 'about-band', 'rev-cards', 'faq-split', 'cta-boxed'], foot: 'footer-columns', w: { 'svc-cards': 'wide', 'rev-cards': 'inset' } },
   };
@@ -120,8 +120,126 @@
     return base;
   }
 
+
+  // ── Page-type wireframes (Robert 2026-12-18): built from the section patterns
+  // of the newer example pages (class and studio family, event page), with
+  // placeholder text. Shown on the Wireframes shelf next to the style ones.
+  const KREAL = 'Add a short review from a real customer here. One or two honest sentences work best.';
+  const KL = (ids) => ids.map(([id, label]) => ({ id, label }));
+  const kvoices = { block: 'k-voices', c: { id: 'reviews', kicker: 'Kind words', title: 'What people *say*', items: [1, 2, 3].map(() => ({ text: KREAL, by: 'Name · what they joined' })), note: 'Tip: copy reviews from your Google profile, with permission.' } };
+  const kfaq = (icon) => ({ block: 'k-faq', c: { id: 'faq', kicker: 'Questions', title: 'Good to *know*', icon, aside: 'One line that invites people to ask anything else.', cta: { label: 'Ask a question', href: 'mailto:hello@yourbusiness.com' }, items: [
+    { q: 'I am a complete beginner. Can I join?', a: 'Say who it is for and how you help someone on their first day.' },
+    { q: 'What should I bring or wear?', a: 'List the few things people need, and what you provide.' },
+    { q: 'How much does it cost?', a: 'Give the price or a range, and what is included.' },
+    { q: 'Where are you and how do I get there?', a: 'Address, parking and the nearest bus or train stop.' },
+    { q: 'What if I need to cancel?', a: 'Explain your cancel and refund rules in plain words.' },
+  ] } });
+  const kjoin = (icon, big) => ({ block: 'k-join', c: { kicker: 'Book', title: 'Your first *visit* starts here.', lead: 'One sentence that makes booking feel easy.', stub: { big, small: 'A short offer line' }, icon, info: [{ k: 'Where', v: 'Street and number, town' }, { k: 'Email', v: 'hello@yourbusiness.com', href: 'mailto:hello@yourbusiness.com' }, { k: 'When', v: 'Your days and times' }], cta: { label: 'Book now' }, phone: '+00 000 000 000' } });
+  const kfoot = (links) => ({ block: 'k-footer', c: { brand: 'Brand', text: 'One line about what you do and where.', links, small: 'Street and number, town · +00 000 000 000', word: 'Brand' } });
+  const kpasses = (title) => ({ block: 'k-passes', c: { id: 'prices', kicker: 'Prices', title, items: [
+    { name: 'Single visit', price: '$00', per: 'per class', lines: ['What is included', 'How to pay'], cta: { label: 'Book one' } },
+    { name: 'Pass or course', price: '$00', per: 'how long it lasts', lines: ['The main benefit', 'Another benefit', 'One more'], cta: { label: 'Choose this' }, featured: 'Most popular' },
+    { name: 'Gift or group', price: '$00', per: 'per person', lines: ['Who it is for', 'What makes it special'], cta: { label: 'Ask about it' } },
+  ], note: 'Say if the first visit is free or if there is a trial.' } });
+  const ktimetable = (title) => ({ block: 'k-timetable', c: { id: 'timetable', kicker: 'Timetable', title, intro: 'Days, times and level, so people can find their slot fast.', legend: ['Beginners', 'Everyone', 'Special'], days: [
+    { day: 'Mon', classes: [{ time: '18:00', name: 'Class name', level: 1 }, { time: '19:15', name: 'Class name', level: 2 }] },
+    { day: 'Wed', classes: [{ time: '18:30', name: 'Class name', level: 2 }] },
+    { day: 'Thu', classes: [{ time: '18:00', name: 'Class name', level: 1 }] },
+    { day: 'Sat', classes: [{ time: '10:00', name: 'Special session', level: 3 }] },
+  ] } });
+  const kteacher = (icon) => ({ block: 'k-teacher', c: { id: 'about', kicker: 'About', title: 'Hi, I am *your name*.', paras: ['Two or three sentences: who you are, how you started and why you love teaching this.', 'Then say what a first class with you feels like.'], photo: PH, alt: 'Photo of you teaching', tag: 'Your name', facts: [{ k: 'Teaches', v: 'What you teach' }, { k: 'Group size', v: 'How many people' }], sign: 'Your name' } });
+  const kwall = { block: 'k-wall', c: { id: 'gallery', kicker: 'Gallery', title: 'Moments from *class*', photos: [1, 2, 3].map((n) => ({ photo: PH, alt: 'Class photo ' + n, cap: 'A short caption' })) } };
+
+  const LAYOUTS = [
+    { id: 'wire-classes', name: 'Classes and courses', style: 'softpastel', description: 'For dance, fitness, music or school classes: class types, a weekly timetable, the teacher, what to bring and passes.', tags: ['classes', 'courses', 'dance', 'fitness', 'lessons', 'school'], sections: (L) => [
+      { block: 'k-nav', c: { brand: 'Brand', mark: 'star', links: L, cta: { label: 'Book a class' } } },
+      { block: 'k-hero-arch', c: { kicker: 'What you teach, in a few words', title: 'Your headline with one *key* word.', lead: LEAD, cta: { label: 'Book a class' }, cta2: { label: 'See the timetable', href: '#timetable' }, chips: ['Who it is for', 'A short promise', 'Another fact'], photo: PH, alt: 'Main photo', seal: { big: 'Free', small: 'first class' }, float: { icon: 'clock', k: 'Next class', v: 'Day and time' } } },
+      { block: 'k-ribbons', c: { words: ['Your first class', 'Your second class', 'A third class', 'Book today'], words2: ['A short promise', 'Who it is for', 'Where you are', 'When you meet'] } },
+      { block: 'k-styles', c: { id: 'classes', kicker: 'Classes', title: 'Pick your *class*', intro: 'Three or four classes, each with a level and how long it takes.', items: [
+        { icon: 'star', name: 'First class type', text: 'What happens and who it suits, in one line.', level: 1, meta: '60 min' },
+        { icon: 'heart', name: 'Second class type', text: 'What happens and who it suits, in one line.', level: 2, meta: '45 min' },
+        { icon: 'sun', name: 'Third class type', text: 'What happens and who it suits, in one line.', level: 2, meta: '75 min' },
+        { icon: 'spark', name: 'Special session', text: 'A workshop, a party or a longer weekend class.', level: 3, meta: '90 min' },
+      ] } },
+      ktimetable('Find your *slot*'),
+      kteacher(),
+      { block: 'k-bring', c: { id: 'bring', kicker: 'First class?', title: 'What to *bring*', items: [
+        { icon: 'sneaker', name: 'Shoes or clothes', text: 'What to wear so people feel ready.' },
+        { icon: 'bottle', name: 'Water', text: 'Say if there are refills.' },
+        { icon: 'towel', name: 'Something else', text: 'One more thing people often forget.' },
+        { icon: 'heart', name: 'Good mood', text: 'A friendly line that takes the nerves away.' },
+      ] } },
+      kpasses('Pick your *pass*'),
+      kvoices, kfaq('star'), kjoin('ticket', 'Admit one'),
+    ], links: [['classes', 'Classes'], ['timetable', 'Timetable'], ['about', 'About'], ['prices', 'Prices'], ['contact', 'Book']] },
+
+    { id: 'wire-workshops', name: 'Workshops', style: 'calmnature', description: 'For hands-on workshops (crafts, cooking, art): what people make, dates, the host, a photo wall and prices.', tags: ['workshop', 'crafts', 'art', 'pottery', 'cooking', 'making'], sections: (L) => [
+      { block: 'k-nav', c: { brand: 'Brand', mark: 'hands', links: L, cta: { label: 'Book a workshop' } } },
+      { block: 'k-hero-frame', c: { kicker: 'What you teach, in a few words', title: 'Your headline with one *key* word.', lead: LEAD, cta: { label: 'Book a workshop' }, cta2: { label: 'What you will make', href: '#make' }, photos: [PH, PH], alt: 'Workshop photo', alt2: 'Second workshop photo', note: 'A short handwritten note', icon: 'hands' } },
+      { block: 'k-make', c: { id: 'make', kicker: 'Workshops', title: 'What you will *make*', intro: 'Say what is included and when people can take their work home.', items: [
+        { icon: 'cup', name: 'First workshop', text: 'What people make and how it goes.', time: '2 hours', take: 'Take home: what they made', price: '$00' },
+        { icon: 'brush', name: 'Second workshop', text: 'What people make and how it goes.', time: '3 hours', take: 'Take home: what they made', price: '$00' },
+        { icon: 'heart', name: 'For two or a group', text: 'A date night, a party or a team event.', time: '2.5 hours', take: 'Take home: what they made', price: '$00' },
+      ] } },
+      ktimetable('Upcoming *dates*'),
+      kteacher(),
+      kwall,
+      kpasses('Pick your *session*'),
+      kfaq('hands'), kjoin('hands', 'Make day'),
+    ], links: [['make', 'Workshops'], ['timetable', 'Dates'], ['about', 'About'], ['prices', 'Prices'], ['contact', 'Book']] },
+
+    { id: 'wire-studio', name: 'Studio and levels', style: 'energy', description: 'For a studio with levels and a next-class card: a stage hero, levels from beginner up, a weekly timetable, the crew and passes.', tags: ['studio', 'dance', 'music', 'martial arts', 'levels', 'club'], sections: (L) => [
+      { block: 'k-nav', c: { brand: 'Brand', mark: 'note', links: L, cta: { label: 'Book a class' } } },
+      { block: 'k-hero-stage', c: { kicker: 'What you teach, in a few words', title: 'Your headline with one *key* word.', lead: LEAD, cta: { label: 'Book your first class' }, cta2: { label: 'See classes', href: '#timetable' }, photo: PH, alt: 'Main photo', next: { label: 'Beginners class', day: 'Day', time: 'Time · length', place: 'Where you meet' } } },
+      { block: 'k-path', c: { id: 'path', kicker: 'Levels', title: 'From first step to *confident*', steps: [
+        { icon: 'sneaker', when: 'Level 1', name: 'Basics', text: 'What beginners learn first.' },
+        { icon: 'note', when: 'Level 2', name: 'Next step', text: 'What comes once the basics feel easy.' },
+        { icon: 'spark', when: 'Level 3', name: 'Advanced', text: 'For people who want more.' },
+        { icon: 'moon', when: 'Anytime', name: 'Practice or social', text: 'Where people practise together.' },
+      ] } },
+      ktimetable('Pick your *slot*'),
+      kwall,
+      kteacher(),
+      kpasses('Get your *pass*'),
+      kvoices, kfaq('note'), kjoin('note', 'Step in'),
+    ], links: [['path', 'Levels'], ['timetable', 'Timetable'], ['about', 'About'], ['prices', 'Prices'], ['contact', 'Join']] },
+
+    { id: 'wire-event', name: 'Event day', style: 'bigtype', description: 'For a one-day event, open day or workshop day: big date headline, the programme hour by hour, who runs it and a ticket button.', tags: ['event', 'open day', 'conference', 'meetup', 'festival', 'tickets'], sections: (L) => [
+      { block: 'nav', c: { brand: 'Brand', links: L, cta: { label: 'Get a ticket' } } },
+      { block: 'hero-bigtype', c: { title: 'One day. Your big promise.', lead: 'Say what happens, who it is for and when, in one or two sentences.', cta: { label: 'Get a ticket · $00' }, cta2: { label: 'See the programme', href: '#process' }, photo: PH, alt: 'Event photo' } },
+      { block: 'marquee', c: { words: ['Date of the event', 'One day', 'What is included', 'How many seats'] } },
+      { block: 'proc-timeline', c: { id: 'process', kicker: 'Programme', title: 'How the day runs', steps: [
+        { when: '9:30', name: 'Arrive and welcome', text: 'What happens first.' },
+        { when: '10:00', name: 'Main part', text: 'The heart of the day.' },
+        { when: '13:00', name: 'Lunch', text: 'Say if food is included.' },
+        { when: '14:00', name: 'Afternoon', text: 'How the day ends.' },
+      ] } },
+      { block: 'about-letter', c: { id: 'about', kicker: 'About', title: 'Who runs it', paras: ['Say who is behind the event and why you do it.', 'Then say what people take home at the end of the day.'], sign: 'Your name or team', photo: PH, alt: 'Photo of the team' } },
+      { block: 'faq-split', c: { id: 'faq', kicker: 'Questions', title: 'Good to know', cta: { label: 'Ask us' }, items: FAQ } },
+      { block: 'contact-band', c: { title: 'Grab a seat before they go.', lead: 'One line about how many seats are left or when booking closes.', cta: { label: 'Get a ticket · $00' }, cta2: { label: 'Email us' }, address: 'Venue, street and town', phone: '+00 000 000 000', hours: 'Date, start and end time' } },
+      { block: 'footer', c: { brand: 'Brand', text: 'One line about the event.', links: L, small: 'Venue, street and town · hello@yourbusiness.com' } },
+    ], links: [['process', 'Programme'], ['about', 'About'], ['faq', 'FAQ'], ['contact', 'Tickets']] },
+  ];
+
+
+  function buildLayouts(deck) {
+    return LAYOUTS.map((l) => {
+      const style = deck.find((s) => s.id === l.style);
+      const links = KL(l.links);
+      const sections = l.sections(links);
+      const last = sections[sections.length - 1];
+      if (!/footer/.test(last.block)) sections.push(kfoot(links));
+      return {
+        id: l.id, name: l.name, style: l.style, kind: 'style', layout: true, wire: true, fits: l.tags,
+        description: l.description, tags: [...l.tags, 'wireframe'], goals: [],
+        prompt: 'Wireframe "' + l.name + '" (shown in the ' + style.name + ' style). All text is placeholder text that says what goes where; replace every bit of it with real content for the user\'s business. Replace every placeholder photo (src starts with data:image/svg+xml) by setting data-sbai-image-query with a short photo search for that slot. Keep the section layout, the CSS variables and the data-sb-* attributes. Never invent reviews, awards or numbers.',
+        sections,
+      };
+    });
+  }
+
   function build(deck) {
-    return deck.map((style) => {
+    return [...deck.map((style) => {
       const s = STYLES[style.id];
       // Menu links only to sections the page has.
       const has = new Set(s.order.map((b) => SECTIONS[b]().id).filter(Boolean));
@@ -133,12 +251,12 @@
         { block: s.foot || 'footer', c: { brand: 'Brand', text: 'One line about what you do and where.', links, small: 'Street and number, town · +00 000 000 000', cols: [{ title: 'Visit', lines: ['Street and number', 'Town'] }, { title: 'Contact', lines: ['+00 000 000 000', 'hello@yourbusiness.com'] }] } },
       ];
       return {
-        id: 'style-' + style.id, name: style.name, style: style.id, kind: 'style',
+        id: 'style-' + style.id, name: style.name, style: style.id, kind: 'style', wire: true,
         description: style.feel, tags: [...style.fits, 'starter', 'wireframe'], goals: [],
-        prompt: 'Starter Template in the "' + style.name + '" style. All text is placeholder text that says what goes where; replace every bit of it with real content for the user\'s business. Replace every placeholder photo (src starts with data:image/svg+xml) by setting data-sbai-image-query with 2 to 5 English search words for that spot.',
+        prompt: 'Wireframe in the "' + style.name + '" style. All text is placeholder text that says what goes where; replace every bit of it with real content for the user\'s business. Replace every placeholder photo (src starts with data:image/svg+xml) by setting data-sbai-image-query with 2 to 5 English search words for that spot.',
         sections,
       };
-    });
+    }), ...buildLayouts(deck)];
   }
 
   // Placeholder photo: a small picture icon; the page CSS paints a soft tint behind it.

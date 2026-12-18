@@ -316,10 +316,10 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-page[data-sb-style="swiss"] .sb-links a::before{content:counter(sbnav,decimal-leading-zero);margin-right:6px;font-size:.75em;color:var(--muted)}
 /* Accent band. */
 .sb-page[data-sb-style="colorblock"] .sb-nav{background:var(--accent);border:0}
-.sb-page[data-sb-style="colorblock"] .sb-nav-in>.sb-brand,.sb-page[data-sb-style="colorblock"] .sb-links a{color:var(--ink)}
-.sb-page[data-sb-style="colorblock"] .sb-nav-in>.sb-btn{background:var(--ink);color:var(--bg)!important}
-.sb-page[data-sb-style="colorblock"] .sb-nav-in .sb-navmenu summary{border-color:currentColor;color:var(--ink)}
-.sb-page[data-sb-style="colorblock"] .sb-nav-in .sb-navmenu summary span,.sb-page[data-sb-style="colorblock"] .sb-nav-in .sb-navmenu summary span::before,.sb-page[data-sb-style="colorblock"] .sb-nav-in .sb-navmenu summary span::after{background:var(--ink)}
+.sb-page[data-sb-style="colorblock"] .sb-nav-in>.sb-brand,.sb-page[data-sb-style="colorblock"] .sb-links a{color:var(--accent-ink)}
+.sb-page[data-sb-style="colorblock"] .sb-nav-in>.sb-btn{background:var(--accent-ink);color:var(--accent)!important}
+.sb-page[data-sb-style="colorblock"] .sb-nav-in .sb-navmenu summary{border-color:currentColor;color:var(--accent-ink)}
+.sb-page[data-sb-style="colorblock"] .sb-nav-in .sb-navmenu summary span,.sb-page[data-sb-style="colorblock"] .sb-nav-in .sb-navmenu summary span::before,.sb-page[data-sb-style="colorblock"] .sb-nav-in .sb-navmenu summary span::after{background:var(--accent-ink)}
 .sb-page[data-sb-style="colorblock"] .sb-navmenu[open] summary span{background:transparent}
 /* Hand-made box with a hard shadow. */
 .sb-page[data-sb-style="craft"] .sb-nav{background:transparent;border:0;padding-top:14px}

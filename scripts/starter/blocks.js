@@ -420,7 +420,7 @@
         return pre + n + '"';
       });
     }).join('\n');
-    const p = Math.max(0, look.style.palettes.indexOf(look.palette));
+    const p = Math.max(0, L.sbaiPalettes(look.style).indexOf(look.palette));
     const f = Math.max(0, look.style.fonts.indexOf(look.fonts));
     return `<main class="sb-page" data-sb-template="${template.id}"${template.width ? ` data-sb-width="${template.width}"` : ''} data-sb-style="${look.style.id}" data-sb-palette="${p}" data-sb-fonts="${f}" style="${L.sbaiLookVars(look.style, look.palette, look.fonts)}">\n${body}\n</main>`;
   }
