@@ -129,3 +129,26 @@ starter/singer--hero.webp, https://www.pexels.com/photo/woman-standing-and-playi
 starter/dj--mix.webp, https://www.pexels.com/photo/person-playing-dj-controller-1540319/, Wendy Wei
 starter/singer--home.webp, https://www.pexels.com/photo/a-woman-playing-an-acoustic-guitar-7715033/, Boris Pavlikovsky
 starter/biolink--print.webp, https://www.pexels.com/photo/interior-of-a-modern-bedroom-with-colorful-elements-20604657/, TurnKey Apartments
+starter/course--study.webp, https://www.pexels.com/photo/focused-woman-using-laptop-while-attending-online-webinar-4492189/, Artem Podrez
+starter/freelance--studio.webp, https://www.pexels.com/photo/macbook-pro-displaying-website-version-2-on-table-285814/, Tranmautritam
+starter/estate--living.webp, https://www.pexels.com/photo/small-living-room-in-the-apartment-18470969/, Alan Antony
+starter/freelance--shop.webp, https://www.pexels.com/photo/woman-looking-at-the-laptop-with-adoption-website-8524940/, olia danilevich
+starter/freelance--web.webp, https://www.pexels.com/photo/biurko-z-laptopem-na-ktorym-otwarty-jest-edytor-graficzny-sklepu-internetowego-na-platformie-shoper-17485352/, Shoper .pl
+starter/estate--kitchen.webp, https://www.pexels.com/photo/stylish-kitchen-with-wooden-table-7195739/, Max Vakhtbovych
+starter/cookbook--author.webp, https://www.pexels.com/photo/happy-woman-with-rolling-pin-cooking-at-home-3769999/, Andrea Piacquadio
+starter/estate--row.webp, https://www.pexels.com/photo/modern-residential-architecture-in-hauts-de-france-32115995/, Bingqian Li
+starter/estate--hero.webp, https://www.pexels.com/photo/courtyard-of-modern-villa-with-glass-walls-7031604/, Max Vakhtbovych
+starter/therapy--portrait.webp, https://www.pexels.com/photo/therapist-holding-notebook-3958409/, Polina Zimmerman
+starter/estate--doors.webp, https://www.pexels.com/photo/view-of-building-in-a-city-6760950/, Rachel Claire
+starter/estate--brick.webp, https://www.pexels.com/photo/buildings-with-terraces-16345410/, ha ha
+starter/course--teacher.webp, https://www.pexels.com/photo/portrait-photo-of-smiling-woman-in-teal-top-carrying-folders-while-standing-in-front-of-white-background-3762814/, Andrea Piacquadio
+starter/freelance--portrait.webp, https://www.pexels.com/photo/a-man-in-black-shirt-using-laptop-7989037/, Mikhail Nilov
+starter/cookbook--book.webp, https://www.pexels.com/photo/a-cook-book-on-a-stand-8581015/, RDNE Stock project
+starter/coach--portrait.webp, https://www.pexels.com/photo/close-up-shot-of-a-pretty-woman-in-beige-button-up-shirt-smiling-7651649/, Kindel Media
+starter/estate--agent.webp, https://www.pexels.com/photo/a-woman-in-beige-blazer-holding-documents-on-black-folder-8730038/, Kampus Production
+starter/estate--white.webp, https://www.pexels.com/photo/exterior-of-a-modern-style-house-in-a-desert-6342356/, ROMAN ODINTSOV
+starter/coach--session.webp, https://www.pexels.com/photo/bearded-man-and-a-woman-at-the-coffee-shop-4347213/, Edmond Dantès
+starter/therapy--room.webp, https://www.pexels.com/photo/furniture-in-a-living-room-12969046/, Atlantic Ambience
+starter/freelance--typing.webp, https://www.pexels.com/photo/woman-sitting-near-table-using-macbook-1181449/, Christina Morillo
+starter/freelance--desk.webp, https://www.pexels.com/photo/person-holding-a-cup-of-coffee-beside-macbook-461073/, Pixabay
+starter/freelance--cafe.webp, https://www.pexels.com/photo/silver-laptop-computer-beside-white-smartphone-on-brown-wooden-table-69432/, Tranmautritam

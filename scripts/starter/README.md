@@ -59,6 +59,17 @@ A third family of section designs for bands, DJs, singers, music schools, podcas
 
 Pages: templates6.js (band, DJ, singer-songwriter, music school, podcast, link in bio). Wireframes: `wire-music`, `wire-performer`, `wire-podcast`, `wire-biolink`. Library category: "Music and creators".
 
+## Selling and coaching family (blocks-sell.js, 2026-12-18)
+
+A fourth family for sales pages, online courses, coaches, therapists, freelancers and estate agents. Class names start with `sb-x`, block names with `x-`. Like the music family, its CSS (and its phone menu selector) only goes into pages that use `x-` blocks: blocks.js keeps a `FAMILIES` list (`re`, `css`, `menu`), so a new family is one more line there.
+
+- `x-nav` (tilted initial mark, pill button with arrow), `x-footer` (accent top line, brand + columns + links)
+- Heroes: `x-hero-sales` (product stage, price sticker, price next to the button), `x-hero-course` (course player card with lessons and progress), `x-hero-calm` (arched portrait, soft circle, note card), `x-hero-work` (fan of project cards in browser frames, status dot), `x-hero-search` (rounded photo + property search bar)
+- `x-problem` (before / after), `x-includes` (table of contents with dotted leaders, optional tools), `x-modules` (course modules that open), `x-path` (zigzag numbered path), `x-offer` (ticket with torn edge, seal and promise), `x-plans` (folder-tab packages), `x-for` (sticky notes + not-for-you list), `x-letter` (pinned photo + letter + signature), `x-topics` (soft tag cloud + note), `x-session` (first session step by step), `x-cases` (case studies in browser windows), `x-listings` (property cards with specs), `x-area` (drawn map with numbered pins), `x-faq` (side heading + help card), `x-book` (booking with a calendar card), `x-close` (accent call with a drawn arrow)
+- `*word*` in titles = marker highlight (`.sb-xhl`), not the drawn underline.
+
+Pages: templates7.js (cookbook sales page, Spanish online course, career coach, therapist, freelance web designer, estate agent listings). Wireframes: `wire-sales`, `wire-coach`, `wire-listings`. Library category: "Coaching and selling".
+
 ## Rules for every new template (Robert 2026-12-18; follow these when building)
 
 Content

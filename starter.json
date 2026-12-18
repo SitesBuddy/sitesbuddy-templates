@@ -678,6 +678,114 @@
     "prompt": "starter/wire-biolink/prompt.md"
   },
   {
+    "id": "wire-sales",
+    "name": "Sales page",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "sales page",
+      "landing page",
+      "product",
+      "ebook",
+      "book",
+      "offer",
+      "launch",
+      "one product"
+    ],
+    "style": "magazine",
+    "description": "A long page that sells one product, book or offer: price next to the button, before and after, what is inside, who it is for, a letter from the maker, a ticket-style offer with a promise and a closing call.",
+    "version": "120ac2fd4b",
+    "tags": [
+      "sales page",
+      "landing page",
+      "product",
+      "ebook",
+      "book",
+      "offer",
+      "launch",
+      "one product",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-sales/preview.webp",
+    "html": "starter/wire-sales/index.html",
+    "prompt": "starter/wire-sales/prompt.md"
+  },
+  {
+    "id": "wire-coach",
+    "name": "Coach or therapist",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "coach",
+      "life coach",
+      "therapist",
+      "counsellor",
+      "psychologist",
+      "mentor",
+      "consultant",
+      "wellbeing"
+    ],
+    "style": "calmnature",
+    "description": "For coaches, therapists and counsellors: an arched portrait, topics you help with, who it is for, the first session step by step, a personal letter, packages and a booking card with free times.",
+    "version": "bfea68363a",
+    "tags": [
+      "coach",
+      "life coach",
+      "therapist",
+      "counsellor",
+      "psychologist",
+      "mentor",
+      "consultant",
+      "wellbeing",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-coach/preview.webp",
+    "html": "starter/wire-coach/index.html",
+    "prompt": "starter/wire-coach/prompt.md"
+  },
+  {
+    "id": "wire-listings",
+    "name": "Listings",
+    "category": "Wireframes",
+    "starter": true,
+    "kind": "style",
+    "layout": true,
+    "fits": [
+      "real estate",
+      "realtor",
+      "property",
+      "rentals",
+      "listings",
+      "holiday homes",
+      "car dealer",
+      "directory"
+    ],
+    "style": "trust",
+    "description": "For estate agents, rentals and anything with listings: a big photo with a search bar, cards with price, place and specs, areas on a drawn map, services, the team and a booking card.",
+    "version": "acbd6e80b0",
+    "tags": [
+      "real estate",
+      "realtor",
+      "property",
+      "rentals",
+      "listings",
+      "holiday homes",
+      "car dealer",
+      "directory",
+      "wireframe"
+    ],
+    "goals": [],
+    "thumbnail": "starter/wire-listings/preview.webp",
+    "html": "starter/wire-listings/index.html",
+    "prompt": "starter/wire-listings/prompt.md"
+  },
+  {
     "id": "studio-calm",
     "name": "Sage Yoga & Pilates",
     "category": "Health and beauty",
@@ -1992,5 +2100,152 @@
     "thumbnail": "starter/artist-link-page/preview.webp",
     "html": "starter/artist-link-page/index.html",
     "prompt": "starter/artist-link-page/prompt.md"
+  },
+  {
+    "id": "cookbook-sales",
+    "name": "Weeknight Dinners Cookbook",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "magazine",
+    "description": "A long sales page for one product, here a cookbook: price next to the button, before and after, what is inside, who it is for, a letter from the author, a ticket-style offer and a closing call.",
+    "version": "b18f4fe750",
+    "tags": [
+      "sales page",
+      "landing page",
+      "product",
+      "book",
+      "cookbook",
+      "ebook",
+      "author",
+      "one product"
+    ],
+    "goals": [
+      "sales"
+    ],
+    "thumbnail": "starter/cookbook-sales/preview.webp",
+    "html": "starter/cookbook-sales/index.html",
+    "prompt": "starter/cookbook-sales/prompt.md"
+  },
+  {
+    "id": "spanish-course",
+    "name": "Hola Spanish Online Course",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "product",
+    "description": "An online course page: a course player card in the hero, what you get, modules that open to show each lesson, how it works, the teacher, plans and a free first lesson.",
+    "version": "4f477ab2ad",
+    "tags": [
+      "online course",
+      "course",
+      "e-learning",
+      "language",
+      "spanish",
+      "lessons",
+      "teacher",
+      "membership"
+    ],
+    "goals": [
+      "signups"
+    ],
+    "thumbnail": "starter/spanish-course/preview.webp",
+    "html": "starter/spanish-course/index.html",
+    "prompt": "starter/spanish-course/prompt.md"
+  },
+  {
+    "id": "career-coach",
+    "name": "Next Step Career Coaching",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "scandi",
+    "description": "A calm page for a life or career coach: arched portrait, who it is for as sticky notes, the coaching path, packages as folders, a personal letter and a booking card for a free call.",
+    "version": "01a9434d38",
+    "tags": [
+      "life coach",
+      "career coach",
+      "coaching",
+      "mentor",
+      "business coach",
+      "personal development"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/career-coach/preview.webp",
+    "html": "starter/career-coach/index.html",
+    "prompt": "starter/career-coach/prompt.md"
+  },
+  {
+    "id": "therapist-practice",
+    "name": "Still Water Therapy Practice",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "calmnature",
+    "description": "A quiet page for a therapist or counsellor: arched portrait, what you can help with as soft tags, what the first session is like, a personal letter, fees and a gentle booking card.",
+    "version": "ef8e88a4fa",
+    "tags": [
+      "therapist",
+      "counsellor",
+      "psychologist",
+      "therapy",
+      "counselling",
+      "mental health",
+      "psychotherapy"
+    ],
+    "goals": [
+      "bookings"
+    ],
+    "thumbnail": "starter/therapist-practice/preview.webp",
+    "html": "starter/therapist-practice/index.html",
+    "prompt": "starter/therapist-practice/prompt.md"
+  },
+  {
+    "id": "freelance-designer",
+    "name": "Mara Quinn Freelance Web Designer",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "swiss",
+    "description": "A portfolio and sales page for a freelancer: a fan of project cards, case studies in browser windows, services with tools, the process, fixed-price packages and a call booking card.",
+    "version": "ac3dba5a78",
+    "tags": [
+      "freelancer",
+      "web designer",
+      "designer",
+      "developer",
+      "portfolio",
+      "consultant",
+      "copywriter",
+      "agency"
+    ],
+    "goals": [
+      "leads"
+    ],
+    "thumbnail": "starter/freelance-designer/preview.webp",
+    "html": "starter/freelance-designer/index.html",
+    "prompt": "starter/freelance-designer/prompt.md"
+  },
+  {
+    "id": "estate-listings",
+    "name": "Harbor & Main Real Estate",
+    "category": "Coaching and selling",
+    "starter": true,
+    "style": "trust",
+    "description": "A listings page for an estate agent: a big photo with a property search bar, home cards with price and specs, the neighbourhoods on a drawn map, selling services, the agent and a valuation booking.",
+    "version": "b05f4f743c",
+    "tags": [
+      "real estate",
+      "realtor",
+      "estate agent",
+      "property",
+      "homes for sale",
+      "rentals",
+      "listings",
+      "broker"
+    ],
+    "goals": [
+      "leads"
+    ],
+    "thumbnail": "starter/estate-listings/preview.webp",
+    "html": "starter/estate-listings/index.html",
+    "prompt": "starter/estate-listings/prompt.md"
   }
 ]

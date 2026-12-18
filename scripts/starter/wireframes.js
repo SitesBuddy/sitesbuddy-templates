@@ -298,6 +298,54 @@
       { block: 'm-faq', c: { id: 'faq', kicker: 'Questions', title: 'Good to *know*', items: FAQ } },
       { block: 'm-footer', c: { brand: 'Brand', text: 'What you do, in one line.', links: L, small: '© Brand · hello@yourname.com', edge: 'plain' } },
     ], links: [['latest', 'New'], ['shop', 'Shop'], ['faq', 'Questions']] },
+    { id: 'wire-sales', name: 'Sales page', style: 'magazine', description: 'A long page that sells one product, book or offer: price next to the button, before and after, what is inside, who it is for, a letter from the maker, a ticket-style offer with a promise and a closing call.', tags: ['sales page', 'landing page', 'product', 'ebook', 'book', 'offer', 'launch', 'one product'], sections: (L) => [
+      { block: 'x-nav', c: { brand: 'Brand', links: L, cta: { label: 'Buy now', href: '#buy' } } },
+      { block: 'x-hero-sales', c: { kicker: 'What it is, in a few words', title: 'Your headline with one *key* word.', lead: LEAD, checks: ['First big benefit', 'Second benefit', 'Third benefit'], cta: { label: 'Buy now', href: '#buy' }, price: { now: '$00', note: 'One line about format or shipping' }, photo: PH, alt: 'Product photo', sticker: 'Short sticker', note: 'A small extra, like a second format' } },
+      { block: 'x-problem', c: { id: 'why', kicker: 'Sound familiar?', title: 'From the *problem* to the result.', intro: 'One sentence about the moment your buyer struggles.', before: { title: 'Before', items: ['A problem they have', 'Another problem', 'A third one'] }, after: { title: 'After', items: ['What changes', 'Another result', 'A third result'] } } },
+      { block: 'x-includes', c: { id: 'inside', kicker: 'What is inside', title: 'What you *get*', intro: 'One line about the whole product.', items: [
+        { icon: 'book', name: 'Part one', tag: 'Detail', text: 'One line about this part.' }, { icon: 'star', name: 'Part two', tag: 'Detail', text: 'One line about this part.' },
+        { icon: 'gift', name: 'Bonus', tag: 'Detail', text: 'One line about the bonus.' },
+      ] } },
+      { block: 'x-for', c: { id: 'for', kicker: 'Who it is for', title: 'Made for *you* if', yes: ['First sign it fits', 'Second sign', 'Third sign'], no: ['Who it is not for'] } },
+      { block: 'x-letter', c: { id: 'about', kicker: 'From the maker', title: 'Hi, I am *your name*.', photo: PH, alt: 'Your photo', paras: ['Two or three sentences: why you made this and for whom.', 'Then one line that builds trust, without invented numbers.'], sign: 'Your name', role: 'What you do', facts: [{ k: 'Fact', v: 'Short detail' }, { k: 'Fact', v: 'Short detail' }] } },
+      { block: 'x-offer', c: { id: 'buy', kicker: 'Get it', title: 'Your *offer* line.', name: 'Product name', items: ['What is included', 'Another thing', 'A bonus'], price: '$00', per: 'one-time', cta: { label: 'Buy now' }, small: 'A short note', seal: { big: '30', small: 'day refund' }, promise: { title: 'Your promise.', text: 'One line about refunds or support.' } } },
+      { block: 'x-faq', c: { id: 'faq', kicker: 'Questions', title: 'Before you *buy*', items: FAQ, help: { text: 'One line inviting other questions.', cta: { label: 'Email us' } } } },
+      { block: 'x-close', c: { title: 'Your closing *line*.', lead: 'One sentence that makes buying feel easy.', cta: { label: 'Buy now for $00', href: '#buy' }, small: 'Short reassurance' } },
+      { block: 'x-footer', c: { brand: 'Brand', text: 'One line about the product.', links: L, small: '© Brand · hello@yourbrand.com' } },
+    ], links: [['inside', 'Inside'], ['about', 'About'], ['buy', 'Buy'], ['faq', 'FAQ']] },
+
+    { id: 'wire-coach', name: 'Coach or therapist', style: 'calmnature', description: 'For coaches, therapists and counsellors: an arched portrait, topics you help with, who it is for, the first session step by step, a personal letter, packages and a booking card with free times.', tags: ['coach', 'life coach', 'therapist', 'counsellor', 'psychologist', 'mentor', 'consultant', 'wellbeing'], sections: (L) => [
+      { block: 'x-nav', c: { brand: 'Brand', links: L, cta: { label: 'Book a free call' } } },
+      { block: 'x-hero-calm', c: { kicker: 'What you do, in a few words', title: 'Your headline with one *key* word.', lead: LEAD, cta: { label: 'Book a free call' }, cta2: { label: 'How it works', href: '#first' }, pills: ['Topic one', 'Topic two', 'Topic three'], photo: PH, alt: 'Your portrait', note: { icon: 'leaf', title: 'Where you work', text: 'Online, in person or both' } } },
+      { block: 'x-topics', c: { id: 'help', kicker: 'How I help', title: 'What people come to me *with*', intro: 'One or two sentences that make starting feel easy.', items: ['Topic one', 'Topic two', 'Topic three', 'Topic four', 'Topic five', 'Topic six', 'Topic seven', 'Topic eight'], note: { icon: 'heart', title: 'A short note', text: 'Something important, like where to go in an emergency.' } } },
+      { block: 'x-session', c: { id: 'first', kicker: 'Your first session', title: 'What the first session is *like*', intro: 'Say what happens, so there are no surprises.', items: [
+        { time: 'Before', name: 'Step one', text: 'One line about it.' }, { time: 'At the start', name: 'Step two', text: 'One line about it.' },
+        { time: 'The main part', name: 'Step three', text: 'One line about it.' }, { time: 'At the end', name: 'Step four', text: 'One line about it.' },
+      ], aside: { title: 'You decide.', text: 'One line about commitment.' } } },
+      { block: 'x-letter', c: { id: 'about', kicker: 'About me', title: 'Hello, I am *your name*.', photo: PH, alt: 'Photo of your room or you at work', paras: ['Two or three sentences about your training and the people you work with.', 'Then how you work and what people can expect.'], sign: 'Your name', role: 'Your title', facts: [{ k: 'Works with', v: 'Who' }, { k: 'Approach', v: 'How' }, { k: 'Sessions', v: 'How long' }] } },
+      { block: 'x-plans', c: { id: 'prices', kicker: 'Prices', title: 'Sessions and *prices*', intro: 'Say how and when people pay.', items: [
+        { name: 'Intro call', tab: 'Start here', price: 'Free', per: 'how long', lines: ['What it is for'], cta: { label: 'Book a free call' } },
+        { name: 'Main session', featured: 'Most people', price: '$00', per: 'how long', lines: ['What is included', 'Another thing'], cta: { label: 'Book a session' } },
+        { name: 'Package', tab: 'Longer', price: '$00', per: 'how long', lines: ['What is included'], cta: { label: 'Ask about it' } },
+      ] } },
+      { block: 'x-faq', c: { id: 'faq', kicker: 'Questions', title: 'Common *questions*', items: FAQ, help: { text: 'One line inviting private questions.', cta: { label: 'Email me' } } } },
+      { block: 'x-book', c: { kicker: 'Get in touch', title: 'Your closing *line*.', lead: 'One sentence about the free call and how it works.', cta: { label: 'Book a free call' }, phone: '+00 000 000 000', info: [{ k: 'Email', v: 'hello@yourbusiness.com' }, { k: 'Address', v: 'Street and number' }], cal: { title: 'Free intro call', sub: 'How long, phone or video', days: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d, k) => ({ d, n: String(12 + k), on: [0, 2, 3].includes(k), pick: k === 2 })), times: ['9:00', '11:00', '13:00', '15:00', '17:00', '18:30'] } } },
+      { block: 'x-footer', c: { brand: 'Brand', text: 'One line about what you do.', links: L, small: '© Brand · +00 000 000 000' } },
+    ], links: [['help', 'How I help'], ['first', 'First session'], ['about', 'About'], ['prices', 'Prices'], ['faq', 'FAQ']] },
+
+    { id: 'wire-listings', name: 'Listings', style: 'trust', description: 'For estate agents, rentals and anything with listings: a big photo with a search bar, cards with price, place and specs, areas on a drawn map, services, the team and a booking card.', tags: ['real estate', 'realtor', 'property', 'rentals', 'listings', 'holiday homes', 'car dealer', 'directory'], sections: (L) => [
+      { block: 'x-nav', c: { brand: 'Brand', links: L, cta: { label: 'Book a visit' } } },
+      { block: 'x-hero-search', c: { kicker: 'Where you work', title: 'Your headline with one *key* word.', lead: LEAD, photo: PH, alt: 'Main photo', tabs: ['Buy', 'Rent', 'Sell'], fields: [{ k: 'Area', v: 'All areas' }, { k: 'Type', v: 'Any type' }, { k: 'Price', v: 'Any price' }], cta: { label: 'Search', href: '#listings' } } },
+      { block: 'x-listings', c: { id: 'listings', kicker: 'Listings', title: 'New *listings*', filters: ['All', 'Type one', 'Type two'], items: [1, 2, 3, 4, 5, 6].map((n) => ({ photo: PH, alt: 'Listing photo ' + n, status: n === 1 ? 'New' : 'For sale', price: '$000,000', name: 'Listing name', place: 'Area', beds: '0 beds', baths: '0 baths', size: '000 sq ft' })), cta: { label: 'See all listings', href: '#contact' } } },
+      { block: 'x-area', c: { id: 'area', kicker: 'Areas', title: 'Know the *area*', intro: 'One line about the places you cover.', items: [1, 2, 3, 4].map((n) => ({ name: 'Area ' + n, tag: 'Known for', text: 'One line about this area.' })) } },
+      { block: 'x-includes', c: { id: 'services', kicker: 'Services', title: 'How we *help*', intro: 'One line about how you work.', items: [
+        { icon: 'house', name: 'Service one', tag: 'Detail', text: 'One line about it.' }, { icon: 'camera', name: 'Service two', tag: 'Detail', text: 'One line about it.' }, { icon: 'key', name: 'Service three', tag: 'Detail', text: 'One line about it.' },
+      ] } },
+      { block: 'x-letter', c: { id: 'about', kicker: 'About us', title: 'Who you *are*.', photo: PH, alt: 'Team photo', paras: ['Two or three sentences about your team and the area you know.', 'Then why people trust you.'], sign: 'Your name', role: 'Your role', facts: [{ k: 'Office', v: 'Street and number' }, { k: 'Open', v: 'Days and hours' }] } },
+      { block: 'x-faq', c: { id: 'faq', kicker: 'Questions', title: 'People *ask*', items: FAQ, help: { text: 'One line inviting other questions.', cta: { label: 'Ask us' } } } },
+      { block: 'x-book', c: { kicker: 'Book a visit', title: 'Your closing *line*.', lead: 'One sentence about visits or valuations.', cta: { label: 'Book a visit' }, phone: '+00 000 000 000', info: [{ k: 'Office', v: 'Street and number, town' }, { k: 'Email', v: 'hello@yourbusiness.com' }], cal: { title: 'Visit', sub: 'How long', days: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d, k) => ({ d, n: String(12 + k), on: [1, 3, 4].includes(k), pick: k === 3 })), times: ['9:00', '10:30', '12:00', '14:00', '16:00', '17:30'] } } },
+      { block: 'x-footer', c: { brand: 'Brand', text: 'One line about what you do and where.', links: L, small: '© Brand · +00 000 000 000' } },
+    ], links: [['listings', 'Listings'], ['area', 'Areas'], ['services', 'Services'], ['about', 'About'], ['faq', 'FAQ']] },
   ];
 
 

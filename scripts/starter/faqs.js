@@ -452,4 +452,53 @@ F['artist-link-page'] = { items: [
   q('Can I come to a workshop if I have never painted?', 'Yes, most people who come have not painted since school. Workshops are on Saturday mornings in my studio, for up to eight people. All paints, brushes and paper are included, and you take your painting home the same day.'),
 ] };
 
+// ── Batch 7: selling and coaching ──
+F['cookbook-sales'] = { items: [
+  q('Is this book for beginners?', 'Yes. Every recipe uses plain steps, normal supermarket ingredients and no special equipment beyond a good pan, a pot and a baking tray. If you can chop an onion, you can cook everything in the book.'),
+  q('How fast does it ship?', 'Orders ship within three working days with free tracked shipping. Most parcels arrive within a week. The free ebook copy lands in your inbox straight after you order, so you can start cooking tonight.'),
+  q('Are there vegetarian recipes?', 'Sixteen recipes are meat-free, and most others have a simple swap printed next to them, for example beans instead of chicken. Each recipe also shows if it is gluten-free or dairy-free.'),
+  q('Can I get only the ebook?', 'Yes. The ebook costs $15 and works on phones, tablets and computers. It has the same recipes, photos and weekly shopping lists as the printed book, with tap-to-jump links.'),
+  q('What if I do not like it?', 'Cook from it for 30 days. If it does not earn its place in your kitchen, send it back and you get a full refund, shipping included. No questions, no forms.'),
+] };
+
+F['spanish-course'] = { items: [
+  q('I have never learned Spanish. Is that okay?', 'Yes, the course is made for total beginners. The first lesson starts with hello and your name, and every new word is shown, spoken slowly and repeated. You never need to know grammar words.'),
+  q('How much time do I need?', 'About fifteen minutes a day. Each lesson is five to ten minutes, plus a few minutes of speaking practice. Most people finish the course in eight to ten weeks, but you can go at any pace.'),
+  q('Do I keep the course after I pay?', 'Yes. You pay once and keep access to all lessons, phrase sheets and future updates. There is no monthly fee unless you add private lessons.'),
+  q('How do the live practice calls work?', 'They are small group video calls of up to six students, once a week for eight weeks. Sofía gives you a short situation, like ordering at a café, and everyone gets a turn to speak.'),
+  q('Can I get a refund?', 'If the course is not right for you, write within 14 days of buying and you get your money back. That is why the first lesson is free: so you know the teaching style before you pay.'),
+] };
+
+F['career-coach'] = { items: [
+  q('What is the difference between coaching and therapy?', 'Coaching looks forward: what you want next and how to get there. Therapy looks at your wellbeing and the past. If something heavy comes up, I will say so honestly and help you find the right support.'),
+  q('What happens on the free call?', 'Twenty relaxed minutes. You tell me where you are and what feels stuck, I ask a few questions and explain how I work. Then you decide, with no pressure and no sales pitch.'),
+  q('Do I need to know what I want before we start?', 'No. Most people come because they do not know yet. The first weeks of the programme are there exactly for that: finding out what you are good at, what drains you and what you want more of.'),
+  q('Can we meet online?', 'Yes. Most sessions are video calls, which makes it easy to fit them around work. If you prefer to meet in person, my studio is on 48 Market Street, close to the station.'),
+  q('Can I pay in instalments?', 'Yes. The three-month programme can be paid in three monthly payments of $400. Single sessions are paid before each session.'),
+] };
+
+F['therapist-practice'] = { items: [
+  q('Is what I say confidential?', 'Yes. What you share stays between us. The only exceptions are the ones every therapist has: if there is a serious risk to you or someone else. I explain this clearly in the first session, so you know exactly where you stand.'),
+  q('How many sessions will I need?', 'It depends on you and what you are working on. Some people come for six to eight weeks for one problem, others stay longer. We review together every few weeks, and you can stop whenever you want.'),
+  q('Do you offer online sessions?', 'Yes, by secure video. Many people find online therapy just as helpful, and it saves travel. You only need a quiet room and headphones. You can also switch between online and in person.'),
+  q('What if I cancel a session?', 'Please let me know at least 48 hours before. Sessions cancelled later are charged in full, unless something truly unexpected happened. Just tell me, and we will find a fair solution.'),
+  q('What if I am in crisis?', 'This practice is not an emergency service and I may not see messages straight away. If you are in danger or thinking about harming yourself, call your local emergency number or go to the nearest emergency department now.'),
+] };
+
+F['freelance-designer'] = { items: [
+  q('Can I update the website myself?', 'Yes, that is the whole point. I build on tools made for non-designers and give you a recorded training call at launch. Changing text, photos or prices takes minutes.'),
+  q('Do you write the words too?', 'For the business site and shop packages, yes. I interview you, write a first version and we edit it together. For the one-page site I edit the words you send me.'),
+  q('How do payments work?', 'Half when we start, half at launch. Prices are fixed, so they only change if we agree to add something new, and I always ask before doing extra work.'),
+  q('What do I need to have ready?', 'Your logo if you have one, photos of your work or products, and a rough idea of what the site must do. If you are missing something, I can help with photos and words.'),
+  q('What happens after launch?', 'You get 30 days of free fixes for anything that does not work as planned. After that you can book changes by the hour or join the care plan for $120 a month.'),
+] };
+
+F['estate-listings'] = { items: [
+  q('How much does it cost to sell with you?', 'One fixed fee of 1.5% of the sale price, paid only when your home is sold. Photos, floor plan, viewings and paperwork are all included. If the home does not sell, you pay nothing.'),
+  q('How is my home valued?', 'We visit, look at the size, condition and location, and compare it with what similar homes nearby sold for recently. You get an honest price within 48 hours, with the sales we compared it to.'),
+  q('Can I view a home in the evening or at the weekend?', 'Yes. We run viewings until 7 pm on weekdays and on Saturday mornings. Call or email to book, and the agent who knows the home will meet you there.'),
+  q('Do you help with renting too?', 'Yes. We find tenants, check references, prepare the contract and can manage the property for you, including repairs and rent collection.'),
+  q('I am buying my first home. Where do I start?', 'Start by finding out how much you can borrow, then tell us what you need. We send you new homes before they go online and explain each step, from the offer to the keys.'),
+] };
+
 module.exports = F;
