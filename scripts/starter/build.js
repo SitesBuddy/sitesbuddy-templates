@@ -10,7 +10,8 @@ const { SBAI_STYLE_DECK } = require('./style-deck.js');
 globalThis.SBAI_STYLE_DECK = SBAI_STYLE_DECK;
 require('./looks.js');
 const SBST = require('./blocks.js');
-const T = require('./templates.js');
+const W = require('./wireframes.js');
+const T = [...W.build(SBAI_STYLE_DECK), ...require('./templates.js')];
 
 const photos = {};
 for (const f of fs.readdirSync(path.join(here, 'photos'))) {
@@ -20,18 +21,18 @@ for (const f of fs.readdirSync(path.join(here, 'photos'))) {
 const index = [];
 for (const t of T) {
   const style = SBAI_STYLE_DECK.find((s) => s.id === t.style);
-  const html = SBST.renderDocument(t, { style, palette: style.palettes[0], fonts: style.fonts[0] }, photos);
+  const html = SBST.renderDocument(t, { style, palette: style.palettes[0], fonts: style.fonts[0] }, t.kind === 'style' ? W.PHOTOS : photos);
   const dir = path.join('starter', t.id);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), html);
-  fs.writeFileSync(path.join(dir, 'prompt.md'), `# ${t.name}\n\nStarter Template for a ${t.niche.toLowerCase()}. ${t.prompt || ''}\nThe page is a SitesBuddy Starter Template: its design runs on the CSS variables in the style attribute of <main class="sb-page">. Keep that element, its data-sb-* attributes and the variables as they are unless the user asks for a different look. Write plain, warm, specific copy. Never invent reviews, awards or numbers.\n`);
+  fs.writeFileSync(path.join(dir, 'prompt.md'), `# ${t.name}\n\n${t.kind === 'style' ? '' : `Starter Template for a ${t.niche.toLowerCase()}. `}${t.prompt || ''}\nThe page is a SitesBuddy Starter Template: its design runs on the CSS variables in the style attribute of <main class="sb-page">. Keep that element, its data-sb-* attributes and the variables as they are unless the user asks for a different look. Write plain, warm, specific copy. Never invent reviews, awards or numbers.\n`);
   const version = require('crypto').createHash('sha1').update(html).digest('hex').slice(0, 10);
   index.push({
-    id: t.id, name: t.name, category: 'Starter Templates', starter: true, style: t.style,
+    id: t.id, name: t.name, category: t.kind === 'style' ? 'Starter Templates' : t.category, starter: true, ...(t.kind ? { kind: t.kind } : {}), style: t.style,
     description: t.description || `${t.niche}. Change the look, colours and fonts in one click.`,
     version,
     tags: t.tags || [], goals: t.goals || [],
-    thumbnail: `starter/${t.id}/preview.webp`, html: `starter/${t.id}/index.html`, prompt: `starter/${t.id}/prompt.md`,
+    ...(t.kind === 'style' ? {} : { thumbnail: `starter/${t.id}/preview.webp` }), html: `starter/${t.id}/index.html`, prompt: `starter/${t.id}/prompt.md`,
   });
   console.log(t.id, Math.round(html.length / 1024) + ' KB');
 }

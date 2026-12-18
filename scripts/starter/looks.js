@@ -43,9 +43,11 @@
     const s = SBAI_LOOK_SHAPES[style.id] || SBAI_LOOK_SHAPES.scandi;
     const p = palette;
     const dark = lum(p.bg) < 0.2; // dark page: inverted bands use the surface, not the light ink
+    const [la, lb] = [lum(p.accent), lum(p.bg)];
+    const accentReadable = (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05) >= 2.2; // small accent text on the page ground
     return [
       `--inv-bg:${dark ? p.surface : p.ink}`, `--inv-ink:${dark ? p.ink : p.bg}`,
-      `--bg:${p.bg}`, `--surface:${p.surface}`, `--ink:${p.ink}`, `--muted:${p.muted}`, `--accent:${p.accent}`, `--accent-ink:${p.accentInk}`,
+      `--bg:${p.bg}`, `--surface:${p.surface}`, `--ink:${p.ink}`, `--muted:${p.muted}`, `--accent:${p.accent}`, `--accent-ink:${p.accentInk}`, `--accent-text:${accentReadable ? p.accent : p.ink}`,
       `--fh:'${fonts[0]}'`, `--fb:'${fonts[1]}'`, `--hw:${s.hw}`, `--ls:${s.ls}`, `--tt:${s.tt}`, `--hs:${s.hs}px`, `--lh1:${s.hs >= 90 ? 0.92 : 1.04}`,
       `--rc:${s.rc}`, `--rb:${s.rb}`, `--ri:${s.ri}`, `--bd:${s.bd}`, `--sh:${s.sh}`, `--pad:clamp(64px,8cqi,${s.pad}px)`,
       `--bbd:${style.id === 'craft' ? '2px solid var(--ink)' : '0'}`, `--bsh:${style.id === 'craft' ? '4px 4px 0 var(--ink)' : 'none'}`,
