@@ -95,7 +95,7 @@
 
       'k-join': (c) => `<section id="contact" class="sb-section sb-k sb-kjoin"><div class="sb-wrap"><div class="sb-kj"><div class="sb-kj-stub"><p class="sb-kj-big">${esc(c.stub.big)}</p><p class="sb-kj-small">${esc(c.stub.small)}</p>${icon(c.icon || 'ticket')}</div><div class="sb-kj-main">${c.kicker ? `<p class="sb-kk">${esc(c.kicker)}</p>` : ''}<h2 class="sb-h2">${hl(c.title)}</h2>${c.lead ? `<p class="sb-lead">${esc(c.lead)}</p>` : ''}<dl class="sb-kj-info">${c.info.map((r) => `<div><dt>${esc(r.k)}</dt><dd>${r.href ? `<a href="${esc(r.href)}">${esc(r.v)}</a>` : esc(r.v)}</dd></div>`).join('')}</dl><div class="sb-row">${btn(c.cta)}${c.phone ? btn({ label: 'Call ' + c.phone, href: tel(c.phone) }, true) : btn(c.cta2, true)}</div></div></div></div></section>`,
 
-      'k-footer': (c) => `<footer class="sb-kfoot"><svg class="sb-kfoot-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V30C120 0 240 0 360 24s240 36 360 12 240-36 360-18 240 30 360 12V60z"/></svg><div class="sb-kfoot-in"><div class="sb-wrap"><div class="sb-kfoot-top"><div><p class="sb-kfoot-brand">${esc(c.brand)}</p><p class="sb-kfoot-text">${esc(c.text)}</p></div><nav class="sb-kfoot-links">${links(c.links)}</nav></div><p class="sb-kfoot-word" aria-hidden="true">${esc(c.word || c.brand)}</p><p class="sb-kfoot-small">${esc(c.small)}</p></div></div></footer>`,
+      'k-footer': (c) => `<footer class="sb-kfoot"><svg class="sb-kfoot-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V30C120 0 240 0 360 24s240 36 360 12 240-36 360-18 240 30 360 12V60z"/></svg><div class="sb-kfoot-in"><div class="sb-wrap"><div class="sb-kfoot-top"><div><p class="sb-kfoot-brand">${esc(c.brand)}</p><p class="sb-kfoot-text">${esc(c.text)}</p></div><nav class="sb-kfoot-links">${links(c.links)}</nav></div><p class="sb-kfoot-word" aria-hidden="true" style="--n:${Math.max(8, String(c.word || c.brand).length)}">${esc(c.word || c.brand)}</p><p class="sb-kfoot-small">${esc(c.small)}</p></div></div></footer>`,
     };
   }
 
@@ -371,7 +371,7 @@
 .sb-kfoot-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .sb-kfoot-links a{text-decoration:none;opacity:.85}
 .sb-kfoot-links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
-.sb-kfoot-word{margin:clamp(24px,4cqi,40px) 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:clamp(3.4rem,13cqi,11rem);line-height:.85;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--inv-ink) 45%,transparent)}
+.sb-kfoot-word{margin:clamp(24px,4cqi,40px) 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);font-size:min(clamp(3.4rem,13cqi,11rem),calc(140cqi / var(--n,8)));line-height:.85;letter-spacing:-.03em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--inv-ink) 45%,transparent)}
 .sb-kfoot-small{margin:18px 0 0;font-size:.85rem;opacity:.65}
 
 @media (prefers-reduced-motion:reduce){.sb-kseal,.sb-krb>div{animation:none}.sb-ks-card,.sb-kw figure,.sb-kb-ic,.sb-km-art>svg,.sb-ktt-c{transition:none}}

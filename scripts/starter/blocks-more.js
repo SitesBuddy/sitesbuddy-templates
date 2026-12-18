@@ -51,7 +51,7 @@
 
       'contact-cards': (c) => sec('contact', 'sb-ccards', `<div class="sb-head sb-head-c">${head(c)}</div><div class="sb-cc"><a class="sb-cc-t" href="${tel(c.phone)}"><p class="sb-cc-k">Call</p><p class="sb-cc-v">${esc(c.phone)}</p>${c.phoneNote ? `<p class="sb-cc-s">${esc(c.phoneNote)}</p>` : ''}</a><a class="sb-cc-t" href="mailto:${esc(c.email)}"><p class="sb-cc-k">Write</p><p class="sb-cc-v">${esc(c.email)}</p>${c.emailNote ? `<p class="sb-cc-s">${esc(c.emailNote)}</p>` : ''}</a><div class="sb-cc-t sb-cc-main"><p class="sb-cc-k">Visit</p><p class="sb-cc-v">${esc(c.address)}</p>${c.hours ? `<p class="sb-cc-s">${esc(c.hours)}</p>` : ''}${c.cta ? btn(c.cta) : ''}</div></div>`),
 
-      'footer-big': (c) => `<footer class="sb-footer sb-fbig"><div class="sb-wrap"><div class="sb-fb-top"><p class="sb-ft-text">${esc(c.text)}</p><nav class="sb-fb-links">${links(c)}</nav><p class="sb-ft-text">${esc(c.small)}</p></div><p class="sb-fb-word" aria-hidden="true">${esc(c.brand)}</p></div></footer>`,
+      'footer-big': (c) => `<footer class="sb-footer sb-fbig"><div class="sb-wrap"><div class="sb-fb-top"><p class="sb-ft-text">${esc(c.text)}</p><nav class="sb-fb-links">${links(c)}</nav><p class="sb-ft-text">${esc(c.small)}</p></div><p class="sb-fb-word" aria-hidden="true" style="--n:${Math.max(8, String(c.brand).length)}">${esc(c.brand)}</p></div></footer>`,
 
       'footer-columns': (c) => `<footer class="sb-footer sb-fcols"><div class="sb-wrap"><div class="sb-fc-grid"><div><p class="sb-brand">${esc(c.brand)}</p><p class="sb-ft-text">${esc(c.text)}</p></div><div><p class="sb-fc-t">Pages</p><nav class="sb-ft-links">${links(c)}</nav></div>${(c.cols || []).map((col) => `<div><p class="sb-fc-t">${esc(col.title)}</p>${col.lines.map((l) => `<p class="sb-ft-text">${esc(l)}</p>`).join('')}</div>`).join('')}</div><p class="sb-fc-small">${esc(c.small)}</p></div></footer>`,
 
@@ -213,7 +213,7 @@ a.sb-cc-t:hover{transform:translateY(-3px)}
 .sb-fb-top .sb-ft-text{margin:0}
 .sb-fb-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .sb-fb-links a{text-decoration:none;color:color-mix(in srgb,var(--inv-ink) 82%,transparent)}
-.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:clamp(4rem,1rem + 16cqi,15rem);line-height:.86;white-space:nowrap;padding-bottom:.02em}
+.sb-fb-word{margin:40px 0 0;font-family:var(--fh),sans-serif;font-weight:var(--hw);text-transform:var(--tt);letter-spacing:-0.03em;font-size:min(clamp(4rem,1rem + 16cqi,15rem),calc(140cqi / var(--n,8)));line-height:.86;white-space:nowrap;padding-bottom:.02em}
 @container (max-width:760px){.sb-fb-top{grid-template-columns:1fr}}
 
 .sb-fcols{padding:64px 0 28px}
