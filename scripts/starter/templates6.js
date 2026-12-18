@@ -36,7 +36,7 @@
           { day: '27', month: 'Mar', wd: 'Fri', city: 'London', venue: 'The Basement', status: 'Sold out' },
           { day: '28', month: 'Mar', wd: 'Sat', city: 'Manchester', venue: 'Northern Room' },
         ], note: 'More dates soon. Join the list below to hear about them first.' } },
-        { block: 'm-video', c: { id: 'video', kicker: 'Watch', title: 'Night Bus, *live*', photo: 'band--rehearsal', alt: 'The band playing in their rehearsal room', caption: 'Watch on YouTube: Night Bus, live in the rehearsal room', href: '#' } },
+        { block: 'm-video', c: { id: 'video', kicker: 'Watch', title: 'Night Bus, *live*', photo: 'band--rehearsal', alt: 'The band playing in their rehearsal room', caption: 'Watch on YouTube: Night Bus, live in the rehearsal room', href: 'https://www.youtube.com/' } },
         { block: 'm-about', c: { id: 'about', kicker: 'About', title: 'Four friends, one *van*.', paras: ['We met at school, started a band in a garage, and never really stopped. Paper Lanterns is loud guitars, big choruses and lyrics about the places nobody writes songs about.', 'We book our own shows, drive our own van and sell our own records at the merch table after every gig. Come and say hello.'], photo: 'band--portrait', alt: 'The four members of Paper Lanterns', sticker: 'Since school', credits: [{ k: 'Based in', v: 'Amsterdam' }, { k: 'Sounds like', v: 'Indie rock, big choruses' }, { k: 'Line-up', v: 'Vocals, guitar, bass, drums' }, { k: 'Label', v: 'Independent' }] } },
         { block: 'm-members', c: { id: 'band', kicker: 'The band', title: 'Who plays *what*', items: [
           { icon: 'mic', name: 'Nora Vale', role: 'Vocals', text: 'Writes most of the words, usually on the back seat of the van.' },
@@ -65,7 +65,7 @@
       prompt: 'Primary outcome: get couples and party hosts to check if their date is free.',
       sections: [
         nav('Nova Sound DJ', L, 'Check my date'),
-        { block: 'm-hero-cover', c: { kicker: 'Wedding and party DJ', title: 'A full dance floor, all *night*.', lead: 'I play the songs your guests actually want to dance to, from first dance to last call, with sound and lights included.', cta: { label: 'Check my date' }, cta2: { label: 'Hear a mix', href: '#mixes' }, photo: 'dj--decks', alt: 'DJ hands on a red vinyl turntable and mixer', sticker: 'Weddings · parties · events', playing: { label: 'Now playing', title: 'Summer wedding mix', time: '58:12' } } },
+        { block: 'm-hero-cover', c: { kicker: 'Wedding and party DJ', title: 'A full dance floor, all *night*.', lead: 'I play the songs your guests actually want to dance to, from first dance to last call, with sound and lights included.', cta: { label: 'Check my date' }, cta2: { label: 'Hear a mix', href: '#mixes' }, photo: 'dj--decks', alt: 'DJ hands on a red vinyl turntable and mixer', sticker: 'Weddings · parties · events', playing: { label: 'Now playing', title: 'Summer wedding mix', time: '58:12', href: 'https://www.mixcloud.com/' } } },
         { block: 'm-night', c: { id: 'night', kicker: 'Your night', title: 'Planned from the first *song*', intro: 'We plan the music together, then I read the room on the night.', items: [
           { time: '18:00', name: 'Drinks', text: 'Easy soul and acoustic covers while guests arrive.', level: 1 },
           { time: '19:30', name: 'Dinner', text: 'Background music at talking volume.', level: 2 },
@@ -79,7 +79,7 @@
           { name: 'Wedding', price: '$890', per: 'drinks to last song', lines: ['Ceremony and dinner music', 'First dance and speeches', 'Planning meeting and song list', 'Up to 7 hours'], cta: { label: 'Check my date' }, featured: 'Most booked' },
           { name: 'Company event', price: 'from $650', per: 'evening events', lines: ['Awards nights and parties', 'Mic for announcements', 'Quiet set-up before guests arrive'], cta: { label: 'Ask for a quote' } },
         ], note: 'Travel within 50 km is included. Further away, I add a fixed travel fee before you book.' } },
-        { block: 'm-tracks', c: { id: 'mixes', kicker: 'Mixes', title: 'Hear how I *play*', intro: 'A few recorded sets, so you know what your night could sound like.', cta: { label: 'All mixes on Mixcloud', href: '#' }, items: [
+        { block: 'm-tracks', c: { id: 'mixes', kicker: 'Mixes', title: 'Hear how I *play*', intro: 'A few recorded sets, so you know what your night could sound like.', cta: { label: 'All mixes on Mixcloud', href: 'https://www.mixcloud.com/' }, items: [
           { name: 'Wedding warm-up', sub: 'Soul, Motown and disco', length: '45:10' },
           { name: 'Everybody on the floor', sub: 'Pop and party classics', length: '58:12' },
           { name: 'Back to the 90s', sub: 'Throwbacks for every age', length: '52:30' },
@@ -115,7 +115,7 @@
           { day: '07', month: 'Mar', wd: 'Sat', city: 'Amsterdam', venue: 'Huiskamer Sessions' },
         ], note: 'Want me to play your town or living room? Write to me.' } },
         { block: 'm-about', c: { id: 'about', kicker: 'About', title: 'I write songs at the *kitchen* table.', paras: ['I started writing songs as a teenager to make sense of things, and never stopped. Most of them still start with a cup of tea and an open notebook.', 'On stage it is just me, a guitar and sometimes a piano. I like small rooms where people listen, and I always stay after the show to say hello.'], photo: 'singer--home', alt: 'Ellie playing guitar at home', sticker: 'Hello', credits: [{ k: 'Based in', v: 'London' }, { k: 'Plays', v: 'Guitar, piano, voice' }, { k: 'Sounds like', v: 'Quiet folk, warm voices' }], sign: 'Ellie' } },
-        { block: 'm-video', c: { id: 'video', kicker: 'Watch', title: 'Kitchen Light, *unplugged*', photo: 'singer--live', alt: 'Ellie playing to a small audience in a cozy bar', caption: 'Watch on YouTube: Kitchen Light, live at The Listening Room', href: '#' } },
+        { block: 'm-video', c: { id: 'video', kicker: 'Watch', title: 'Kitchen Light, *unplugged*', photo: 'singer--live', alt: 'Ellie playing to a small audience in a cozy bar', caption: 'Watch on YouTube: Kitchen Light, live at The Listening Room', href: 'https://www.youtube.com/' } },
         { block: 'm-booking', c: { id: 'booking', kicker: 'Private gigs', title: 'Songs for your *day*', lead: 'I sing at weddings, house concerts and small events. Gentle, live and always tuned to the room.', items: [
           { name: 'Wedding ceremony', text: 'Your walk-in song, signing music and a song to leave on.' },
           { name: 'Drinks reception', text: 'Up to two hours of acoustic covers and originals.' },
@@ -181,7 +181,7 @@
       sections: [
         nav('Small Shop Talk Podcast', L, 'Listen now', '#episodes'),
         { block: 'm-hero-onair', c: { lamp: 'New every Tuesday', title: 'Honest talk about running a *small* shop.', lead: 'Two shop owners talk with other small business owners about money, customers and the hard days nobody posts about.', cta: { label: 'Play the latest episode', href: '#episodes' }, cta2: { label: 'Be a guest', href: '#guest' }, platforms: [{ label: 'Spotify' }, { label: 'Apple Podcasts' }, { label: 'YouTube' }, { label: 'RSS' }], photo: 'podcast--hosts', alt: 'The two hosts recording an episode at their microphones', episode: { no: 'Ep. 12', label: 'Latest episode', title: 'Pricing without the panic', guest: 'With a bakery owner who raised her prices twice', at: '12:40', length: '46:15' } } },
-        { block: 'm-episodes', c: { id: 'episodes', kicker: 'Episodes', title: 'Start *here*', intro: 'New episodes every Tuesday morning, about 40 minutes each.', cta: { label: 'All episodes', href: '#' }, items: [
+        { block: 'm-episodes', c: { id: 'episodes', kicker: 'Episodes', title: 'Start *here*', intro: 'New episodes every Tuesday morning, about 40 minutes each.', cta: { label: 'All episodes', href: 'https://open.spotify.com/' }, items: [
           { no: '12', meta: 'Latest · 46 min', title: 'Pricing without the panic', text: 'How a neighborhood bakery raised its prices twice and kept its regulars, and the exact words they used to tell them.' },
           { no: '11', meta: '38 min', title: 'Your first part-time hire', text: 'What to look for, what to pay and what to write down before day one.' },
           { no: '10', meta: '42 min', title: 'Slow months', text: 'Three shop owners on surviving January.' },

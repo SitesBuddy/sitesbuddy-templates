@@ -59,6 +59,8 @@ A third family of section designs for bands, DJs, singers, music schools, podcas
 - Heroes: `m-hero-poster` (gig poster + next show), `m-hero-cover` (record sleeve + vinyl + now playing), `m-hero-onair` (podcast player card), `m-hero-keys` (drawn keyboard + round photos), `m-links` (link in bio)
 - `m-listen`, `m-releases` (record sleeves; drawn covers via `art: rings | stripes | sun | grid | half`), `m-tour`, `m-tracks`, `m-episodes`, `m-video`, `m-about` (liner notes), `m-members`, `m-lessons`, `m-rates` (cassette price cards), `m-night` (timeline as bars), `m-booking` (+ press kit), `m-subscribe`, `m-feature`, `m-picks`, `m-faq`, `m-contact`
 
+- Play and listen links (Robert 2026-12-18: "open the episode or mix link"): the now-playing bar, the podcast player button, episode and mix play buttons, video and platform pills are real links that open in a new tab. Give each its own `href` (the real episode, mix or video). Without one they fall back to the platform's home page (pills by label, episodes Spotify, mixes Mixcloud, video YouTube). Any `sb-btn` with an http link also opens in a new tab, because a Sites embed cannot show other sites inside itself.
+
 Pages: templates6.js (band, DJ, singer-songwriter, music school, podcast, link in bio). Wireframes: `wire-music`, `wire-performer`, `wire-podcast`, `wire-biolink`. Library category: "Creators and portfolios".
 
 ## Selling and coaching family (blocks-sell.js, 2026-12-18)

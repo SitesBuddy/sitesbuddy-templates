@@ -559,7 +559,7 @@
     ],
     "style": "darkphoto",
     "description": "For bands and artists: a gig-poster hero with the next show, where to listen, releases as record sleeves, tour dates, a video, the members and booking with a press kit.",
-    "version": "5beb8ca0cf",
+    "version": "312d0c96ce",
     "tags": [
       "band",
       "musician",
@@ -593,7 +593,7 @@
     ],
     "style": "energy",
     "description": "For DJs, wedding singers and event performers: a record-sleeve hero, the night hour by hour, packages as cassette tapes, sample mixes or songs and a date check.",
-    "version": "ec9d30604a",
+    "version": "def207bf79",
     "tags": [
       "dj",
       "wedding singer",
@@ -627,7 +627,7 @@
     ],
     "style": "bento",
     "description": "For a podcast or show: an on-air hero with a player card, episodes, the hosts, a guest and sponsor panel and a newsletter.",
-    "version": "b2d9608bd4",
+    "version": "1e17a11943",
     "tags": [
       "podcast",
       "show",
@@ -661,7 +661,7 @@
     ],
     "style": "softpastel",
     "description": "One short page to link from social media: photo, name, short bio, social links and big link buttons, then the newest work, a few products and a newsletter.",
-    "version": "46adef971b",
+    "version": "b80af779e9",
     "tags": [
       "link in bio",
       "bio link",
@@ -696,7 +696,7 @@
     ],
     "style": "magazine",
     "description": "A long page that sells one product, book or offer: price next to the button, before and after, what is inside, who it is for, a letter from the maker, a ticket-style offer with a promise and a closing call.",
-    "version": "ab7fd01a81",
+    "version": "5829da0177",
     "tags": [
       "sales page",
       "landing page",
@@ -732,7 +732,7 @@
     ],
     "style": "calmnature",
     "description": "For coaches, therapists and counsellors: an arched portrait, topics you help with, who it is for, the first session step by step, a personal letter, packages and a booking card with free times.",
-    "version": "1555251f90",
+    "version": "51f5ab7a22",
     "tags": [
       "coach",
       "life coach",
@@ -768,7 +768,7 @@
     ],
     "style": "trust",
     "description": "For real estate agents, rentals and anything with listings: a big photo with a search bar, cards with price, place and specs, areas on a drawn map, services, the team and a booking card.",
-    "version": "1d4fb8fbf5",
+    "version": "7b38e6cb09",
     "tags": [
       "real estate",
       "realtor",
@@ -804,7 +804,7 @@
     ],
     "style": "bigtype",
     "description": "For conferences, summits, meetups and festivals: a hanging name badge with the dates, the agenda day by day, speakers with their talks, ticket passes, venue and travel notes and a closing call.",
-    "version": "2426a8d65c",
+    "version": "c2368de842",
     "tags": [
       "conference",
       "event",
@@ -1997,7 +1997,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "A gig-poster page for a band: new music, tour dates with ticket links, a live video, the members, booking and a press kit.",
-    "version": "9c692b6b72",
+    "version": "7c3d76db6a",
     "tags": [
       "band",
       "music",
@@ -2022,7 +2022,7 @@
     "starter": true,
     "style": "energy",
     "description": "A wedding and party DJ page: the night planned hour by hour, packages as cassette tapes, sample mixes, how the DJ reads a room and a date check.",
-    "version": "34e4de592f",
+    "version": "c4c2297332",
     "tags": [
       "dj",
       "wedding dj",
@@ -2046,7 +2046,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A warm page for a solo singer: the new single with a record sleeve hero, music, upcoming shows, a live video and private gig bookings.",
-    "version": "5bfea8acb8",
+    "version": "77141da1bf",
     "tags": [
       "singer",
       "songwriter",
@@ -2071,7 +2071,7 @@
     "starter": true,
     "style": "craft",
     "description": "A friendly music school page with a drawn keyboard hero: piano, voice, guitar and drum lessons, the first term step by step, prices and the teachers.",
-    "version": "365cae6c8f",
+    "version": "0f0e6c53e0",
     "tags": [
       "music school",
       "music lessons",
@@ -2095,7 +2095,7 @@
     "starter": true,
     "style": "bento",
     "description": "A podcast page with an on-air player card: where to listen, latest episodes, the hosts, a guest and sponsor panel and a newsletter.",
-    "version": "b280aaa8fd",
+    "version": "88d9366ae4",
     "tags": [
       "podcast",
       "show",
@@ -2119,7 +2119,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "A link-in-bio page for an artist or creator: photo, short bio, social links, big link buttons, the newest work, a few prints for sale and commission questions.",
-    "version": "5822049887",
+    "version": "749e3ab414",
     "tags": [
       "link in bio",
       "bio link",
@@ -2144,7 +2144,7 @@
     "starter": true,
     "style": "magazine",
     "description": "A long sales page for one product, here a cookbook: price next to the button, before and after, what is inside, who it is for, a letter from the author, a ticket-style offer and a closing call.",
-    "version": "ea46023722",
+    "version": "303c0d832b",
     "tags": [
       "sales page",
       "landing page",
@@ -2169,7 +2169,7 @@
     "starter": true,
     "style": "product",
     "description": "An online course page: a course player card in the hero, what you get, modules that open to show each lesson, how it works, the teacher, plans and a free first lesson.",
-    "version": "e52412f1ba",
+    "version": "2e326f367e",
     "tags": [
       "online course",
       "course",
@@ -2194,7 +2194,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A calm page for a life or career coach: arched portrait, who it is for as sticky notes, the coaching path, packages as folders, a personal letter and a booking card for a free call.",
-    "version": "b5550f66c2",
+    "version": "5ddf25ee2d",
     "tags": [
       "life coach",
       "career coach",
@@ -2217,7 +2217,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "A quiet page for a therapist or counsellor: arched portrait, what you can help with as soft tags, what the first session is like, a personal letter, fees and a gentle booking card.",
-    "version": "4e80241703",
+    "version": "65fa1d4520",
     "tags": [
       "therapist",
       "counsellor",
@@ -2241,7 +2241,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A portfolio and sales page for a freelancer: a fan of project cards, case studies in browser windows, services with tools, the process, fixed-price packages and a call booking card.",
-    "version": "9806be6180",
+    "version": "bdbb2fcbdc",
     "tags": [
       "freelancer",
       "web designer",
@@ -2266,7 +2266,7 @@
     "starter": true,
     "style": "trust",
     "description": "A listings page for a real estate agent: a big photo with a property search bar, home cards with price and specs, the neighborhoods on a drawn map, selling services, the agent and a valuation booking.",
-    "version": "13455408f8",
+    "version": "9d9703e875",
     "tags": [
       "real estate",
       "realtor",
@@ -2291,7 +2291,7 @@
     "starter": true,
     "style": "bigtype",
     "description": "A conference page: a hanging name badge in the hero, the agenda day by day, speakers with their talks, lanyard ticket passes, venue info and a closing call.",
-    "version": "2446674b0f",
+    "version": "e3dd0e7b88",
     "tags": [
       "conference",
       "event",
@@ -2317,7 +2317,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A charity page: a photo hero with a donate card, what each gift pays for, how to volunteer step by step, ways to help, the story and the team, and a closing call.",
-    "version": "795a421b87",
+    "version": "680ea63d2a",
     "tags": [
       "charity",
       "nonprofit",
@@ -2343,7 +2343,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A rustic wedding venue page: a big photo with a turning stamp, the spaces with guest numbers, planning steps, packages as passes, the family story, FAQ and a visit card with opening times.",
-    "version": "b064cc1254",
+    "version": "6e03e36ceb",
     "tags": [
       "wedding venue",
       "barn",
@@ -2368,7 +2368,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "A page for a makeup artist: a photo with a turning stamp, a price list with times, a work mosaic, the bridal trial step by step, about, FAQ and a booking card with hours.",
-    "version": "bc9e8388c1",
+    "version": "0465b43ca9",
     "tags": [
       "makeup artist",
       "bridal makeup",
@@ -2393,7 +2393,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "A tattoo studio page: a photo with a turning stamp, work in a mosaic, prices for flash and custom pieces, booking steps, aftercare notes, about the studio, FAQ and opening hours.",
-    "version": "5440d0497a",
+    "version": "25d0484513",
     "tags": [
       "tattoo",
       "tattoo studio",
@@ -2417,7 +2417,7 @@
     "starter": true,
     "style": "retro70",
     "description": "A roastery café page: a photo with a turning stamp, coffee bags with tasting notes and roast level, a chalkboard café menu, the roastery story, FAQ and a visit card with opening hours.",
-    "version": "b28159ca73",
+    "version": "36286ef2b0",
     "tags": [
       "coffee",
       "cafe",
@@ -2442,7 +2442,7 @@
     "starter": true,
     "style": "energy",
     "description": "A page for an online personal trainer: a phone with today’s workout, how it works, a 12-week plan as a bar of phases, plans as passes, about the coach, FAQ and a closing call.",
-    "version": "a73bc6e327",
+    "version": "a6bc0a7734",
     "tags": [
       "personal trainer",
       "online coach",

@@ -11,7 +11,8 @@
   const hl = (t) => esc(t).replace(/\*([^*]+)\*([.,!?]?)/g, '<span class="sb-hl">$1$2<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14C50 4 130 4 196 11"/></svg></span>');
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const img = (src, alt, cls = '') => `<img class="${cls}" src="${src}" alt="${esc(alt)}" loading="lazy">`;
-  const btn = (b, ghost) => b ? `<a class="sb-btn${ghost ? ' sb-ghost' : ''}" href="${esc(b.href || '#contact')}">${esc(b.label)}</a>` : '';
+  // Outside links open in a new tab: a Sites embed cannot show other sites inside itself.
+  const btn = (b, ghost) => b ? `<a class="sb-btn${ghost ? ' sb-ghost' : ''}" href="${esc(b.href || '#contact')}"${/^https?:/.test(b.href || '') ? ' target="_blank" rel="noopener"' : ''}>${esc(b.label)}</a>` : '';
   const head = (c) => `${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h2 class="sb-h2">${esc(c.title)}</h2>${c.intro ? `<p class="sb-intro">${esc(c.intro)}</p>` : ''}`;
   // Small round sticker with circle text (hero corner). CSS-only spin, stops for reduced motion.
   const badge = (b) => b ? `<div class="sb-badge" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="sbBadgeRing" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#sbBadgeRing">${esc(b.ring)}</textPath></text></svg><span>${esc(b.mid || '✦')}</span></div>` : '';
