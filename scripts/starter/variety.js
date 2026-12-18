@@ -52,7 +52,52 @@
     'app-launch': { swap: { 'faq-accordion': ['faq-split', { cta: { label: 'Ask a question' } }], 'contact-band': ['cta-boxed'] }, w: { 'svc-packages': 'wide' }, add: [{ after: 'hero-bento', block: 'svc-checklist', c: { id: 'features', kicker: 'What it does', title: 'Everything your week needs', intro: 'One board for the whole team, on any phone.', items: [{ name: 'Shifts', desc: 'Drag people onto the week. Everyone sees it at once.' }, { name: 'Time off', desc: 'Requests and approvals in two taps.' }, { name: 'Tasks', desc: 'Give each shift its to-do list.' }, { name: 'Swaps', desc: 'People trade shifts, you just approve.' }] } }], foot: 'footer-strip' },
   };
 
+  // Page width per template, by niche (Robert 2026-12-18): photo-led pages go
+  // full width, busy menus and shops wide, one-person and text pages narrow.
+  const WIDTH = {
+    'wedding-photos': 'full', 'interior-studio': 'full', 'event-venue': 'full', 'seaside-villa': 'full', 'outdoor-gym': 'full', 'group-fitness': 'full',
+    'dinner-restaurant': 'wide', 'app-launch': 'wide', 'home-renovation': 'wide', 'property-advisor': 'wide', 'skincare-shop': 'wide', 'aquarium-shop': 'wide', 'workshop-day': 'wide', 'teacher-portfolio': 'wide',
+    'resume': 'narrow', 'maths-tutor': 'narrow', 'bookkeeper': 'narrow', 'strategy-consultant': 'narrow', 'cooking-course': 'narrow', 'food-bank': 'narrow', 'class-page': 'narrow', 'studio-calm': 'narrow', 'personal-coach': 'narrow',
+  };
+
+  // An About section on every page (Robert 2026-12-18: "basically mandatory").
+  // after = the block it follows; nav = the menu label added for it.
+  const ABOUT = {
+    'maths-tutor': { after: 'svc-packages', nav: 'About Mia', block: 'about-twocol', c: { id: 'about', kicker: 'About me', title: 'I teach maths the way I wish I had been taught.', paras: ['I studied maths and taught in secondary schools before I started tutoring on my own.', 'Lessons are calm and patient. We start from what your child already knows, close the gaps, and build up to exam questions one step at a time.'], sign: 'Mia, maths tutor' } },
+    'app-launch': { after: 'svc-packages', nav: 'About', block: 'about-twocol', c: { id: 'about', kicker: 'About us', title: 'A small team that plans its own week this way.', paras: ['We built Planwell because our calendars were full of meetings and empty of real work.', 'We are a small, independent team. We answer support emails ourselves and ship small improvements every week.'], sign: 'The Planwell team' } },
+    'group-fitness': { after: 'svc-checklist', nav: 'About', block: 'about-twocol', c: { id: 'about', kicker: 'About the studio', title: 'Hard work, good music, nobody watching you.', paras: ['Pulse Room is an independent studio. The coaches who started it still teach the classes.', 'Every move has an easier and a harder version, so beginners and regulars train side by side.'], sign: 'The Pulse Room coaches' } },
+    'resume': { after: 'trust-strip', nav: 'About', block: 'about-twocol', c: { id: 'about', kicker: 'About me', title: 'I make busy operations feel calm.', paras: ['I like turning messy processes into simple routines that teams actually follow.', 'Outside work I coach a youth football team and run long distances, slowly.'], sign: 'Sam Novak' } },
+    'class-page': { after: 'svc-bento', nav: 'About', block: 'about-twocol', c: { id: 'about', kicker: 'About me', title: 'Hello, I am Ms. Carter, your child’s class teacher.', paras: ['I love the moment a new idea clicks for a child, and our classroom is built around making that happen often.', 'My door is open. If something is worrying your child, tell me early and we will sort it out together.'], sign: 'Ms. Carter, Room 4B' } },
+    'home-renovation': { after: 'svc-numbered', nav: 'About', block: 'about-twocol', c: { id: 'team', kicker: 'About us', title: 'A small crew that answers the phone.', paras: ['North & Beam is a family-run building company. The person who visits your home is the person who runs your job.', 'We take on a few projects at a time, so each one gets a site lead, a clear plan and a weekly update.'], sign: 'The North & Beam team' } },
+    'skincare-shop': { after: 'svc-bento', nav: 'Our story', block: 'about-twocol', c: { id: 'story', kicker: 'Our story', title: 'Started at a kitchen table, for skin that reacts to everything.', paras: ['Wildwell began when our founder could not find a cream that did not sting. So she learned to make one.', 'We still mix every batch by hand, test it on ourselves first, and keep the range small on purpose.'], sign: 'The Wildwell makers' } },
+    'personal-coach': { after: 'proc-cards', nav: 'About Jordan', block: 'about-letter', c: { id: 'me', photo: 'personal-trainer--2', alt: 'Jordan coaching a client', kicker: 'About me', title: 'I help busy people get strong without living in the gym.', paras: ['I started coaching after years of starting over myself. What finally worked was small, steady habits, not big plans.', 'That is how we will work together: a plan that fits your week, honest check-ins, and changes when life gets in the way.'], sign: 'Jordan Reed, coach' } },
+  };
+
+  function addAbout(t) {
+    const a = ABOUT[t.id];
+    if (!a) return t;
+    const sections = [];
+    let placed = false;
+    for (const s of t.sections) {
+      if (s.block === 'nav') {
+        const links = s.c.links.some((l) => l.id === a.c.id) ? s.c.links : [{ id: a.c.id, label: a.nav }, ...s.c.links];
+        sections.push({ ...s, c: { ...s.c, links } });
+        continue;
+      }
+      sections.push(s);
+      if (!placed && s.block === a.after) { sections.push({ block: a.block, c: a.c }); placed = true; }
+    }
+    if (!placed) throw new Error('About: no ' + a.after + ' in ' + t.id);
+    return { ...t, sections };
+  }
+
   function apply(t) {
+    t = addAbout(applyRecipe(t));
+    if (WIDTH[t.id]) t = { ...t, width: WIDTH[t.id] };
+    return t;
+  }
+
+  function applyRecipe(t) {
     const r = R[t.id];
     if (!r) return t;
     const sections = [];
