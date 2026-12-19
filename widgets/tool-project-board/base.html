@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Board</title>
+<!-- SitesBuddy private tool. Edit the DATA block below to change the starting content.
+     Visitor changes are saved in their own browser only (nothing is sent anywhere). -->
+<style>
+:root{--ink:#1f2430;--muted:#6b7280;--line:#e5e7eb;--soft:#f5f6f8;--card:#fff;--brand:#4a62e0;--brand-soft:#eef1fd;--ok:#1a8f5a;--r:10px;--font:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--soft);color:var(--ink);font:14px/1.45 var(--font)}
+body{display:flex;flex-direction:column;overflow:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.tb{display:flex;align-items:center;gap:8px;padding:10px 14px;background:var(--card);border-bottom:1px solid var(--line);flex:0 0 auto;flex-wrap:wrap}
+.tb h1{font-size:16px;margin:0;font-weight:700;flex:1 1 auto;min-width:120px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb .sub{color:var(--muted);font-size:12px;font-weight:500;margin-left:6px}
+.main{flex:1 1 auto;overflow:auto;padding:14px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 10px;font-size:13px;line-height:1.3}
+.btn:hover{border-color:#c7ccd6}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.icon{padding:5px 8px;min-width:30px}
+.x{border:0;background:none;color:#9aa1ad;font-size:16px;line-height:1;padding:2px 4px;border-radius:6px}
+.x:hover{color:#d14343;background:#fdecec}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.bar{height:8px;background:#e8eaf0;border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--brand);border-radius:99px;transition:width .25s}
+.chk{appearance:none;-webkit-appearance:none;width:18px;height:18px;border:1.5px solid #b8bfcc;border-radius:5px;margin:0;flex:0 0 auto;display:inline-grid;place-content:center;cursor:pointer;background:#fff}
+.chk:checked{background:var(--brand);border-color:var(--brand)}
+.chk:checked::after{content:"";width:9px;height:5px;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.add{display:flex;gap:6px;margin-top:8px}
+.add input{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:5px 8px;background:#fff}
+.muted{color:var(--muted)}
+.note{font-size:12px;color:var(--muted);margin-top:12px}
+.done{text-decoration:line-through;color:var(--muted)}
+.sb-menu{position:relative}
+.sb-pop{position:absolute;right:0;top:calc(100% + 6px);background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(20,25,40,.12);padding:6px;min-width:190px;z-index:20;display:none}
+.sb-pop.open{display:block}
+.sb-pop button{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:7px;font-size:13px}
+.sb-pop button:hover{background:var(--soft)}
+.sb-modal{position:fixed;inset:0;background:rgba(20,25,40,.35);display:none;align-items:center;justify-content:center;padding:14px;z-index:30}
+.sb-modal.open{display:flex}
+.sb-box{background:#fff;border-radius:12px;padding:16px;width:min(520px,100%);max-height:100%;overflow:auto}
+.sb-box h2{font-size:15px;margin:0 0 6px}
+.sb-box textarea{width:100%;height:150px;border:1px solid var(--line);border-radius:8px;padding:8px;font:12px/1.4 ui-monospace,Menlo,monospace;resize:vertical}
+.sb-row{display:flex;gap:8px;justify-content:flex-end;margin-top:10px;flex-wrap:wrap}
+.sb-warn{background:#fff7e6;border:1px solid #f3d9a4;color:#7a5200;border-radius:8px;padding:8px 10px;font-size:12px;margin-bottom:10px;display:none}
+.board{display:grid;grid-template-columns:repeat(3,minmax(200px,1fr));gap:12px;align-items:start;min-width:min-content}
+.col{padding:10px;background:#eef0f4;border:0;min-height:200px}
+.col.over{outline:2px dashed var(--brand);outline-offset:-2px}
+.ch{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:2px 2px 8px}
+.ch span{background:#fff;border-radius:99px;padding:0 8px;font-weight:600;color:var(--muted);font-size:12px}
+.kc{background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 8px 6px;margin-bottom:8px;cursor:grab;box-shadow:0 1px 2px rgba(20,25,40,.04)}
+.kc.drag{opacity:.4}
+.kt{outline:none;word-break:break-word;min-height:1.4em}
+.kt:focus{background:var(--brand-soft);border-radius:4px}
+.ka{display:flex;gap:2px;justify-content:flex-end;margin-top:4px}
+.ka button{border:0;background:none;color:#9aa1ad;padding:1px 5px;border-radius:5px;font-size:13px}
+.ka button:hover{background:var(--soft);color:var(--ink)}
+.col:last-child .kt{color:var(--muted)}
+@media (max-width:640px){.board{grid-template-columns:1fr}}</style>
+</head>
+<body>
+<div class="tb"><h1 id="t"></h1></div><div class="main"><div class="board" id="bd"></div><div class="note">Drag cards between columns or use the arrows. Click a card's text to edit it. Saved in this browser only.</div></div>
+<script>
+/* ===== DATA: starting content (edit this) ===== */
+var TOOL_ID = "tool-project-board";
+var DATA = {
+  "title": "Project Board",
+  "columns": [
+    "To do",
+    "Doing",
+    "Done"
+  ],
+  "cards": [
+    [
+      "Write the brief",
+      "Collect photos",
+      "Book the venue"
+    ],
+    [
+      "Design the homepage"
+    ],
+    [
+      "Set up Google Site"
+    ]
+  ]
+};
+/* ===== end of DATA ===== */
+
+var SB={key:'sbtool:'+TOOL_ID,mem:null,ok:true};
+try{localStorage.setItem('sbtool:test','1');localStorage.removeItem('sbtool:test')}catch(e){SB.ok=false}
+SB.load=function(def){try{var s=SB.ok?localStorage.getItem(SB.key):SB.mem;if(s)return JSON.parse(s)}catch(e){}return JSON.parse(JSON.stringify(def))};
+SB.save=function(st){var s=JSON.stringify(st);if(SB.ok){try{localStorage.setItem(SB.key,s)}catch(e){}}else SB.mem=s};
+SB.esc=function(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+SB.id=function(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6)};
+SB.menu=function(opts){
+  var tb=document.querySelector('.tb');var m=document.createElement('div');m.className='sb-menu';
+  m.innerHTML='<button class="btn icon" aria-label="More" title="Backup and reset">&#8943;</button><div class="sb-pop"><button data-a="backup">Back up my data</button><button data-a="restore">Restore from backup</button>'+(opts&&opts.extra||'')+'<button data-a="reset">Start over</button></div>';
+  tb.appendChild(m);var pop=m.querySelector('.sb-pop');
+  m.firstChild.onclick=function(e){e.stopPropagation();pop.classList.toggle('open')};
+  document.addEventListener('click',function(){pop.classList.remove('open')});
+  var md=document.createElement('div');md.className='sb-modal';md.innerHTML='<div class="sb-box"><h2></h2><p class="muted" style="margin:0 0 8px;font-size:13px"></p><textarea spellcheck="false"></textarea><div class="sb-row"></div></div>';document.body.appendChild(md);
+  md.onclick=function(e){if(e.target===md)md.classList.remove('open')};
+  function show(t,p,val,btns){md.querySelector('h2').textContent=t;md.querySelector('p').textContent=p;var ta=md.querySelector('textarea');ta.value=val;var r=md.querySelector('.sb-row');r.innerHTML='';btns.forEach(function(b){var x=document.createElement('button');x.className='btn'+(b.pri?' pri':'');x.textContent=b.t;x.onclick=function(){b.f(ta,x)};r.appendChild(x)});md.classList.add('open');if(!val)ta.focus();else ta.select()}
+  function close(){md.classList.remove('open')}
+  pop.onclick=function(e){var a=e.target.getAttribute('data-a');if(!a)return;pop.classList.remove('open');
+    if(a==='backup'){var txt=JSON.stringify({tool:TOOL_ID,saved:new Date().toISOString(),data:opts.get()});
+      show('Back up my data','Your data is saved in this browser only. Copy this text and keep it somewhere safe (a note or a document). Paste it into Restore to get your data back on any device.',txt,[
+        {t:'Download file',f:function(){try{var b=new Blob([txt],{type:'application/json'});var u=URL.createObjectURL(b);var l=document.createElement('a');l.href=u;l.download=TOOL_ID+'-backup.json';document.body.appendChild(l);l.click();l.remove()}catch(e){}}},
+        {t:'Copy',pri:1,f:function(ta,x){ta.select();try{navigator.clipboard.writeText(txt)}catch(e){}try{document.execCommand('copy')}catch(e){}x.textContent='Copied'}},
+        {t:'Close',f:close}])}
+    if(a==='restore'){show('Restore from backup','Paste the backup text here. This replaces what is in this tool now.','',[
+        {t:'Cancel',f:close},
+        {t:'Restore',pri:1,f:function(ta){try{var o=JSON.parse(ta.value);if(o&&o.data){opts.set(o.data);close()}else throw 0}catch(e){ta.style.borderColor='#d14343'}}}])}
+    if(a==='reset'){show('Start over?','This clears everything you added in this browser and brings back the starting content. Back up first if you want to keep it.','',[
+        {t:'Cancel',f:close},{t:'Start over',pri:1,f:function(){opts.reset();close()}}]);md.querySelector('textarea').style.display='none'}
+    else md.querySelector('textarea').style.display='';
+    if(opts.onAction)opts.onAction(a,show,close);
+  };
+  if(!SB.ok){var w=document.createElement('div');w.className='sb-warn';w.style.display='block';w.textContent='This browser blocks saving here, so changes last until you close the page. Use Back up my data to keep them.';var mn=document.querySelector('.main');mn.insertBefore(w,mn.firstChild)}
+};
+SB.monday=function(d){d=new Date(d.getFullYear(),d.getMonth(),d.getDate());var k=(d.getDay()+6)%7;d.setDate(d.getDate()-k);return d};
+SB.iso=function(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+SB.addDays=function(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x};
+SB.DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+SB.fmt=function(d,o){return d.toLocaleDateString('en-US',o||{month:'short',day:'numeric'})};
+
+function fresh(){return{cols:DATA.columns.map(function(c,i){return{n:c,cards:(DATA.cards[i]||[]).map(function(t){return{id:SB.id(),t:t}})}})}}
+var st=SB.load(fresh()),dragId=null;
+function find(id){for(var c=0;c<st.cols.length;c++)for(var i=0;i<st.cols[c].cards.length;i++)if(st.cols[c].cards[i].id===id)return[c,i];return null}
+function move(id,to,idx){var p=find(id);if(!p)return;var cd=st.cols[p[0]].cards.splice(p[1],1)[0];var a=st.cols[to].cards;a.splice(idx==null?a.length:idx,0,cd);SB.save(st);render()}
+function render(){document.getElementById('t').textContent=DATA.title;var h='';st.cols.forEach(function(c,ci){h+='<div class="card col" data-c="'+ci+'"><div class="ch">'+SB.esc(c.n)+' <span>'+c.cards.length+'</span></div>';
+c.cards.forEach(function(k){h+='<div class="kc" draggable="true" data-id="'+k.id+'"><div class="kt" contenteditable="true" spellcheck="false">'+SB.esc(k.t)+'</div><div class="ka">'+(ci>0?'<button data-mv="-1" aria-label="Move left">&#8592;</button>':'')+(ci<st.cols.length-1?'<button data-mv="1" aria-label="Move right">&#8594;</button>':'')+'<button data-del aria-label="Delete">&times;</button></div></div>'});
+h+='<form class="add" data-c="'+ci+'"><input placeholder="Add a card" aria-label="Add a card to '+SB.esc(c.n)+'"><button class="btn icon" aria-label="Add">+</button></form></div>'});document.getElementById('bd').innerHTML=h}
+var bd=document.getElementById('bd');
+bd.addEventListener('click',function(e){var kc=e.target.closest('.kc');if(!kc)return;var mv=e.target.closest('[data-mv]');var p=find(kc.dataset.id);if(mv){move(kc.dataset.id,p[0]+(+mv.dataset.mv));return}if(e.target.closest('[data-del]')){st.cols[p[0]].cards.splice(p[1],1);SB.save(st);render()}});
+bd.addEventListener('focusout',function(e){if(!e.target.classList.contains('kt'))return;var p=find(e.target.closest('.kc').dataset.id);var v=e.target.textContent.trim();if(!v){st.cols[p[0]].cards.splice(p[1],1);SB.save(st);render();return}st.cols[p[0]].cards[p[1]].t=v;SB.save(st)});
+bd.addEventListener('keydown',function(e){if(e.target.classList.contains('kt')&&e.key==='Enter'){e.preventDefault();e.target.blur()}});
+bd.addEventListener('submit',function(e){e.preventDefault();var f=e.target,v=f.querySelector('input').value.trim();if(!v)return;st.cols[+f.dataset.c].cards.push({id:SB.id(),t:v});SB.save(st);render();bd.querySelector('form[data-c="'+f.dataset.c+'"] input').focus()});
+bd.addEventListener('dragstart',function(e){var kc=e.target.closest&&e.target.closest('.kc');if(!kc)return;dragId=kc.dataset.id;kc.classList.add('drag');try{e.dataTransfer.setData('text/plain',dragId)}catch(x){}});
+bd.addEventListener('dragend',function(){dragId=null;render()});
+bd.addEventListener('dragover',function(e){var c=e.target.closest('.col');if(!c||!dragId)return;e.preventDefault();bd.querySelectorAll('.col').forEach(function(x){x.classList.toggle('over',x===c)})});
+bd.addEventListener('drop',function(e){var c=e.target.closest('.col');if(!c||!dragId)return;e.preventDefault();var idx=null,cards=[].slice.call(c.querySelectorAll('.kc'));for(var i=0;i<cards.length;i++){var r=cards[i].getBoundingClientRect();if(e.clientY<r.top+r.height/2){idx=i;break}}var id=dragId;dragId=null;var p=find(id);if(p&&p[0]===+c.dataset.c&&idx!=null&&idx>p[1])idx--;move(id,+c.dataset.c,idx)});
+SB.menu({get:function(){return st},set:function(d){st=d;SB.save(st);render()},reset:function(){st=fresh();SB.save(st);render()}});render();
+</script>
+</body>
+</html>
