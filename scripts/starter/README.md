@@ -7,6 +7,7 @@ AI Builder can switch the look (16 styles), colours (3 per style) and fonts
 - `templates.js`: the content of each template (sections + text).
 - `blocks.js`: the HTML blocks and their CSS.
 - `looks.js`: copy of the extension's `js/starter-looks.js` (keep in sync).
+- `logo-tools.js`: copy of the extension's `js/logo-tools.js` (keep in sync), used by `check-logo.js`.
 - `style-deck.js`: copy of the extension's `js/prompts/style-deck.js` (keep in sync).
 - `photos/`: Pexels photos as WebP (credits in PHOTO-CREDITS-pexels.txt). Files named
   `<old-template>--N.webp` are the photos already baked into that existing template, reused.
@@ -109,8 +110,18 @@ Looks and colours (every look switch must look right)
 - A new section family that sits on `--surface` must check Color Block (its surface is a strong colour, or dark grey in the grey set). The class family uses `--surface-tint` there.
 - Boxed or pill menus float over full photo heroes (no page-colour strip).
 
+Logo (Robert 2026-12-19: users replace the placeholder logo with their own; it must swap cleanly)
+- Every header and footer brand element carries `data-sb-role="brand"` (that is what the extension's logo code looks for first).
+- A placeholder badge next to the name (initials, a coloured square, an icon) sits INSIDE the brand element and has a class containing `sb-brand-mark` (or ends in `-mark` after a dash, like `sb-xbar-mark`). Then the user's logo replaces it. A class like `sb-jmark` is not recognized, and the badge stays next to the new logo.
+- No page CSS may draw a background on the logo image (`img[data-sbai-logo-img]`). Placeholder-image tints use `:not([data-sbai-logo-img])`.
+
+Card grids (Robert 2026-12-19)
+- A row with fewer cards than columns leaves an empty gap on the right. Use a fixed column count for the number of cards, or `auto-fit`, not `auto-fill`.
+- Emails in cards break only at the `@` (`<wbr>@`), never in the middle of a word, and sit on their own line when the card is narrow.
+
 Checks before every template PR (state the results in the PR)
 1. `node scripts/starter/build.js`
 2. `python3 scripts/check_templates.py`
 3. `node scripts/starter/check-contrast.js`: every template in all 16 styles and every colour set, including grey. It must say "Contrast OK".
-4. Screenshots at 1280 and 390 of new or changed pages: no sideways scroll, menus OK, no photo repeats.
+4. `node scripts/starter/check-logo.js`: puts a test logo into every page with the extension's own logo code (`logo-tools.js`, a copy of the extension's `js/logo-tools.js`: keep in sync). It must say "Logo OK".
+5. Screenshots at 1280 and 390 of new or changed pages: no sideways scroll, menus OK, no photo repeats.
