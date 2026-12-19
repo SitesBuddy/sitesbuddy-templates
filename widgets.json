@@ -850,5 +850,152 @@
     "thumbnail": "widgets/soundcloud-player/thumbnail.webp",
     "html": "widgets/soundcloud-player/base.html",
     "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "tool-weekly-planner",
+    "name": "Weekly Planner",
+    "widget_type": "private-tool",
+    "category": "Planners and trackers",
+    "description": "Seven-day planner with tasks to tick off and a progress bar. Saves in each visitor's own browser",
+    "version": "1.0.0",
+    "tags": [
+      "planner",
+      "week",
+      "tasks",
+      "todo",
+      "calendar"
+    ],
+    "source": "scripts/tools",
+    "thumbnail": "widgets/tool-weekly-planner/thumbnail.webp",
+    "html": "widgets/tool-weekly-planner/base.html",
+    "thumbnail_bg": "#f5f6f8"
+  },
+  {
+    "id": "tool-habit-tracker",
+    "name": "Habit Tracker",
+    "widget_type": "private-tool",
+    "category": "Planners and trackers",
+    "description": "Tick off daily habits, see streaks and weekly progress. Saves in each visitor's own browser",
+    "version": "1.0.0",
+    "tags": [
+      "habits",
+      "tracker",
+      "streak",
+      "daily"
+    ],
+    "source": "scripts/tools",
+    "thumbnail": "widgets/tool-habit-tracker/thumbnail.webp",
+    "html": "widgets/tool-habit-tracker/base.html",
+    "thumbnail_bg": "#f5f6f8"
+  },
+  {
+    "id": "tool-project-board",
+    "name": "Project Board",
+    "widget_type": "private-tool",
+    "category": "Planners and trackers",
+    "description": "To do, Doing and Done columns with cards you can drag. Saves in each visitor's own browser",
+    "version": "1.0.0",
+    "tags": [
+      "kanban",
+      "board",
+      "project",
+      "tasks"
+    ],
+    "source": "scripts/tools",
+    "thumbnail": "widgets/tool-project-board/thumbnail.webp",
+    "html": "widgets/tool-project-board/base.html",
+    "thumbnail_bg": "#f5f6f8"
+  },
+  {
+    "id": "tool-goal-tracker",
+    "name": "Goal Tracker",
+    "widget_type": "private-tool",
+    "category": "Planners and trackers",
+    "description": "Progress bars for savings, reading, courses or any number goal. Saves in each visitor's own browser",
+    "version": "1.0.0",
+    "tags": [
+      "goals",
+      "progress",
+      "savings",
+      "tracker"
+    ],
+    "source": "scripts/tools",
+    "thumbnail": "widgets/tool-goal-tracker/thumbnail.webp",
+    "html": "widgets/tool-goal-tracker/base.html",
+    "thumbnail_bg": "#f5f6f8"
+  },
+  {
+    "id": "tool-simple-table",
+    "name": "Simple Table with Totals",
+    "widget_type": "private-tool",
+    "category": "Planners and trackers",
+    "description": "Editable table that adds up number columns, copy as CSV. Saves in each visitor's own browser",
+    "version": "1.0.0",
+    "tags": [
+      "table",
+      "spreadsheet",
+      "budget",
+      "totals"
+    ],
+    "source": "scripts/tools",
+    "thumbnail": "widgets/tool-simple-table/thumbnail.webp",
+    "html": "widgets/tool-simple-table/base.html",
+    "thumbnail_bg": "#f5f6f8"
+  },
+  {
+    "id": "tool-kpi-dashboard",
+    "name": "KPI Dashboard",
+    "widget_type": "private-tool",
+    "category": "Planners and trackers",
+    "description": "Number tiles with trends and a monthly bar chart, you update the numbers",
+    "version": "1.0.0",
+    "tags": [
+      "kpi",
+      "dashboard",
+      "chart",
+      "numbers",
+      "report"
+    ],
+    "source": "scripts/tools",
+    "thumbnail": "widgets/tool-kpi-dashboard/thumbnail.webp",
+    "html": "widgets/tool-kpi-dashboard/base.html",
+    "thumbnail_bg": "#f5f6f8"
+  },
+  {
+    "id": "tool-class-schedule",
+    "name": "Class Schedule and Homework",
+    "widget_type": "private-tool",
+    "category": "Planners and trackers",
+    "description": "Weekly timetable plus a homework list students can tick off. Saves in each visitor's own browser",
+    "version": "1.0.0",
+    "tags": [
+      "school",
+      "class",
+      "timetable",
+      "homework"
+    ],
+    "source": "scripts/tools",
+    "thumbnail": "widgets/tool-class-schedule/thumbnail.webp",
+    "html": "widgets/tool-class-schedule/base.html",
+    "thumbnail_bg": "#f5f6f8"
+  },
+  {
+    "id": "tool-meal-planner",
+    "name": "Meal Planner",
+    "widget_type": "private-tool",
+    "category": "Planners and trackers",
+    "description": "Breakfast, lunch and dinner for the week plus a shopping list. Saves in each visitor's own browser",
+    "version": "1.0.0",
+    "tags": [
+      "meals",
+      "food",
+      "planner",
+      "shopping",
+      "list"
+    ],
+    "source": "scripts/tools",
+    "thumbnail": "widgets/tool-meal-planner/thumbnail.webp",
+    "html": "widgets/tool-meal-planner/base.html",
+    "thumbnail_bg": "#f5f6f8"
   }
 ]

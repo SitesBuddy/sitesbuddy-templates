@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Table</title>
+<!-- SitesBuddy private tool. Edit the DATA block below to change the starting content.
+     Visitor changes are saved in their own browser only (nothing is sent anywhere). -->
+<style>
+:root{--ink:#1f2430;--muted:#6b7280;--line:#e5e7eb;--soft:#f5f6f8;--card:#fff;--brand:#4a62e0;--brand-soft:#eef1fd;--ok:#1a8f5a;--r:10px;--font:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--soft);color:var(--ink);font:14px/1.45 var(--font)}
+body{display:flex;flex-direction:column;overflow:hidden}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.tb{display:flex;align-items:center;gap:8px;padding:10px 14px;background:var(--card);border-bottom:1px solid var(--line);flex:0 0 auto;flex-wrap:wrap}
+.tb h1{font-size:16px;margin:0;font-weight:700;flex:1 1 auto;min-width:120px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb .sub{color:var(--muted);font-size:12px;font-weight:500;margin-left:6px}
+.main{flex:1 1 auto;overflow:auto;padding:14px}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:5px 10px;font-size:13px;line-height:1.3}
+.btn:hover{border-color:#c7ccd6}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.icon{padding:5px 8px;min-width:30px}
+.x{border:0;background:none;color:#9aa1ad;font-size:16px;line-height:1;padding:2px 4px;border-radius:6px}
+.x:hover{color:#d14343;background:#fdecec}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.bar{height:8px;background:#e8eaf0;border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--brand);border-radius:99px;transition:width .25s}
+.chk{appearance:none;-webkit-appearance:none;width:18px;height:18px;border:1.5px solid #b8bfcc;border-radius:5px;margin:0;flex:0 0 auto;display:inline-grid;place-content:center;cursor:pointer;background:#fff}
+.chk:checked{background:var(--brand);border-color:var(--brand)}
+.chk:checked::after{content:"";width:9px;height:5px;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.add{display:flex;gap:6px;margin-top:8px}
+.add input{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:5px 8px;background:#fff}
+.muted{color:var(--muted)}
+.note{font-size:12px;color:var(--muted);margin-top:12px}
+.done{text-decoration:line-through;color:var(--muted)}
+.sb-menu{position:relative}
+.sb-pop{position:absolute;right:0;top:calc(100% + 6px);background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(20,25,40,.12);padding:6px;min-width:190px;z-index:20;display:none}
+.sb-pop.open{display:block}
+.sb-pop button{display:block;width:100%;text-align:left;border:0;background:none;padding:7px 10px;border-radius:7px;font-size:13px}
+.sb-pop button:hover{background:var(--soft)}
+.sb-modal{position:fixed;inset:0;background:rgba(20,25,40,.35);display:none;align-items:center;justify-content:center;padding:14px;z-index:30}
+.sb-modal.open{display:flex}
+.sb-box{background:#fff;border-radius:12px;padding:16px;width:min(520px,100%);max-height:100%;overflow:auto}
+.sb-box h2{font-size:15px;margin:0 0 6px}
+.sb-box textarea{width:100%;height:150px;border:1px solid var(--line);border-radius:8px;padding:8px;font:12px/1.4 ui-monospace,Menlo,monospace;resize:vertical}
+.sb-row{display:flex;gap:8px;justify-content:flex-end;margin-top:10px;flex-wrap:wrap}
+.sb-warn{background:#fff7e6;border:1px solid #f3d9a4;color:#7a5200;border-radius:8px;padding:8px 10px;font-size:12px;margin-bottom:10px;display:none}
+.wrap{overflow:auto;padding:0}
+table{border-collapse:collapse;width:100%;min-width:480px}
+th,td{border-bottom:1px solid var(--line);padding:0;text-align:left}
+th{font-size:12px;color:var(--muted);font-weight:600;padding:9px 10px;background:#fafbfc;position:sticky;top:0}
+th.n,td.n{text-align:right}
+td input{width:100%;border:0;background:transparent;padding:9px 10px;outline:none;min-width:70px}
+td.n input{text-align:right}
+td input:focus{background:var(--brand-soft)}
+tfoot td{font-weight:700;padding:9px 10px;background:#fafbfc;border-bottom:0}
+td.del{width:32px;text-align:center}
+tr .x{visibility:hidden}tr:hover .x{visibility:visible}
+.acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}</style>
+</head>
+<body>
+<div class="tb"><h1 id="t"></h1></div><div class="main"><div class="card wrap"><table><thead id="th"></thead><tbody id="tb"></tbody><tfoot id="tf"></tfoot></table></div><div class="acts"><button class="btn pri" id="ar">+ Add row</button></div><div class="note">Saved in this browser only. Use the menu to copy it as CSV for Google Sheets.</div></div>
+<script>
+/* ===== DATA: starting content (edit this) ===== */
+var TOOL_ID = "tool-simple-table";
+var DATA = {
+  "title": "Monthly Budget",
+  "columns": [
+    {
+      "name": "Item"
+    },
+    {
+      "name": "Category"
+    },
+    {
+      "name": "Planned",
+      "type": "money"
+    },
+    {
+      "name": "Spent",
+      "type": "money"
+    }
+  ],
+  "rows": [
+    [
+      "Rent",
+      "Home",
+      1200,
+      1200
+    ],
+    [
+      "Groceries",
+      "Food",
+      400,
+      362.5
+    ],
+    [
+      "Internet",
+      "Home",
+      60,
+      60
+    ],
+    [
+      "Gym",
+      "Health",
+      45,
+      45
+    ],
+    [
+      "Eating out",
+      "Food",
+      150,
+      188
+    ]
+  ]
+};
+/* ===== end of DATA ===== */
+
+var SB={key:'sbtool:'+TOOL_ID,mem:null,ok:true};
+try{localStorage.setItem('sbtool:test','1');localStorage.removeItem('sbtool:test')}catch(e){SB.ok=false}
+SB.load=function(def){try{var s=SB.ok?localStorage.getItem(SB.key):SB.mem;if(s)return JSON.parse(s)}catch(e){}return JSON.parse(JSON.stringify(def))};
+SB.save=function(st){var s=JSON.stringify(st);if(SB.ok){try{localStorage.setItem(SB.key,s)}catch(e){}}else SB.mem=s};
+SB.esc=function(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+SB.id=function(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6)};
+SB.menu=function(opts){
+  var tb=document.querySelector('.tb');var m=document.createElement('div');m.className='sb-menu';
+  m.innerHTML='<button class="btn icon" aria-label="More" title="Backup and reset">&#8943;</button><div class="sb-pop"><button data-a="backup">Back up my data</button><button data-a="restore">Restore from backup</button>'+(opts&&opts.extra||'')+'<button data-a="reset">Start over</button></div>';
+  tb.appendChild(m);var pop=m.querySelector('.sb-pop');
+  m.firstChild.onclick=function(e){e.stopPropagation();pop.classList.toggle('open')};
+  document.addEventListener('click',function(){pop.classList.remove('open')});
+  var md=document.createElement('div');md.className='sb-modal';md.innerHTML='<div class="sb-box"><h2></h2><p class="muted" style="margin:0 0 8px;font-size:13px"></p><textarea spellcheck="false"></textarea><div class="sb-row"></div></div>';document.body.appendChild(md);
+  md.onclick=function(e){if(e.target===md)md.classList.remove('open')};
+  function show(t,p,val,btns){md.querySelector('h2').textContent=t;md.querySelector('p').textContent=p;var ta=md.querySelector('textarea');ta.value=val;var r=md.querySelector('.sb-row');r.innerHTML='';btns.forEach(function(b){var x=document.createElement('button');x.className='btn'+(b.pri?' pri':'');x.textContent=b.t;x.onclick=function(){b.f(ta,x)};r.appendChild(x)});md.classList.add('open');if(!val)ta.focus();else ta.select()}
+  function close(){md.classList.remove('open')}
+  pop.onclick=function(e){var a=e.target.getAttribute('data-a');if(!a)return;pop.classList.remove('open');
+    if(a==='backup'){var txt=JSON.stringify({tool:TOOL_ID,saved:new Date().toISOString(),data:opts.get()});
+      show('Back up my data','Your data is saved in this browser only. Copy this text and keep it somewhere safe (a note or a document). Paste it into Restore to get your data back on any device.',txt,[
+        {t:'Download file',f:function(){try{var b=new Blob([txt],{type:'application/json'});var u=URL.createObjectURL(b);var l=document.createElement('a');l.href=u;l.download=TOOL_ID+'-backup.json';document.body.appendChild(l);l.click();l.remove()}catch(e){}}},
+        {t:'Copy',pri:1,f:function(ta,x){ta.select();try{navigator.clipboard.writeText(txt)}catch(e){}try{document.execCommand('copy')}catch(e){}x.textContent='Copied'}},
+        {t:'Close',f:close}])}
+    if(a==='restore'){show('Restore from backup','Paste the backup text here. This replaces what is in this tool now.','',[
+        {t:'Cancel',f:close},
+        {t:'Restore',pri:1,f:function(ta){try{var o=JSON.parse(ta.value);if(o&&o.data){opts.set(o.data);close()}else throw 0}catch(e){ta.style.borderColor='#d14343'}}}])}
+    if(a==='reset'){show('Start over?','This clears everything you added in this browser and brings back the starting content. Back up first if you want to keep it.','',[
+        {t:'Cancel',f:close},{t:'Start over',pri:1,f:function(){opts.reset();close()}}]);md.querySelector('textarea').style.display='none'}
+    else md.querySelector('textarea').style.display='';
+    if(opts.onAction)opts.onAction(a,show,close);
+  };
+  if(!SB.ok){var w=document.createElement('div');w.className='sb-warn';w.style.display='block';w.textContent='This browser blocks saving here, so changes last until you close the page. Use Back up my data to keep them.';var mn=document.querySelector('.main');mn.insertBefore(w,mn.firstChild)}
+};
+SB.monday=function(d){d=new Date(d.getFullYear(),d.getMonth(),d.getDate());var k=(d.getDay()+6)%7;d.setDate(d.getDate()-k);return d};
+SB.iso=function(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+SB.addDays=function(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x};
+SB.DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+SB.fmt=function(d,o){return d.toLocaleDateString('en-US',o||{month:'short',day:'numeric'})};
+
+var C=DATA.columns;function fresh(){return{rows:DATA.rows.map(function(r){return r.slice()})}}
+var st=SB.load(fresh());function isN(c){return c.type==='number'||c.type==='money'}
+function fm(v,c){if(v===''||v==null||isNaN(v))return'';return c.type==='money'?'$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):Number(v).toLocaleString('en-US')}
+function totals(){var f='<tr>';C.forEach(function(c,i){if(i===0){f+='<td>Total</td>';return}if(!isN(c)){f+='<td></td>';return}var s=0;st.rows.forEach(function(r){var v=parseFloat(r[i]);if(!isNaN(v))s+=v});f+='<td class="n">'+fm(s,c)+'</td>'});document.getElementById('tf').innerHTML=f+'<td></td></tr>'}
+function render(){document.getElementById('t').textContent=DATA.title;var h='<tr>';C.forEach(function(c){h+='<th class="'+(isN(c)?'n':'')+'">'+SB.esc(c.name)+'</th>'});document.getElementById('th').innerHTML=h+'<th></th></tr>';
+var b='';st.rows.forEach(function(r,ri){b+='<tr>';C.forEach(function(c,ci){var v=r[ci]==null?'':r[ci];b+='<td class="'+(isN(c)?'n':'')+'"><input data-r="'+ri+'" data-c="'+ci+'" value="'+SB.esc(isN(c)?fm(v,c):v)+'" aria-label="'+SB.esc(c.name)+'"'+(isN(c)?' inputmode="decimal"':'')+'></td>'});b+='<td class="del"><button class="x" data-del="'+ri+'" aria-label="Delete row">&times;</button></td></tr>'});document.getElementById('tb').innerHTML=b;totals()}
+var tb=document.getElementById('tb');
+tb.addEventListener('focusin',function(e){var i=e.target;if(!i.dataset.c)return;var c=C[+i.dataset.c];if(isN(c)){var v=st.rows[+i.dataset.r][+i.dataset.c];i.value=v===''||v==null?'':v;i.select()}});
+tb.addEventListener('input',function(e){var i=e.target;if(!i.dataset.c)return;var c=C[+i.dataset.c];var v=i.value;if(isN(c)){v=v.replace(/[^0-9.\-]/g,'');v=v===''?'':parseFloat(v)}st.rows[+i.dataset.r][+i.dataset.c]=v;SB.save(st);totals()});
+tb.addEventListener('focusout',function(e){var i=e.target;if(!i.dataset.c)return;var c=C[+i.dataset.c];if(isN(c))i.value=fm(st.rows[+i.dataset.r][+i.dataset.c],c)});
+tb.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.dataset.r){e.preventDefault();var r=+e.target.dataset.r+1,c=e.target.dataset.c;var n=tb.querySelector('input[data-r="'+r+'"][data-c="'+c+'"]');if(n)n.focus();else{st.rows.push(C.map(function(){return''}));SB.save(st);render();tb.querySelector('input[data-r="'+r+'"][data-c="'+c+'"]').focus()}}});
+tb.addEventListener('click',function(e){var d=e.target.closest('[data-del]');if(!d)return;st.rows.splice(+d.dataset.del,1);SB.save(st);render()});
+document.getElementById('ar').onclick=function(){st.rows.push(C.map(function(){return''}));SB.save(st);render();tb.querySelector('input[data-r="'+(st.rows.length-1)+'"][data-c="0"]').focus()};
+function csv(){function q(v){v=v==null?'':String(v);return/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}return[C.map(function(c){return q(c.name)}).join(',')].concat(st.rows.map(function(r){return C.map(function(c,i){return q(r[i])}).join(',')})).join('\n')}
+SB.menu({get:function(){return st},set:function(d){st=d;SB.save(st);render()},reset:function(){st=fresh();SB.save(st);render()},extra:'<button data-a="csv">Copy as CSV</button>',onAction:function(a,show,close){if(a!=='csv')return;show('Copy as CSV','Copy this and paste it into Google Sheets or Excel.',csv(),[{t:'Copy',pri:1,f:function(ta,x){ta.select();try{navigator.clipboard.writeText(ta.value)}catch(e){}try{document.execCommand('copy')}catch(e){}x.textContent='Copied'}},{t:'Close',f:close}])}});render();
+</script>
+</body>
+</html>
