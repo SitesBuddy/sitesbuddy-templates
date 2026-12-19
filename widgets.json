@@ -1,250 +1,854 @@
 [
   {
-    "id": "button-dark-gradient",
-    "name": "Dark Gradient Button",
+    "id": "button-get-started",
+    "name": "Get Started Button",
     "widget_type": "responsive-button",
     "category": "Buttons",
-    "description": "Bold call-to-action for dark sections",
-    "version": "1.0.0",
+    "description": "Bright call-to-action button that fills the embed box",
+    "version": "2.0.0",
+    "tags": [
+      "button",
+      "cta",
+      "link"
+    ],
+    "source": "sitesbuddy-pro/responsivebutton#getstarted",
+    "thumbnail": "widgets/button-get-started/thumbnail.webp",
+    "html": "widgets/button-get-started/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "button-shop-now",
+    "name": "Shop Now Button",
+    "widget_type": "responsive-button",
+    "category": "Buttons",
+    "description": "Coral button for shop and product links",
+    "version": "2.0.0",
+    "tags": [
+      "button",
+      "shop",
+      "cta"
+    ],
+    "source": "sitesbuddy-pro/responsivebutton#shopnow",
+    "thumbnail": "widgets/button-shop-now/thumbnail.webp",
+    "html": "widgets/button-shop-now/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "button-learn-more",
+    "name": "Learn More Button",
+    "widget_type": "responsive-button",
+    "category": "Buttons",
+    "description": "Blue button that links to any page",
+    "version": "2.0.0",
+    "tags": [
+      "button",
+      "link",
+      "info"
+    ],
+    "source": "sitesbuddy-pro/responsivebutton#learnmore",
+    "thumbnail": "widgets/button-learn-more/thumbnail.webp",
+    "html": "widgets/button-learn-more/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "button-aurora",
+    "name": "Aurora Gradient Button",
+    "widget_type": "responsive-button",
+    "category": "Buttons",
+    "description": "Animated dark gradient button with a soft glow",
+    "version": "2.0.0",
+    "tags": [
+      "button",
+      "gradient",
+      "animated",
+      "dark"
+    ],
+    "source": "sitesbuddy-pro/responsivebutton-advanced#aurora",
+    "thumbnail": "widgets/button-aurora/thumbnail.webp",
+    "html": "widgets/button-aurora/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "button-prismatic",
+    "name": "Prismatic Outline Button",
+    "widget_type": "responsive-button",
+    "category": "Buttons",
+    "description": "White pill with a rainbow outline",
+    "version": "2.0.0",
+    "tags": [
+      "button",
+      "outline",
+      "rainbow"
+    ],
+    "source": "sitesbuddy-pro/responsivebutton-advanced#prismatic",
+    "thumbnail": "widgets/button-prismatic/thumbnail.webp",
+    "html": "widgets/button-prismatic/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "button-hot-deal",
+    "name": "Hot Deal Button",
+    "widget_type": "responsive-button",
+    "category": "Buttons",
+    "description": "Orange-to-pink sale button",
+    "version": "2.0.0",
+    "tags": [
+      "button",
+      "sale",
+      "gradient"
+    ],
+    "source": "sitesbuddy-pro/responsivebutton-advanced#hotdeal",
+    "thumbnail": "widgets/button-hot-deal/thumbnail.webp",
+    "html": "widgets/button-hot-deal/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "button-ghost",
+    "name": "Ghost Button",
+    "widget_type": "responsive-button",
+    "category": "Buttons",
+    "description": "Clean outline button for calm designs",
+    "version": "2.0.0",
+    "tags": [
+      "button",
+      "outline",
+      "minimal"
+    ],
+    "source": "sitesbuddy-pro/responsivebutton-advanced#ghost",
+    "thumbnail": "widgets/button-ghost/thumbnail.webp",
+    "html": "widgets/button-ghost/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "button-premium",
+    "name": "Premium Button",
+    "widget_type": "responsive-button",
+    "category": "Buttons",
+    "description": "Navy button with gold text",
+    "version": "2.0.0",
     "tags": [
       "button",
       "dark",
-      "gradient",
-      "cta"
+      "premium"
     ],
-    "thumbnail": "widgets/button-dark-gradient/thumbnail.png",
-    "html": "widgets/button-dark-gradient/base.html",
-    "thumbnail_bg": "#111827"
+    "source": "sitesbuddy-pro/responsivebutton-advanced#premium",
+    "thumbnail": "widgets/button-premium/thumbnail.webp",
+    "html": "widgets/button-premium/base.html",
+    "thumbnail_bg": "#f3f4f6"
   },
   {
-    "id": "button-minimal-outline",
-    "name": "Minimal Outline Button",
+    "id": "button-sundaze",
+    "name": "Sundaze Button",
     "widget_type": "responsive-button",
     "category": "Buttons",
-    "description": "Clean outlined CTA for light layouts",
-    "version": "1.0.0",
+    "description": "Warm sunset gradient button",
+    "version": "2.0.0",
     "tags": [
       "button",
-      "minimal",
-      "outline",
-      "cta"
+      "gradient",
+      "warm"
     ],
-    "thumbnail": "widgets/button-minimal-outline/thumbnail.png",
-    "html": "widgets/button-minimal-outline/base.html"
+    "source": "sitesbuddy-pro/responsivebutton-advanced#sundaze",
+    "thumbnail": "widgets/button-sundaze/thumbnail.webp",
+    "html": "widgets/button-sundaze/base.html",
+    "thumbnail_bg": "#f3f4f6"
   },
   {
-    "id": "action-bar",
-    "name": "Call and Book Bar",
-    "widget_type": "action-bar",
+    "id": "whatsapp-support",
+    "name": "WhatsApp Help Button",
+    "widget_type": "whatsapp-button",
     "category": "Buttons",
-    "description": "Two big buttons for calling and booking, easy to tap on a phone",
-    "version": "1.0.1",
+    "description": "Opens a WhatsApp chat with your number",
+    "version": "2.0.0",
     "tags": [
-      "call",
-      "book",
-      "booking",
-      "phone",
-      "buttons",
-      "cta"
+      "whatsapp",
+      "chat",
+      "contact",
+      "support"
     ],
-    "thumbnail": "widgets/action-bar/thumbnail.webp",
-    "html": "widgets/action-bar/base.html"
+    "source": "sitesbuddy-pro/whatsappbutton#support",
+    "thumbnail": "widgets/whatsapp-support/thumbnail.webp",
+    "html": "widgets/whatsapp-support/base.html",
+    "thumbnail_bg": "#f3f4f6"
   },
   {
-    "id": "countdown-card",
-    "name": "Countdown Card",
-    "widget_type": "countdown-timer",
-    "category": "Sales",
-    "description": "Card-style timer with clear segments",
-    "version": "1.0.0",
+    "id": "whatsapp-booking",
+    "name": "WhatsApp Booking Button",
+    "widget_type": "whatsapp-button",
+    "category": "Buttons",
+    "description": "Book Now button that starts a WhatsApp chat",
+    "version": "2.0.0",
+    "tags": [
+      "whatsapp",
+      "booking",
+      "appointment"
+    ],
+    "source": "sitesbuddy-pro/whatsappbutton#booking",
+    "thumbnail": "widgets/whatsapp-booking/thumbnail.webp",
+    "html": "widgets/whatsapp-booking/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "whatsapp-order",
+    "name": "WhatsApp Order Button",
+    "widget_type": "whatsapp-button",
+    "category": "Buttons",
+    "description": "Order Now button that starts a WhatsApp chat",
+    "version": "2.0.0",
+    "tags": [
+      "whatsapp",
+      "order",
+      "shop"
+    ],
+    "source": "sitesbuddy-pro/whatsappbutton#order",
+    "thumbnail": "widgets/whatsapp-order/thumbnail.webp",
+    "html": "widgets/whatsapp-order/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "whatsapp-quote",
+    "name": "WhatsApp Quote Button",
+    "widget_type": "whatsapp-button",
+    "category": "Buttons",
+    "description": "Get Free Quote button for service businesses",
+    "version": "2.0.0",
+    "tags": [
+      "whatsapp",
+      "quote",
+      "services"
+    ],
+    "source": "sitesbuddy-pro/whatsappbutton#quote",
+    "thumbnail": "widgets/whatsapp-quote/thumbnail.webp",
+    "html": "widgets/whatsapp-quote/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "share-buttons",
+    "name": "Share Buttons",
+    "widget_type": "share-buttons",
+    "category": "Buttons",
+    "description": "Copy link, email, Facebook, LinkedIn, X, WhatsApp and Reddit",
+    "version": "2.0.0",
+    "tags": [
+      "share",
+      "social",
+      "buttons"
+    ],
+    "source": "sitesbuddy-pro/sharebuttons",
+    "thumbnail": "widgets/share-buttons/thumbnail.webp",
+    "html": "widgets/share-buttons/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-google-form",
+    "name": "Google Form Popup",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Button that opens your Google Form in a popup",
+    "version": "2.0.0",
+    "tags": [
+      "google",
+      "form",
+      "popup",
+      "button"
+    ],
+    "source": "sitesbuddy-pro/googleformpopup#googleform",
+    "thumbnail": "widgets/popup-google-form/thumbnail.webp",
+    "html": "widgets/popup-google-form/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-google-form-outline",
+    "name": "Google Form Popup (Outline)",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Outline button that opens your Google Form in a popup",
+    "version": "2.0.0",
+    "tags": [
+      "google",
+      "form",
+      "popup",
+      "outline"
+    ],
+    "source": "sitesbuddy-pro/googleformpopup#googleform-outlined",
+    "thumbnail": "widgets/popup-google-form-outline/thumbnail.webp",
+    "html": "widgets/popup-google-form-outline/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-email-us",
+    "name": "Email Us Popup",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Email Us button that opens your contact form in a popup",
+    "version": "2.0.0",
+    "tags": [
+      "contact",
+      "email",
+      "form",
+      "popup"
+    ],
+    "source": "sitesbuddy-pro/googleformpopup#gmail-color",
+    "thumbnail": "widgets/popup-email-us/thumbnail.webp",
+    "html": "widgets/popup-email-us/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-youtube-red",
+    "name": "YouTube Video Popup",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Watch Video button that plays your YouTube video in a popup",
+    "version": "2.0.0",
+    "tags": [
+      "youtube",
+      "video",
+      "popup"
+    ],
+    "source": "sitesbuddy-pro/youtubevideopopup#youtube-red",
+    "thumbnail": "widgets/popup-youtube-red/thumbnail.webp",
+    "html": "widgets/popup-youtube-red/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-youtube-dark",
+    "name": "YouTube Video Popup (Dark)",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Dark Watch Video button with a popup player",
+    "version": "2.0.0",
+    "tags": [
+      "youtube",
+      "video",
+      "popup",
+      "dark"
+    ],
+    "source": "sitesbuddy-pro/youtubevideopopup#youtube-dark",
+    "thumbnail": "widgets/popup-youtube-dark/thumbnail.webp",
+    "html": "widgets/popup-youtube-dark/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-youtube-light",
+    "name": "YouTube Video Popup (Light)",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Light outline Watch Video button with a popup player",
+    "version": "2.0.0",
+    "tags": [
+      "youtube",
+      "video",
+      "popup",
+      "light"
+    ],
+    "source": "sitesbuddy-pro/youtubevideopopup#youtube-light-outlined",
+    "thumbnail": "widgets/popup-youtube-light/thumbnail.webp",
+    "html": "widgets/popup-youtube-light/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-spotify-green",
+    "name": "Spotify Playlist Popup",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Listen Now button that opens your Spotify playlist",
+    "version": "2.0.0",
+    "tags": [
+      "spotify",
+      "music",
+      "playlist",
+      "popup"
+    ],
+    "source": "sitesbuddy-pro/spotifyplaylistpopup#spotify-green",
+    "thumbnail": "widgets/popup-spotify-green/thumbnail.webp",
+    "html": "widgets/popup-spotify-green/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-spotify-dark",
+    "name": "Spotify Playlist Popup (Dark)",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Dark Play on Spotify button with a popup player",
+    "version": "2.0.0",
+    "tags": [
+      "spotify",
+      "music",
+      "popup",
+      "dark"
+    ],
+    "source": "sitesbuddy-pro/spotifyplaylistpopup#spotify-dark",
+    "thumbnail": "widgets/popup-spotify-dark/thumbnail.webp",
+    "html": "widgets/popup-spotify-dark/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-spotify-light",
+    "name": "Spotify Playlist Popup (Light)",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Light Listen on Spotify button with a popup player",
+    "version": "2.0.0",
+    "tags": [
+      "spotify",
+      "music",
+      "popup",
+      "light"
+    ],
+    "source": "sitesbuddy-pro/spotifyplaylistpopup#spotify-light-outlined",
+    "thumbnail": "widgets/popup-spotify-light/thumbnail.webp",
+    "html": "widgets/popup-spotify-light/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-embed-solid",
+    "name": "Embed Popup",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Opens any embed code (Calendly, Mailchimp, maps) in a popup",
+    "version": "2.0.0",
+    "tags": [
+      "embed",
+      "popup",
+      "calendly",
+      "booking"
+    ],
+    "source": "sitesbuddy-pro/htmlembedpopup#solid",
+    "thumbnail": "widgets/popup-embed-solid/thumbnail.webp",
+    "html": "widgets/popup-embed-solid/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-embed-pill",
+    "name": "Embed Popup (Pill)",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Purple pill button that opens any embed code in a popup",
+    "version": "2.0.0",
+    "tags": [
+      "embed",
+      "popup",
+      "pill"
+    ],
+    "source": "sitesbuddy-pro/htmlembedpopup#pill",
+    "thumbnail": "widgets/popup-embed-pill/thumbnail.webp",
+    "html": "widgets/popup-embed-pill/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "popup-embed-blue",
+    "name": "Embed Popup (Blue)",
+    "widget_type": "popup",
+    "category": "Popups",
+    "description": "Blue button that opens any embed code in a popup",
+    "version": "2.0.0",
+    "tags": [
+      "embed",
+      "popup",
+      "blue"
+    ],
+    "source": "sitesbuddy-pro/htmlembedpopup#soft-blue",
+    "thumbnail": "widgets/popup-embed-blue/thumbnail.webp",
+    "html": "widgets/popup-embed-blue/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "marquee-announcement",
+    "name": "Announcement Marquee",
+    "widget_type": "marquee",
+    "category": "Text and motion",
+    "description": "Scrolling news bar for important updates",
+    "version": "2.0.0",
+    "tags": [
+      "marquee",
+      "scrolling",
+      "announcement",
+      "banner"
+    ],
+    "source": "sitesbuddy-pro/floatingbar#announcement",
+    "thumbnail": "widgets/marquee-announcement/thumbnail.webp",
+    "html": "widgets/marquee-announcement/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "marquee-sale",
+    "name": "Sale Marquee",
+    "widget_type": "marquee",
+    "category": "Text and motion",
+    "description": "Scrolling bar for sales and limited offers",
+    "version": "2.0.0",
+    "tags": [
+      "marquee",
+      "sale",
+      "promo",
+      "banner"
+    ],
+    "source": "sitesbuddy-pro/floatingbar#promotion",
+    "thumbnail": "widgets/marquee-sale/thumbnail.webp",
+    "html": "widgets/marquee-sale/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "marquee-business",
+    "name": "Business Marquee",
+    "widget_type": "marquee",
+    "category": "Text and motion",
+    "description": "Navy scrolling bar for business news",
+    "version": "2.0.0",
+    "tags": [
+      "marquee",
+      "business",
+      "banner"
+    ],
+    "source": "sitesbuddy-pro/floatingbar#professional",
+    "thumbnail": "widgets/marquee-business/thumbnail.webp",
+    "html": "widgets/marquee-business/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "marquee-summer",
+    "name": "Summer Marquee",
+    "widget_type": "marquee",
+    "category": "Text and motion",
+    "description": "Bright scrolling bar for seasonal news",
+    "version": "2.0.0",
+    "tags": [
+      "marquee",
+      "summer",
+      "seasonal"
+    ],
+    "source": "sitesbuddy-pro/floatingbar#summer",
+    "thumbnail": "widgets/marquee-summer/thumbnail.webp",
+    "html": "widgets/marquee-summer/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "spinning-text-classic",
+    "name": "Spinning Text Badge",
+    "widget_type": "spinning-text",
+    "category": "Text and motion",
+    "description": "Rotating circle of text, black and white",
+    "version": "2.0.0",
+    "tags": [
+      "spinning",
+      "rotating",
+      "badge",
+      "text"
+    ],
+    "source": "sitesbuddy-pro/rotatingtext#classic",
+    "thumbnail": "widgets/spinning-text-classic/thumbnail.webp",
+    "html": "widgets/spinning-text-classic/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "spinning-text-gold",
+    "name": "Spinning Text Badge (Gold)",
+    "widget_type": "spinning-text",
+    "category": "Text and motion",
+    "description": "Black and gold rotating badge with a star",
+    "version": "2.0.0",
+    "tags": [
+      "spinning",
+      "badge",
+      "gold",
+      "luxury"
+    ],
+    "source": "sitesbuddy-pro/rotatingtext#midnight-gold",
+    "thumbnail": "widgets/spinning-text-gold/thumbnail.webp",
+    "html": "widgets/spinning-text-gold/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "spinning-text-green",
+    "name": "Spinning Text Badge (Green)",
+    "widget_type": "spinning-text",
+    "category": "Text and motion",
+    "description": "Green rotating badge with a leaf",
+    "version": "2.0.0",
+    "tags": [
+      "spinning",
+      "badge",
+      "green",
+      "organic"
+    ],
+    "source": "sitesbuddy-pro/rotatingtext#forest-fresh",
+    "thumbnail": "widgets/spinning-text-green/thumbnail.webp",
+    "html": "widgets/spinning-text-green/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "spinning-text-orange",
+    "name": "Spinning Text Badge (Orange)",
+    "widget_type": "spinning-text",
+    "category": "Text and motion",
+    "description": "Orange rotating badge for offers",
+    "version": "2.0.0",
+    "tags": [
+      "spinning",
+      "badge",
+      "offer"
+    ],
+    "source": "sitesbuddy-pro/rotatingtext#sunset-glow",
+    "thumbnail": "widgets/spinning-text-orange/thumbnail.webp",
+    "html": "widgets/spinning-text-orange/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "flip-card",
+    "name": "Flip Card",
+    "widget_type": "flip-card",
+    "category": "Text and motion",
+    "description": "Card that flips on hover to show a second side",
+    "version": "2.0.0",
+    "tags": [
+      "flip",
+      "card",
+      "hover"
+    ],
+    "source": "sitesbuddy-pro/flipcard",
+    "thumbnail": "widgets/flip-card/thumbnail.webp",
+    "html": "widgets/flip-card/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "countdown-launch",
+    "name": "Launch Countdown",
+    "widget_type": "countdown",
+    "category": "Sales and info",
+    "description": "Days, hours, minutes and seconds to your launch",
+    "version": "2.0.0",
     "tags": [
       "countdown",
       "timer",
       "launch"
     ],
-    "thumbnail": "widgets/countdown-card/thumbnail.png",
-    "html": "widgets/countdown-card/base.html"
+    "source": "sitesbuddy-pro/countdown#product-launch",
+    "thumbnail": "widgets/countdown-launch/thumbnail.webp",
+    "html": "widgets/countdown-launch/base.html",
+    "thumbnail_bg": "#f3f4f6"
   },
   {
-    "id": "pricing-table",
-    "name": "Pricing Table",
-    "widget_type": "pricing-table",
-    "category": "Sales",
-    "description": "Three plans side by side with one highlighted",
-    "version": "1.0.1",
+    "id": "countdown-sale",
+    "name": "Sale Countdown",
+    "widget_type": "countdown",
+    "category": "Sales and info",
+    "description": "Black and gold countdown for sales",
+    "version": "2.0.0",
     "tags": [
-      "pricing",
-      "plans",
-      "prices",
-      "packages"
+      "countdown",
+      "timer",
+      "sale"
     ],
-    "thumbnail": "widgets/pricing-table/thumbnail.webp",
-    "html": "widgets/pricing-table/base.html"
+    "source": "sitesbuddy-pro/countdown#black-friday",
+    "thumbnail": "widgets/countdown-sale/thumbnail.webp",
+    "html": "widgets/countdown-sale/base.html",
+    "thumbnail_bg": "#f3f4f6"
   },
   {
-    "id": "testimonials",
-    "name": "Testimonials",
-    "widget_type": "testimonials",
-    "category": "Sales",
-    "description": "Three customer quotes with star ratings",
-    "version": "1.0.1",
+    "id": "countdown-wedding",
+    "name": "Wedding Countdown",
+    "widget_type": "countdown",
+    "category": "Sales and info",
+    "description": "Soft pink script countdown for weddings and parties",
+    "version": "2.0.0",
     "tags": [
-      "testimonials",
-      "reviews",
-      "quotes",
-      "social proof"
+      "countdown",
+      "wedding",
+      "event"
     ],
-    "thumbnail": "widgets/testimonials/thumbnail.webp",
-    "html": "widgets/testimonials/base.html"
+    "source": "sitesbuddy-pro/countdown#wedding",
+    "thumbnail": "widgets/countdown-wedding/thumbnail.webp",
+    "html": "widgets/countdown-wedding/base.html",
+    "thumbnail_bg": "#f3f4f6"
   },
   {
-    "id": "stats-counter",
-    "name": "Stats Counter",
-    "widget_type": "stats-counter",
-    "category": "Sales",
-    "description": "Big numbers that count up when they scroll into view",
-    "version": "1.0.0",
+    "id": "countdown-event",
+    "name": "Event Countdown",
+    "widget_type": "countdown",
+    "category": "Sales and info",
+    "description": "Purple countdown for events and webinars",
+    "version": "2.0.0",
     "tags": [
-      "stats",
-      "numbers",
-      "counter",
-      "results",
-      "trust"
+      "countdown",
+      "event",
+      "conference"
     ],
-    "thumbnail": "widgets/stats-counter/thumbnail.webp",
-    "html": "widgets/stats-counter/base.html"
+    "source": "sitesbuddy-pro/countdown#conference",
+    "thumbnail": "widgets/countdown-event/thumbnail.webp",
+    "html": "widgets/countdown-event/base.html",
+    "thumbnail_bg": "#f3f4f6"
   },
   {
-    "id": "marquee-colorful",
-    "name": "Colorful Marquee",
-    "widget_type": "marquee-bar",
-    "category": "Info",
-    "description": "Animated promo strip with gradient color",
-    "version": "1.0.0",
+    "id": "search-box",
+    "name": "Site Search Box",
+    "widget_type": "search-box",
+    "category": "Sales and info",
+    "description": "Search box that searches your Google Site",
+    "version": "2.0.0",
     "tags": [
-      "marquee",
-      "announcement",
-      "promo"
+      "search",
+      "site",
+      "box"
     ],
-    "thumbnail": "widgets/marquee-colorful/thumbnail.png",
-    "html": "widgets/marquee-colorful/base.html",
-    "thumbnail_bg": "#0f172a",
-    "thumbnail_delay": 2000
+    "source": "sitesbuddy-pro/searchbox#google",
+    "thumbnail": "widgets/search-box/thumbnail.webp",
+    "html": "widgets/search-box/base.html",
+    "thumbnail_bg": "#f3f4f6"
   },
   {
-    "id": "faq-accordion",
-    "name": "FAQ Accordion",
-    "widget_type": "faq",
-    "category": "Info",
-    "description": "Questions that open and close with a tap",
-    "version": "1.0.1",
+    "id": "search-box-blue",
+    "name": "Site Search Box (Blue)",
+    "widget_type": "search-box",
+    "category": "Sales and info",
+    "description": "Blue search box that searches your Google Site",
+    "version": "2.0.0",
     "tags": [
-      "faq",
-      "questions",
-      "accordion",
-      "help"
+      "search",
+      "site",
+      "blue"
     ],
-    "thumbnail": "widgets/faq-accordion/thumbnail.webp",
-    "html": "widgets/faq-accordion/base.html"
+    "source": "sitesbuddy-pro/searchbox#modern",
+    "thumbnail": "widgets/search-box-blue/thumbnail.webp",
+    "html": "widgets/search-box-blue/base.html",
+    "thumbnail_bg": "#f3f4f6"
   },
   {
-    "id": "opening-hours",
-    "name": "Opening Hours",
-    "widget_type": "opening-hours",
-    "category": "Info",
-    "description": "Weekly hours that highlight today",
-    "version": "1.0.0",
+    "id": "search-box-dark",
+    "name": "Site Search Box (Dark)",
+    "widget_type": "search-box",
+    "category": "Sales and info",
+    "description": "Dark search box that searches your Google Site",
+    "version": "2.0.0",
     "tags": [
-      "hours",
-      "opening times",
-      "schedule",
-      "open"
+      "search",
+      "site",
+      "dark"
     ],
-    "thumbnail": "widgets/opening-hours/thumbnail.webp",
-    "html": "widgets/opening-hours/base.html"
+    "source": "sitesbuddy-pro/searchbox#dark",
+    "thumbnail": "widgets/search-box-dark/thumbnail.webp",
+    "html": "widgets/search-box-dark/base.html",
+    "thumbnail_bg": "#f3f4f6"
   },
   {
-    "id": "contact-card",
-    "name": "Contact Card",
-    "widget_type": "contact-card",
-    "category": "Info",
-    "description": "Address, phone, email and a directions button",
-    "version": "1.0.1",
+    "id": "search-box-gold",
+    "name": "Site Search Box (Gold)",
+    "widget_type": "search-box",
+    "category": "Sales and info",
+    "description": "Gold outline search box that searches your Google Site",
+    "version": "2.0.0",
     "tags": [
+      "search",
+      "site",
+      "gold"
+    ],
+    "source": "sitesbuddy-pro/searchbox#elegant",
+    "thumbnail": "widgets/search-box-gold/thumbnail.webp",
+    "html": "widgets/search-box-gold/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "custom-google-form",
+    "name": "Custom Google Form",
+    "widget_type": "google-form",
+    "category": "Sales and info",
+    "description": "Your Google Form with your own design, answers still go to Google Forms",
+    "version": "2.0.0",
+    "tags": [
+      "google",
+      "form",
       "contact",
-      "address",
-      "map",
-      "phone",
-      "directions"
+      "styled"
     ],
-    "thumbnail": "widgets/contact-card/thumbnail.webp",
-    "html": "widgets/contact-card/base.html"
+    "source": "sitesbuddy-pro/formstyler",
+    "thumbnail": "widgets/custom-google-form/thumbnail.webp",
+    "html": "widgets/custom-google-form/base.html",
+    "thumbnail_bg": "#f3f4f6"
   },
   {
-    "id": "team-cards",
-    "name": "Team Cards",
-    "widget_type": "team-cards",
-    "category": "Info",
-    "description": "Team members with role and a short line",
-    "version": "1.0.1",
-    "tags": [
-      "team",
-      "staff",
-      "people",
-      "about"
-    ],
-    "thumbnail": "widgets/team-cards/thumbnail.webp",
-    "html": "widgets/team-cards/base.html"
-  },
-  {
-    "id": "spinning-text-bw",
-    "name": "Spinning Text — Black & White",
-    "widget_type": "spinning-text",
+    "id": "slider",
+    "name": "Slider",
+    "widget_type": "slider",
     "category": "Media",
-    "description": "Circular rotating text with a minimal outlined style",
-    "version": "1.0.1",
+    "description": "Slides with title, text and button",
+    "version": "2.0.0",
     "tags": [
-      "spinning",
-      "rotating",
-      "text",
-      "circle",
-      "minimal"
-    ],
-    "thumbnail": "widgets/spinning-text-bw/thumbnail.png",
-    "html": "widgets/spinning-text-bw/base.html"
-  },
-  {
-    "id": "image-gallery",
-    "name": "Image Gallery",
-    "widget_type": "image-gallery",
-    "category": "Media",
-    "description": "Photo grid that opens images full screen",
-    "version": "1.0.0",
-    "tags": [
-      "gallery",
-      "photos",
-      "images",
-      "lightbox",
-      "portfolio"
-    ],
-    "thumbnail": "widgets/image-gallery/thumbnail.webp",
-    "html": "widgets/image-gallery/base.html"
-  },
-  {
-    "id": "before-after-slider",
-    "name": "Before and After Slider",
-    "widget_type": "before-after",
-    "category": "Media",
-    "description": "Drag to compare two photos",
-    "version": "1.0.0",
-    "tags": [
-      "before after",
-      "compare",
       "slider",
-      "renovation",
-      "results"
+      "carousel",
+      "slides"
     ],
-    "thumbnail": "widgets/before-after-slider/thumbnail.webp",
-    "html": "widgets/before-after-slider/base.html"
+    "source": "sitesbuddy-pro/carousel",
+    "thumbnail": "widgets/slider/thumbnail.webp",
+    "html": "widgets/slider/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "logo-carousel",
+    "name": "Logo Carousel",
+    "widget_type": "logo-carousel",
+    "category": "Media",
+    "description": "Endless scrolling row of client or partner logos",
+    "version": "2.0.0",
+    "tags": [
+      "logos",
+      "carousel",
+      "partners",
+      "clients"
+    ],
+    "source": "sitesbuddy-pro/logocarousel",
+    "thumbnail": "widgets/logo-carousel/thumbnail.webp",
+    "html": "widgets/logo-carousel/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "pip-video",
+    "name": "PiP Video",
+    "widget_type": "video",
+    "category": "Media",
+    "description": "Play button for your own hosted video (MP4), with picture-in-picture",
+    "version": "2.0.0",
+    "tags": [
+      "video",
+      "mp4",
+      "pip",
+      "play"
+    ],
+    "source": "sitesbuddy-pro/pipvideo",
+    "thumbnail": "widgets/pip-video/thumbnail.webp",
+    "html": "widgets/pip-video/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "youtube-player",
+    "name": "YouTube Player",
+    "widget_type": "video",
+    "category": "Media",
+    "description": "YouTube video with rounded corners and border",
+    "version": "2.0.0",
+    "tags": [
+      "youtube",
+      "video",
+      "player"
+    ],
+    "source": "sitesbuddy-pro/youtubestyle",
+    "thumbnail": "widgets/youtube-player/thumbnail.webp",
+    "html": "widgets/youtube-player/base.html",
+    "thumbnail_bg": "#f3f4f6"
+  },
+  {
+    "id": "soundcloud-player",
+    "name": "SoundCloud Player",
+    "widget_type": "soundcloud",
+    "category": "Media",
+    "description": "SoundCloud player with your own colors",
+    "version": "2.0.0",
+    "tags": [
+      "soundcloud",
+      "music",
+      "audio"
+    ],
+    "source": "sitesbuddy-pro/soundcloud",
+    "thumbnail": "widgets/soundcloud-player/thumbnail.webp",
+    "html": "widgets/soundcloud-player/base.html",
+    "thumbnail_bg": "#f3f4f6"
   }
 ]

@@ -1,0 +1,85 @@
+<!-- YouTube Video Popup Button by SitesBuddy -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<div id="sb_b1pu7ntu_wrap" style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;overflow:hidden;">
+<button id="sb_b1pu7ntu_btn" style="display:inline-flex;align-items:center;justify-content:center;padding:min(12px,2.5vw) min(24px,5.0vw);border-radius:8px;
+background:#282828;/* 👈 BUTTON COLOR */
+color:#ffffff;/* 👈 TEXT COLOR */
+border:none;
+font-family:'Roboto',system-ui,sans-serif;font-size:min(15px,3.1vw);font-weight:500;gap:min(10px,2vw);cursor:pointer;margin:0 7px;flex:1;overflow:hidden;transition:transform .15s ease,background .2s ease,color .2s ease,border-color .2s ease">
+<svg viewBox="0 0 24 24" style="width:22px;height:22px;flex-shrink:0;"><path d="M23.5 6.2c-.3-1-1-1.8-2-2.1C19.6 3.6 12 3.6 12 3.6s-7.6 0-9.5.5c-1 .3-1.8 1-2.1 2.1C0 8.1 0 12 0 12s0 3.9.4 5.8c.3 1 1 1.8 2.1 2.1 1.9.5 9.5.5 9.5.5s7.6 0 9.5-.5c1-.3 1.8-1 2-2.1.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8z" fill="#fff"/><path d="M9.6 15.6V8.4l6.4 3.6-6.4 3.6z" fill="#282828"/></svg><span style="word-break:break-word;text-align:center;">Watch Video<!-- 👈 CHANGE BUTTON TEXT HERE --></span>
+</button>
+</div>
+<script>
+(function(){
+var btn=document.getElementById('sb_b1pu7ntu_btn'),
+    pop=null,
+    embedId='e_'+Math.random().toString(36).substr(2,9),
+    posKey='sbVidPopPos',sigKey='sbVidPopSig',
+    posInterval=null,lastPos=null,
+    W=800,H=500,
+    placement='middle-center',
+    popPad=0,
+    popRad=0,
+    popBrdW=0,
+    popBrdC='#333333',
+    popBg='#000000',
+    /* 👉 Replace the URL below with your YouTube video link */
+    vidUrl='https://www.youtube.com/embed/aqz-KE-bpKQ?enablejsapi=1&autoplay=1&rel=0';
+
+function savPos(){
+  if(pop&&!pop.closed){try{var p=JSON.stringify({left:pop.screenX,top:pop.screenY});
+  if(p!==lastPos){localStorage.setItem(posKey,p);lastPos=p}}catch(e){}}
+}
+function getPos(){try{var s=localStorage.getItem(posKey);return s?JSON.parse(s):null}catch(e){return null}}
+function startTrack(){stopTrack();posInterval=setInterval(savPos,1000)}
+function stopTrack(){if(posInterval){clearInterval(posInterval);posInterval=null;lastPos=null}}
+function isMobile(){return screen.availWidth<=768}
+function effW(){return isMobile()?screen.availWidth:Math.min(W,screen.availWidth)}
+function defH(){return placement.indexOf('fullheight')===0?1400:(isMobile()?screen.availHeight:H)}
+function defTop(){if(isMobile())return 0;var v=placement.split('-')[0];return v==='top'||v==='fullheight'?0:v==='bottom'?(screen.availHeight-H):Math.round((screen.height-H)/2)}
+function defLeft(){if(isMobile())return 0;var h=placement.split('-').pop();return h==='left'?0:h==='right'?(screen.width-W):Math.round((screen.width-W)/2)}
+
+window.addEventListener('storage',function(e){
+  if(e.key===sigKey){var d=JSON.parse(e.newValue||'{}');
+  if(d.action==='open'&&d.id!==embedId&&pop&&!pop.closed){pop.close();pop=null;stopTrack()}}
+});
+
+setInterval(function(){if(pop&&pop.closed){pop=null;stopTrack()}},500);
+
+function openPopup(){
+  if(pop&&!pop.closed){pop.focus();return}
+  localStorage.setItem(sigKey,JSON.stringify({action:'open',id:embedId,t:Date.now()}));
+  var sv=getPos(),l=sv?sv.left:defLeft(),t=sv?sv.top:defTop();
+  var w=effW(),h=defH();
+  pop=window.open('','_blank','width='+w+',height='+h+',top='+t+',left='+l+',toolbar=no,menubar=no');
+  if(pop){pop.document.open();
+  var isGradPopBg=popBg.indexOf('gradient')!==-1;
+  var isGradPopBrd=popBrdC.indexOf('gradient')!==-1;
+  var bdrCSS=popBrdW>0?(isGradPopBrd?'border:'+popBrdW+'px solid transparent;':'border:'+popBrdW+'px solid '+popBrdC+';'):'border:none;';
+  var iframeBgCSS='';
+  pop.document.write('<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Video</title><style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:100%;height:100%;overflow:hidden;background:'+popBg+'}iframe{width:100%;height:100%;'+bdrCSS+iframeBgCSS+'display:block;border-radius:'+popRad+'px;opacity:0;transition:opacity .3s ease}#sb-loader{position:fixed;inset:0;background:'+popBg+';display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;z-index:9;transition:opacity .4s ease}#sb-loader.fade{opacity:0;pointer-events:none}.sb-spinner{width:44px;height:44px;border:3px solid rgba(255,0,0,.15);border-top-color:#FF0000;border-radius:50%;animation:sb-spin .8s linear infinite}@keyframes sb-spin{to{transform:rotate(360deg)}}</style></head><body style="padding:'+popPad+'px"><div id="sb-loader"><div class="sb-spinner"></div></div><iframe id="sb-frame" src="'+vidUrl+'" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></body></html>');
+  pop.document.close();
+  var ldrCheck=setInterval(function(){
+    try{
+      if(!pop||pop.closed){clearInterval(ldrCheck);return}
+      var fr=pop.document.getElementById('sb-frame');
+      var ld=pop.document.getElementById('sb-loader');
+      if(fr){
+        clearInterval(ldrCheck);
+        fr.addEventListener('load',function(){
+          if(ld)ld.classList.add('fade');
+          fr.style.opacity='1';
+          setTimeout(function(){if(ld)ld.style.display='none';},450);
+        });
+      }
+    }catch(e){clearInterval(ldrCheck);}
+  },100);
+  startTrack()}
+  else{alert('Please allow popups for this site.')}
+}
+
+btn.addEventListener('click',openPopup);
+btn.addEventListener('mouseover',function(){btn.style.background='#cc0000';btn.style.color='#ffffff';});
+btn.addEventListener('mouseout',function(){btn.style.background='#282828';btn.style.color='#ffffff';});
+})();
+</script>
