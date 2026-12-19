@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <title>Countdown Timer</title>
+      <!-- Author and Attribution Note -->
+  <!--
+  Author: https://sites.google.com/view/sitesbuddy
+  Licence: Use this widget code when building websites for yourself or clients.
+  Note: Please do not remove or modify the author information. This helps ensure proper attribution and acknowledgment of the original author's work, which is important for ethical and legal reasons. Thank you!
+  -->
+    <style>
+        .countdown-widget body {
+            height: 95%;
+            margin: 0;
+            padding: 0;
+        }
+        #countdown {
+            font-family: "Oswald", sans-serif;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+        }
+        .block {
+            position: relative;
+            width: 22%;
+            aspect-ratio: 1 / 1;
+        }
+        .circle {
+            width: 100%;
+            height: 100%;
+            border: 2px solid #333333;
+            background-color:#000000;
+            border-radius: 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+        }
+        .nb {
+            font-size: 4vmin;
+            font-weight: bold;
+            color:#ffd700;
+        }
+        .label {
+            font-size: 1.5vmin;
+            text-transform: uppercase;
+            color:#ffd700;
+            margin-top: 0.5vmin;
+        }
+    </style>
+</head>
+<body style="margin:0">
+    <div id="countdown">
+        <div class="container">
+            <div class="block">
+                <div class="circle">
+                    <div class="nb">00</div>
+                    <div class="label">days</div>
+                </div>
+            </div>
+            <div class="block">
+                <div class="circle">
+                    <div class="nb">00</div>
+                    <div class="label">hours</div>
+                </div>
+            </div>
+            <div class="block">
+                <div class="circle">
+                    <div class="nb">00</div>
+                    <div class="label">mins</div>
+                </div>
+            </div>
+            <div class="block">
+                <div class="circle">
+                    <div class="nb">00</div>
+                    <div class="label">secs</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        function countdown() {
+            var date_actuelle = new Date();
+            var date_evenement = new Date("2027-11-26T00:00:00");
+            var total_secondes = (date_evenement - date_actuelle) / 1000;
+            if (total_secondes < 0) {
+                document.querySelectorAll('.nb')[0].textContent = '00';
+                document.querySelectorAll('.nb')[1].textContent = '00';
+                document.querySelectorAll('.nb')[2].textContent = '00';
+                document.querySelectorAll('.nb')[3].textContent = '00';
+                return;
+            }
+            var jours = Math.floor(total_secondes / (60 * 60 * 24));
+            var heures = Math.floor((total_secondes - (jours * 60 * 60 * 24)) / (60 * 60));
+            var minutes = Math.floor((total_secondes - ((jours * 60 * 60 * 24 + heures * 60 * 60))) / 60);
+            var secondes = Math.floor(total_secondes - ((jours * 60 * 60 * 24 + heures * 60 * 60 + minutes * 60)));
+
+            document.querySelectorAll('.nb')[0].textContent = jours.toString().padStart(2, '0');
+            document.querySelectorAll('.nb')[1].textContent = heures.toString().padStart(2, '0');
+            document.querySelectorAll('.nb')[2].textContent = minutes.toString().padStart(2, '0');
+            document.querySelectorAll('.nb')[3].textContent = secondes.toString().padStart(2, '0');
+
+            setTimeout(countdown, 1000);
+        }
+
+        function resizeCountdown() {
+            const container = document.querySelector('.container');
+            const containerWidth = container.offsetWidth;
+            const containerHeight = container.offsetHeight;
+            const size = Math.min(containerWidth / 5, containerHeight);
+            
+            document.querySelectorAll('.block').forEach(block => {
+                block.style.width = `${size}px`;
+                block.style.height = `${size}px`;
+            });
+            
+            const fontSize = size / 3;
+            document.querySelectorAll('.nb').forEach(nb => {
+                nb.style.fontSize = `${fontSize}px`;
+            });
+            
+            document.querySelectorAll('.label').forEach(label => {
+                label.style.fontSize = `${fontSize / 3}px`;
+            });
+        }
+
+        window.addEventListener('load', () => {
+            resizeCountdown();
+            countdown(); // Immediately update timer values on load
+        });
+        window.addEventListener('resize', resizeCountdown);
+    </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!-- Spotify Playlist Popup Button by SitesBuddy -->
+<link id="sb-roboto" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<div id="sb_sqp035et_wrap" style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;overflow:hidden;">
+<button id="sb_sqp035et_btn" style="display:inline-flex;align-items:center;justify-content:center;padding:min(10px,2.1vw) min(20px,4.2vw);border-radius:40px;
+background:#ffffff;/* 👈 BUTTON COLOR */
+color:#191414;/* 👈 TEXT COLOR */
+border:2px solid #d5dadf;/* 👈 BORDER COLOR */
+font-family:'Roboto',system-ui,sans-serif;font-size:min(15px,3.1vw);font-weight:500;gap:min(10px,2vw);cursor:pointer;margin:0 7px;flex:1;overflow:hidden;transition:transform .15s ease,background .2s ease,color .2s ease,border-color .2s ease">
+<svg viewBox="0 0 24 24" style="width:22px;height:22px;flex-shrink:0;"><circle cx="12" cy="12" r="12" fill="#e8e8e8"/><path d="M19.1 10.6C15.2 8.4 9.2 8.2 5.8 9.2c-.5.2-1.1-.1-1.3-.7-.2-.5.1-1.1.7-1.3 3.9-1.2 10.3-.9 14.4 1.5.5.3.7 1 .4 1.5-.3.4-.9.6-1.4.3zm-.2 3c-.2.4-.8.5-1.2.3-3.4-2.1-8.5-2.7-12.5-1.5-.5.1-1-.1-1.1-.6-.1-.5.1-1 .6-1.1 4.6-1.4 10.2-.7 14 1.7.3.2.5.8.2 1.2zm-1.3 2.9c-.2.3-.6.4-1 .2-2.9-1.8-6.6-2.2-11-1.2-.4.1-.8-.1-.9-.5-.1-.4.1-.8.5-.9 4.7-1.1 8.8-.6 12 1.4.4.2.5.7.3 1z" fill="#191414" transform="translate(3.5,3.5) scale(0.7)"/></svg><span style="word-break:break-word;text-align:center;">Listen on Spotify<!-- 👈 CHANGE BUTTON TEXT HERE --></span>
+</button>
+</div>
+<script>
+(function(){
+var btn=document.getElementById('sb_sqp035et_btn'),
+    pop=null,
+    embedId='e_'+Math.random().toString(36).substr(2,9),
+    posKey='sbSpotPopPos',sigKey='sbSpotPopSig',
+    posInterval=null,lastPos=null,
+    W=400,H=600,
+    placement='fullheight-center',
+    popPad=0,
+    popRad=0,
+    popBrdW=0,
+    popBrdC='#e0e0e0',
+    popBg='#191414',
+    /* 👉 Replace the URL below with your Spotify embed link */
+    spotUrl='https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M?utm_source=generator&theme=0';
+
+function savPos(){
+  if(pop&&!pop.closed){try{var p=JSON.stringify({left:pop.screenX,top:pop.screenY});
+  if(p!==lastPos){localStorage.setItem(posKey,p);lastPos=p}}catch(e){}}
+}
+function getPos(){try{var s=localStorage.getItem(posKey);return s?JSON.parse(s):null}catch(e){return null}}
+function startTrack(){stopTrack();posInterval=setInterval(savPos,1000)}
+function stopTrack(){if(posInterval){clearInterval(posInterval);posInterval=null;lastPos=null}}
+function isMobile(){return screen.availWidth<=768}
+function effW(){return isMobile()?screen.availWidth:Math.min(W,screen.availWidth)}
+function defH(){return placement.indexOf('fullheight')===0?1400:(isMobile()?screen.availHeight:H)}
+function defTop(){if(isMobile())return 0;var v=placement.split('-')[0];return v==='top'||v==='fullheight'?0:v==='bottom'?(screen.availHeight-H):Math.round((screen.height-H)/2)}
+function defLeft(){if(isMobile())return 0;var h=placement.split('-').pop();return h==='left'?0:h==='right'?(screen.width-W):Math.round((screen.width-W)/2)}
+
+window.addEventListener('storage',function(e){
+  if(e.key===sigKey){var d=JSON.parse(e.newValue||'{}');
+  if(d.action==='open'&&d.id!==embedId&&pop&&!pop.closed){pop.close();pop=null;stopTrack()}}
+});
+
+setInterval(function(){if(pop&&pop.closed){pop=null;stopTrack()}},500);
+
+function openPopup(){
+  if(pop&&!pop.closed){pop.focus();return}
+  localStorage.setItem(sigKey,JSON.stringify({action:'open',id:embedId,t:Date.now()}));
+  var sv=getPos(),l=sv?sv.left:defLeft(),t=sv?sv.top:defTop();
+  var w=effW(),h=defH();
+  pop=window.open('','_blank','width='+w+',height='+h+',top='+t+',left='+l+',toolbar=no,menubar=no');
+  if(pop){pop.document.open();
+  var isGradPopBg=popBg.indexOf('gradient')!==-1;
+  var isGradPopBrd=popBrdC.indexOf('gradient')!==-1;
+  var bdrCSS=popBrdW>0?(isGradPopBrd?'border:'+popBrdW+'px solid transparent;':'border:'+popBrdW+'px solid '+popBrdC+';'):'border:none;';
+  var iframeBgCSS='';
+  pop.document.write('<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spotify</title><style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:100%;height:100%;overflow:hidden;background:'+popBg+'}iframe{width:100%;height:100%;'+bdrCSS+iframeBgCSS+'display:block;border-radius:'+popRad+'px;opacity:0;transition:opacity .3s ease}#sb-loader{position:fixed;inset:0;background:'+popBg+';display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;z-index:9;transition:opacity .4s ease}#sb-loader.fade{opacity:0;pointer-events:none}.sb-spinner{width:44px;height:44px;border:3px solid rgba(0,0,0,.12);border-top-color:#fff;border-radius:50%;animation:sb-spin .8s linear infinite}@keyframes sb-spin{to{transform:rotate(360deg)}}</style></head><body style="padding:'+popPad+'px"><div id="sb-loader"><div class="sb-spinner"></div></div><iframe id="sb-frame" src="'+spotUrl+'" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></body></html>');
+  pop.document.close();
+  // Watch iframe load from parent — avoids nested <script> in document.write
+  var ldrCheck=setInterval(function(){
+    try{
+      if(!pop||pop.closed){clearInterval(ldrCheck);return}
+      var fr=pop.document.getElementById('sb-frame');
+      var ld=pop.document.getElementById('sb-loader');
+      if(fr){
+        clearInterval(ldrCheck);
+        fr.addEventListener('load',function(){
+          if(ld)ld.classList.add('fade');
+          fr.style.opacity='1';
+          setTimeout(function(){if(ld)ld.style.display='none';},450);
+        });
+      }
+    }catch(e){clearInterval(ldrCheck);}
+  },100);
+  startTrack()}
+  else{alert('Please allow popups for this site.')}
+}
+
+btn.addEventListener('click',openPopup);
+btn.addEventListener('mouseover',function(){btn.style.background='#1aa34a';btn.style.color='#ffffff';btn.style.borderColor='#1aa34a';});
+btn.addEventListener('mouseout',function(){btn.style.background='#ffffff';btn.style.color='#191414';btn.style.borderColor='#d5dadf';});
+})();
+</script>

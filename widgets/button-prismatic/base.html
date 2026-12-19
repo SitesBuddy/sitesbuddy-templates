@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!--
+  Author: https://sites.google.com/view/sitesbuddy
+  Licence: Use this widget code when building websites for yourself or clients.
+  Note: Please do not remove or modify the author information. This helps ensure proper attribution and acknowledgment of the original author's work, which is important for ethical and legal reasons. Thank you!
+  -->
+   <style>
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .responsive-btn-widget {
+            width: 100%;
+            height: 100%;
+            overflow: visible;
+            box-sizing: border-box;
+            padding: 20px;
+            display: flex;
+            justify-content: stretch;
+            }
+
+        .responsive-btn-widget a {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            text-decoration: none;
+        }
+
+        .bigbutton {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(#ffffff,#ffffff) padding-box, radial-gradient(ellipse at 0% 0%, #FD79A8 0%, transparent 50%) border-box, radial-gradient(ellipse at 100% 0%, #FDCB6E 0%, transparent 50%) border-box, radial-gradient(ellipse at 50% 50%, #6C5CE7 0%, transparent 40%) border-box, radial-gradient(ellipse at 0% 100%, #00B894 0%, transparent 50%) border-box, radial-gradient(ellipse at 100% 100%, #FD79A8 0%, transparent 50%) border-box, linear-gradient(#FFF0FA, #FFF0FA) border-box;
+            border: 6px solid transparent;
+            border-radius: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            box-sizing: border-box;
+            padding: min(10px, 2.1vw) min(20px, 4.2vw);
+            transition: box-shadow 0.3s ease, transform 0.3s ease, color 0.3s ease, opacity 0.3s ease;
+            box-shadow: none;
+            position: relative; z-index: 1;
+            
+        }
+
+        .bigbutton h1 {
+            position: relative;
+            z-index: 1;
+            
+            margin: 0;
+            padding: 0;
+            line-height: 1.2;
+            font-family: 'Roboto', sans-serif;
+            font-size: min(18px, 6.3vw);
+            padding: 0 20px;
+            word-break: break-word; max-width: 90%;
+        }
+
+        
+        
+        .responsive-btn-widget a {
+            position: relative;
+            z-index: 0;
+        }
+
+        .btn-glow {
+            position: absolute;
+            display: block;
+            left: 0;
+            right: 0;
+            top: 0;
+            bottom: -6px;
+            background: radial-gradient(ellipse at 0% 0%, #FD79A8 0%, transparent 50%), radial-gradient(ellipse at 100% 0%, #FDCB6E 0%, transparent 50%), radial-gradient(ellipse at 50% 50%, #6C5CE7 0%, transparent 40%), radial-gradient(ellipse at 0% 100%, #00B894 0%, transparent 50%), radial-gradient(ellipse at 100% 100%, #FD79A8 0%, transparent 50%), linear-gradient(#FFF0FA, #FFF0FA);
+            filter: blur(8px);
+            opacity: 0.7;
+            border-radius: 100px;
+            pointer-events: none;
+            z-index: 0;
+            transition: background 0.3s ease, opacity 0.3s ease;
+        }
+        .responsive-btn-widget a:hover .btn-glow {
+            display: block;
+            background: radial-gradient(ellipse at 0% 0%, #fd79a8 0%, transparent 74%), radial-gradient(ellipse at 100% 0%, #fdcb6e 0%, transparent 74%), radial-gradient(ellipse at 50% 50%, #6c5ce7 0%, transparent 64%), radial-gradient(ellipse at 0% 100%, #00b894 0%, transparent 74%), radial-gradient(ellipse at 100% 100%, #fd79a8 0%, transparent 74%), linear-gradient(#fff0fa, #fff0fa);
+        }
+        
+        .bigbutton:hover {
+            background: linear-gradient(#ffffff,#ffffff) padding-box, radial-gradient(ellipse at 0% 0%, #FD79A8 0%, transparent 50%) border-box, radial-gradient(ellipse at 100% 0%, #FDCB6E 0%, transparent 50%) border-box, radial-gradient(ellipse at 50% 50%, #6C5CE7 0%, transparent 40%) border-box, radial-gradient(ellipse at 0% 100%, #00B894 0%, transparent 50%) border-box, radial-gradient(ellipse at 100% 100%, #FD79A8 0%, transparent 50%) border-box, linear-gradient(#FFF0FA, #FFF0FA) border-box; color: radial-gradient(ellipse at 0% 0%, #F093FB 0%, transparent 52%), radial-gradient(ellipse at 100% 0%, #F5576C 0%, transparent 52%), radial-gradient(ellipse at 50% 50%, #E040FB 0%, transparent 42%), radial-gradient(ellipse at 0% 100%, #DA77F2 0%, transparent 52%), radial-gradient(ellipse at 100% 100%, #F093FB 0%, transparent 52%), linear-gradient(#FDF0FF, #FDF0FF); border-color: transparent; box-shadow: none; position: relative; overflow: hidden;
+        }
+        /* hover text is gradient — applied via JS mouseover/mouseout */
+        
+        .bigbutton:hover::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: linear-gradient(
+                110deg,
+                transparent 0%,
+                transparent 40%,
+                rgba(255,255,255,0.2) 42%,
+                rgba(255,255,255,0.2) 44%,
+                transparent 46%,
+                transparent 100%
+            );
+            background-size: 200% 100%;
+            animation: shine 1.5s infinite linear;
+            pointer-events: none;
+            z-index: 2;
+        }
+        
+                @keyframes shine {
+                    from { background-position: 200% 0; }
+                    to { background-position: -200% 0; }
+                }
+    </style>
+</head>
+<body>
+<div class="responsive-btn-widget">
+    <a href="https://example.com/" target="_blank">
+        <div class="btn-glow"></div>
+        <div class="bigbutton">
+            <h1><span style="background:radial-gradient(ellipse at 0% 0%, #FD79A8 0%, transparent 50%), radial-gradient(ellipse at 100% 0%, #FDCB6E 0%, transparent 50%), radial-gradient(ellipse at 50% 50%, #6C5CE7 0%, transparent 40%), radial-gradient(ellipse at 0% 100%, #00B894 0%, transparent 50%), radial-gradient(ellipse at 100% 100%, #FD79A8 0%, transparent 50%), linear-gradient(#FFF0FA, #FFF0FA);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">➔ Prismatic</span></h1>
+        </div>
+    </a>
+    </div>
+<script>
+(function(){
+    var btn=document.querySelector('.bigbutton'),h1=btn&&btn.querySelector('h1');
+    if(!btn||!h1)return;
+    btn.addEventListener('mouseenter',function(){h1.innerHTML="<span style=\"background:radial-gradient(ellipse at 0% 0%, #F093FB 0%, transparent 52%), radial-gradient(ellipse at 100% 0%, #F5576C 0%, transparent 52%), radial-gradient(ellipse at 50% 50%, #E040FB 0%, transparent 42%), radial-gradient(ellipse at 0% 100%, #DA77F2 0%, transparent 52%), radial-gradient(ellipse at 100% 100%, #F093FB 0%, transparent 52%), linear-gradient(#FDF0FF, #FDF0FF);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;\">➔ Prismatic</span>";});
+    btn.addEventListener('mouseleave',function(){h1.innerHTML="<span style=\"background:radial-gradient(ellipse at 0% 0%, #FD79A8 0%, transparent 50%), radial-gradient(ellipse at 100% 0%, #FDCB6E 0%, transparent 50%), radial-gradient(ellipse at 50% 50%, #6C5CE7 0%, transparent 40%), radial-gradient(ellipse at 0% 100%, #00B894 0%, transparent 50%), radial-gradient(ellipse at 100% 100%, #FD79A8 0%, transparent 50%), linear-gradient(#FFF0FA, #FFF0FA);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;\">➔ Prismatic</span>";});
+})();</script>
+</body>
+</html>

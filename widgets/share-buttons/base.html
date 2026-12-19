@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Share Buttons</title>
+     <!--
+  Author: https://sites.google.com/view/sitesbuddy
+  Licence: Use this widget code when building websites for yourself or clients.
+  Note: Please do not remove or modify the author information. This helps ensure proper attribution and acknowledgment of the original author's work, which is important for ethical and legal reasons. Thank you!
+  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .sharebuttons-widget body {
+            margin: 0;
+            padding: 0;
+        }
+        .share-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .share-button {
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            flex-shrink: 0;
+        }
+        .share-button:hover {
+            opacity: 0.7;
+        }
+        #copyMessage {
+            opacity: 0;
+            transition: opacity 0.3s;
+            color: green;
+            margin-left: 10px;
+            position: absolute;
+            margin-top: 55px;
+        }
+    </style>
+</head>
+<body>
+    <div class="share-container">
+        <button class="share-button" style="background-color: rgba(0, 0, 0, 1); width: 30px; height: 30px; border-radius: 50% 50% 50% 50%;  box-sizing: border-box; cursor: pointer;" onclick="var msg=document.getElementById('copyMessage');var t=document.createElement('textarea');t.value='';document.body.appendChild(t);t.select();document.execCommand('copy');document.body.removeChild(t);this.style.opacity='0.5';msg.style.opacity='1';setTimeout(()=>{this.style.opacity='1';msg.style.opacity='0';},800);">
+            <i class="fas fa-link icon" style="color: rgba(255, 255, 255, 1); font-size: 15px;"></i>
+        </button>
+        <a class="share-button" style="background-color: rgba(0, 0, 0, 1); width: 30px; height: 30px; border-radius: 50% 50% 50% 50%;  box-sizing: border-box; cursor: pointer;" href="mailto:?subject=Check%20this%20website%20about%20Google%20Sites&body=" target="_blank">
+            <i class="fas fa-envelope icon" style="color: rgba(255, 255, 255, 1); font-size: 15px;"></i>
+        </a>
+        <a class="share-button" style="background-color: rgba(0, 0, 0, 1); width: 30px; height: 30px; border-radius: 50% 50% 50% 50%;  box-sizing: border-box; cursor: pointer;" href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank">
+            <i class="fab fa-facebook-f icon" style="color: rgba(255, 255, 255, 1); font-size: 15px;"></i>
+        </a>
+        <a class="share-button" style="background-color: rgba(0, 0, 0, 1); width: 30px; height: 30px; border-radius: 50% 50% 50% 50%;  box-sizing: border-box; cursor: pointer;" href="https://www.linkedin.com/sharing/share-offsite/?url=" target="_blank">
+            <i class="fab fa-linkedin-in icon" style="color: rgba(255, 255, 255, 1); font-size: 15px;"></i>
+        </a>
+        <a class="share-button" style="background-color: rgba(0, 0, 0, 1); width: 30px; height: 30px; border-radius: 50% 50% 50% 50%;  box-sizing: border-box; cursor: pointer;" href="https://twitter.com/intent/tweet?url=&text=Check%20this%20website%20about%20Google%20Sites" target="_blank">
+            <i class="fab fa-twitter icon" style="color: rgba(255, 255, 255, 1); font-size: 15px;"></i>
+        </a>
+        <a class="share-button" style="background-color: rgba(0, 0, 0, 1); width: 30px; height: 30px; border-radius: 50% 50% 50% 50%;  box-sizing: border-box; cursor: pointer;" href="https://wa.me/?text=" target="_blank">
+            <i class="fab fa-whatsapp icon" style="color: rgba(255, 255, 255, 1); font-size: 15px;"></i>
+        </a>
+        <a class="share-button" style="background-color: rgba(0, 0, 0, 1); width: 30px; height: 30px; border-radius: 50% 50% 50% 50%;  box-sizing: border-box; cursor: pointer;" href="https://www.reddit.com/submit?url=&title=Check%20this%20website%20about%20Google%20Sites" target="_blank">
+            <i class="fab fa-reddit-alien icon" style="color: rgba(255, 255, 255, 1); font-size: 15px;"></i>
+        </a>
+        <span id="copyMessage">URL Copied!</span>
+    </div>
+
+    <script>
+        function copyToClipboard(url) {
+            var textArea = document.createElement('textarea');
+            textArea.value = url;
+            document.body.appendChild(textArea);
+            textArea.select();
+            try {
+                document.execCommand('copy');
+                showCopyMessage();
+            } catch (err) {
+                console.error('Failed to copy: ', err);
+            }
+            document.body.removeChild(textArea);
+        }
+
+        function showCopyMessage() {
+            var copyMessage = document.getElementById('copyMessage');
+            copyMessage.style.display = 'inline';
+            setTimeout(function() {
+                copyMessage.style.display = 'none';
+            }, 2000);
+        }
+    </script>
+</body>
+</html>

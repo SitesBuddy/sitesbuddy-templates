@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cross-page PiP Video Button</title>
+     <!--
+  Author: https://sites.google.com/view/sitesbuddy
+  Licence: Use this widget code when building websites for yourself or clients.
+  Note: Please do not remove or modify the author information. This helps ensure proper attribution and acknowledgment of the original author's work, which is important for ethical and legal reasons. Thank you!
+  -->
+    <style>
+        .pipvideo-widget {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            height: 100%;
+            margin: 0;
+            overflow: hidden;
+        }
+        .wrapper {
+            position: relative;
+            width: min(100vh, 100vw);
+            height: min(100vh, 100vw);
+            margin: auto;
+        }
+        .circle, .circle-inner {
+            width: 80%;
+            height: 80%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 50%;
+            margin: auto;
+            transition: all 0.3s ease;
+        }
+        
+        .circle {
+            animation: pulse 2s infinite;
+            background-color: rgba(220, 184.00000000000009, 121.99999999999999, 0.4);
+            z-index: 1;
+        }
+        
+        .circle-inner {
+            background-color: rgba(220, 184.00000000000009, 121.99999999999999, 1);
+            z-index: 2;
+        }
+
+        .wrapper:hover .circle {
+            transform: scale(1.2);
+            opacity: 1;
+        }
+
+        .wrapper:hover .circle-inner {
+            transform: scale(1.1);
+        }
+        svg {
+            width: 53.33%; /* 80px / 150px ≈ 53.33% - scales with parent */
+            height: 53.33%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 3;
+            transition: all 0.3s;
+        }
+        svg:hover {
+            cursor: pointer;
+            transform: translate(-50%, -50%) scale(1.2);
+        }
+        .play-icon { display: block; }
+        .pause-icon { display: none; }
+        polygon {
+            stroke-linejoin: round;
+            fill: rgba(255, 255, 255, 1);
+            stroke-width: 8px;
+            stroke: rgba(255, 255, 255, 1);
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.8; }
+        }
+        #video-player { display: none; }
+    </style>
+</head>
+<body style="margin:0px">
+    <div class="wrapper">
+        <div class="circle"></div>
+        <div class="circle-inner"></div>
+        <svg class="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" id="pip-button">
+            <polygon points="40,30 65,50 40,70" fill="rgba(255, 255, 255, 1)" />
+        </svg>
+        <svg class="pause-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" id="pip-button">
+            <rect x="30" y="20" width="15" height="60" fill="rgba(255, 255, 255, 1)" />
+            <rect x="55" y="20" width="15" height="60" fill="rgba(255, 255, 255, 1)" />
+        </svg>
+    </div>
+    
+    <video id="video-player" controls loop>
+        <source src="https://example.com/your-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <script>
+        const videoPlayer = document.getElementById('video-player');
+        const playIcon = document.querySelector('.play-icon');
+        const pauseIcon = document.querySelector('.pause-icon');
+        const instanceId = Date.now().toString();
+
+        function saveVideoState() {
+            localStorage.setItem('pipVideoState', JSON.stringify({
+                currentTime: videoPlayer.currentTime,
+                isPlaying: !videoPlayer.paused,
+                pageId: instanceId,
+                timestamp: Date.now()
+            }));
+        }
+
+        function loadVideoState() {
+            const state = JSON.parse(localStorage.getItem('pipVideoState'));
+            if (state) {
+                videoPlayer.currentTime = state.currentTime;
+                if (state.isPlaying && state.pageId === instanceId) {
+                    startPiP();
+                }
+            }
+        }
+
+        function checkOtherPlayers() {
+            const state = JSON.parse(localStorage.getItem('pipVideoState'));
+            if (state && state.isPlaying && state.pageId !== instanceId) {
+                videoPlayer.pause();
+                updateIcons(false);
+            }
+        }
+
+        async function startPiP() {
+            try {
+                localStorage.setItem('stopOtherVideos', Date.now().toString());
+                
+                await videoPlayer.play();
+                if (document.pictureInPictureEnabled && !document.pictureInPictureElement) {
+                    await videoPlayer.requestPictureInPicture();
+                }
+                updateIcons(true);
+                saveVideoState();
+            } catch (error) {
+                console.error('Failed to enter Picture-in-Picture mode:', error);
+            }
+        }
+
+        function updateIcons(isPlaying) {
+            playIcon.style.display = isPlaying ? 'none' : 'block';
+            pauseIcon.style.display = isPlaying ? 'block' : 'none';
+        }
+
+        playIcon.addEventListener('click', startPiP);
+        pauseIcon.addEventListener('click', () => {
+            videoPlayer.pause();
+            updateIcons(false);
+            saveVideoState();
+        });
+
+        window.addEventListener('storage', (e) => {
+            if (e.key === 'stopOtherVideos' && e.newValue) {
+                const state = JSON.parse(localStorage.getItem('pipVideoState'));
+                if (state && state.pageId !== instanceId) {
+                    videoPlayer.pause();
+                    updateIcons(false);
+                }
+            }
+        });
+
+        videoPlayer.addEventListener('timeupdate', saveVideoState);
+        videoPlayer.addEventListener('play', () => {
+            updateIcons(true);
+            saveVideoState();
+        });
+        videoPlayer.addEventListener('pause', () => {
+            updateIcons(false);
+            saveVideoState();
+        });
+
+        videoPlayer.addEventListener('leavepictureinpicture', () => {
+            videoPlayer.pause();
+            updateIcons(false);
+            saveVideoState();
+        });
+
+        document.addEventListener('visibilitychange', () => {
+            if (!document.hidden) {
+                loadVideoState();
+                checkOtherPlayers();
+            }
+        });
+
+        loadVideoState();
+        checkOtherPlayers();
+    </script>
+</body>
+</html>

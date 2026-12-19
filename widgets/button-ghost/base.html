@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!--
+  Author: https://sites.google.com/view/sitesbuddy
+  Licence: Use this widget code when building websites for yourself or clients.
+  Note: Please do not remove or modify the author information. This helps ensure proper attribution and acknowledgment of the original author's work, which is important for ethical and legal reasons. Thank you!
+  -->
+   <style>
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .responsive-btn-widget {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            display: flex;
+            justify-content: stretch;
+            }
+
+        .responsive-btn-widget a {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            text-decoration: none;
+        }
+
+        .bigbutton {
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            border: 2px solid #1a1a1a;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            box-sizing: border-box;
+            padding: min(10px, 2.1vw) min(20px, 4.2vw);
+            transition: box-shadow 0.3s ease, transform 0.3s ease, color 0.3s ease, opacity 0.3s ease;
+            box-shadow: none;
+            
+            
+        }
+
+        .bigbutton h1 {
+            position: relative;
+            z-index: 1;
+            color: #1a1a1a;
+            margin: 0;
+            padding: 0;
+            line-height: 1.2;
+            font-family: 'Roboto', sans-serif;
+            font-size: min(18px, 6.3vw);
+            padding: 0 20px;
+            word-break: break-word; max-width: 90%;
+        }
+
+        
+        
+        
+        .bigbutton:hover {
+            transform: scale(0.95); background: #1a1a1a; color: #FFFFFF; border-color: #141414; 
+        }
+        .bigbutton:hover h1 { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
+        .bigbutton:hover h1 span { background: none !important; -webkit-text-fill-color: #FFFFFF !important; color: #FFFFFF !important; }
+        
+        
+    </style>
+</head>
+<body>
+<div class="responsive-btn-widget">
+    <a href="https://example.com/" target="_blank">
+        
+        <div class="bigbutton">
+            <h1>Ghost Button</h1>
+        </div>
+    </a>
+    </div>
+
+</body>
+</html>

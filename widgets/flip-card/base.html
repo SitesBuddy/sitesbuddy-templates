@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip Card</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+          <!-- Author and Attribution Note -->
+  <!--
+  Author: https://sites.google.com/view/sitesbuddy
+  Licence: Use this widget code when building websites for yourself or clients.
+  Note: Please do not remove or modify the author information. This helps ensure proper attribution and acknowledgment of the original author's work, which is important for ethical and legal reasons. Thank you!
+  -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+        .card-wrapper {
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            border-radius: 0px 0px 0px 0px;
+        }
+        .card {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.6s ease;
+            perspective: 1000px;
+        }
+        .front-card,
+        .back-card {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            left: 0;
+            top: 0;
+            backface-visibility: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px 20px;
+        }
+        .back-card {
+            transform: rotateY(180deg);
+        }
+        .card-wrapper:hover .card {
+            transform: rotateY(180deg);
+        }
+        h1 {
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 10px;
+        }
+        .front-card h1, 
+        .back-card h1,
+        .front-card p, 
+        .back-card p {
+            position: relative;
+            z-index: 1;
+        }
+        .front-card {
+            
+            
+            height: 100%; width: 100%; left: 0px; top: 0px; backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; text-align: center; background-color: rgb(255, 228, 196); border-radius: 0px; color: rgb(0, 0, 0); border-width: medium; border-style: none; border-color: currentcolor; border-image: none;
+        }
+        .back-card {
+            
+            
+            position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; text-align: center; background-color: rgb(255, 228, 196); border-radius: 0px; transform: rotateY(180deg); color: rgb(0, 0, 0); border-width: medium; border-style: none; border-color: currentcolor; border-image: none;
+        }
+        .front-card h1, 
+        .back-card h1 {
+            font-size: 1.5rem;
+            font-family: "Montserrat", sans-serif;
+            font-weight: 700;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+        }
+        .front-card p, 
+        .back-card p {
+            font-size: 1rem;
+            font-family: "Montserrat", sans-serif;
+            font-weight: 400;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+        }
+        /* Mobile responsive font sizes */
+        @media (max-width: 768px) {
+            .front-card h1,
+            .back-card h1 {
+                font-size: 1.2000000000000002rem;
+            }
+            .front-card p,
+            .back-card p {
+                font-size: 0.9rem;
+            }
+        }
+        @media (max-width: 480px) {
+            .front-card h1,
+            .back-card h1 {
+                font-size: 1.0050000000000001rem;
+            }
+            .front-card p,
+            .back-card p {
+                font-size: 0.8rem;
+            }
+        }
+        
+        
+    </style>
+</head>
+<body style="margin:0px;">
+    <div class="card-wrapper">
+        <div class="card">
+            <div class="front-card" style="height: 100%; width: 100%; left: 0px; top: 0px; backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; text-align: center; background-color: rgb(255, 228, 196); border-radius: 0px; color: rgb(0, 0, 0); border-width: medium; border-style: none; border-color: currentcolor; border-image: none;">
+                
+                <h1 id="frontTitle" style="font-size: 1.5rem; margin-bottom: 10px; font-family: Montserrat; font-weight: 700;">Front side</h1><p id="frontSubtitle" style="font-size: 1rem; margin-bottom: 10px; font-family: Montserrat; font-weight: 400;">This is a subtitle</p>
+            </div>
+            <div class="back-card" style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; backface-visibility: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; text-align: center; background-color: rgb(255, 228, 196); border-radius: 0px; transform: rotateY(180deg); color: rgb(0, 0, 0); border-width: medium; border-style: none; border-color: currentcolor; border-image: none;">
+                
+                <h1 id="backTitle" style="font-size: 1.5rem; margin-bottom: 10px; font-family: Montserrat; font-weight: 700;">Back side</h1><p id="backSubtitle" style="font-size: 1rem; margin-bottom: 10px; font-family: Montserrat; font-weight: 400;">This is a subtitle</p>
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>

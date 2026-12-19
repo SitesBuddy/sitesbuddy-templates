@@ -1,0 +1,86 @@
+<!-- Google Form Popup Button by SitesBuddy -->
+<link id="sb-roboto" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<div id="sb_wea0pn8p_wrap" style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;overflow:hidden;">
+<button id="sb_wea0pn8p_btn" style="display:inline-flex;align-items:center;justify-content:center;padding:min(12px,2.5vw) min(24px,5.0vw);border-radius:8px;
+background:#673AB7;/* 👈 BUTTON COLOR */
+color:#ffffff;/* 👈 TEXT COLOR */
+border:none;
+font-family:'Roboto',system-ui,sans-serif;font-size:min(15px,3.1vw);font-weight:500;gap:min(10px,2vw);cursor:pointer;margin:0 7px;flex:1;overflow:hidden;transition:transform .15s ease,background .2s ease,color .2s ease,border-color .2s ease">
+<svg viewBox="0 0 24 24" style="width:22px;height:22px;fill:currentColor;flex-shrink:0;color:#ffffff;"><path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2Z" fill="currentColor"/><path d="M14 2V6C14 7.1 14.9 8 16 8H20L14 2Z" fill="currentColor" opacity="0.6"/><circle cx="8.5" cy="12.5" r="1" fill="#673AB7"/><circle cx="8.5" cy="15.5" r="1" fill="#673AB7"/><circle cx="8.5" cy="18.5" r="1" fill="#673AB7"/><rect x="11" y="12" width="6" height="1.2" rx="0.5" fill="#673AB7"/><rect x="11" y="15" width="6" height="1.2" rx="0.5" fill="#673AB7"/><rect x="11" y="18" width="6" height="1.2" rx="0.5" fill="#673AB7"/></svg><span style="word-break:break-word;text-align:center;">Fill Out Form<!-- 👈 CHANGE BUTTON TEXT HERE --></span>
+</button>
+</div>
+<script>
+(function(){
+var btn=document.getElementById('sb_wea0pn8p_btn'),
+    pop=null,
+    embedId='e_'+Math.random().toString(36).substr(2,9),
+    posKey='sbPopPos',sigKey='sbPopSig',
+    posInterval=null,lastPos=null,
+    W=640,H=500,
+    placement='middle-center',
+    popPad=0,
+    popRad=0,
+    popBrdW=0,
+    popBrdC='#e0e0e0',
+    popBg='#ffffff',
+    /* 👉 Replace the URL below with your Google Form link */
+    formUrl='https://docs.google.com/forms/d/e/1FAIpQLSf-EXAMPLE/viewform';
+
+function savPos(){
+  if(pop&&!pop.closed){try{var p=JSON.stringify({left:pop.screenX,top:pop.screenY});
+  if(p!==lastPos){localStorage.setItem(posKey,p);lastPos=p}}catch(e){}}
+}
+function getPos(){try{var s=localStorage.getItem(posKey);return s?JSON.parse(s):null}catch(e){return null}}
+function startTrack(){stopTrack();posInterval=setInterval(savPos,1000)}
+function stopTrack(){if(posInterval){clearInterval(posInterval);posInterval=null;lastPos=null}}
+function isMobile(){return screen.availWidth<=768}
+function effW(){return isMobile()?screen.availWidth:Math.min(W,screen.availWidth)}
+function defH(){return placement.indexOf('fullheight')===0?1400:(isMobile()?screen.availHeight:H)}
+function defTop(){if(isMobile())return 0;var v=placement.split('-')[0];return v==='top'||v==='fullheight'?0:v==='bottom'?(screen.availHeight-H):Math.round((screen.height-H)/2)}
+function defLeft(){if(isMobile())return 0;var h=placement.split('-').pop();return h==='left'?0:h==='right'?(screen.width-W):Math.round((screen.width-W)/2)}
+
+window.addEventListener('storage',function(e){
+  if(e.key===sigKey){var d=JSON.parse(e.newValue||'{}');
+  if(d.action==='open'&&d.id!==embedId&&pop&&!pop.closed){pop.close();pop=null;stopTrack()}}
+});
+
+setInterval(function(){if(pop&&pop.closed){pop=null;stopTrack()}},500);
+
+function openPopup(){
+  if(pop&&!pop.closed){pop.focus();return}
+  localStorage.setItem(sigKey,JSON.stringify({action:'open',id:embedId,t:Date.now()}));
+  var sv=getPos(),l=sv?sv.left:defLeft(),t=sv?sv.top:defTop();
+  var w=effW(),h=defH();
+  pop=window.open('','_blank','width='+w+',height='+h+',top='+t+',left='+l+',toolbar=no,menubar=no');
+  if(pop){pop.document.open();
+  var isGradPopBg=popBg.indexOf('gradient')!==-1;
+  var isGradPopBrd=popBrdC.indexOf('gradient')!==-1;
+  var bdrCSS=popBrdW>0?(isGradPopBrd?'border:'+popBrdW+'px solid transparent;':'border:'+popBrdW+'px solid '+popBrdC+';'):'border:none;';
+  var iframeBgCSS='';
+  pop.document.write('<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Form</title><style>*{margin:0;padding:0;box-sizing:border-box}html,body{width:100%;height:100%;overflow:hidden;background:'+popBg+'}iframe{width:100%;height:100%;'+bdrCSS+iframeBgCSS+'display:block;border-radius:'+popRad+'px;opacity:0;transition:opacity .3s ease}#sb-loader{position:fixed;inset:0;background:'+popBg+';display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;z-index:9;transition:opacity .4s ease}#sb-loader.fade{opacity:0;pointer-events:none}.sb-spinner{width:44px;height:44px;border:3px solid rgba(0,0,0,.12);border-top-color:#fff;border-radius:50%;animation:sb-spin .8s linear infinite}@keyframes sb-spin{to{transform:rotate(360deg)}}</style></head><body style="padding:'+popPad+'px"><div id="sb-loader"><div class="sb-spinner"></div></div><iframe id="sb-frame" src="'+formUrl+'"></iframe></body></html>');
+  pop.document.close();
+  // Watch iframe load from parent — avoids nested <script> in document.write
+  var ldrCheck=setInterval(function(){
+    try{
+      if(!pop||pop.closed){clearInterval(ldrCheck);return}
+      var fr=pop.document.getElementById('sb-frame');
+      var ld=pop.document.getElementById('sb-loader');
+      if(fr){
+        clearInterval(ldrCheck);
+        fr.addEventListener('load',function(){
+          if(ld)ld.classList.add('fade');
+          fr.style.opacity='1';
+          setTimeout(function(){if(ld)ld.style.display='none';},450);
+        });
+      }
+    }catch(e){clearInterval(ldrCheck);}
+  },100);
+  startTrack()}
+  else{alert('Please allow popups for this site.')}
+}
+
+btn.addEventListener('click',openPopup);
+btn.addEventListener('mouseover',function(){btn.style.background='#5e35b1';btn.style.color='#ffffff';var ic=btn.querySelector('svg');if(ic)ic.style.color='#ffffff';btn.querySelectorAll('svg [fill="#673AB7"]').forEach(function(el){el.setAttribute('fill','#5e35b1');});});
+btn.addEventListener('mouseout',function(){btn.style.background='#673AB7';btn.style.color='#ffffff';var ic=btn.querySelector('svg');if(ic)ic.style.color='#ffffff';btn.querySelectorAll('svg [fill="#5e35b1"]').forEach(function(el){el.setAttribute('fill','#673AB7');});});
+})();
+</script>
