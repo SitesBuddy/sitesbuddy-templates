@@ -59,7 +59,7 @@
     const links = (ls) => (ls || []).map((l) => `<a href="#${l.id}">${esc(l.label)}</a>`).join('');
     const letters = (n) => String(n || '').split(/\s+/).filter((w) => /^\p{L}/u.test(w)).map((w) => w.charAt(0)).join('').slice(0, 2).toUpperCase();
     const initials = (n) => esc(letters(n));
-    const mark = (b, m) => `<span class="sb-jmark" aria-hidden="true">${esc(m || letters(b))}</span>`;
+    const mark = (b, m) => `<span class="sb-jmark sb-brand-mark" aria-hidden="true">${esc(m || letters(b))}</span>`;
     const state = (s) => { const k = String(s || '').toLowerCase().replace(/[^a-z]+/g, '-'); return `<span class="sb-jst sb-jst-${k}">${esc(s)}</span>`; };
     let fid = 0;
 
@@ -73,7 +73,7 @@
 
     return {
       // Nav: a thin utility bar (phone, email, hours), then brand mark, links and a button.
-      'j-nav': (c) => `<header id="top-nav" class="sb-jnav">${c.util ? `<div class="sb-jutil"><div class="sb-wrap">${c.util.map((u) => u.href ? `<a href="${esc(u.href)}">${icon(u.icon || 'phone', 'sb-ki sb-ji sb-ji-s')}${esc(u.label)}</a>` : `<span>${icon(u.icon || 'clock', 'sb-ki sb-ji sb-ji-s')}${esc(u.label)}</span>`).join('')}</div></div>` : ''}<div class="sb-wrap"><div class="sb-jbar"><a class="sb-jbrand" href="#top">${mark(c.brand, c.mark)}<span>${esc(c.brand)}</span></a><nav class="sb-jbar-links">${links(c.links)}</nav>${c.cta ? `<a class="sb-jbar-cta" href="${esc(c.cta.href || '#contact')}">${esc(c.cta.label)}</a>` : ''}<details class="sb-jbar-menu"><summary aria-label="Menu"><span></span></summary><nav class="sb-jbar-panel">${links(c.links)}${btn(c.cta)}</nav></details></div></div></header>`,
+      'j-nav': (c) => `<header id="top-nav" class="sb-jnav">${c.util ? `<div class="sb-jutil"><div class="sb-wrap">${c.util.map((u) => u.href ? `<a href="${esc(u.href)}">${icon(u.icon || 'phone', 'sb-ki sb-ji sb-ji-s')}${esc(u.label)}</a>` : `<span>${icon(u.icon || 'clock', 'sb-ki sb-ji sb-ji-s')}${esc(u.label)}</span>`).join('')}</div></div>` : ''}<div class="sb-wrap"><div class="sb-jbar"><a class="sb-jbrand" data-sb-role="brand" href="#top">${mark(c.brand, c.mark)}<span>${esc(c.brand)}</span></a><nav class="sb-jbar-links">${links(c.links)}</nav>${c.cta ? `<a class="sb-jbar-cta" href="${esc(c.cta.href || '#contact')}">${esc(c.cta.label)}</a>` : ''}<details class="sb-jbar-menu"><summary aria-label="Menu"><span></span></summary><nav class="sb-jbar-panel">${links(c.links)}${btn(c.cta)}</nav></details></div></div></header>`,
 
       // Firm hero: text left, photo right with a credential card on its corner, a trust row under it.
       'j-hero': (c, P) => `<section id="top" class="sb-section sb-j sb-jhero"><div class="sb-wrap"><div class="sb-jhero-g"><div class="sb-jhero-t">${kick(c.kicker)}<h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div><div class="sb-jhero-m"><div class="sb-jhero-ph">${img(P[c.photo], c.alt)}</div>${c.card ? `<div class="sb-jcard"><p class="sb-jcard-t">${esc(c.card.title)}</p><ul>${c.card.items.map((i) => `<li>${icon('check', 'sb-ki sb-ji sb-ji-s')}${esc(i)}</li>`).join('')}</ul></div>` : ''}</div></div>${c.trust ? `<ul class="sb-jtrust">${c.trust.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}</div></section>`,
@@ -103,7 +103,7 @@
       'j-about': (c, P) => jsec(c.id || 'about', 'sb-jabout', `<div class="sb-jab"><div class="sb-jab-t">${kick(c.kicker)}<h2 class="sb-h2">${hl(c.title)}</h2>${c.paras.map((p) => `<p>${esc(p)}</p>`).join('')}</div>${c.photo ? `<div class="sb-jab-ph">${img(P[c.photo], c.alt)}${c.caption ? `<p>${esc(c.caption)}</p>` : ''}</div>` : ''}</div>${c.values ? `<ul class="sb-jval">${c.values.map((v) => `<li><b>${esc(v.title)}</b><p>${esc(v.text)}</p></li>`).join('')}</ul>` : ''}`),
 
       // People: drawn initials, role, a line, an email; optional search and team filters that work.
-      'j-people': (c) => { const tags = c.filters ? ` ` : ''; return jsec(c.id || 'team', 'sb-jpeople', `${jh(c)}${c.search || c.filters ? `<div class="sb-jfind">${c.search ? `<label class="sb-jq">${icon('compass', 'sb-ki sb-ji sb-ji-s')}<span class="sb-jsr">${esc(c.search)}</span><input type="search" data-j-q placeholder="${esc(c.search)}"></label>` : ''}${c.filters ? `<div class="sb-jchips" role="group" aria-label="Filter">${c.filters.map((f, k) => `<button type="button" data-j-f="${esc(f.key || '')}" aria-pressed="${k === 0}">${esc(f.label)}</button>`).join('')}</div>` : ''}</div>` : ''}<ul class="sb-jpe">${c.items.map((p) => `<li data-j-item data-j-tags="${esc(p.team || '')}"><span class="sb-jpe-av" aria-hidden="true">${initials(p.name)}</span><div><h3 class="sb-h3">${esc(p.name)}</h3><p class="sb-jpe-r">${esc(p.role)}</p>${p.text ? `<p class="sb-jpe-t">${esc(p.text)}</p>` : ''}${p.email ? `<a href="mailto:${esc(p.email)}">${icon('mail', 'sb-ki sb-ji sb-ji-s')}${esc(p.email)}</a>` : ''}</div></li>`).join('')}</ul>${c.search || c.filters ? `<p class="sb-jnone" hidden>${esc(c.empty || 'Nobody matches that search.')}</p><script>${FILTER_JS}</script>` : ''}${tags}`); },
+      'j-people': (c) => { const tags = c.filters ? ` ` : ''; return jsec(c.id || 'team', 'sb-jpeople', `${jh(c)}${c.search || c.filters ? `<div class="sb-jfind">${c.search ? `<label class="sb-jq">${icon('compass', 'sb-ki sb-ji sb-ji-s')}<span class="sb-jsr">${esc(c.search)}</span><input type="search" data-j-q placeholder="${esc(c.search)}"></label>` : ''}${c.filters ? `<div class="sb-jchips" role="group" aria-label="Filter">${c.filters.map((f, k) => `<button type="button" data-j-f="${esc(f.key || '')}" aria-pressed="${k === 0}">${esc(f.label)}</button>`).join('')}</div>` : ''}</div>` : ''}<ul class="sb-jpe${c.items.length === 4 ? ' sb-jpe-4' : c.search || c.filters ? '' : ' sb-jpe-fit'}">${c.items.map((p) => `<li data-j-item data-j-tags="${esc(p.team || '')}"><span class="sb-jpe-av" aria-hidden="true">${initials(p.name)}</span><div><h3 class="sb-h3">${esc(p.name)}</h3><p class="sb-jpe-r">${esc(p.role)}</p>${p.text ? `<p class="sb-jpe-t">${esc(p.text)}</p>` : ''}</div>${p.email ? `<a href="mailto:${esc(p.email)}">${icon('mail', 'sb-ki sb-ji sb-ji-s')}<span>${esc(p.email).replace('@', '<wbr>@')}</span></a>` : ''}</li>`).join('')}</ul>${c.search || c.filters ? `<p class="sb-jnone" hidden>${esc(c.empty || 'Nobody matches that search.')}</p><script>${FILTER_JS}</script>` : ''}${tags}`); },
 
       // Projects or case studies: photo cards with a type line.
       'j-projects': (c, P) => jsec(c.id || 'projects', 'sb-jprojects', `${jh(c)}<div class="sb-jpj sb-jpj-${c.items.length}">${c.items.map((p) => `<article>${p.photo ? `<div class="sb-jpj-ph">${img(P[p.photo], p.alt)}</div>` : `<div class="sb-jpj-ph sb-jpj-draw">${icon(p.icon || 'building')}</div>`}<p class="sb-jpj-k">${esc(p.meta)}</p><h3 class="sb-h3">${esc(p.name)}</h3><p>${esc(p.text)}</p></article>`).join('')}</div>`),
@@ -130,7 +130,7 @@
       'j-cta': (c) => `<section id="${esc(c.id || 'start')}" class="sb-section sb-j sb-jcta"><div class="sb-wrap"><div class="sb-jc"><div><h2 class="sb-h2">${hl(c.title)}</h2>${c.lead ? `<p>${esc(c.lead)}</p>` : ''}</div><div class="sb-jc-go">${btn(c.cta)}${btn(c.cta2, true)}</div></div></div></section>`,
 
       // Footer: brand with its mark, columns, a legal line.
-      'j-footer': (c) => `<footer class="sb-jfoot"><div class="sb-wrap"><div class="sb-jfoot-g"><div class="sb-jfoot-b"><p class="sb-jbrand">${mark(c.brand, c.mark)}<span>${esc(c.brand)}</span></p><p>${esc(c.text)}</p></div><nav class="sb-jfoot-links" aria-label="Footer">${links(c.links)}</nav>${(c.cols || []).map((col) => `<div class="sb-jfoot-col"><p class="sb-jfoot-h">${esc(col.title)}</p><ul>${col.lines.map((l) => typeof l === 'string' ? `<li>${esc(l)}</li>` : `<li><a href="${esc(l.href)}">${esc(l.label)}</a></li>`).join('')}</ul></div>`).join('')}</div><div class="sb-jfoot-bottom"><p>${esc(c.small || '')}</p>${c.legal ? `<ul>${c.legal.map((l) => `<li>${esc(l)}</li>`).join('')}</ul>` : ''}</div></div></footer>`,
+      'j-footer': (c) => `<footer class="sb-jfoot"><div class="sb-wrap"><div class="sb-jfoot-g"><div class="sb-jfoot-b"><p class="sb-jbrand" data-sb-role="brand">${mark(c.brand, c.mark)}<span>${esc(c.brand)}</span></p><p>${esc(c.text)}</p></div><nav class="sb-jfoot-links" aria-label="Footer">${links(c.links)}</nav>${(c.cols || []).map((col) => `<div class="sb-jfoot-col"><p class="sb-jfoot-h">${esc(col.title)}</p><ul>${col.lines.map((l) => typeof l === 'string' ? `<li>${esc(l)}</li>` : `<li><a href="${esc(l.href)}">${esc(l.label)}</a></li>`).join('')}</ul></div>`).join('')}</div><div class="sb-jfoot-bottom"><p>${esc(c.small || '')}</p>${c.legal ? `<ul>${c.legal.map((l) => `<li>${esc(l)}</li>`).join('')}</ul>` : ''}</div></div></footer>`,
 
       // ── Internal company pages ──
 
@@ -367,14 +367,19 @@
 
 /* People */
 .sb-jpe{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;list-style:none;margin:0;padding:0}
-.sb-jpe>li{display:flex;gap:16px;align-items:flex-start;padding:20px;border-radius:var(--rc);background:var(--surface);color:var(--ink)}
+.sb-jpe-fit{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.sb-jpe-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@container (max-width:1040px){.sb-jpe-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (max-width:560px){.sb-jpe-4{grid-template-columns:1fr}}
+.sb-jpe>li{display:grid;grid-template-columns:52px minmax(0,1fr);grid-template-rows:1fr auto;column-gap:16px;align-items:start;padding:20px;border-radius:var(--rc);background:var(--surface);color:var(--ink)}
 .sb-jpe>li[hidden]{display:none}
 .sb-jpe-av{display:grid;place-items:center;width:52px;height:52px;flex:none;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800}
 .sb-jpe h3{margin:0}
 .sb-jpe-r{margin:2px 0 0;font-size:.88rem;font-weight:700;color:var(--accent-text,var(--accent))}
 [data-sb-style="colorblock"] .sb-jpe-r{color:inherit}
 .sb-jpe-t{margin:8px 0 0;font-size:.9rem;color:var(--muted)}
-.sb-jpe a{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:.86rem;font-weight:600;overflow-wrap:anywhere}
+.sb-jpe>li>a{grid-column:1/-1;justify-self:start;display:inline-flex;align-items:center;gap:6px;max-width:100%;margin-top:14px;font-size:.86rem;font-weight:600}
+.sb-jpe>li>a>span{min-width:0;overflow-wrap:normal;word-break:normal}
 
 /* Projects */
 .sb-jpj{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.6cqi,28px)}

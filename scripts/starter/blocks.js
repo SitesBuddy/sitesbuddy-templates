@@ -21,7 +21,7 @@
 
   const BLOCKS = {
     // Desktop links + a phone menu (<details>, works without scripts).
-    nav: (c) => { const links = c.links.map((l) => `<a href="#${l.id}">${esc(l.label)}</a>`).join(''); return `<header class="sb-nav"><div class="sb-wrap"><div class="sb-nav-in"><a class="sb-brand" href="#top">${esc(c.brand)}</a><nav class="sb-links" aria-label="Main">${links}</nav>${btn(c.cta)}<details class="sb-navmenu"><summary aria-label="Menu"><span></span></summary><nav class="sb-navmenu-panel" aria-label="Menu">${links}${btn(c.cta)}</nav></details></div></div></header>`; },
+    nav: (c) => { const links = c.links.map((l) => `<a href="#${l.id}">${esc(l.label)}</a>`).join(''); return `<header class="sb-nav"><div class="sb-wrap"><div class="sb-nav-in"><a class="sb-brand" data-sb-role="brand" href="#top">${esc(c.brand)}</a><nav class="sb-links" aria-label="Main">${links}</nav>${btn(c.cta)}<details class="sb-navmenu"><summary aria-label="Menu"><span></span></summary><nav class="sb-navmenu-panel" aria-label="Menu">${links}${btn(c.cta)}</nav></details></div></div></header>`; },
 
     'hero-circle': (c, P) => sec('top', 'sb-hero sb-hero-circle', `<div class="sb-hc-text"><h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div>${c.note ? `<p class="sb-note">${esc(c.note)}</p>` : ''}</div>
 <div class="sb-hc-art"><svg class="sb-hc-ring" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="sbRing" d="M150,150 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0"/></defs><text><textPath href="#sbRing">${esc(c.ring)}</textPath></text></svg>${img(P[c.photo], c.alt, 'sb-hc-photo')}</div>`),
@@ -83,7 +83,7 @@
 
     'gal-grid': (c, P) => sec(c.id || 'gallery', 'sb-galgrid', `<div class="sb-head">${head(c)}</div><div class="sb-gg">${c.photos.map((p, i) => `<figure class="sb-gg-${i + 1}">${img(P[p.photo], p.alt)}${p.cap ? `<figcaption>${esc(p.cap)}</figcaption>` : ''}</figure>`).join('')}</div>`),
 
-    footer: (c) => `<footer class="sb-footer"><div class="sb-wrap sb-ft-in"><div><p class="sb-brand">${esc(c.brand)}</p><p class="sb-ft-text">${esc(c.text)}</p></div><nav class="sb-ft-links">${c.links.map((l) => `<a href="#${l.id}">${esc(l.label)}</a>`).join('')}</nav><p class="sb-ft-text">${esc(c.small)}</p></div></footer>`,
+    footer: (c) => `<footer class="sb-footer"><div class="sb-wrap sb-ft-in"><div><p class="sb-brand" data-sb-role="brand">${esc(c.brand)}</p><p class="sb-ft-text">${esc(c.text)}</p></div><nav class="sb-ft-links">${c.links.map((l) => `<a href="#${l.id}">${esc(l.label)}</a>`).join('')}</nav><p class="sb-ft-text">${esc(c.small)}</p></div></footer>`,
   };
 
   const CSS = `
@@ -280,7 +280,7 @@
 .sb-ft-links a{text-decoration:none;color:color-mix(in srgb,var(--inv-ink) 80%,transparent)}
 
 /* Placeholder photo slots (Starter Templates): a soft tint in the page colors. A real photo covers it. */
-.sb-page img[src^="data:image/svg+xml"]{background:linear-gradient(140deg,color-mix(in srgb,var(--accent) 26%,var(--surface)),color-mix(in srgb,var(--accent) 8%,var(--bg)))}
+.sb-page img[src^="data:image/svg+xml"]:not([data-sbai-logo-img]){background:linear-gradient(140deg,color-mix(in srgb,var(--accent) 26%,var(--surface)),color-mix(in srgb,var(--accent) 8%,var(--bg)))}
 
 .sb-hero-split .sb-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6cqi,80px);align-items:center}
 .sb-hsp-photo{aspect-ratio:4/5;border-radius:var(--ri);max-height:640px}

@@ -7,7 +7,7 @@
     "kind": "style",
     "style": "bento",
     "description": "Modern product-site look: a grid of rounded tiles in mixed sizes, calm light ground, one punchy accent.",
-    "version": "1abd36c965",
+    "version": "927eade40e",
     "tags": [
       "tech",
       "agency",
@@ -33,7 +33,7 @@
     "kind": "style",
     "style": "bigtype",
     "description": "Confident and loud: giant headline type does the design, black on white with one bright accent.",
-    "version": "1479a95e4a",
+    "version": "d70f075b41",
     "tags": [
       "creative",
       "agency",
@@ -59,7 +59,7 @@
     "kind": "style",
     "style": "softpastel",
     "description": "Friendly and fresh: soft pastel color blocks, chunky rounded type, pill buttons.",
-    "version": "1bbb23d98d",
+    "version": "39437bd92a",
     "tags": [
       "kids",
       "pets",
@@ -85,7 +85,7 @@
     "kind": "style",
     "style": "darkphoto",
     "description": "Moody and premium: near-black page, big full-bleed photos, light type, one warm accent.",
-    "version": "e483d15737",
+    "version": "f72efa394a",
     "tags": [
       "restaurant",
       "bar",
@@ -112,7 +112,7 @@
     "kind": "style",
     "style": "swiss",
     "description": "Precise and trustworthy: white, strict grid, crisp grotesk type, one strong signal color.",
-    "version": "9953a7ea8d",
+    "version": "53159c9db7",
     "tags": [
       "architect",
       "clinic",
@@ -138,7 +138,7 @@
     "kind": "style",
     "style": "luxeserif",
     "description": "Quiet luxury: lots of space, fine serif display, thin lines, restrained color.",
-    "version": "4ec318d7d2",
+    "version": "e003b4fbd5",
     "tags": [
       "spa",
       "hotel",
@@ -165,7 +165,7 @@
     "kind": "style",
     "style": "colorblock",
     "description": "Energetic and graphic: full-width saturated color bands, big sans type, flat shapes.",
-    "version": "84305cbdc9",
+    "version": "161ee602d0",
     "tags": [
       "coffee",
       "events",
@@ -191,7 +191,7 @@
     "kind": "style",
     "style": "retro70",
     "description": "70s warmth done tastefully: mustard, rust and olive, soft serif display, arches and curves.",
-    "version": "208157413e",
+    "version": "4f41dd3658",
     "tags": [
       "bakery",
       "cafe",
@@ -217,7 +217,7 @@
     "kind": "style",
     "style": "magazine",
     "description": "Editorial and thoughtful: serif headlines with a clean sans, multi-column text, hairline rules.",
-    "version": "1869834a3f",
+    "version": "b09e1db497",
     "tags": [
       "writer",
       "consultant",
@@ -243,7 +243,7 @@
     "kind": "style",
     "style": "calmnature",
     "description": "Soft and grounding: sage and linen tones, gentle rounded sans, organic shapes.",
-    "version": "24555348bb",
+    "version": "e860059d1e",
     "tags": [
       "yoga",
       "therapy",
@@ -269,7 +269,7 @@
     "kind": "style",
     "style": "product",
     "description": "Crisp startup look: white with light gray sections, neat rounded frames, one bright accent.",
-    "version": "990a70ef82",
+    "version": "d0d1e6af4b",
     "tags": [
       "app",
       "saas",
@@ -294,7 +294,7 @@
     "kind": "style",
     "style": "energy",
     "description": "Strong and sporty: dark charcoal, tall condensed headings, a bold yellow or orange accent, diagonal cuts.",
-    "version": "d4f7a8d2eb",
+    "version": "de98cf9a9e",
     "tags": [
       "gym",
       "sports club",
@@ -319,7 +319,7 @@
     "kind": "style",
     "style": "craft",
     "description": "Handmade and cheerful: warm cream, 2px dark outlines, hard offset shadows, rounded friendly type.",
-    "version": "298ed4accd",
+    "version": "329e60c73d",
     "tags": [
       "pets",
       "dog grooming",
@@ -344,7 +344,7 @@
     "kind": "style",
     "style": "gallery",
     "description": "Let the work speak: black and white, edge-to-edge images, tiny captions, wide white space.",
-    "version": "49bedb140a",
+    "version": "edfd2f2062",
     "tags": [
       "photographer",
       "artist",
@@ -369,7 +369,7 @@
     "kind": "style",
     "style": "scandi",
     "description": "Light, warm and tidy: oat and stone tones, soft blue-gray accent, balanced rounded shapes.",
-    "version": "41c348c440",
+    "version": "85d3584faa",
     "tags": [
       "furniture",
       "dentist",
@@ -394,7 +394,7 @@
     "kind": "style",
     "style": "trust",
     "description": "Straightforward local business: clean white, deep navy, a safety orange call button, phone number always visible.",
-    "version": "92761fe0e5",
+    "version": "38fd9f1b25",
     "tags": [
       "plumber",
       "electrician",
@@ -430,7 +430,7 @@
     ],
     "style": "softpastel",
     "description": "For dance, fitness, music or school classes: class types, a weekly timetable, the teacher, what to bring and passes.",
-    "version": "4b925477f6",
+    "version": "eda29ba5a9",
     "tags": [
       "classes",
       "courses",
@@ -462,7 +462,7 @@
     ],
     "style": "calmnature",
     "description": "For hands-on workshops (crafts, cooking, art): what people make, dates, the host, a photo wall and prices.",
-    "version": "5637f2a56d",
+    "version": "ce1f0adc18",
     "tags": [
       "workshop",
       "crafts",
@@ -494,7 +494,7 @@
     ],
     "style": "energy",
     "description": "For a studio with levels and a next-class card: a stage hero, levels from beginner up, a weekly timetable, the crew and passes.",
-    "version": "c19a68baef",
+    "version": "abd8f0b90c",
     "tags": [
       "studio",
       "dance",
@@ -526,7 +526,7 @@
     ],
     "style": "bigtype",
     "description": "For a one-day event, open day or workshop day: big date headline, the program hour by hour, who runs it and a ticket button.",
-    "version": "2a0c7b2e43",
+    "version": "cc93247712",
     "tags": [
       "event",
       "open day",
@@ -559,7 +559,7 @@
     ],
     "style": "darkphoto",
     "description": "For bands and artists: a gig-poster hero with the next show, where to listen, releases as record sleeves, tour dates, a video, the members and booking with a press kit.",
-    "version": "5beb8ca0cf",
+    "version": "5da4e51e12",
     "tags": [
       "band",
       "musician",
@@ -593,7 +593,7 @@
     ],
     "style": "energy",
     "description": "For DJs, wedding singers and event performers: a record-sleeve hero, the night hour by hour, packages as cassette tapes, sample mixes or songs and a date check.",
-    "version": "ec9d30604a",
+    "version": "1ef153f978",
     "tags": [
       "dj",
       "wedding singer",
@@ -627,7 +627,7 @@
     ],
     "style": "bento",
     "description": "For a podcast or show: an on-air hero with a player card, episodes, the hosts, a guest and sponsor panel and a newsletter.",
-    "version": "b2d9608bd4",
+    "version": "bf5d3efd25",
     "tags": [
       "podcast",
       "show",
@@ -661,7 +661,7 @@
     ],
     "style": "softpastel",
     "description": "One short page to link from social media: photo, name, short bio, social links and big link buttons, then the newest work, a few products and a newsletter.",
-    "version": "46adef971b",
+    "version": "a014dc9b2d",
     "tags": [
       "link in bio",
       "bio link",
@@ -696,7 +696,7 @@
     ],
     "style": "magazine",
     "description": "A long page that sells one product, book or offer: price next to the button, before and after, what is inside, who it is for, a letter from the maker, a ticket-style offer with a promise and a closing call.",
-    "version": "ab7fd01a81",
+    "version": "f3ce07f515",
     "tags": [
       "sales page",
       "landing page",
@@ -732,7 +732,7 @@
     ],
     "style": "calmnature",
     "description": "For coaches, therapists and counsellors: an arched portrait, topics you help with, who it is for, the first session step by step, a personal letter, packages and a booking card with free times.",
-    "version": "1555251f90",
+    "version": "56e5621dab",
     "tags": [
       "coach",
       "life coach",
@@ -768,7 +768,7 @@
     ],
     "style": "trust",
     "description": "For real estate agents, rentals and anything with listings: a big photo with a search bar, cards with price, place and specs, areas on a drawn map, services, the team and a booking card.",
-    "version": "1d4fb8fbf5",
+    "version": "5fe6f2618c",
     "tags": [
       "real estate",
       "realtor",
@@ -804,7 +804,7 @@
     ],
     "style": "bigtype",
     "description": "For conferences, summits, meetups and festivals: a hanging name badge with the dates, the agenda day by day, speakers with their talks, ticket passes, venue and travel notes and a closing call.",
-    "version": "2426a8d65c",
+    "version": "0e2e20c1ff",
     "tags": [
       "conference",
       "event",
@@ -828,7 +828,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "A calm studio page with a class price list, a first-visit guide and opening hours.",
-    "version": "f0226defef",
+    "version": "116fe64b72",
     "tags": [
       "yoga",
       "pilates",
@@ -851,7 +851,7 @@
     "starter": true,
     "style": "energy",
     "description": "A bold training page with membership plans, a photo strip and a first-week timeline.",
-    "version": "621095eb5e",
+    "version": "550d4f2c13",
     "tags": [
       "gym",
       "fitness",
@@ -875,7 +875,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium club page with green fees, lessons, visitor questions and contact.",
-    "version": "e71fd597c8",
+    "version": "81e8323d22",
     "tags": [
       "golf",
       "club",
@@ -898,7 +898,7 @@
     "starter": true,
     "style": "bento",
     "description": "A friendly salon page with a clear price list, the stylist story and online booking.",
-    "version": "e24ada46ea",
+    "version": "9474888d6f",
     "tags": [
       "salon",
       "hair",
@@ -920,7 +920,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A calm clinic page with treatments and prices, a first-visit timeline and clear contact details.",
-    "version": "ad18a50fbc",
+    "version": "663e9f2128",
     "tags": [
       "dentist",
       "dental",
@@ -942,7 +942,7 @@
     "starter": true,
     "style": "trust",
     "description": "A straight-talking trades page: common jobs with prices, how a call-out works and a big call button.",
-    "version": "41123f6387",
+    "version": "a472e87076",
     "tags": [
       "electrician",
       "plumber",
@@ -965,7 +965,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A precise, trustworthy page for an accountant: monthly plans, how switching works and a contact form.",
-    "version": "fa59d9e588",
+    "version": "dd10431272",
     "tags": [
       "accountant",
       "bookkeeping",
@@ -988,7 +988,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "A moody restaurant page with a short menu, photos of the room and table booking.",
-    "version": "fb98f4385b",
+    "version": "037410644f",
     "tags": [
       "restaurant",
       "bistro",
@@ -1011,7 +1011,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A quiet, premium vacation rental page with the house, the rooms, guest questions and direct booking.",
-    "version": "fa8dd58825",
+    "version": "b9672e3b6f",
     "tags": [
       "villa",
       "holiday",
@@ -1034,7 +1034,7 @@
     "starter": true,
     "style": "gallery",
     "description": "A quiet portfolio for a photographer: big images, simple packages and an inquiry form.",
-    "version": "aebacda168",
+    "version": "d9b67fb268",
     "tags": [
       "photographer",
       "wedding",
@@ -1056,7 +1056,7 @@
     "starter": true,
     "style": "magazine",
     "description": "An editorial page for a designer: big headline, a studio story, services and how a project runs.",
-    "version": "a5c6bc9c44",
+    "version": "a90a9ecb7e",
     "tags": [
       "interior",
       "designer",
@@ -1079,7 +1079,7 @@
     "starter": true,
     "style": "product",
     "description": "A clear tutor page with lesson plans, how lessons work, parent questions and a booking button.",
-    "version": "7f97ab546a",
+    "version": "e4c1afb77f",
     "tags": [
       "tutor",
       "teacher",
@@ -1102,7 +1102,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A warm, bold page for a community group: what you do, how to help, and how to get food or give it.",
-    "version": "adece58d75",
+    "version": "507a38a0c2",
     "tags": [
       "nonprofit",
       "charity",
@@ -1126,7 +1126,7 @@
     "starter": true,
     "style": "bigtype",
     "description": "A loud event page with the program, what to expect and a ticket button.",
-    "version": "f25e3601d7",
+    "version": "e0ff543f8e",
     "tags": [
       "event",
       "workshop",
@@ -1149,7 +1149,7 @@
     "starter": true,
     "style": "bento",
     "description": "A modern launch page for an app or online product: what it does, pricing and a sign-up button.",
-    "version": "ba1a7723f8",
+    "version": "639547c9f7",
     "tags": [
       "app",
       "saas",
@@ -1172,7 +1172,7 @@
     "starter": true,
     "style": "trust",
     "description": "A renovation company page: kitchens, bathrooms and whole homes, a four-step process and a site-visit request.",
-    "version": "c0f1f5d0aa",
+    "version": "ca98ed95ff",
     "tags": [
       "renovation",
       "builder",
@@ -1195,7 +1195,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A one-person consultancy page: who it helps, three ways to work together and a calm way to get in touch.",
-    "version": "0a8edbe608",
+    "version": "2c08a2f254",
     "tags": [
       "consultant",
       "coach",
@@ -1217,7 +1217,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A property advisor page with homes for sale, buying and selling help and a private first conversation.",
-    "version": "e57661af0c",
+    "version": "1fbf08f6e4",
     "tags": [
       "realtor",
       "real estate",
@@ -1239,7 +1239,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "A small-batch skincare shop: routines by skin need, three products with prices, ingredients in plain words.",
-    "version": "7cf1298ecb",
+    "version": "279ae0d5ec",
     "tags": [
       "skincare",
       "shop",
@@ -1261,7 +1261,7 @@
     "starter": true,
     "style": "energy",
     "description": "A personal trainer page: who it is for, three ways to train, a simple process and a free intro call.",
-    "version": "0e67c889cc",
+    "version": "38869fc797",
     "tags": [
       "personal trainer",
       "coach",
@@ -1283,7 +1283,7 @@
     "starter": true,
     "style": "bigtype",
     "description": "A loud, friendly group fitness studio: this week’s classes, three kinds of class, first-visit help and a 7-day offer.",
-    "version": "0086ef652b",
+    "version": "b37f0285cd",
     "tags": [
       "fitness",
       "studio",
@@ -1306,7 +1306,7 @@
     "starter": true,
     "style": "retro70",
     "description": "An independent dance school for children, teens and adults: classes by age, a readable schedule, fees and parent questions.",
-    "version": "ff5232284a",
+    "version": "17f5212b5f",
     "tags": [
       "dance",
       "ballet",
@@ -1328,7 +1328,7 @@
     "starter": true,
     "style": "magazine",
     "description": "A private estate for weddings: the spaces, clear packages, how the day runs and a date check.",
-    "version": "147f45e98b",
+    "version": "827120e890",
     "tags": [
       "wedding",
       "venue",
@@ -1350,7 +1350,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A farm selling direct: what is ready this week, how ordering and Saturday pickup work, and the farm story.",
-    "version": "918c6aeaf7",
+    "version": "82b00573dc",
     "tags": [
       "farm",
       "vegetables",
@@ -1372,7 +1372,7 @@
     "starter": true,
     "style": "product",
     "description": "A neighborhood aquarium shop: first tanks, aquascaping and tank care, example packages and opening hours.",
-    "version": "60b242f8c0",
+    "version": "54ad672e98",
     "tags": [
       "aquarium",
       "fish",
@@ -1394,7 +1394,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A clean one-page CV: role and location, experience timeline, skills, selected work and a contact call.",
-    "version": "64e3e52c97",
+    "version": "c0c57e0253",
     "tags": [
       "resume",
       "cv",
@@ -1416,7 +1416,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "An online course page: what you will learn, six modules, the teacher, the price and questions.",
-    "version": "1184fced4d",
+    "version": "68104f5eda",
     "tags": [
       "online course",
       "cooking",
@@ -1438,7 +1438,7 @@
     "starter": true,
     "style": "craft",
     "description": "A primary class page for families: this week’s learning, dates, routines, resources and how to ask a question.",
-    "version": "b47812a370",
+    "version": "a6d46b39f7",
     "tags": [
       "school",
       "class",
@@ -1460,7 +1460,7 @@
     "starter": true,
     "style": "magazine",
     "description": "A teacher’s portfolio: teaching approach, three units of work, experience and a contact call.",
-    "version": "95e64aca22",
+    "version": "72bd84bbb0",
     "tags": [
       "teacher",
       "portfolio",
@@ -1482,7 +1482,7 @@
     "starter": true,
     "style": "craft",
     "description": "A warm café and bakery page with a menu and prices, the baker’s story, photos and opening hours.",
-    "version": "f9e9ac219c",
+    "version": "53fd1d8a53",
     "tags": [
       "cafe",
       "bakery",
@@ -1505,7 +1505,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A tidy cleaning service page: what is included, clear prices, how booking works and a quote button.",
-    "version": "1c27072853",
+    "version": "ad70030e15",
     "tags": [
       "cleaning",
       "cleaner",
@@ -1528,7 +1528,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A bold trades page for a plumber or handyman: common jobs with prices, emergency call-outs and a big call button.",
-    "version": "1410b10ca3",
+    "version": "ea422f291d",
     "tags": [
       "plumber",
       "handyman",
@@ -1552,7 +1552,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A calm, trustworthy page for a lawyer or notary: practice areas, how a first meeting works and clear fees.",
-    "version": "aa00015253",
+    "version": "53f8e596a1",
     "tags": [
       "lawyer",
       "law",
@@ -1575,7 +1575,7 @@
     "starter": true,
     "style": "energy",
     "description": "A strong, practical garage page: services with prices, how booking a repair works and a big call button.",
-    "version": "6ff80c4e79",
+    "version": "8038322341",
     "tags": [
       "garage",
       "mechanic",
@@ -1598,7 +1598,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "A friendly vet and grooming page: check-ups and grooming prices, the team, and easy booking.",
-    "version": "f3e3865cf3",
+    "version": "faf66f11d3",
     "tags": [
       "vet",
       "veterinarian",
@@ -1622,7 +1622,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "A calm page for a physiotherapist or massage therapist: treatments and prices, the first visit and online booking.",
-    "version": "05b1518e48",
+    "version": "2490f0d6ee",
     "tags": [
       "physio",
       "physiotherapy",
@@ -1646,7 +1646,7 @@
     "starter": true,
     "style": "bento",
     "description": "A pretty nail and beauty salon page: a clear price list, the salon story and online booking.",
-    "version": "b55c6c2f8e",
+    "version": "958cee610c",
     "tags": [
       "nails",
       "manicure",
@@ -1670,7 +1670,7 @@
     "starter": true,
     "style": "magazine",
     "description": "A welcoming page for a church or community group: weekly gatherings, ways to help, a newcomer FAQ and where to find you.",
-    "version": "b5b27a2b5e",
+    "version": "96784941d9",
     "tags": [
       "church",
       "community",
@@ -1694,7 +1694,7 @@
     "starter": true,
     "style": "retro70",
     "description": "A cheerful event page for a school or club open day: what to try, the day’s program, practical info and sign-up.",
-    "version": "d7fe1822d2",
+    "version": "c2e535469d",
     "tags": [
       "school",
       "club",
@@ -1718,7 +1718,7 @@
     "starter": true,
     "style": "bigtype",
     "description": "A bright, joyful Zumba page: class types, a weekly timetable, the instructor, what to bring and ticket-style prices.",
-    "version": "687db26fed",
+    "version": "0324e48c91",
     "tags": [
       "zumba",
       "dance fitness",
@@ -1741,7 +1741,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "A dark, glamorous salsa school page: the next class as a ticket, levels as a path, the week, social nights and prices.",
-    "version": "e7b3af033f",
+    "version": "c8249293cb",
     "tags": [
       "salsa",
       "bachata",
@@ -1764,7 +1764,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "A soft, playful ballet school page for parents: age groups, the first term, the teacher, what to bring and a free trial class.",
-    "version": "bccdcc071a",
+    "version": "e1ffc2f806",
     "tags": [
       "ballet",
       "kids dance",
@@ -1787,7 +1787,7 @@
     "starter": true,
     "style": "energy",
     "description": "A loud, high-energy hip-hop studio page: stage hero with the next class, weekly classes, styles, crew photos and passes.",
-    "version": "0cee7355c0",
+    "version": "eda86fd87c",
     "tags": [
       "hip hop",
       "street dance",
@@ -1810,7 +1810,7 @@
     "starter": true,
     "style": "magazine",
     "description": "An elegant, editorial tango page: a stage hero, the teaching couple, the beginners course, milonga nights and prices.",
-    "version": "8d76f0b054",
+    "version": "07ab85cca9",
     "tags": [
       "tango",
       "argentine tango",
@@ -1833,7 +1833,7 @@
     "starter": true,
     "style": "retro70",
     "description": "A retro, playful lindy hop page: taped photo hero, crossing ribbons, a course path, the week and party photos.",
-    "version": "fedab3a4bc",
+    "version": "721e8000cb",
     "tags": [
       "swing",
       "lindy hop",
@@ -1856,7 +1856,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "A warm, earthy pottery studio page: taped photo hero, what you will make, workshop dates, the potter, a photo wall and prices.",
-    "version": "d0efea4dfa",
+    "version": "96b783bccf",
     "tags": [
       "pottery",
       "ceramics",
@@ -1880,7 +1880,7 @@
     "starter": true,
     "style": "craft",
     "description": "A colorful painting class page: arch hero, workshops you can book, how an evening works, the teacher and prices.",
-    "version": "19baabf8d8",
+    "version": "7ec4c62313",
     "tags": [
       "painting",
       "watercolor",
@@ -1903,7 +1903,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A crisp photography course page: stage hero with the next walk, courses, how a photo walk works, student photos and prices.",
-    "version": "52d3269fb2",
+    "version": "2c26e0f62d",
     "tags": [
       "photography",
       "camera",
@@ -1926,7 +1926,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A warm guitar lessons page: arch hero, a path from first chord to first song, lesson types, the teacher and simple prices.",
-    "version": "3d5e2c6e58",
+    "version": "570655d83c",
     "tags": [
       "guitar",
       "music lessons",
@@ -1949,7 +1949,7 @@
     "starter": true,
     "style": "bento",
     "description": "A friendly sewing school page: taped photo hero, projects you will make, class dates, what to bring, the teacher and prices.",
-    "version": "f598a51500",
+    "version": "15d6fb8d35",
     "tags": [
       "sewing",
       "dressmaking",
@@ -1973,7 +1973,7 @@
     "starter": true,
     "style": "gallery",
     "description": "An elegant flower-arranging workshop page: taped photo hero, workshops you can book, a photo wall, the florist, dates and prices.",
-    "version": "9e20b7afb2",
+    "version": "33c6ffeb9a",
     "tags": [
       "florist",
       "floristry",
@@ -1997,7 +1997,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "A gig-poster page for a band: new music, tour dates with ticket links, a live video, the members, booking and a press kit.",
-    "version": "9c692b6b72",
+    "version": "2131165e73",
     "tags": [
       "band",
       "music",
@@ -2022,7 +2022,7 @@
     "starter": true,
     "style": "energy",
     "description": "A wedding and party DJ page: the night planned hour by hour, packages as cassette tapes, sample mixes, how the DJ reads a room and a date check.",
-    "version": "34e4de592f",
+    "version": "177f1b042f",
     "tags": [
       "dj",
       "wedding dj",
@@ -2046,7 +2046,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A warm page for a solo singer: the new single with a record sleeve hero, music, upcoming shows, a live video and private gig bookings.",
-    "version": "5bfea8acb8",
+    "version": "b11cb4a1e6",
     "tags": [
       "singer",
       "songwriter",
@@ -2071,7 +2071,7 @@
     "starter": true,
     "style": "craft",
     "description": "A friendly music school page with a drawn keyboard hero: piano, voice, guitar and drum lessons, the first term step by step, prices and the teachers.",
-    "version": "365cae6c8f",
+    "version": "d629332e65",
     "tags": [
       "music school",
       "music lessons",
@@ -2095,7 +2095,7 @@
     "starter": true,
     "style": "bento",
     "description": "A podcast page with an on-air player card: where to listen, latest episodes, the hosts, a guest and sponsor panel and a newsletter.",
-    "version": "b280aaa8fd",
+    "version": "590a60ac12",
     "tags": [
       "podcast",
       "show",
@@ -2119,7 +2119,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "A link-in-bio page for an artist or creator: photo, short bio, social links, big link buttons, the newest work, a few prints for sale and commission questions.",
-    "version": "5822049887",
+    "version": "8369c3d569",
     "tags": [
       "link in bio",
       "bio link",
@@ -2144,7 +2144,7 @@
     "starter": true,
     "style": "magazine",
     "description": "A long sales page for one product, here a cookbook: price next to the button, before and after, what is inside, who it is for, a letter from the author, a ticket-style offer and a closing call.",
-    "version": "ea46023722",
+    "version": "1209e95e6c",
     "tags": [
       "sales page",
       "landing page",
@@ -2169,7 +2169,7 @@
     "starter": true,
     "style": "product",
     "description": "An online course page: a course player card in the hero, what you get, modules that open to show each lesson, how it works, the teacher, plans and a free first lesson.",
-    "version": "e52412f1ba",
+    "version": "9326e0bb7a",
     "tags": [
       "online course",
       "course",
@@ -2194,7 +2194,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A calm page for a life or career coach: arched portrait, who it is for as sticky notes, the coaching path, packages as folders, a personal letter and a booking card for a free call.",
-    "version": "b5550f66c2",
+    "version": "e6b3e85980",
     "tags": [
       "life coach",
       "career coach",
@@ -2217,7 +2217,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "A quiet page for a therapist or counsellor: arched portrait, what you can help with as soft tags, what the first session is like, a personal letter, fees and a gentle booking card.",
-    "version": "4e80241703",
+    "version": "14ea887b02",
     "tags": [
       "therapist",
       "counsellor",
@@ -2241,7 +2241,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A portfolio and sales page for a freelancer: a fan of project cards, case studies in browser windows, services with tools, the process, fixed-price packages and a call booking card.",
-    "version": "9806be6180",
+    "version": "1510add228",
     "tags": [
       "freelancer",
       "web designer",
@@ -2266,7 +2266,7 @@
     "starter": true,
     "style": "trust",
     "description": "A listings page for a real estate agent: a big photo with a property search bar, home cards with price and specs, the neighborhoods on a drawn map, selling services, the agent and a valuation booking.",
-    "version": "13455408f8",
+    "version": "802c497863",
     "tags": [
       "real estate",
       "realtor",
@@ -2291,7 +2291,7 @@
     "starter": true,
     "style": "bigtype",
     "description": "A conference page: a hanging name badge in the hero, the agenda day by day, speakers with their talks, lanyard ticket passes, venue info and a closing call.",
-    "version": "2446674b0f",
+    "version": "8bde1ecb49",
     "tags": [
       "conference",
       "event",
@@ -2317,7 +2317,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A charity page: a photo hero with a donate card, what each gift pays for, how to volunteer step by step, ways to help, the story and the team, and a closing call.",
-    "version": "795a421b87",
+    "version": "5997a8ed4e",
     "tags": [
       "charity",
       "nonprofit",
@@ -2343,7 +2343,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A rustic wedding venue page: a big photo with a turning stamp, the spaces with guest numbers, planning steps, packages as passes, the family story, FAQ and a visit card with opening times.",
-    "version": "b064cc1254",
+    "version": "3becc9d416",
     "tags": [
       "wedding venue",
       "barn",
@@ -2368,7 +2368,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "A page for a makeup artist: a photo with a turning stamp, a price list with times, a work mosaic, the bridal trial step by step, about, FAQ and a booking card with hours.",
-    "version": "bc9e8388c1",
+    "version": "d859c05e42",
     "tags": [
       "makeup artist",
       "bridal makeup",
@@ -2393,7 +2393,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "A tattoo studio page: a photo with a turning stamp, work in a mosaic, prices for flash and custom pieces, booking steps, aftercare notes, about the studio, FAQ and opening hours.",
-    "version": "5440d0497a",
+    "version": "719cbed863",
     "tags": [
       "tattoo",
       "tattoo studio",
@@ -2417,7 +2417,7 @@
     "starter": true,
     "style": "retro70",
     "description": "A roastery café page: a photo with a turning stamp, coffee bags with tasting notes and roast level, a chalkboard café menu, the roastery story, FAQ and a visit card with opening hours.",
-    "version": "b28159ca73",
+    "version": "3e2cdf4dce",
     "tags": [
       "coffee",
       "cafe",
@@ -2442,7 +2442,7 @@
     "starter": true,
     "style": "energy",
     "description": "A page for an online personal trainer: a phone with today’s workout, how it works, a 12-week plan as a bar of phases, plans as passes, about the coach, FAQ and a closing call.",
-    "version": "a73bc6e327",
+    "version": "a1322cc7a1",
     "tags": [
       "personal trainer",
       "online coach",
@@ -2466,7 +2466,7 @@
     "starter": true,
     "style": "trust",
     "description": "An accounting firm page: hero with a checklist card, numbered services, a plan comparison table, how onboarding works, the team, FAQ and a request form that opens an email.",
-    "version": "7acebbaad2",
+    "version": "7f5bab41ac",
     "tags": [
       "accounting",
       "accountant",
@@ -2491,7 +2491,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A business law firm page: a photo band hero with key facts, practice areas with what each covers, how fees work, lawyer profiles, FAQ and a consultation request form.",
-    "version": "97b853cb3d",
+    "version": "f94f01fd39",
     "tags": [
       "law",
       "lawyer",
@@ -2516,7 +2516,7 @@
     "starter": true,
     "style": "product",
     "description": "A managed IT services page: a hero with a support checklist, services, per-user plans in a comparison table, how switching works, about the team, FAQ and a quote form.",
-    "version": "5f81cbc704",
+    "version": "35ca372354",
     "tags": [
       "it services",
       "managed it",
@@ -2541,7 +2541,7 @@
     "starter": true,
     "style": "bigtype",
     "description": "A freight and logistics page: a full photo band hero with service facts, freight services, a drawn coverage map with regions, how shipping works, warehouse split, FAQ and a freight quote form.",
-    "version": "7dab759294",
+    "version": "157eeacbf6",
     "tags": [
       "logistics",
       "freight",
@@ -2566,7 +2566,7 @@
     "starter": true,
     "style": "swiss",
     "description": "A contract manufacturing page: hero with a capabilities card, what the factory makes, a specification list next to a photo, industries served as tiles, quality steps, FAQ and a request-for-quote form.",
-    "version": "280fe71917",
+    "version": "975c4fd219",
     "tags": [
       "manufacturing",
       "factory",
@@ -2592,7 +2592,7 @@
     "starter": true,
     "style": "gallery",
     "description": "An architecture and engineering firm page: hero photo with a services card, services, project cards with photos and drawn icons, project stages, the studio, FAQ and a project enquiry form.",
-    "version": "945226d84e",
+    "version": "ec89a938ff",
     "tags": [
       "architecture",
       "architect",
@@ -2617,7 +2617,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "An independent insurance agency page: hero with a checklist card, cover cards that list what each type covers, how a review works, the team, FAQ and a quote request form.",
-    "version": "85a646f1cc",
+    "version": "8f8e19aa85",
     "tags": [
       "insurance",
       "insurance agent",
@@ -2642,7 +2642,7 @@
     "starter": true,
     "style": "energy",
     "description": "A recruiting and staffing agency page: hero for both job seekers and employers, a job board with working search and filters, services for employers, how hiring works, about, FAQ and a hiring request form.",
-    "version": "69c9c03aa9",
+    "version": "3b56115a80",
     "tags": [
       "recruiting",
       "recruitment",
@@ -2668,7 +2668,7 @@
     "starter": true,
     "style": "bento",
     "description": "A B2B software page: a hero with a drawn app window, feature list, how it works, pricing table with a feature comparison, a team photo split, FAQ and a demo request form.",
-    "version": "20d88e4a2e",
+    "version": "5630a72ab5",
     "tags": [
       "saas",
       "software",
@@ -2695,7 +2695,7 @@
     "starter": true,
     "style": "scandi",
     "description": "A company intranet home page: a greeting by time of day with a working quick-link search, company news, upcoming events, a people directory with search and team filters, and key documents.",
-    "version": "a6f035f9e5",
+    "version": "32238b8388",
     "tags": [
       "intranet",
       "company",
@@ -2721,7 +2721,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A new-starter onboarding page: welcome hero with key facts, a first-week checklist that saves progress on the device, a first-week schedule in day tabs, the people to know, a welcome note and common questions.",
-    "version": "4ca054a700",
+    "version": "e6e2bebed6",
     "tags": [
       "onboarding",
       "new hire",
@@ -2746,7 +2746,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "An internal HR page: hero with key dates, benefit cards, policies in tabs with questions that open, forms to download, the HR team and a short about note.",
-    "version": "3f3262322e",
+    "version": "91b5db10ea",
     "tags": [
       "hr",
       "human resources",
@@ -2771,7 +2771,7 @@
     "starter": true,
     "style": "craft",
     "description": "An internal team page: hero with team facts, what the team does, members with search, this quarter’s priorities as a now/next/later board, how to ask the team for help, and team events.",
-    "version": "152545e488",
+    "version": "14a45bff3f",
     "tags": [
       "team",
       "department",
@@ -2796,7 +2796,7 @@
     "starter": true,
     "style": "darkphoto",
     "description": "An internal project page: hero with owner and dates, overall status with a workstream table and open risks, a milestone timeline, the project team, files and a project summary.",
-    "version": "98b103a6fa",
+    "version": "6f42a203e4",
     "tags": [
       "project",
       "status",
@@ -2822,7 +2822,7 @@
     "starter": true,
     "style": "retro70",
     "description": "An internal event page for a company offsite: photo band hero with dates and place, the agenda in day tabs, a packing list that saves progress, the venue, travel info and questions.",
-    "version": "36a866604f",
+    "version": "e584d0ed5d",
     "tags": [
       "offsite",
       "retreat",
@@ -2847,7 +2847,7 @@
     "starter": true,
     "style": "magazine",
     "description": "An investor relations page: hero with report facts, key figures with fill-in placeholders, a letter from the CEO, reports and filings to download, the financial calendar, leadership and an investor contact form.",
-    "version": "68cc551f1f",
+    "version": "934a9909c7",
     "tags": [
       "investor relations",
       "annual report",
@@ -2872,7 +2872,7 @@
     "starter": true,
     "style": "swiss",
     "description": "An internal knowledge base: a search box that filters articles as you type, how-to guides grouped in tabs, recently updated articles, and a note on how to add or fix a page.",
-    "version": "3aa72e4530",
+    "version": "6cffc803bd",
     "tags": [
       "knowledge base",
       "wiki",
@@ -2897,7 +2897,7 @@
     "starter": true,
     "style": "product",
     "description": "An internal IT help desk page: hero with contact options, live-style system status table, self-help answers in tabs, a ticket form that opens a prefilled email, and the support team.",
-    "version": "be94d93486",
+    "version": "a1aa24ebc3",
     "tags": [
       "it help desk",
       "it support",
@@ -2922,7 +2922,7 @@
     "starter": true,
     "style": "trust",
     "description": "An internal employee directory: people search with department filters that work as you type, a department overview, and office locations with a photo.",
-    "version": "afab9c3796",
+    "version": "e462a6e58c",
     "tags": [
       "employee directory",
       "staff directory",
@@ -2947,7 +2947,7 @@
     "starter": true,
     "style": "bigtype",
     "description": "An internal news page: a headline hero, the latest announcements with a lead story, a feature story with a photo, upcoming events and a form to send a story idea.",
-    "version": "9d558bf5c1",
+    "version": "3a40a722cb",
     "tags": [
       "company news",
       "announcements",
@@ -2972,7 +2972,7 @@
     "starter": true,
     "style": "energy",
     "description": "An internal sales hub: hero with the current focus, decks and one-pagers to download, objection answers in tabs, a deal checklist that saves progress, this quarter’s targets as fill-in figures and who to ask.",
-    "version": "8f887a16ff",
+    "version": "4e92b08bf7",
     "tags": [
       "sales enablement",
       "sales hub",
@@ -2997,7 +2997,7 @@
     "starter": true,
     "style": "gallery",
     "description": "An internal brand page: hero, brand colors you can click to copy, voice and logo rules in tabs, logo and template downloads, and a design request form.",
-    "version": "9918dc11f7",
+    "version": "b989c6569a",
     "tags": [
       "brand guidelines",
       "brand book",
@@ -3022,7 +3022,7 @@
     "starter": true,
     "style": "softpastel",
     "description": "An internal learning page: a course catalog with working search and filters, learning paths for each level, the learning budget, and a note from the learning team.",
-    "version": "c7069b8bac",
+    "version": "8e38265302",
     "tags": [
       "training",
       "learning",
@@ -3048,7 +3048,7 @@
     "starter": true,
     "style": "calmnature",
     "description": "An internal office guide: a photo band hero with address and hours, office basics like Wi-Fi and access, the spaces you can book, how-to answers in tabs and the facilities contacts.",
-    "version": "34a0a1aeb6",
+    "version": "ebf2cb0719",
     "tags": [
       "office",
       "facilities",
@@ -3073,7 +3073,7 @@
     "starter": true,
     "style": "craft",
     "description": "An internal page for remote and hybrid staff: hero with core hours, what the company provides, a home setup checklist that saves progress, how remote work runs in tabs, and team rituals.",
-    "version": "ba1609ac52",
+    "version": "de4cafbd16",
     "tags": [
       "remote work",
       "hybrid work",
@@ -3097,7 +3097,7 @@
     "starter": true,
     "style": "colorblock",
     "description": "A staff intranet for a school: greeting with quick links that filter as you type, staff notices, bell times in tabs, the school calendar, forms to download and the office team.",
-    "version": "0b39f0653f",
+    "version": "cd87808bbf",
     "tags": [
       "school intranet",
       "staff portal",
@@ -3122,7 +3122,7 @@
     "starter": true,
     "style": "luxeserif",
     "description": "A client portal page for an agency or consultancy: project hero with key dates, a status table, the project timeline, files and invoices to download, the client’s team and a change request form.",
-    "version": "1f6b1729e2",
+    "version": "a3ead623bd",
     "tags": [
       "client portal",
       "client area",

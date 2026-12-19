@@ -53,11 +53,11 @@
 
       'footer-big': (c) => `<footer class="sb-footer sb-fbig"><div class="sb-wrap"><div class="sb-fb-top"><p class="sb-ft-text">${esc(c.text)}</p><nav class="sb-fb-links">${links(c)}</nav><p class="sb-ft-text">${esc(c.small)}</p></div><p class="sb-fb-word" aria-hidden="true" style="--n:${Math.max(8, String(c.brand).length)}">${esc(c.brand)}</p></div></footer>`,
 
-      'footer-columns': (c) => `<footer class="sb-footer sb-fcols"><div class="sb-wrap"><div class="sb-fc-grid"><div><p class="sb-brand">${esc(c.brand)}</p><p class="sb-ft-text">${esc(c.text)}</p></div><div><p class="sb-fc-t">Pages</p><nav class="sb-ft-links">${links(c)}</nav></div>${(c.cols || []).map((col) => `<div><p class="sb-fc-t">${esc(col.title)}</p>${col.lines.map((l) => `<p class="sb-ft-text">${esc(l)}</p>`).join('')}</div>`).join('')}</div><p class="sb-fc-small">${esc(c.small)}</p></div></footer>`,
+      'footer-columns': (c) => `<footer class="sb-footer sb-fcols"><div class="sb-wrap"><div class="sb-fc-grid"><div><p class="sb-brand" data-sb-role="brand">${esc(c.brand)}</p><p class="sb-ft-text">${esc(c.text)}</p></div><div><p class="sb-fc-t">Pages</p><nav class="sb-ft-links">${links(c)}</nav></div>${(c.cols || []).map((col) => `<div><p class="sb-fc-t">${esc(col.title)}</p>${col.lines.map((l) => `<p class="sb-ft-text">${esc(l)}</p>`).join('')}</div>`).join('')}</div><p class="sb-fc-small">${esc(c.small)}</p></div></footer>`,
 
-      'footer-center': (c) => `<footer class="sb-fcenter"><div class="sb-wrap"><p class="sb-brand">${esc(c.brand)}</p>${c.text ? `<p class="sb-fce-text">${esc(c.text)}</p>` : ''}<nav class="sb-fce-links">${links(c)}</nav><p class="sb-fce-small">${esc(c.small)}</p></div></footer>`,
+      'footer-center': (c) => `<footer class="sb-fcenter"><div class="sb-wrap"><p class="sb-brand" data-sb-role="brand">${esc(c.brand)}</p>${c.text ? `<p class="sb-fce-text">${esc(c.text)}</p>` : ''}<nav class="sb-fce-links">${links(c)}</nav><p class="sb-fce-small">${esc(c.small)}</p></div></footer>`,
 
-      'footer-strip': (c) => `<footer class="sb-fstrip"><div class="sb-wrap"><p class="sb-brand">${esc(c.brand)}</p><nav class="sb-fs-links">${links(c)}</nav><p class="sb-fst-small">${esc(c.small)}</p></div></footer>`,
+      'footer-strip': (c) => `<footer class="sb-fstrip"><div class="sb-wrap"><p class="sb-brand" data-sb-role="brand">${esc(c.brand)}</p><nav class="sb-fs-links">${links(c)}</nav><p class="sb-fst-small">${esc(c.small)}</p></div></footer>`,
     };
   }
 
