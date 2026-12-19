@@ -3,7 +3,8 @@
 // js/logo-tools.js: keep in sync) on each page, puts in a test logo, and fails when
 //  - no logo spot is found in the header, or the spot is not the brand
 //    (data-sb-role="brand"), or
-//  - a page without a header has no brand in its footer, or
+//  - a page without a header has no brand in its footer, or the logo tool
+//    does not add its own logo spot at the top there, or
 //  - a placeholder badge (the letters "BP", a coloured square...) is still
 //    visible next to the new logo, or
 //  - page CSS draws a background box behind a transparent logo.
@@ -36,9 +37,16 @@ const LOGO = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.
       const header = targets.filter((t) => sbaiLogoArea(t) !== 'footer');
       if (!header.length && !noHeader) out.push('no logo spot in the header');
       if (noHeader && !targets.length) out.push('no header and no brand in the footer');
+      // No header: the logo tool must offer a logo and add its own spot at the top.
+      if (noHeader && !sbaiHasTextLogoSpot(document)) out.push('no header and the logo tool offers no logo spot');
       targets.forEach((t) => { if (t.getAttribute('data-sb-role') !== 'brand') out.push(`logo spot is not the brand: <${t.tagName.toLowerCase()} class="${t.className}">`); });
       sbaiApplyLogo(document, logo, { keepName: true });
-      for (const t of targets) {
+      const placed = sbaiFindLogoTargets(document);
+      if (noHeader) {
+        const top = document.querySelectorAll('[data-sbai-logo-top] img[data-sbai-logo-img]');
+        if (top.length !== 1) out.push(`no header: expected 1 logo at the top, found ${top.length}`);
+      }
+      for (const t of placed) {
         const where = sbaiLogoArea(t) || 'page';
         const near = [...t.querySelectorAll('*'), t.previousElementSibling].filter(Boolean);
         for (const e of near) {

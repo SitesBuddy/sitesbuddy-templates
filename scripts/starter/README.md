@@ -113,7 +113,7 @@ Looks and colours (every look switch must look right)
 Logo (Robert 2026-12-19: users replace the placeholder logo with their own; it must swap cleanly)
 - Every header and footer brand element carries `data-sb-role="brand"` (that is what the extension's logo code looks for first).
 - A placeholder badge next to the name (initials, a coloured square, an icon) sits INSIDE the brand element and has a class containing `sb-brand-mark` (or ends in `-mark` after a dash, like `sb-xbar-mark`). Then the user's logo replaces it. A class like `sb-jmark` is not recognized, and the badge stays next to the new logo.
-- A page without a header (link in bio) still has `data-sb-role="brand"` on its footer brand; the logo then goes only there, never on a footer menu link.
+- A page without a header (link in bio) still has `data-sb-role="brand"` on its footer brand. The extension adds its own logo spot at the top of such pages (centered, `[data-sbai-logo-top]`) and in headers with no brand; it never puts a logo on a menu link. `check-logo.js` checks this.
 - No page CSS may draw a background on the logo image (`img[data-sbai-logo-img]`). Placeholder-image tints use `:not([data-sbai-logo-img])`.
 
 Card grids (Robert 2026-12-19)

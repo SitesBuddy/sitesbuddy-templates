@@ -6,7 +6,7 @@
 // no images. Transparency is kept (WebP with alpha, or a small SVG as is).
 
 const SBAI_LOGO_CLASS_RE = /^(sb-|nav-|navbar-|site-|header-|footer-|brand-)?(brand|logo)(-link|-text|-name|-mark|-wrap|-wrapper|-area|-title)?$/i;
-const SBAI_LOGO_HEIGHT = { header: 40, menu: 36, footer: 32 };
+const SBAI_LOGO_HEIGHT = { header: 40, menu: 36, footer: 32, top: 48 };
 
 function sbaiLogoClassMatch(el) {
   if (!el || el.nodeType !== 1) return false;
@@ -17,6 +17,8 @@ function sbaiLogoClassMatch(el) {
 }
 
 function sbaiLogoArea(el) {
+  // The spot SitesBuddy added at the top of a page that has no header.
+  if (el.closest('[data-sbai-logo-top]')) return 'top';
   if (el.closest('footer, [class~="footer"], [class*="site-footer"]')) return 'footer';
   if (el.closest('[class*="mobile-menu"], [class*="mobile-nav"], [class*="drawer"], [class*="offcanvas"], [id*="mobile-menu"], [id*="mobile-nav"]')) return 'menu';
   if (el.closest('header, nav, [class~="header"], [class*="site-header"], [class*="navbar"], [class~="nav"], [role="banner"]')) return 'header';
@@ -26,6 +28,86 @@ function sbaiLogoArea(el) {
 function sbaiLogoTextOk(el) {
   const text = String(el.textContent || '').replace(/\s+/g, ' ').trim();
   return text.length <= 70;
+}
+
+const SBAI_FOOTER_SEL = 'footer, [class~="footer"], [class*="site-footer"]';
+const SBAI_HEADER_SEL = 'header, nav, [class*="navbar"], [role="banner"]';
+
+// The page's header (or top menu), never a menu inside the footer.
+function sbaiPageHeader(doc) {
+  return [...(doc?.body?.querySelectorAll(SBAI_HEADER_SEL) || [])].find((el) => !el.closest(SBAI_FOOTER_SEL)) || null;
+}
+
+// A page with no header at all (link-in-bio, one-screen pages): the logo can
+// still go at the top, in a spot SitesBuddy adds there.
+function sbaiCanAddTopLogo(doc) {
+  if (!doc?.body || sbaiPageHeader(doc)) return false;
+  return !sbaiFindLogoTargets(doc).some((el) => sbaiLogoArea(el) !== 'footer');
+}
+
+// A header with nothing to put the logo on (only a menu and a button): the
+// logo can still go at its start, in a spot SitesBuddy adds there.
+function sbaiCanAddHeaderLogo(doc) {
+  if (!sbaiPageHeader(doc)) return false;
+  return !sbaiFindLogoTargets(doc).some((el) => sbaiLogoArea(el) !== 'footer');
+}
+
+function sbaiAddHeaderLogoSpot(doc) {
+  const existing = doc.querySelector('[data-sbai-logo-header-added]');
+  if (existing) return existing;
+  const header = sbaiPageHeader(doc);
+  // The header's inner row (a container holding the menu), else the header itself.
+  const kids = [...header.children];
+  const row = kids.length === 1 && kids[0].querySelector('nav, ul, ol, a, button') && !/^(NAV|UL|OL|A|BUTTON)$/.test(kids[0].tagName)
+    ? kids[0] : header;
+  const link = doc.createElement('a');
+  link.setAttribute('href', '#top');
+  link.setAttribute('data-sb-role', 'brand');
+  link.setAttribute('data-sbai-logo', '');
+  link.setAttribute('data-sbai-logo-added', '');
+  link.setAttribute('data-sbai-logo-header-added', '');
+  row.insertBefore(link, row.firstChild);
+  return link;
+}
+
+function sbaiAddTopLogoSpot(doc) {
+  const existing = doc.querySelector('[data-sbai-logo-top] [data-sbai-logo-added]');
+  if (existing) return existing;
+  const box = doc.body.querySelector('main, .sb-page') || doc.body;
+  const wrap = doc.createElement('div');
+  wrap.setAttribute('data-sbai-logo-top', '');
+  wrap.setAttribute('style', 'display:flex;justify-content:center;padding:20px 16px 0');
+  const link = doc.createElement('a');
+  link.setAttribute('href', '#top');
+  link.setAttribute('data-sb-role', 'brand');
+  link.setAttribute('data-sbai-logo', '');
+  link.setAttribute('data-sbai-logo-added', '');
+  wrap.appendChild(link);
+  box.insertBefore(wrap, box.firstChild);
+  return link;
+}
+
+// Take the logo out again: names come back, the added top spot goes away.
+function sbaiRemoveLogo(doc) {
+  if (!doc?.body) return 0;
+  let count = 0;
+  doc.querySelectorAll('[data-sbai-logo-top], [data-sbai-logo-header-added]').forEach((n) => { n.remove(); count++; });
+  doc.querySelectorAll('[data-sbai-logo]').forEach((el) => {
+    const saved = el.getAttribute('data-sbai-logo-original');
+    if (saved != null) el.innerHTML = saved;
+    else el.querySelectorAll(':scope > img[data-sbai-logo-img]').forEach((i) => i.remove());
+    ['data-sbai-logo', 'data-sbai-logo-original', 'data-sbai-logo-only', 'data-sbai-logo-name', 'aria-label'].forEach((a) => el.removeAttribute(a));
+    ['display', 'flex-direction', 'align-items', 'gap'].forEach((prop) => el.style.removeProperty(prop));
+    if (!el.getAttribute('style')) el.removeAttribute('style');
+    count++;
+  });
+  doc.querySelectorAll('[data-sbai-logo-hidden]').forEach((el) => {
+    const style = el.getAttribute('data-sbai-logo-hidden');
+    if (style) el.setAttribute('style', style); else el.removeAttribute('style');
+    el.removeAttribute('data-sbai-logo-hidden');
+  });
+  doc.querySelectorAll('style[data-sbai-logo-style]').forEach((n) => n.remove());
+  return count;
 }
 
 // All logo spots in the page, outermost element of each, in page order.
@@ -42,13 +124,15 @@ function sbaiFindLogoTargets(doc) {
   if (found.some((el) => sbaiLogoArea(el) !== 'footer')) return found;
   // No marked brand in the header: the first short link or name there, before the menu links.
   // A menu inside the footer is not a header: its first link is no logo spot.
-  const inFooter = (el) => !!el.closest('footer, [class~="footer"], [class*="site-footer"]');
-  const header = [...doc.body.querySelectorAll('header, nav, [class*="navbar"], [role="banner"]')]
-    .find((el) => !inFooter(el));
+  const inFooter = (el) => !!el.closest(SBAI_FOOTER_SEL);
+  const header = sbaiPageHeader(doc);
   if (!header) return found;
   for (const el of header.querySelectorAll('a, div, span, strong, h1, h2, p')) {
     if (inFooter(el)) continue;
     if (el.closest('ul, ol, button')) continue;
+    // A menu inside the header whose links are not in a list: they are all menu links.
+    const menu = el.closest('nav');
+    if (menu && menu !== header && header.contains(menu) && !menu.querySelector('ul, ol')) continue;
     if (el.querySelector('a, ul, ol, button, nav')) continue;
     const text = String(el.textContent || '').replace(/\s+/g, ' ').trim();
     if (!text || text.length > 40) continue;
@@ -68,7 +152,8 @@ function sbaiLogoTargetFor(el) {
 
 function sbaiHasTextLogoSpot(doc) {
   const targets = sbaiFindLogoTargets(doc);
-  return targets.length > 0 && !targets.some((t) => t.querySelector('img[data-sbai-logo-img]'));
+  if (targets.some((t) => t.querySelector('img[data-sbai-logo-img]'))) return false;
+  return targets.length > 0 || sbaiCanAddTopLogo(doc) || sbaiCanAddHeaderLogo(doc);
 }
 
 function sbaiLogoName(el) {
@@ -116,10 +201,14 @@ function sbaiEnsureLogoStyle(doc) {
 // editor. <sbai-name> is a tag no template styles, so the name looks exactly
 // as before (a plain <span> would pick up rules like ".brand span").
 function sbaiApplyLogo(doc, src, options = {}) {
+  if (sbaiCanAddTopLogo(doc)) sbaiAddTopLogoSpot(doc);
+  else if (sbaiCanAddHeaderLogo(doc)) sbaiAddHeaderLogoSpot(doc);
   const targets = sbaiFindLogoTargets(doc);
   for (const el of targets) {
     const area = sbaiLogoArea(el) || 'header';
     const height = SBAI_LOGO_HEIGHT[area] || 40;
+    // The added top spot shows the logo only: the name is in the big heading below it.
+    const added = el.hasAttribute('data-sbai-logo-added');
     if (el.tagName === 'IMG') {
       el.setAttribute('src', src);
       el.removeAttribute('srcset');
@@ -129,11 +218,20 @@ function sbaiApplyLogo(doc, src, options = {}) {
     let img = [...el.children].find((c) => c.hasAttribute('data-sbai-logo-img'));
     let nameEl = [...el.children].find((c) => c.tagName === 'SBAI-NAME');
     // Keep the current choice (name shown or hidden) unless told otherwise.
-    const keepName = options.keepName != null ? options.keepName !== false
+    const keepName = added ? false : options.keepName != null ? options.keepName !== false
       : !(nameEl && nameEl.style.display === 'none');
-    const name = sbaiLogoName(nameEl || el);
+    const name = added ? sbaiTopLogoName(doc) : sbaiLogoName(nameEl || el);
     el.setAttribute('data-sbai-logo', '');
 
+    if (!img) {
+      if (added) {
+        img = doc.createElement('img');
+        img.setAttribute('data-sbai-logo-img', '');
+        el.appendChild(img);
+        el.style.display = 'inline-flex';
+        el.style.alignItems = 'center';
+      }
+    }
     if (!img) {
       // A separate badge right before the name (crest, monogram, icon) would
       // sit next to the new logo as a second mark: hide it.
@@ -173,8 +271,8 @@ function sbaiApplyLogo(doc, src, options = {}) {
     img.setAttribute('alt', name);
     img.setAttribute('style', [
       `height:${keepName ? Math.round(height * 0.9) : height}px`, 'width:auto',
-      `max-width:${keepName ? 'min(160px, 22vw)' : `min(${area === 'footer' ? 160 : 200}px, 45vw)`}`,
-      'object-fit:contain', 'object-position:left center', 'display:block', 'flex:0 0 auto', 'margin:0',
+      `max-width:${keepName ? 'min(160px, 22vw)' : `min(${area === 'footer' ? 160 : area === 'top' ? 240 : 200}px, ${area === 'top' ? 70 : 45}vw)`}`,
+      'object-fit:contain', `object-position:${area === 'top' ? 'center' : 'left'} center`, 'display:block', 'flex:0 0 auto', 'margin:0',
     ].join(';'));
     if (nameEl?.isConnected) nameEl.style.display = keepName ? (nameEl.hasAttribute('data-sbai-stack') ? 'flex' : '') : 'none';
     if (nameEl && !nameEl.getAttribute('style')) nameEl.removeAttribute('style');
@@ -185,6 +283,13 @@ function sbaiApplyLogo(doc, src, options = {}) {
     if (!keepName) el.setAttribute('aria-label', name); else el.removeAttribute('aria-label');
   }
   return targets.length;
+}
+
+// Business name for the alt text of the added top logo.
+function sbaiTopLogoName(doc) {
+  const brand = [...doc.querySelectorAll('[data-sb-role="brand"]')].find((b) => !b.hasAttribute('data-sbai-logo-added'));
+  const text = brand ? sbaiLogoName(brand) : String(doc.querySelector('h1')?.textContent || '').replace(/\s+/g, ' ').trim();
+  return (text || 'Logo').slice(0, 60);
 }
 
 // Pages changed by the first logo version wrapped the name in a <span>
@@ -203,8 +308,8 @@ function sbaiUndoOldLogoMarkup(el) {
 // Logo HTML in, logo HTML out (side panel works on the page as a string).
 function sbaiApplyLogoToHtml(html, src, options = {}) {
   const doc = new DOMParser().parseFromString(String(html || ''), 'text/html');
-  const areas = [...new Set(sbaiFindLogoTargets(doc).map((el) => sbaiLogoArea(el) || 'header'))];
   const count = sbaiApplyLogo(doc, src, options);
+  const areas = [...new Set(sbaiFindLogoTargets(doc).map((el) => sbaiLogoArea(el) || 'header'))];
   if (!count) return { html, count: 0, areas: [] };
   const doctype = /^\s*<!doctype[^>]*>/i.exec(html)?.[0] || '<!DOCTYPE html>';
   return { html: doctype + '\n' + doc.documentElement.outerHTML, count, areas };
