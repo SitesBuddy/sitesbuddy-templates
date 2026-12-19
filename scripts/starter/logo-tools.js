@@ -41,9 +41,13 @@ function sbaiFindLogoTargets(doc) {
   }
   if (found.some((el) => sbaiLogoArea(el) !== 'footer')) return found;
   // No marked brand in the header: the first short link or name there, before the menu links.
-  const header = doc.body.querySelector('header, nav, [class*="navbar"], [role="banner"]');
+  // A menu inside the footer is not a header: its first link is no logo spot.
+  const inFooter = (el) => !!el.closest('footer, [class~="footer"], [class*="site-footer"]');
+  const header = [...doc.body.querySelectorAll('header, nav, [class*="navbar"], [role="banner"]')]
+    .find((el) => !inFooter(el));
   if (!header) return found;
   for (const el of header.querySelectorAll('a, div, span, strong, h1, h2, p')) {
+    if (inFooter(el)) continue;
     if (el.closest('ul, ol, button')) continue;
     if (el.querySelector('a, ul, ol, button, nav')) continue;
     const text = String(el.textContent || '').replace(/\s+/g, ' ').trim();

@@ -32,13 +32,7 @@ const LOGO = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.
       const vis = (e) => { const s = getComputedStyle(e); const r = e.getBoundingClientRect(); return s.display !== 'none' && s.visibility !== 'hidden' && r.width > 0 && r.height > 0; };
       // A link-in-bio page has no header: only its footer brand is checked.
       const noHeader = !document.querySelector('header');
-      // (Known extension issue: with no header, logo-tools also picks the first
-      // footer menu link. Reported as a warning, not a template failure.)
-      let targets = sbaiFindLogoTargets(document);
-      if (noHeader) {
-        if (targets.some((t) => t.getAttribute('data-sb-role') !== 'brand')) out.push('WARN extension picks a footer menu link as a logo spot on pages without a header');
-        targets = targets.filter((t) => t.getAttribute('data-sb-role') === 'brand');
-      }
+      const targets = sbaiFindLogoTargets(document);
       const header = targets.filter((t) => sbaiLogoArea(t) !== 'footer');
       if (!header.length && !noHeader) out.push('no logo spot in the header');
       if (noHeader && !targets.length) out.push('no header and no brand in the footer');
@@ -61,9 +55,7 @@ const LOGO = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.
       }
       return out;
     }, LOGO);
-    const errs = r.filter((x) => !x.startsWith('WARN'));
-    r.filter((x) => x.startsWith('WARN')).forEach((w) => console.log(`${id}: ${w}`));
-    if (errs.length) bad.push(`${id}\n  ${[...new Set(errs)].join('\n  ')}`);
+    if (r.length) bad.push(`${id}\n  ${[...new Set(r)].join('\n  ')}`);
   }
   await b.close();
   if (bad.length) { console.log(bad.join('\n')); console.log(`\nLogo check FAILED: ${bad.length} of ${ids.length} pages`); process.exit(1); }
