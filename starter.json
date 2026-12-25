@@ -3139,5 +3139,95 @@
     "thumbnail": "starter/client-portal/preview.webp",
     "html": "starter/client-portal/index.html",
     "prompt": "starter/client-portal/prompt.md"
+  },
+  {
+    "id": "new-year-house-party",
+    "name": "New Year’s Eve House Party Invitation",
+    "category": "Selling and events",
+    "starter": true,
+    "style": "craft",
+    "description": "A New Year’s Eve party invitation: an apartment building at night with a live countdown on the roof, windows you can light up, the plan of the night, a what-to-bring list and an RSVP.",
+    "version": "bd06bead29",
+    "tags": [
+      "new year",
+      "new years eve",
+      "nye",
+      "invitation",
+      "invite",
+      "party",
+      "house party",
+      "rsvp",
+      "countdown",
+      "celebration",
+      "event"
+    ],
+    "goals": [
+      "rsvp"
+    ],
+    "thumbnail": "starter/new-year-house-party/preview.webp",
+    "html": "starter/new-year-house-party/index.html",
+    "prompt": "starter/new-year-house-party/prompt.md"
+  },
+  {
+    "id": "new-year-dinner",
+    "name": "New Year’s Eve Dinner Invitation",
+    "category": "Selling and events",
+    "starter": true,
+    "style": "luxeserif",
+    "description": "A formal New Year’s Eve dinner invitation: a clock at five to midnight, an engraved card with the date and address, the menu course by course, notes for guests and a reply card.",
+    "version": "e9d5b3a9b6",
+    "tags": [
+      "new year",
+      "new years eve",
+      "nye",
+      "invitation",
+      "invite",
+      "dinner party",
+      "dinner",
+      "formal",
+      "elegant",
+      "menu",
+      "rsvp",
+      "countdown",
+      "event"
+    ],
+    "goals": [
+      "rsvp"
+    ],
+    "thumbnail": "starter/new-year-dinner/preview.webp",
+    "html": "starter/new-year-dinner/index.html",
+    "prompt": "starter/new-year-dinner/prompt.md"
+  },
+  {
+    "id": "noon-year-kids-party",
+    "name": "Noon Year’s Eve Kids Party Invitation",
+    "category": "Selling and events",
+    "starter": true,
+    "style": "softpastel",
+    "description": "A kids’ New Year’s party that counts down to noon: a net of balloons that really drops, a schedule in clock faces, notes for grown-ups and an RSVP with allergies. Good for families, schools and libraries.",
+    "version": "151bdb8091",
+    "tags": [
+      "new year",
+      "new years eve",
+      "noon years eve",
+      "nye",
+      "invitation",
+      "invite",
+      "kids",
+      "children",
+      "family",
+      "school",
+      "library",
+      "classroom",
+      "party",
+      "rsvp",
+      "countdown"
+    ],
+    "goals": [
+      "rsvp"
+    ],
+    "thumbnail": "starter/noon-year-kids-party/preview.webp",
+    "html": "starter/noon-year-kids-party/index.html",
+    "prompt": "starter/noon-year-kids-party/prompt.md"
   }
 ]

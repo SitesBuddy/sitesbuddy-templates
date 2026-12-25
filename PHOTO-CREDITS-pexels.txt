@@ -222,3 +222,6 @@ starter/remote--desk.webp, https://www.pexels.com/photo/macbook-on-white-wooden-
 starter/school--teacher.webp, https://www.pexels.com/photo/woman-presenting-at-work-7156144/, Gustavo Fring
 starter/school--classroom.webp, https://www.pexels.com/photo/empty-seats-in-a-classroom-12168815/, Ali Ahmad DANESH
 starter/client--meeting.webp, https://www.pexels.com/photo/a-man-doing-handshake-to-an-elderly-man-8439695/, Kampus Production
+starter/nye-dinner--toast.webp, https://www.pexels.com/photo/group-of-people-sitting-around-table-with-plates-and-drinking-glasses-3937549/, Andrea Piacquadio
+starter/nye-kids--confetti.webp, https://www.pexels.com/photo/a-children-playing-with-confetti-in-a-party-8104206/, Ivan S
+starter/nye-house--confetti.webp, https://www.pexels.com/photo/people-celebrating-new-year-6405773/, Pavel Danilyuk
