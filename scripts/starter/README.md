@@ -52,6 +52,18 @@ A separate set of section designs, made for dance schools and creative classes a
 
 The drawn illustrations live in `ICONS` and are coloured by the look variables. Write `*word*` in a title to add the hand-drawn underline. The pages are in templates5.js.
 
+## Learning at home family (blocks-home.js, 2026-12-25)
+
+Pages a teacher sends to parents, for children who cannot read yet. Class names start with `sb-e`, block names with `e-`. Its CSS only goes into pages that use `e-` blocks; the games' script sits inside `e-footer`, so a page with `e-` games needs that footer.
+
+- `e-nav` (picture menu that also shows on phones, sound button, a star on each finished activity), `e-color` (hero = coloring page; pictures in `PICS`, colors in `PAINT`), `e-pairs` (memory game with 6, 8 or 12 cards; drawings in `ART`), `e-count` (tap the apples, hear the numbers, pick the total; up to 5 or 10), `e-note` (teacher's note = the About section, ideas away from the screen, words to hear), `e-footer`
+- Speech uses the browser's own voice, with short tones as a fallback on devices without one. Spoken words are in `data-e-say`; `data-e-lang` on a section switches the voice's language.
+- Colorings, today's stars and the sound choice stay in the browser (localStorage, or memory when storage is blocked). The script rebuilds every game when the page opens, so a page saved in the middle of a game starts clean.
+- Drawings keep their own colors on white paper (`--paper`, `--line`) in every style. No FAQ on these pages.
+- Preview pictures show the first picture partly colored: `node scripts/starter/home-previews.js <id>` instead of `previews.js` and `tall-previews.js`.
+
+Pages: templates12.js (kindergarten). Category: "Education and community".
+
 ## Music and creator family (blocks-stage.js, 2026-12-18)
 
 A third family of section designs for bands, DJs, singers, music schools, podcasts and link-in-bio pages, made so these pages do not reuse the older patterns. Class names start with `sb-m`, block names with `m-`. Its CSS is only added to pages that use `m-` blocks, so older pages stay byte for byte the same.

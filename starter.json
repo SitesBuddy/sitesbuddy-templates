@@ -1432,6 +1432,39 @@
     "prompt": "starter/cooking-course/prompt.md"
   },
   {
+    "id": "kindergarten-practice",
+    "name": "Kindergarten Practice at Home",
+    "category": "Education and community",
+    "starter": true,
+    "style": "craft",
+    "description": "A page kindergarten teachers send to parents: three pictures to color, a find-the-pairs animal game, an apple counting game that says the numbers out loud, and a note about this week’s topic.",
+    "version": "c51449b15a",
+    "tags": [
+      "kindergarten",
+      "preschool",
+      "practice at home",
+      "learning at home",
+      "homework",
+      "teacher",
+      "kids",
+      "children",
+      "coloring page",
+      "memory game",
+      "matching game",
+      "counting",
+      "numbers",
+      "educational games",
+      "parents",
+      "classroom"
+    ],
+    "goals": [
+      "inform"
+    ],
+    "thumbnail": "starter/kindergarten-practice/preview.webp",
+    "html": "starter/kindergarten-practice/index.html",
+    "prompt": "starter/kindergarten-practice/prompt.md"
+  },
+  {
     "id": "class-page",
     "name": "Bluebird Primary Class",
     "category": "Education and community",

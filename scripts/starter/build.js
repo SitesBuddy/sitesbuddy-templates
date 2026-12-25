@@ -33,6 +33,9 @@ function addFaq(t) {
   return { ...t, sections };
 }
 
+// Learning at home pages sit next to the other school pages in the Library.
+T.splice(T.findIndex((t) => t.id === 'class-page'), 0, ...require('./templates12.js').map(V.apply).map(addFaq));
+
 const photos = {};
 for (const f of fs.readdirSync(path.join(here, 'photos'))) {
   if (f.endsWith('.webp')) photos[f.slice(0, -5)] = 'data:image/webp;base64,' + fs.readFileSync(path.join(here, 'photos', f)).toString('base64');
