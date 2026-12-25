@@ -86,6 +86,20 @@ A fifth family for events, charities, venues, beauty, studios, cafés and online
 
 Pages: templates8.js (web conference, river charity, barn wedding venue, makeup artist, tattoo studio, coffee roastery, online personal trainer). Wireframe: `wire-conference`. Categories: existing ones.
 
+## Invitation family (blocks-invite.js, 2026-12-25)
+
+A family for party invitations. Class names start with `sb-y`, block names with `y-`. Its CSS and its own page script (`js` in `FAMILIES`) only go into pages that use `y-` blocks.
+
+- Heroes: `y-hero-house` (building at night, countdown on the roof, windows you can light up, fireworks when all are lit), `y-hero-clock` (half clock at five to midnight), `y-hero-balloons` (balloon net with a button that drops them)
+- `y-hero` with a drawing from `invite-art.js` (`art`: disco, street, tv, mask, window, sea, trail, pancakes, calendar, cookies, sweater, gift, wreath, globe, tree, bells, shop), `layout` (split, flip, center, hang, scene), `tone` (bg, surface, inv, accent) and `ph` (hue shift of the second color). Drawings only use color variables, so they follow every style and color set. Some react: `play` adds a button (open the gift, tear off the calendar page, shake the globe, light the tree), `hint` tells people what to tap (cookies, candles, bells, sky). Motion stops with reduced motion.
+- `y-string` (schedule on a line), `y-program`, `y-steps`, `y-letter`, `y-call` (one closing action)
+- `y-details` (`kind`: row, card, bubbles, band), `y-floors` (plan as elevator buttons), `y-clocks` (schedule as clock faces), `y-menu` (courses next to a photo), `y-bring` (picks go into the RSVP), `y-host`, `y-notes`, `y-rsvp` (`kind`: stub, card, soft), `y-footer`
+- The countdown (`to`: midnight, noon, start), calendar link, map link and RSVP email read the visible text of `[data-y-date]`, `[data-y-time]`, `[data-y-place]`, `[data-y-addr]` and `[data-y-email]`, so a user only edits the text. A date it cannot read hides the countdown and the calendar link.
+- The RSVP opens the guest's email app with the reply filled in, and shows the same reply with a copy button in case no email app opens. Nothing is stored.
+- Invitations have no menu and no FAQ. The host note or notes section is the About section. Sample emails use example.com, so a forgotten placeholder never writes to a stranger.
+
+Pages: templates11.js (New Year's Eve house party, New Year's Eve dinner, Noon Year's Eve kids party) and templates12.js (9 more for New Year's, 8 for Christmas). Category: "Selling and events". Dates are fixed text: check weekday and year when you copy a page for the next season.
+
 ## Library categories (Robert 2026-12-18: 7 in total)
 
 Services · Food, shops and stays · Education and community · Health, beauty and fitness · Creators and portfolios (music, podcasts, portfolios, resume, and the old Retro and fun pages in templates.json) · Selling and events (sales pages, courses, coaches, therapists, estate agents, launches, conferences) · Wireframes. Use one of these for every new page; don't add a new category for a small group.
