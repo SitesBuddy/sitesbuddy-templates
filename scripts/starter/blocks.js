@@ -10,7 +10,8 @@
   // accent colour (Robert 2026-12-18: wireframes all use this pattern).
   const hl = (t) => esc(t).replace(/\*([^*]+)\*([.,!?]?)/g, '<span class="sb-hl">$1$2<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14C50 4 130 4 196 11"/></svg></span>');
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const img = (src, alt, cls = '') => `<img class="${cls}" src="${src}" alt="${esc(alt)}" loading="lazy">`;
+  // pos (optional) = object-position, for photos where the middle crop cuts off something that matters.
+  const img = (src, alt, cls = '', pos = '') => `<img class="${cls}"${pos ? ` style="object-position:${pos}"` : ''} src="${src}" alt="${esc(alt)}" loading="lazy">`;
   const btn = (b, ghost) => b ? `<a class="sb-btn${ghost ? ' sb-ghost' : ''}" href="${esc(b.href || '#contact')}">${esc(b.label)}</a>` : '';
   const head = (c) => `${c.kicker ? `<p class="sb-kicker">${esc(c.kicker)}</p>` : ''}<h2 class="sb-h2">${esc(c.title)}</h2>${c.intro ? `<p class="sb-intro">${esc(c.intro)}</p>` : ''}`;
   // Small round sticker with circle text (hero corner). CSS-only spin, stops for reduced motion.
@@ -28,7 +29,7 @@
 
     'hero-fullbleed': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-full"><div class="sb-hf-bg">${img(P[c.photo], c.alt)}</div><div class="sb-wrap sb-hf-in"><h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></section>`,
 
-    'hero-sideband': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-side"><div class="sb-hs-band"><div><p class="sb-kicker">${esc(c.kicker)}</p><h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></div><div class="sb-hs-photo">${img(P[c.photo], c.alt)}</div></section>`,
+    'hero-sideband': (c, P) => `<section id="top" class="sb-section sb-hero sb-hero-side"><div class="sb-hs-band"><div><p class="sb-kicker">${esc(c.kicker)}</p><h1 class="sb-h1">${hl(c.title)}</h1><p class="sb-lead">${esc(c.lead)}</p><div class="sb-row">${btn(c.cta)}${btn(c.cta2, true)}</div></div></div><div class="sb-hs-photo">${img(P[c.photo], c.alt, '', c.photoPos)}</div></section>`,
 
     'svc-pricelist': (c) => sec(c.id || 'services', 'sb-pricelist', `<div class="sb-head">${head(c)}</div><div class="sb-pl-groups">${c.groups.map((g) => `<div class="sb-pl-group"><h3 class="sb-h3">${esc(g.name)}</h3>${g.items.map((i) => `<div class="sb-pl-item"><div><p class="sb-pl-name">${esc(i.name)}</p><p class="sb-pl-desc">${esc(i.desc)}</p></div><p class="sb-pl-price">${esc(i.price)}</p></div>`).join('')}</div>`).join('')}</div>${c.foot ? `<p class="sb-note">${esc(c.foot)}</p>` : ''}`),
 
