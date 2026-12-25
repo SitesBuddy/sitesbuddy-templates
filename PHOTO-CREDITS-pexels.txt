@@ -225,3 +225,20 @@ starter/client--meeting.webp, https://www.pexels.com/photo/a-man-doing-handshake
 starter/nye-dinner--toast.webp, https://www.pexels.com/photo/group-of-people-sitting-around-table-with-plates-and-drinking-glasses-3937549/, Andrea Piacquadio
 starter/nye-kids--confetti.webp, https://www.pexels.com/photo/a-children-playing-with-confetti-in-a-party-8104206/, Ivan S
 starter/nye-house--confetti.webp, https://www.pexels.com/photo/people-celebrating-new-year-6405773/, Pavel Danilyuk
+starter/disco--friends.webp, https://www.pexels.com/photo/people-with-disco-ball-on-party-19590814/, Nino  Sanger
+starter/nye-block--sparkler.webp, https://www.pexels.com/photo/smiling-woman-holding-a-sparkler-13871914/, Matheus Bertelli
+starter/nye-pajama--couch.webp, https://www.pexels.com/photo/three-girls-sitting-on-the-couch-while-eating-popcorn-6643403/, Alena Darmel
+starter/nye-ball--mask.webp, https://www.pexels.com/photo/woman-wearing-a-mardi-gras-mask-9391383/, Mikhail Nilov
+starter/watchnight--candles.webp, https://www.pexels.com/photo/candle-lighting-in-st-petersburg-church-39188636/, omerovic cetinkaya
+starter/plunge--beach.webp, https://www.pexels.com/photo/photo-of-people-at-the-beach-14640380/, Jan van der Wolf
+starter/newyear-hike--group.webp, https://www.pexels.com/photo/group-of-hikers-celebrating-in-himalayas-37532972/, Jungsik Kwak
+starter/newyear-brunch--pancakes.webp, https://www.pexels.com/photo/smiling-couple-in-party-hats-sitting-at-table-27177962/, Helena Lopes
+starter/nye-office--team.webp, https://www.pexels.com/photo/people-celebrating-happily-6405655/, Pavel Danilyuk
+starter/cookie-swap--baking.webp, https://www.pexels.com/photo/women-flattening-the-dough-together-5618065/, Pavel Danilyuk
+starter/ugly-sweater--friends.webp, https://www.pexels.com/photo/people-having-fun-on-christmas-party-6706012/, KATRIN  BOLOVTSOVA
+starter/secret-santa--gifts.webp, https://www.pexels.com/photo/people-in-the-office-during-christmas-time-14524171/, Utopix Pictures Pictures
+starter/christmas-eve--table.webp, https://www.pexels.com/photo/a-family-christmas-celebration-at-home-6518003/, RDNE Stock project
+starter/santa-visit--kids.webp, https://www.pexels.com/photo/girl-and-boy-with-santa-claus-6050512/, Gustavo Fring
+starter/tree-lighting--market.webp, https://www.pexels.com/photo/vibrant-christmas-market-in-frankfurt-29730956/, Masood Aslami
+starter/winter-concert--choir.webp, https://www.pexels.com/photo/boys-in-the-choir-singing-7568541/, cottonbro studio
+starter/shop-open--wrapping.webp, https://www.pexels.com/photo/woman-wearing-brown-christmas-sweater-drinking-a-wine-6127619/, cottonbro studio
