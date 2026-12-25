@@ -429,7 +429,7 @@
   // pages stay exactly as they were (and keep their size). menu = the family's
   // phone menu links, closed after a tap by PAGE_JS.
   const FAMILIES = [
-    { re: /^e-/, css: HOME.css }, // picture menu, no phone menu; the games' script sits in e-footer
+    { re: /^e-/, css: HOME.css, menu: '.sb-ebar-n a' }, // always visible; the games' script sits in e-footer
     { re: /^m-/, css: STAGE.css, menu: '.sb-mbar-panel a' },
     { re: /^x-/, css: SELL.css, menu: '.sb-xbar-panel a' },
     { re: /^z-/, css: LOCAL.css, menu: '.sb-zbar-panel a' },
@@ -437,7 +437,7 @@
   ];
   const famsOf = (t) => FAMILIES.filter((f) => t.sections.some((s) => f.re.test(s.block)));
   const pageCss = (t) => ALL_CSS + famsOf(t).map((f) => f.css).join('');
-  const pageJs = (t) => { const m = famsOf(t).map((f) => f.menu).filter(Boolean); return m.length ? PAGE_JS.replace(".sb-kn-panel a'", ['.sb-kn-panel a', ...m].join(',') + "'") : PAGE_JS; };
+  const pageJs = (t) => { const m = famsOf(t).map((f) => f.menu); return m.length ? PAGE_JS.replace(".sb-kn-panel a'", ['.sb-kn-panel a', ...m].join(',') + "'") : PAGE_JS; };
 
   // look = { style (deck entry), palette, fonts: [head, body] }; photos = { key: dataURI }
   function render(template, look, photos) {
