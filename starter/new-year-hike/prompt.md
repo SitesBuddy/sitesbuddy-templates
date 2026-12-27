@@ -1,0 +1,4 @@
+# New Year’s Day Group Hike Invitation
+
+Example page for a new year’s day hike invitation. Primary outcome: hikers RSVP and know the meeting point. The calendar link, the map link, the countdown and the RSVP email (where the page has them) read the visible text marked data-y-date, data-y-time, data-y-place, data-y-addr and data-y-email. Keep those attributes and write the date as "Friday, December 17, 2027" and times as "6:00 PM". Ask for the host, date, start time, address and reply email first. If the host has a Google Form for replies, replace the RSVP form with a button that opens it in a new tab.
+The page is a SitesBuddy template: its design runs on the CSS variables in the style attribute of <main class="sb-page">. Keep that element, its data-sb-* attributes and the variables as they are unless the user asks for a different look. Write plain, warm, specific copy. Never invent reviews, awards or numbers.
