@@ -412,6 +412,8 @@
   const CLASSES = root.SBST_CLASSES || require('./blocks-classes.js');
   Object.assign(BLOCKS, CLASSES.blocks({ esc, img, btn, head, sec, ghost }));
   // Music and creator designs (bands, DJs, podcasts, link in bio) live in blocks-stage.js.
+  const HOME = root.SBST_HOME || require('./blocks-home.js');
+  Object.assign(BLOCKS, HOME.blocks({ esc, img, btn, head, sec, ghost }));
   const STAGE = root.SBST_STAGE || require('./blocks-stage.js');
   Object.assign(BLOCKS, STAGE.blocks({ esc, img, btn, head, sec, ghost }));
   // Selling and coaching designs (sales pages, courses, coaches, agents) live in blocks-sell.js.
@@ -429,6 +431,7 @@
   // pages stay exactly as they were (and keep their size). menu = the family's
   // phone menu links, closed after a tap by PAGE_JS.
   const FAMILIES = [
+    { re: /^e-/, css: HOME.css, menu: '.sb-ebar-n a' }, // always visible; the games' script sits in e-footer
     { re: /^m-/, css: STAGE.css, menu: '.sb-mbar-panel a' },
     { re: /^x-/, css: SELL.css, menu: '.sb-xbar-panel a' },
     { re: /^z-/, css: LOCAL.css, menu: '.sb-zbar-panel a' },
