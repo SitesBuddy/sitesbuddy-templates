@@ -422,6 +422,8 @@
   Object.assign(BLOCKS, LOCAL.blocks({ esc, img, btn, head, sec, ghost }));
   const CORP = root.SBST_CORP || require('./blocks-corp.js');
   Object.assign(BLOCKS, CORP.blocks({ esc, img, btn, head, sec, ghost }));
+  const INVITE = root.SBST_INVITE || require('./blocks-invite.js');
+  Object.assign(BLOCKS, INVITE.blocks({ esc, img, btn, head, sec, ghost }));
   const ALL_CSS = CSS + MORE.css + CLASSES.css;
   // Newer family CSS only goes into pages that use those sections, so older
   // pages stay exactly as they were (and keep their size). menu = the family's
@@ -431,10 +433,11 @@
     { re: /^x-/, css: SELL.css, menu: '.sb-xbar-panel a' },
     { re: /^z-/, css: LOCAL.css, menu: '.sb-zbar-panel a' },
     { re: /^j-/, css: CORP.css, menu: '.sb-jbar-panel a' },
+    { re: /^y-/, css: INVITE.css, js: INVITE.js }, // no menu; js = the family's own page script
   ];
   const famsOf = (t) => FAMILIES.filter((f) => t.sections.some((s) => f.re.test(s.block)));
   const pageCss = (t) => ALL_CSS + famsOf(t).map((f) => f.css).join('');
-  const pageJs = (t) => { const m = famsOf(t).map((f) => f.menu); return m.length ? PAGE_JS.replace(".sb-kn-panel a'", ['.sb-kn-panel a', ...m].join(',') + "'") : PAGE_JS; };
+  const pageJs = (t) => { const own = famsOf(t).map((f) => f.js || '').join(''); const m = famsOf(t).map((f) => f.menu).filter(Boolean); return (m.length ? PAGE_JS.replace(".sb-kn-panel a'", ['.sb-kn-panel a', ...m].join(',') + "'") : PAGE_JS) + own; };
 
   // look = { style (deck entry), palette, fonts: [head, body] }; photos = { key: dataURI }
   function render(template, look, photos) {
