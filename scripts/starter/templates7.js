@@ -41,7 +41,7 @@
   // ── Online course ──
   {
     const L = [{ id: 'modules', label: 'Course' }, { id: 'how', label: 'How it works' }, { id: 'about', label: 'Your teacher' }, { id: 'prices', label: 'Prices' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'spanish-course', name: 'Hola Spanish Online Course', category: CAT, niche: 'Online course', style: 'product', width: 'wide',
+    T.push({ id: 'spanish-course', name: 'Hola Spanish Online Course', category: 'Education and community', niche: 'Online course', style: 'product', width: 'wide',
       description: 'An online course page: a course player card in the hero, what you get, modules that open to show each lesson, how it works, the teacher, plans and a free first lesson.', tags: ['online course', 'course', 'e-learning', 'language', 'spanish', 'lessons', 'teacher', 'membership'], goals: ['signups'],
       prompt: 'Primary outcome: people start the free first lesson, then buy a plan.',
       sections: [
@@ -82,7 +82,7 @@
   // ── Life coach (career change) ──
   {
     const L = [{ id: 'for', label: 'Is it for you' }, { id: 'how', label: 'How it works' }, { id: 'prices', label: 'Prices' }, { id: 'about', label: 'About' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'career-coach', name: 'Next Step Career Coaching', category: CAT, niche: 'Life and career coach', style: 'scandi', width: 'wide',
+    T.push({ id: 'career-coach', name: 'Next Step Career Coaching', category: 'Services', niche: 'Life and career coach', style: 'scandi', width: 'wide',
       description: 'A calm page for a life or career coach: arched portrait, who it is for as sticky notes, the coaching path, packages as folders, a personal letter and a booking card for a free call.', tags: ['life coach', 'career coach', 'coaching', 'mentor', 'business coach', 'personal development'], goals: ['bookings'],
       prompt: 'Primary outcome: people book the free 20-minute call.',
       sections: [
@@ -110,7 +110,7 @@
   // ── Therapist ──
   {
     const L = [{ id: 'help', label: 'How I help' }, { id: 'first', label: 'First session' }, { id: 'about', label: 'About' }, { id: 'prices', label: 'Fees' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'therapist-practice', name: 'Still Water Therapy Practice', category: CAT, niche: 'Therapist or counsellor', style: 'calmnature', width: 'wide',
+    T.push({ id: 'therapist-practice', name: 'Still Water Therapy Practice', category: 'Health, beauty and fitness', niche: 'Therapist or counsellor', style: 'calmnature', width: 'wide',
       description: 'A quiet page for a therapist or counsellor: arched portrait, what you can help with as soft tags, what the first session is like, a personal letter, fees and a gentle booking card.', tags: ['therapist', 'counsellor', 'psychologist', 'therapy', 'counselling', 'mental health', 'psychotherapy'], goals: ['bookings'],
       prompt: 'Primary outcome: people book a free 15-minute call. Keep the tone calm and plain, never salesy.',
       sections: [
@@ -138,7 +138,7 @@
   // ── Freelancer ──
   {
     const L = [{ id: 'work', label: 'Work' }, { id: 'services', label: 'Services' }, { id: 'how', label: 'Process' }, { id: 'prices', label: 'Prices' }, { id: 'about', label: 'About' }];
-    T.push({ id: 'freelance-designer', name: 'Mara Quinn Freelance Web Designer', category: CAT, niche: 'Freelancer', style: 'swiss', width: 'wide',
+    T.push({ id: 'freelance-designer', name: 'Mara Quinn Freelance Web Designer', category: 'Creators and portfolios', niche: 'Freelancer', style: 'swiss', width: 'wide',
       description: 'A portfolio and sales page for a freelancer: a fan of project cards, case studies in browser windows, services with tools, the process, fixed-price packages and a call booking card.', tags: ['freelancer', 'web designer', 'designer', 'developer', 'portfolio', 'consultant', 'copywriter', 'agency'], goals: ['leads'],
       prompt: 'Primary outcome: get project inquiries. Show real work first, then make it easy to book a call.',
       sections: [

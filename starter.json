@@ -1434,7 +1434,7 @@
   {
     "id": "kindergarten-practice",
     "name": "Kindergarten Practice at Home",
-    "category": "Education and community",
+    "category": "Learning at home",
     "starter": true,
     "style": "craft",
     "description": "A page kindergarten teachers send to parents: three pictures to color, a find-the-pairs animal game, an apple counting game that says the numbers out loud, and a note about this week’s topic.",
@@ -2100,7 +2100,7 @@
   {
     "id": "music-school",
     "name": "Upbeat Music School",
-    "category": "Creators and portfolios",
+    "category": "Education and community",
     "starter": true,
     "style": "craft",
     "description": "A friendly music school page with a drawn keyboard hero: piano, voice, guitar and drum lessons, the first term step by step, prices and the teachers.",
@@ -2198,7 +2198,7 @@
   {
     "id": "spanish-course",
     "name": "Hola Spanish Online Course",
-    "category": "Selling and events",
+    "category": "Education and community",
     "starter": true,
     "style": "product",
     "description": "An online course page: a course player card in the hero, what you get, modules that open to show each lesson, how it works, the teacher, plans and a free first lesson.",
@@ -2223,7 +2223,7 @@
   {
     "id": "career-coach",
     "name": "Next Step Career Coaching",
-    "category": "Selling and events",
+    "category": "Services",
     "starter": true,
     "style": "scandi",
     "description": "A calm page for a life or career coach: arched portrait, who it is for as sticky notes, the coaching path, packages as folders, a personal letter and a booking card for a free call.",
@@ -2246,7 +2246,7 @@
   {
     "id": "therapist-practice",
     "name": "Still Water Therapy Practice",
-    "category": "Selling and events",
+    "category": "Health, beauty and fitness",
     "starter": true,
     "style": "calmnature",
     "description": "A quiet page for a therapist or counsellor: arched portrait, what you can help with as soft tags, what the first session is like, a personal letter, fees and a gentle booking card.",
@@ -2270,7 +2270,7 @@
   {
     "id": "freelance-designer",
     "name": "Mara Quinn Freelance Web Designer",
-    "category": "Selling and events",
+    "category": "Creators and portfolios",
     "starter": true,
     "style": "swiss",
     "description": "A portfolio and sales page for a freelancer: a fan of project cards, case studies in browser windows, services with tools, the process, fixed-price packages and a call booking card.",
@@ -3176,7 +3176,7 @@
   {
     "id": "new-year-house-party",
     "name": "New Year’s Eve House Party Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "craft",
     "description": "A New Year’s Eve party invitation: an apartment building at night with a live countdown on the roof, windows you can light up, the plan of the night, a what-to-bring list and an RSVP.",
@@ -3204,7 +3204,7 @@
   {
     "id": "new-year-dinner",
     "name": "New Year’s Eve Dinner Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "luxeserif",
     "description": "A formal New Year’s Eve dinner invitation: a clock at five to midnight, an engraved card with the date and address, the menu course by course, notes for guests and a reply card.",
@@ -3234,7 +3234,7 @@
   {
     "id": "noon-year-kids-party",
     "name": "Noon Year’s Eve Kids Party Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "softpastel",
     "description": "A kids’ New Year’s party that counts down to noon: a net of balloons that really drops, a schedule in clock faces, notes for grown-ups and an RSVP with allergies. Good for families, schools and libraries.",
@@ -3266,7 +3266,7 @@
   {
     "id": "disco-new-year-party",
     "name": "Disco New Year’s Party Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "bigtype",
     "description": "A disco New Year’s Eve party invitation: a turning light show around a mirror ball, a countdown, the night’s playlist, what to wear and an RSVP.",
@@ -3297,7 +3297,7 @@
   {
     "id": "neighborhood-fireworks",
     "name": "Neighborhood New Year’s Fireworks Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "trust",
     "description": "A New Year’s Eve invitation for a street or neighborhood: a row of houses under fireworks you can set off with a tap, times, what to bring and safety notes.",
@@ -3328,7 +3328,7 @@
   {
     "id": "pajama-new-year",
     "name": "Pajama New Year’s Eve Movie Night Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "softpastel",
     "description": "A cozy New Year’s Eve invitation for staying in: the countdown plays on an old television, with the movie line-up, snacks to bring and an RSVP.",
@@ -3360,7 +3360,7 @@
   {
     "id": "masquerade-ball",
     "name": "Masquerade New Year’s Ball Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "gallery",
     "description": "A formal masquerade ball invitation in black and white: a feathered mask, an engraved card with the details, the order of the evening and a reply card. Works for charity balls and clubs.",
@@ -3392,7 +3392,7 @@
   {
     "id": "church-watch-night",
     "name": "Church Watch Night Service Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "magazine",
     "description": "A New Year’s Eve service invitation for churches: a stained glass window with candles visitors can light, the order of service, childcare and access notes. No RSVP needed.",
@@ -3424,7 +3424,7 @@
   {
     "id": "polar-plunge",
     "name": "New Year’s Day Polar Plunge Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "colorblock",
     "description": "A New Year’s Day cold swim invitation: swimmers in bobble hats on moving waves, how the plunge works, a kit list you can tap and safety notes. For swim clubs, charities and brave friends.",
@@ -3457,7 +3457,7 @@
   {
     "id": "new-year-hike",
     "name": "New Year’s Day Group Hike Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "calmnature",
     "description": "A New Year’s Day group hike invitation: hikers on a trail in front of the first sunrise, meeting point, the route stop by stop, what to pack and an RSVP. For hiking clubs, families and friends.",
@@ -3489,7 +3489,7 @@
   {
     "id": "new-year-brunch",
     "name": "New Year’s Day Brunch Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "retro70",
     "description": "A New Year’s Day brunch invitation: a stack of pancakes with a sparkler on top, a drop-in open house time, the menu and a sign-up for dishes.",
@@ -3520,7 +3520,7 @@
   {
     "id": "company-new-year-party",
     "name": "Company New Year’s Party Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "swiss",
     "description": "An office New Year’s party invitation: a calendar whose last page you can tear off, the agenda for the evening, travel and plus-one notes and an RSVP. For teams and HR.",
@@ -3553,7 +3553,7 @@
   {
     "id": "christmas-cookie-swap",
     "name": "Christmas Cookie Swap Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "craft",
     "description": "A Christmas cookie exchange invitation: a tray of cookies you can bite, how the swap works in three steps, a sign-up for cookie types and an RSVP.",
@@ -3586,7 +3586,7 @@
   {
     "id": "ugly-sweater-party",
     "name": "Ugly Christmas Sweater Party Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "energy",
     "description": "An ugly Christmas sweater party invitation: a knitted reindeer sweater with blinking lights, the contest categories, the plan and an RSVP. For friends, offices and bars.",
@@ -3619,7 +3619,7 @@
   {
     "id": "office-secret-santa",
     "name": "Office Secret Santa Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "colorblock",
     "description": "A Secret Santa invitation for offices, classes and families: a gift box that opens, the rules in four steps, the budget and a sign-up with a wish list.",
@@ -3653,7 +3653,7 @@
   {
     "id": "christmas-eve-dinner",
     "name": "Christmas Eve Family Dinner Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "magazine",
     "description": "A Christmas Eve dinner invitation for family: an evergreen wreath around the date, a short letter, the evening hour by hour, who brings which dish and an RSVP.",
@@ -3685,7 +3685,7 @@
   {
     "id": "kids-santa-visit",
     "name": "Kids Santa Visit Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "bento",
     "description": "A Santa visit invitation for kids: a snow globe you can shake, times in clock faces, notes for parents and a sign-up with ages. For schools, preschools, libraries and stores.",
@@ -3720,7 +3720,7 @@
   {
     "id": "christmas-tree-lighting",
     "name": "Christmas Tree Lighting Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "trust",
     "description": "A town Christmas tree lighting invitation: a big tree above the crowd with a switch for the lights, the evening’s program, stalls and practical notes. No RSVP needed. For towns, churches and shopping streets.",
@@ -3753,7 +3753,7 @@
   {
     "id": "school-winter-concert",
     "name": "School Winter Concert Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "retro70",
     "description": "A school winter concert invitation: a row of bells visitors can play, the printed program by class, notes for families and a save-the-date button. For schools, choirs and music teachers.",
@@ -3788,7 +3788,7 @@
   {
     "id": "holiday-shop-open-house",
     "name": "Holiday Shop Open House Invitation",
-    "category": "Selling and events",
+    "category": "Invitations",
     "starter": true,
     "style": "scandi",
     "description": "A holiday open house invitation for small shops: a snowy shop front with a lit window, late opening hours, what happens in the evening and a reply for the guest list.",
