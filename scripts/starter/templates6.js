@@ -132,7 +132,7 @@
   // ── Music school ──
   {
     const L = [{ id: 'lessons', label: 'Lessons' }, { id: 'term', label: 'First term' }, { id: 'prices', label: 'Prices' }, { id: 'about', label: 'Teachers' }, { id: 'faq', label: 'FAQ' }];
-    T.push({ id: 'music-school', name: 'Upbeat Music School', category: CAT, niche: 'Music school', style: 'craft', width: 'wide',
+    T.push({ id: 'music-school', name: 'Upbeat Music School', category: 'Education and community', niche: 'Music school', style: 'craft', width: 'wide',
       description: 'A friendly music school page with a drawn keyboard hero: piano, voice, guitar and drum lessons, the first term step by step, prices and the teachers.', tags: ['music school', 'music lessons', 'piano lessons', 'singing lessons', 'guitar lessons', 'drum lessons', 'kids'], goals: ['signups'],
       prompt: 'Primary outcome: get parents and adults to book a free trial lesson.',
       sections: [

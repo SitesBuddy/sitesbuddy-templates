@@ -62,7 +62,7 @@ Pages a teacher sends to parents, for children who cannot read yet. Class names 
 - Drawings keep their own colors on white paper (`--paper`, `--line`) in every style. No FAQ on these pages.
 - Preview pictures show the first picture partly colored: `node scripts/starter/home-previews.js <id>` instead of `previews.js` and `tall-previews.js`.
 
-Pages: templates13.js (kindergarten). Category: "Education and community".
+Pages: templates13.js (kindergarten). Category: "Learning at home".
 
 ## Music and creator family (blocks-stage.js, 2026-12-18)
 
@@ -72,7 +72,7 @@ A third family of section designs for bands, DJs, singers, music schools, podcas
 - Heroes: `m-hero-poster` (gig poster + next show), `m-hero-cover` (record sleeve + vinyl + now playing), `m-hero-onair` (podcast player card), `m-hero-keys` (drawn keyboard + round photos), `m-links` (link in bio)
 - `m-listen`, `m-releases` (record sleeves; drawn covers via `art: rings | stripes | sun | grid | half`), `m-tour`, `m-tracks`, `m-episodes`, `m-video`, `m-about` (liner notes), `m-members`, `m-lessons`, `m-rates` (cassette price cards), `m-night` (timeline as bars), `m-booking` (+ press kit), `m-subscribe`, `m-feature`, `m-picks`, `m-faq`, `m-contact`
 
-Pages: templates6.js (band, DJ, singer-songwriter, music school, podcast, link in bio). Wireframes: `wire-music`, `wire-performer`, `wire-podcast`, `wire-biolink`. Library category: "Creators and portfolios".
+Pages: templates6.js (band, DJ, singer-songwriter, music school, podcast, link in bio). Wireframes: `wire-music`, `wire-performer`, `wire-podcast`, `wire-biolink`. Library category: "Creators and portfolios" (music school: "Education and community").
 
 ## Selling and coaching family (blocks-sell.js, 2026-12-18)
 
@@ -84,7 +84,7 @@ A fourth family for sales pages, online courses, coaches, therapists, freelancer
 - `*word*` in titles = marker highlight (`.sb-xhl`), not the drawn underline.
 - The property search (`x-hero-search`) and `x-listings` really work in a Sites embed: the search is a form with real dropdowns, and listing cards carry `data-deal/area/type/price`. A small script inside `x-listings` fills empty Area/Type dropdowns from the cards, hides cards that don't match (with a "nothing matches" note), and makes the filter pills work. Price options can be tied to Buy or Rent (`deal`). Give every card a `type`.
 
-Pages: templates7.js (cookbook sales page, Spanish online course, career coach, therapist, freelance web designer, estate agent listings). Wireframes: `wire-sales`, `wire-coach`, `wire-listings`. Library category: "Selling and events".
+Pages: templates7.js (cookbook sales page, Spanish online course, career coach, therapist, freelance web designer, estate agent listings). Wireframes: `wire-sales`, `wire-coach`, `wire-listings`. Library categories: "Selling and events" (cookbook, estate listings), "Education and community" (course), "Services" (coach), "Health, beauty and fitness" (therapist), "Creators and portfolios" (freelancer).
 
 ## Local and events family (blocks-local.js, 2026-12-18)
 
@@ -110,11 +110,13 @@ A family for party invitations. Class names start with `sb-y`, block names with 
 - The RSVP opens the guest's email app with the reply filled in, and shows the same reply with a copy button in case no email app opens. Nothing is stored.
 - Invitations have no menu and no FAQ. The host note or notes section is the About section. Sample emails use example.com, so a forgotten placeholder never writes to a stranger.
 
-Pages: templates11.js (New Year's Eve house party, New Year's Eve dinner, Noon Year's Eve kids party) and templates12.js (9 more for New Year's, 8 for Christmas). Category: "Selling and events". Dates are fixed text: check weekday and year when you copy a page for the next season.
+Pages: templates11.js (New Year's Eve house party, New Year's Eve dinner, Noon Year's Eve kids party) and templates12.js (9 more for New Year's, 8 for Christmas). Category: "Invitations". Dates are fixed text: check weekday and year when you copy a page for the next season.
 
-## Library categories (Robert 2026-12-18: 7 in total)
+## Library categories (same as the website gallery)
 
-Services · Food, shops and stays · Education and community · Health, beauty and fitness · Creators and portfolios (music, podcasts, portfolios, resume, and the old Retro and fun pages in templates.json) · Selling and events (sales pages, courses, coaches, therapists, estate agents, launches, conferences) · Wireframes. Use one of these for every new page; don't add a new category for a small group.
+Education and community · Learning at home · Services (also coaches) · Health, beauty and fitness (also therapists) · Food, shops and stays · Creators and portfolios (music, podcasts, portfolios, resume, freelancers, and the old retro pages in templates.json) · Selling and events (sales pages, estate listings, launches, conferences) · Intranets · Invitations · Wireframes (Library only).
+
+Names, order and the category of each template match www.sitesbuddy.app/templates/ (`src/data/templates.ts` in the website folder). Change both sides together. The order in the Library is `library.order` in builder-config.json. Use one of these for every new page; don't add a new category for a small group.
 
 ## Rules for every new template (Robert 2026-12-18; follow these when building)
 

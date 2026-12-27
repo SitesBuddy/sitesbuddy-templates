@@ -5,7 +5,7 @@
   'use strict';
   const T = [];
 
-  T.push({ id: 'kindergarten-practice', name: 'Kindergarten Practice at Home', category: 'Education and community', niche: 'Kindergarten practice at home page', style: 'craft', p: 1, f: 2, width: 'wide',
+  T.push({ id: 'kindergarten-practice', name: 'Kindergarten Practice at Home', category: 'Learning at home', niche: 'Kindergarten practice at home page', style: 'craft', p: 1, f: 2, width: 'wide',
     description: 'A page kindergarten teachers send to parents: three pictures to color, a find-the-pairs animal game, an apple counting game that says the numbers out loud, and a note about this week’s topic.',
     tags: ['kindergarten', 'preschool', 'practice at home', 'learning at home', 'homework', 'teacher', 'kids', 'children', 'coloring page', 'memory game', 'matching game', 'counting', 'numbers', 'educational games', 'parents', 'classroom'], goals: ['inform'],
     prompt: 'Primary outcome: a child who cannot read yet can play all three activities, and the parent knows what the class is learning this week. Keep the buttons big and the instructions short. The spoken words are in the data-e-say attributes: when you change a card drawing, change its data-e-say too (each card needs a different one, the script makes the pairs). For another language, set data-e-lang (for example "es-ES") on each section and translate the data-e-say values. A coloring picture is one <svg data-e-pic>; every area to color is a <g data-e-area> with its own name, and the small picture button with the same id shows a copy of it. Never remove the script with data-e-script. Ask the teacher for the topic of the week, their name and their email first.',

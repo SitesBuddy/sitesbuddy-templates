@@ -55,7 +55,17 @@
     "hide": []
   },
   "library": {
-    "order": [],
+    "order": [
+      "Education and community",
+      "Learning at home",
+      "Services",
+      "Health, beauty and fitness",
+      "Food, shops and stays",
+      "Creators and portfolios",
+      "Selling and events",
+      "Intranets",
+      "Invitations"
+    ],
     "rename": {},
     "hide": [],
     "add": [],

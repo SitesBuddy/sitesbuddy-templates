@@ -6,7 +6,7 @@
 (function (root) {
   'use strict';
   const T = [];
-  const CAT = 'Selling and events';
+  const CAT = 'Invitations';
   const HOW = 'The countdown, the Google Calendar link, the map link and the RSVP email read the visible text marked data-y-date, data-y-time, data-y-place, data-y-addr and data-y-email. Keep those attributes and write the date as "Thursday, December 31, 2026" and times as "8:00 PM". Ask for the host names, date, start time, address and reply email first. If the host has a Google Form for replies, replace the RSVP form with a button that opens it in a new tab.';
 
   T.push({ id: 'new-year-house-party', name: 'New Year’s Eve House Party Invitation', category: CAT, niche: 'New Year’s Eve party invitation', style: 'craft', p: 1, f: 1, width: 'wide',
