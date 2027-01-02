@@ -59,6 +59,7 @@ Pages a teacher sends to parents, for children who cannot read yet. Class names 
 - `e-nav` (picture menu that also shows on phones, sound button, a star on each finished activity), `e-color` (hero = coloring page; pictures in `PICS`, colors in `PAINT`), `e-pairs` (memory game with 6, 8 or 12 cards; drawings in `ART`), `e-count` (tap the apples, hear the numbers, pick the total; up to 5 or 10), `e-note` (teacher's note = the About section, ideas away from the screen, words to hear), `e-footer`
 - Speech uses the browser's own voice, with short tones as a fallback on devices without one. Spoken words are in `data-e-say`; `data-e-lang` on a section switches the voice's language.
 - Colorings, today's stars and the sound choice stay in the browser (localStorage, or memory when storage is blocked). The script rebuilds every game when the page opens, so a page saved in the middle of a game starts clean.
+- A second click on the same thing within 0.4 seconds is ignored (`twice`), so a double click gives one sound, and double-clicking a picture or card doesn't select the text next to it.
 - Drawings keep their own colors on white paper (`--paper`, `--line`) in every style. No FAQ on these pages.
 - Preview pictures show the first picture partly colored: `node scripts/starter/home-previews.js <id>` instead of `previews.js` and `tall-previews.js`.
 
